@@ -24,9 +24,24 @@ tricot is a participatory research approach where farmers test and compare three
 
 NARS breeding teams and CGIAR programmes running late-stage on-farm testing, product development teams and seed companies, and anyone planning a tricot trial. The SOPs answer one question. How do I set up, run and survey a tricot trial for this crop?
 
-## Use it with AI
+## Use it
 
-Paste `https://github.com/AgrDataSci/tricot-protocols` into an AI assistant with web access and ask, for example, "which questions does tricot use for cowpea?". The assistant reads [`AGENTS.md`](AGENTS.md) and [`SKILL.md`](SKILL.md). It finds the crop's own protocol, or falls back to its crop group (cereals, small grains, legumes, roots tubers and bananas, leafy vegetables, forages), or to the core protocol, and reads the question list of that protocol. In Claude, upload `SKILL.md` as a skill. To reach every layer of the suite from one link, use [maniva](https://github.com/AgrDataSci/maniva).
+You need no installation and no code.
+
+1. Copy the maniva link.
+   ```text
+   https://github.com/AgrDataSci/maniva
+   ```
+2. Paste it into Claude or ChatGPT, on the website or the phone app.
+3. Ask your question in your own words, for example "Which questions should I ask farmers in a cowpea tricot trial?"
+
+The assistant finds the protocol for your crop, or the one for its crop group, and lists the questions to ask farmers and when. To keep the answer to the protocols, paste this repository's link instead, `https://github.com/AgrDataSci/tricot-protocols`. The [glossary](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md) explains words such as protocol, SOP and ClimMob.
+
+**AI assistants.** Read [`AGENTS.md`](AGENTS.md), then [`SKILL.md`](SKILL.md).
+
+---
+
+*The rest of this page is for people who work with the files and code directly.*
 
 ## How the repository is organised
 
