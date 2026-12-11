@@ -15,8 +15,9 @@ Read SKILL.md before answering. It routes a crop to its protocol and explains th
 - [data/crop-groups.csv](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/data/crop-groups.csv): crop groups and their default protocol
 - [version.json](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/version.json): version and commit SHA of the current files
 
-## Related
+## Related layers
 
-- [maniva](https://github.com/AgrDataSci/maniva): the maniva suite entry point
-- [tricot-knowledge-base](https://github.com/AgrDataSci/tricot-knowledge-base): the evidence behind the protocols
-- [tricot-data](https://github.com/AgrDataSci/tricot-data): the data the protocols produced
+- [maniva](https://raw.githubusercontent.com/AgrDataSci/maniva/main/SKILL.md): the entry point to every layer, with a [glossary](https://raw.githubusercontent.com/AgrDataSci/maniva/main/GLOSSARY.md) of the terms used across them
+- [tricot-knowledge-base](https://raw.githubusercontent.com/AgrDataSci/tricot-knowledge-base/main/SKILL.md): the published evidence, as verified paper cards
+- [tricot-data](https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/SKILL.md): the open trial data, one file per trial and three Parquet tables for questions across trials
+- [tricot-workshop](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/SKILL.md): workshop materials on designing trials with farmers and consumers
