@@ -32,7 +32,7 @@ You need no installation and no code.
    ```text
    https://github.com/AgrDataSci/maniva
    ```
-2. Paste it into Claude or ChatGPT, on the website or the phone app.
+2. Paste it into Claude or ChatGPT, on the website or the phone app. These are the assistants we test maniva with. Gemini and Copilot give weaker answers for now, and others such as DeepSeek are untested. If you try one, [tell us how it went](https://forms.gle/iJqjqCWhWVify6mH6).
 3. Ask your question in your own words, for example "Which questions should I ask farmers in a cowpea tricot trial?"
 
 The assistant finds the protocol for your crop, or the one for its crop group, and lists the questions to ask farmers and when. To keep the answer to the protocols, paste this repository's link instead, `https://github.com/AgrDataSci/tricot-protocols`. The [glossary](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md) explains words such as protocol, SOP and ClimMob.
