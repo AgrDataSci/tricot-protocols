@@ -74,6 +74,8 @@ Then check `protocols.csv` for every protocol of that crop or group, and pick by
 - `variety-testing` is the full SOP for on-farm variety testing and the default.
 - `consumer-testing` is for centralized tasting or market tests with consumers.
 - Each crop has one on-farm protocol. The earlier seed-systems surveys, the sweet potato breeding SOP and the West African cassava protocol are `superseded` and point to the crop's protocol. Forages keep two protocols, tropical and Nordic, as they are different species.
+- What differs by goal is an optional moment. `Harvest - Technician (optional)` holds the measured data that breeding and seed system goals need (plant population, row layout, weighed yield; root and tuber crops add plants harvested and marketable roots; sweet potato adds foliage yield). Rice has `Nursery (optional)` for transplanted rice.
+- Crops eaten as different products have one post-harvest module per product, and the project uses the module of its product. Banana has dessert and cooking banana and plantain modules; cassava has boiled roots, gari and eba, and fufu. Their traits carry Crop Ontology ids (`co_id`).
 
 Always tell the user which level answered. For example, "tricot has no teff protocol, so this comes from the small grains protocol, written for finger and pearl millet". Name the crop the protocol was written for, and say which questions may need adapting, such as crop-specific traits, plot size and planting material.
 

@@ -91,7 +91,7 @@ script/                        rendering and metadata scripts
 docs/                          design rules, review guide, paper describing the repository; figures/ holds the two summary figures
 ```
 
-Each crop has one on-farm protocol, used by breeding, seed system and variety release projects alike. Protocol IDs follow `<crop>-<use case>[-<region>]`. The use cases are
+Each crop has one on-farm protocol, used by breeding, seed system and variety release projects alike. What differs by goal is an optional moment, such as the technician measurements for breeding and seed system goals, and crops eaten as different products (banana, cassava) have one post-harvest module per product. Protocol IDs follow `<crop>-<use case>[-<region>]`. The use cases are
 
 - `variety-testing`, the full SOP for on-farm variety testing
 - `consumer-testing`, centralized tasting or market tests with consumers
