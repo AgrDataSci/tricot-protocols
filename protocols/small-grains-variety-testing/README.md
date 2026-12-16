@@ -26,10 +26,10 @@ On-farm testing of small grains with the tricot approach. The survey asks only w
 | Overall preference | Obligatory | obligatory in every tricot protocol |
 | Overall vs Local | Obligatory | obligatory in every tricot protocol |
 | Grow again | Obligatory | obligatory in every tricot protocol |
-| Bunch weight | Core | core trait; drove overall performance in tricot trials of the crop group; stable across Africa, Asia |
+| Yield | Core | core trait; drove overall performance in tricot trials of the crop group; stable across Africa, Asia |
 | Marketability | Core | core trait; drove overall performance in tricot trials of the crop group; weak in Asia |
 | Nutritional quality | Required | drove overall performance in tricot trials of the crop group |
-| Taste when ripe | Required | drove overall performance in tricot trials of the crop group; stable across Africa, Asia |
+| Taste | Required | drove overall performance in tricot trials of the crop group; stable across Africa, Asia |
 | Grain size | Required | drove overall performance in tricot trials of the crop group |
 | Spike length | Required | drove overall performance in tricot trials of the crop group |
 | Biomass yield | Required | drove overall performance in tricot trials of the crop group |

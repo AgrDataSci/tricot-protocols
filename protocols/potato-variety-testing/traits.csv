@@ -13,7 +13,7 @@ disease_resistance,Diseases resistance,biotic,required,essential in 90% of GloMI
 tuber_quality,Tuber quality,consumption,optional,drove overall performance in tricot trials,crop,,,False,
 skin_color,Skin color,appearance,optional,essential in 100% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,1.000,Predominant Tuber Skin Color; Tuber Depth Eyes,False,
 cooking_time,Cooking time,consumption,optional,essential in 60% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,0.600,Tuber Cooking Time,False,
-marketability_storage,Marketability after storage,marketability,optional,drove overall performance in tricot trials,crop,,,False,
+marketability_storage,Marketability storage,marketability,optional,drove overall performance in tricot trials,crop,,,False,
 tuber_appearance,Tuber appearance,appearance,optional,drove overall performance in tricot trials,crop,,,False,
 tuber_size,Tuber size,yield_components,optional,drove overall performance in tricot trials,crop,,,False,
 vigor,Vigor,establishment,optional,drove overall performance in tricot trials,crop,,,False,

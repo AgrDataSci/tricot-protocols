@@ -29,7 +29,7 @@ On-farm testing of cassava with the tricot approach. The survey asks only what d
 | Yield | Core | core trait; drove overall performance in tricot trials of the crop |
 | Marketability | Core | core trait; too few tricot trials of this crop or its group to test it, kept by rule |
 | Plant height | Required | essential in 55% of GloMIP TPPs; drove overall performance in tricot trials |
-| Diseases resistance | Required | drove overall performance in tricot trials; stable across Eastern Africa, Western Africa; covers cmd resistance; covers root rot  |
+| Diseases resistance | Required | drove overall performance in tricot trials; stable across Eastern Africa, Western Africa; covers cmd resistance; covers root rot resistance |
 | Root shape | Required | essential in 66% of GloMIP TPPs; drove overall performance in tricot trials |
 | Germination | Required | essential in 66% of GloMIP TPPs; drove overall performance in tricot trials |
 | Plant architecture | Required | essential in 69% of GloMIP TPPs; no tricot data yet |

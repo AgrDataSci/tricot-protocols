@@ -26,10 +26,10 @@ On-farm testing of fonio with the tricot approach. The survey asks only what dri
 | Overall preference | Obligatory | obligatory in every tricot protocol |
 | Overall vs Local | Obligatory | obligatory in every tricot protocol |
 | Grow again | Obligatory | obligatory in every tricot protocol |
-| Bunch weight | Core | core trait; drove overall performance in tricot trials of the crop group |
+| Yield | Core | core trait; drove overall performance in tricot trials of the crop group |
 | Marketability | Core | core trait; drove overall performance in tricot trials of the crop group |
 | Nutritional quality | Required | drove overall performance in tricot trials of the crop group |
-| Taste when ripe | Required | drove overall performance in tricot trials of the crop group |
+| Taste | Required | drove overall performance in tricot trials of the crop group |
 | Grain size | Required | drove overall performance in tricot trials of the crop group |
 | Spike length | Required | drove overall performance in tricot trials of the crop group |
 | Drought tolerance | Required | drove overall performance in tricot trials of the crop group |

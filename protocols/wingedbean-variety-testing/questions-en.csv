@@ -31,7 +31,7 @@ Harvest,3,new,Rainfall distribution,select one,How was the rainfall during the s
 Harvest,3,new,Temperature,select one,"Compared with a normal season, how was the temperature?",warmer than usual; as usual; colder than usual
 Harvest,4,new,Soil quality,select one,How good is the soil of the trial plot?,good; regular; poor
 Harvest,4,new,Soil texture,select one,What is the soil texture of the trial plot?,sandy; loamy; clayey
-Harvest,5,1558,Bunch weight,ranked trait,Which option has the higher yield?; Which option has the lower yield?,
+Harvest,5,1558,Yield,ranked trait,Which option has the higher yield?; Which option has the lower yield?,
 Harvest,6,1561,Marketability,ranked trait,Which option is easier to sell?; Which option is more difficult to sell?,
 Harvest,7,2527,Seeds per pod,ranked trait,Which option has the higher number of seeds per pod?; Which option has the lower number of seeds per pod?,
 Harvest,8,1559,Grain size,ranked trait,Which option has the best grain/seed size for the target market?; Which option has the worst grain/seed size for the target market?,

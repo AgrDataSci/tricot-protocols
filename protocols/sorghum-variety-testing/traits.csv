@@ -14,7 +14,7 @@ pest_resistance,Pest resistance,biotic,optional,essential in 84% of GloMIP TPPs;
 stay_green,Stay green,abiotic,optional,essential in 88% of GloMIP TPPs; drove overall performance in tricot trials; moved to optional to keep the survey short,crop,0.875,Stay green; Stay-green,False,
 germination,Germination,establishment,optional,essential in 59% of GloMIP TPPs; drove overall performance in tricot trials; moved to optional to keep the survey short,crop,0.594,Germination,False,
 nutritional_quality,Nutritional quality,consumption,optional,drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short,crop group,,,False,
-color,Colour ,appearance,optional,drove overall performance in tricot trials,crop,,,False,
+color,Colour,appearance,optional,drove overall performance in tricot trials,crop,,,False,
 biomass_yield,Biomass yield,biomass,optional,drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short,crop group,0.344,Dry biomass; Fodder yield; Fresh biomass,False,
 plant_height_rank,Plant height,architecture,optional,drove overall performance in tricot trials; essential in 41% of TPPs,crop,0.406,Plant Height,False,
 tillering,Tillering,yield_components,optional,drove overall performance in tricot trials; essential in 2% of TPPs,crop group,0.016,Tillering,False,

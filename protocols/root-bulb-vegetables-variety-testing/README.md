@@ -26,7 +26,7 @@ On-farm testing of root and bulb vegetables with the tricot approach. The survey
 | Overall preference | Obligatory | obligatory in every tricot protocol |
 | Overall vs Local | Obligatory | obligatory in every tricot protocol |
 | Grow again | Obligatory | obligatory in every tricot protocol |
-| Bunch weight | Core | core trait; drove overall performance in tricot trials of the crop group |
+| Yield | Core | core trait; drove overall performance in tricot trials of the crop group |
 | Marketability | Core | core trait; drove overall performance in tricot trials of the crop group |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.

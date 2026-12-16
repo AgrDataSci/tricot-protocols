@@ -4,10 +4,10 @@ Apply these changes to the ClimMob template `foragenort` on server `1000farms`, 
 
 ## Ranked traits to add
 
-- Bunch weight (ClimMob ID 1558, Harvest 1)
+- Yield (ClimMob ID 1558, Harvest 1)
 - Marketability (ClimMob ID 1561, Harvest 1)
 - Biomass yield (ClimMob ID 1583, Harvest 1)
-- Bunch weight (ClimMob ID 1558, Harvest 2)
+- Yield (ClimMob ID 1558, Harvest 2)
 - Marketability (ClimMob ID 1561, Harvest 2)
 - Biomass yield (ClimMob ID 1583, Harvest 2)
 - Regrowth (ClimMob ID 2638, Harvest 2)

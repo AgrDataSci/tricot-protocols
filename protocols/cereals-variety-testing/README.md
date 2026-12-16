@@ -26,7 +26,7 @@ On-farm testing of cereals with the tricot approach. The survey asks only what d
 | Overall preference | Obligatory | obligatory in every tricot protocol |
 | Overall vs Local | Obligatory | obligatory in every tricot protocol |
 | Grow again | Obligatory | obligatory in every tricot protocol |
-| Bunch weight | Core | core trait; drove overall performance in tricot trials of the crop group; stable across Africa, Americas, Asia |
+| Yield | Core | core trait; drove overall performance in tricot trials of the crop group; stable across Africa, Americas, Asia |
 | Marketability | Core | core trait; drove overall performance in tricot trials of the crop group; stable across Africa, Americas, Asia |
 | Flour baking quality | Required | drove overall performance in tricot trials of the crop group |
 | Grain quality | Required | drove overall performance in tricot trials of the crop group |

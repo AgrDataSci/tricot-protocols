@@ -1,8 +1,8 @@
 protocol_id,title,replaced_by,reason,concept_doi,climmob_project_code
-millet-variety-testing,Millet and small grains on-farm variety testing,pearlmillet-variety-testing; fingermillet-variety-testing; small-grains-variety-testing,one protocol per crop,,millet
-sweetpotato-breeding,Sweet potato on-farm variety testing for breeding,sweetpotato-variety-testing,one protocol per crop; breeding data come from the optional technician moment. The published version stays citable,10.5281/zenodo.20525269,sweetpotat
-cassava-variety-testing-west-africa,Cassava on-farm variety testing for West Africa,cassava-variety-testing,"one protocol per crop; gari, eba and fufu are post-harvest modules",,casstempWA
-bean-seed-systems,Common bean on-farm testing for seed systems,bean-variety-testing,one protocol per crop; seed system data come from the optional technician moment,,beanshort
-maize-seed-systems,Maize on-farm testing for seed systems,maize-variety-testing,one protocol per crop; seed system data come from the optional technician moment,,maizeshort
-potato-seed-systems,Potato on-farm testing for seed systems,potato-variety-testing,one protocol per crop; seed system data come from the optional technician moment,,potatshort
-rice-seed-systems,Rice on-farm testing for seed systems,rice-variety-testing,one protocol per crop; seed system data come from the optional technician and nursery moments,,riceshort
+millet-variety-testing,,pearlmillet-variety-testing; fingermillet-variety-testing; small-grains-variety-testing,one protocol per crop,,
+sweetpotato-breeding,,sweetpotato-variety-testing,one protocol per crop; breeding data come from the optional technician moment. The published version stays citable,,
+cassava-variety-testing-west-africa,,cassava-variety-testing,"one protocol per crop; gari, eba and fufu are post-harvest modules",,
+bean-seed-systems,,bean-variety-testing,one protocol per crop; seed system data come from the optional technician moment,,
+maize-seed-systems,,maize-variety-testing,one protocol per crop; seed system data come from the optional technician moment,,
+potato-seed-systems,,potato-variety-testing,one protocol per crop; seed system data come from the optional technician moment,,
+rice-seed-systems,,rice-variety-testing,one protocol per crop; seed system data come from the optional technician and nursery moments,,

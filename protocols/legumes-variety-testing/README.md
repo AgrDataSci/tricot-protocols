@@ -26,7 +26,7 @@ On-farm testing of grain legumes with the tricot approach. The survey asks only 
 | Overall preference | Obligatory | obligatory in every tricot protocol |
 | Overall vs Local | Obligatory | obligatory in every tricot protocol |
 | Grow again | Obligatory | obligatory in every tricot protocol |
-| Bunch weight | Core | core trait; drove overall performance in tricot trials of the crop group; stable across Africa, Americas, Asia |
+| Yield | Core | core trait; drove overall performance in tricot trials of the crop group; stable across Africa, Americas, Asia |
 | Marketability | Core | core trait; drove overall performance in tricot trials of the crop group; stable across Africa, Americas, Asia |
 | Seeds per pod | Required | drove overall performance in tricot trials of the crop group |
 | Plant architecture | Required | drove overall performance in tricot trials of the crop group; stable across Africa, Americas |

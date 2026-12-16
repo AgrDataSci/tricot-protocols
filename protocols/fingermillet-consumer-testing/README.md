@@ -24,7 +24,7 @@ Consumer testing of finger millet with the tricot approach, asking only what dri
 | Trait | Decision | Reason |
 |---|---|---|
 | Overall preference | Obligatory | overall acceptability, obligatory in every tricot protocol |
-| Taste when ripe | Core | drove overall acceptability in the consumer tests of cassava, potato and sweet potato |
+| Taste | Core | drove overall acceptability in the consumer tests of cassava, potato and sweet potato |
 | Intention to buy | Core | how willing the consumer is to buy it if it were sold in the market; on-farm protocols ask marketability instead, how easily the farmer could sell the harvest |
 | Texture | Required | texture (firmness) drove acceptability in the consumer tests |
 | Grittiness | Required | sensory defect or attribute that the crop team flagged in the project draft |

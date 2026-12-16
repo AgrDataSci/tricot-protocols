@@ -26,9 +26,9 @@ On-farm testing of finger millet with the tricot approach. The survey asks only 
 | Overall preference | Obligatory | obligatory in every tricot protocol |
 | Overall vs Local | Obligatory | obligatory in every tricot protocol |
 | Grow again | Obligatory | obligatory in every tricot protocol |
-| Bunch weight | Core | core trait; drove overall performance in tricot trials of the crop |
+| Yield | Core | core trait; drove overall performance in tricot trials of the crop |
 | Marketability | Core | core trait; drove overall performance in tricot trials of the crop |
-| Taste when ripe | Required | drove overall performance in tricot trials |
+| Taste | Required | drove overall performance in tricot trials |
 | Drought tolerance | Required | drove overall performance in tricot trials |
 | Grain colour | Required | asked by the crop team in the project draft; no tricot data to test it yet |
 | Grain size | Required | asked by the crop team in the project draft; no tricot data to test it yet |
