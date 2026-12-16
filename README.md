@@ -151,15 +151,8 @@ Each crop has one on-farm protocol, used by breeding, seed system and variety re
 | [pigeonpea-consumer-testing](protocols/pigeonpea-consumer-testing) | Grain legumes | consumer-testing | draft | consumer tests |  |
 | [pumpkin-consumer-testing](protocols/pumpkin-consumer-testing) | Fruit vegetables | consumer-testing | draft | consumer tests |  |
 | [sorghum-consumer-testing](protocols/sorghum-consumer-testing) | Small grains | consumer-testing | draft | consumer tests |  |
-| [millet-variety-testing](protocols/millet-variety-testing) | Small grains | variety-testing | superseded |  |  |
-| [sweetpotato-breeding](protocols/sweetpotato-breeding) | Roots, tubers and bananas | breeding | superseded |  | [10.5281/zenodo.20525269](https://doi.org/10.5281/zenodo.20525269) |
-| [cassava-variety-testing-west-africa](protocols/cassava-variety-testing-west-africa) | Roots, tubers and bananas | variety-testing | superseded |  |  |
-| [bean-seed-systems](protocols/bean-seed-systems) | Grain legumes | seed-systems | superseded |  |  |
-| [maize-seed-systems](protocols/maize-seed-systems) | Cereals | seed-systems | superseded |  |  |
-| [potato-seed-systems](protocols/potato-seed-systems) | Roots, tubers and bananas | seed-systems | superseded |  |  |
-| [rice-seed-systems](protocols/rice-seed-systems) | Cereals | seed-systems | superseded |  |  |
 
-Status moves from `draft` (questions built from the evidence, ClimMob template to create or update) to `rendered` (SOPs rendered from the updated ClimMob template and under review) to `published` (standalone Zenodo record with a DOI). `superseded` marks a protocol replaced by others.
+Status moves from `draft` (questions built from the evidence, ClimMob template to create or update) to `rendered` (SOPs rendered from the updated ClimMob template and under review) to `published` (standalone Zenodo record with a DOI). Earlier protocols merged into one protocol per crop (the seed-systems surveys, sweet potato breeding, West African cassava, millet) are retired: [data/retired-protocols.csv](data/retired-protocols.csv) names the protocol that replaces each one, and the published sweet potato breeding SOP stays citable at its DOI.
 
 ## Publishing on Zenodo
 

@@ -5,7 +5,7 @@ description: Use when asked how to set up, run or survey a tricot or ClimMob on-
 
 # tricot protocols
 
-<!-- version:start -->Skill updated 2026-12-16. 57 protocols in the registry: 50 data-driven drafts (v2026-12-16), one per crop or crop group plus the core protocol and the consumer tests, with question lists and trait decisions; 7 superseded (the seed-systems surveys, sweet potato breeding, West African cassava, millet).<!-- version:end -->
+<!-- version:start -->Skill updated 2026-12-16. 50 protocols in the registry, all data-driven drafts (v2026-12-16), one per crop or crop group plus the core protocol and the consumer tests, with question lists and trait decisions. Seven earlier protocols are retired (`data/retired-protocols.csv`).<!-- version:end -->
 
 Standard operating procedures (SOPs) for tricot on-farm trials, developed by Bioversity International with national and CGIAR partners. Each SOP is generated from a ClimMob project template, so the questions in the SOP are the questions farmers answer. Use this skill to tell the user which protocol fits their trial and which questions it asks, and to point them to the template and the citable SOP.
 
@@ -32,6 +32,7 @@ Protocols change as templates are revised. Read the files you need from `https:/
 | `docs/design-rules.md` | The rules that decide what every protocol asks, when and how, and the open decisions |
 | `docs/review-guide.md` | How to review a protocol and record the review in `review.md` |
 | `protocols/<protocol_id>/review.md` | A reviewer's proposed changes to the protocol, where one exists |
+| `data/retired-protocols.csv` | Retired protocols, each with the protocol that replaces it, the reason and any published DOI |
 | `data/crop-ontology-requests.csv` | Traits asked in the protocols that have no Crop Ontology term yet, to propose to the curators |
 | `data/question-wording-fixes.csv` | Wording fixes for existing ClimMob library questions |
 | `data/socioeconomic-questions.csv` | Socio-economic questions asked in every protocol, and why |
@@ -73,7 +74,7 @@ Then check `protocols.csv` for every protocol of that crop or group, and pick by
 
 - `variety-testing` is the full SOP for on-farm variety testing and the default.
 - `consumer-testing` is for centralized tasting or market tests with consumers.
-- Each crop has one on-farm protocol. The earlier seed-systems surveys, the sweet potato breeding SOP and the West African cassava protocol are `superseded` and point to the crop's protocol. Forages keep two protocols, tropical and Nordic, as they are different species.
+- Each crop has one on-farm protocol. The earlier seed-systems surveys, the sweet potato breeding SOP, the West African cassava protocol and the millet protocol are retired and removed; `data/retired-protocols.csv` names each replacement. Forages keep two protocols, tropical and Nordic, as they are different species.
 - What differs by goal is an optional moment. `Harvest - Technician (optional)` holds the measured data that breeding and seed system goals need (plant population, row layout, weighed yield; root and tuber crops add plants harvested and marketable roots; sweet potato adds foliage yield). Rice has `Nursery (optional)` for transplanted rice.
 - Crops eaten as different products have one post-harvest module per product, and the project uses the module of its product. Banana has dessert and cooking banana and plantain modules; cassava has boiled roots, gari and eba, and fufu. Their traits carry Crop Ontology ids (`co_id`).
 
@@ -83,7 +84,7 @@ Always tell the user which level answered. For example, "tricot has no teff prot
 
 1. Check the `status` of the protocol in `protocols.csv`.
    - `published`, `rendered` or `draft` means its question files exist. Read `questions-en.csv`, or the user's language when it is listed. A `draft` was built from the evidence and its ClimMob template still has to be created or updated. Say so.
-   - `superseded` means the protocol was replaced. Use the protocols named in its notes.
+   - A protocol ID that is not in the registry may be retired. Look it up in `data/retired-protocols.csv` and use its replacement.
    - `placeholder` means the ClimMob template exists but its questions are not yet published here. Say so, give the ClimMob template name and code, and offer the questions of the nearest protocol with question files, preferring the same crop group. Label them clearly as coming from another crop.
 2. Group the questions by `form`, in the order of the file. The forms are the data collection moments, from registration to harvest and the socio-economic baseline. Leafy vegetables and forages are harvested more than once. They have `Harvest 1` and `Harvest 2`, each asking only what changes between harvests, with regrowth from the second harvest on; further harvests repeat `Harvest 2`; plot loss, management, season, soil, overall, overall vs local, grow again and the why questions are asked once, in `End of season`, after the last harvest.
 3. Separate ranked traits from other questions when the user asks about traits.

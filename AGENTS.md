@@ -5,7 +5,7 @@ This repository holds the standard operating procedures (SOPs) for tricot on-far
 1. Read `SKILL.md` first. It says how to find the protocol for a crop and how to answer which questions it uses. Read `docs/design-rules.md` before explaining or changing what a protocol asks, and `docs/review-guide.md` before helping someone review one.
 2. Resolve the crop in order. The crop's own protocol, then its crop group, then the `core` protocol. Tell the user which level answered.
 3. Read questions from `protocols/<protocol_id>/questions-<lang>.csv`. Do not parse the Word documents when a question file exists.
-4. Check the `status` in `protocols.csv`. A `draft` protocol has questions built from the evidence while its ClimMob template is created or updated. Say so. A `superseded` protocol points to its replacements in its notes.
+4. Check the `status` in `protocols.csv`. A `draft` protocol has questions built from the evidence while its ClimMob template is created or updated. Say so. A protocol ID missing from the registry may be retired: `data/retired-protocols.csv` names its replacement.
 5. To explain why a protocol asks a trait, read `protocols/<protocol_id>/traits.csv` and quote its decision and reason.
 6. Never invent a question, trait, plot size, data collection moment, DOI or author.
 7. Fetch `version.json` before your first answer and report its version and short commit when asked, or in any feedback report. Never invent a commit.
