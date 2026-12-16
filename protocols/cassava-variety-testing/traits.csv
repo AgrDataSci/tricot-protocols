@@ -2,23 +2,20 @@ trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft,
 overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop,,,False,
 overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,crop,,,False,
 grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop,,,False,
-yield_rank,Yield,yield,core,core trait; drove overall performance in tricot trials of the crop,crop,1.000,Dry Yield; Fresh Yield,False,
-marketability,Marketability,marketability,core,"core trait; too few tricot trials of this crop or its group to test it, kept by rule",crop,0.172,Commercial Marketable Yield; Commercial Marketable yield,False,
-plant_height_rank,Plant height,architecture,required,essential in 55% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.552,Height Of The 1st Branch; Plant Height,False,
-disease_resistance,Diseases resistance,biotic,required,"drove overall performance in tricot trials; stable across Eastern Africa, Western Africa; covers cmd resistance; covers root rot ",crop,0.690,Cassava Bacterial Blight (CBB); Cassava Frogskin Disease; Cassava Witches' Broom Disease,False,
-root_shape,Root shape,appearance,required,essential in 66% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.655,Root Constriction; Root Shape; Root Shape (No Constrictions); Root Type,False,
-germination,Germination,establishment,required,essential in 66% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.655,Germination; Sprouting,False,
-plant_architecture,Plant architecture,architecture,required,essential in 69% of GloMIP TPPs; no tricot data yet,none,0.690,Branching level; Plant Architecture; Plant Type; Stem Length With Leaves,False,
-swelling_toasting,Swelling of pulp (toasting),processing,required,drove overall performance in tricot trials,crop,,,False,
+yield_rank,Yield,yield,core,core trait; drove overall performance in tricot trials of the crop,crop,1.000,Dry Yield; Fresh Yield,False,CO_334:0000013
+marketability,Marketability,marketability,core,"core trait; too few tricot trials of this crop or its group to test it, kept by rule",crop,0.172,Commercial Marketable Yield; Commercial Marketable yield,False,CO_334:0000131
+plant_height_rank,Plant height,architecture,required,essential in 55% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.552,Height Of The 1st Branch; Plant Height,False,CO_334:0000018
+disease_resistance,Diseases resistance,biotic,required,"drove overall performance in tricot trials; stable across Eastern Africa, Western Africa; covers cmd resistance; covers root rot ",crop,0.690,Cassava Bacterial Blight (CBB); Cassava Frogskin Disease; Cassava Witches' Broom Disease,False,CO_334:0000035
+root_shape,Root shape,appearance,required,essential in 66% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.655,Root Constriction; Root Shape; Root Shape (No Constrictions); Root Type,False,CO_334:0000020
+germination,Germination,establishment,required,essential in 66% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.655,Germination; Sprouting,False,CO_334:0000008
+plant_architecture,Plant architecture,architecture,required,essential in 69% of GloMIP TPPs; no tricot data yet,none,0.690,Branching level; Plant Architecture; Plant Type; Stem Length With Leaves,False,CO_334:0000099
 pest_resistance,Pest resistance,biotic,optional,drove overall performance in tricot trials; essential in 76% of TPPs,crop,0.759,Green Mite; Mealybug; Red Spider Mite; Scales; Termites; Thrips; Whitefly,False,
 flesh_color,Flesh color,appearance,optional,drove overall performance in tricot trials; essential in 59% of TPPs,crop group,0.586,Flesh Color; Root Flesh Color,False,
 lodging_tolerance,Lodging tolerance,architecture,optional,essential in 59% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,0.586,Lodging,False,
-mealiness,Mealiness,consumption,optional,drove overall performance in tricot trials; essential in 41% of TPPs,crop,0.414,Mealiness,False,
 planting_material_quality,Planting material,establishment,optional,drove overall performance in tricot trials; essential in 28% of TPPs,crop,0.276,Number Of stakes Available Per Plant,False,
 texture_cooked,Texture after cooking,consumption,optional,essential in 38% of TPPs,none,0.379,Eba Texture; Lumpy Dough; Water Absorption (Softness) After 30Min Boiling,False,
 color,Colour ,appearance,optional,drove overall performance in tricot trials,crop,,,False,
 root_size,Root size,yield_components,optional,drove overall performance in tricot trials; essential in 24% of TPPs,crop,0.241,Peduncle Length (Visual); Root Length (Visual); Root Size,False,
-ease_of_peeling,Ease of peeling ,processing,optional,drove overall performance in tricot trials; essential in 24% of TPPs,crop,0.241,Easy Peel; Peel Loss; Processing time - peeling,False,
 softness,Softness (firmness),consumption,optional,drove overall performance in tricot trials but is weak in Eastern Africa; ask it where it applies,crop,,,False,
 vigor,Vigor,establishment,optional,drove overall performance in tricot trials; essential in 21% of TPPs,crop,0.207,Plant Vigor; Stem Vigor; Weed Competitiveness /Canopy,False,
 swelling_preparing,Swelling,processing,optional,drove overall performance in tricot trials,crop,,,False,
@@ -28,16 +25,13 @@ mouldability,Mouldability,consumption,optional,drove overall performance in tric
 woody_fibre,Woody fibre,consumption,optional,drove overall performance in tricot trials,crop,,,False,
 canopy_formation,Canopy formation,biomass,optional,drove overall performance in tricot trials,crop,,,False,
 mash_discoloration,Pulp discoloration,processing,optional,drove overall performance in tricot trials,crop,,,False,
-water_release_pressing,Water release during pressing ,processing,optional,drove overall performance in tricot trials,crop,,,False,
 stickiness,Stickiness,consumption,optional,drove overall performance in tricot trials,crop,,,False,
 aroma,Aroma (smell),consumption,optional,drove overall performance in tricot trials,crop,,Aroma,False,
 branching,Branching,architecture,optional,drove overall performance in tricot trials,crop,,,False,
 gari_dryness,Dryness ,consumption,optional,drove overall performance in tricot trials,crop,,,False,
 gari_heaviness,Heaviness,consumption,optional,drove overall performance in tricot trials,crop,,,False,
-gari_yield,Gari yield ,yield,optional,drove overall performance in tricot trials,crop,,,False,
 plant_survival,Plant survival,establishment,optional,drove overall performance in tricot trials,crop,,,False,
 root_formation,Root formation,yield_components,optional,drove overall performance in tricot trials,crop,,,False,
-smoothness,Smoothness ,consumption,optional,drove overall performance in tricot trials,crop,,,False,
 cmd_resistance,Cmd resistance,biotic,folded,folded into diseases resistance (just enough); essential in 97% of GloMIP TPPs; no tricot data yet,none,0.966,Cassava Mosaic Disease (CMD),False,
 root_rot_resistance,Root rot ,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials,crop,0.241,Cassava root necrosis disease; Rotted Root,False,
 cbsd_resistance,Cbsd resistance,biotic,folded,folded into diseases resistance (just enough); essential in 38% of TPPs,none,0.379,Cassava Brown Streak Disease (CBSD); Cassava Brown Streak Disease (CBSD) (Leaf); Cassava Brown Streak Disease (CBSD) Root,False,
@@ -48,3 +42,14 @@ leaf_quality_consumption,Leaf quality consumption,consumption,drop,weak link wit
 root_food_content,Root food content,consumption,drop,weak link with overall performance in tricot trials,crop,,,False,
 in_ground_storability,Inground storability,processing,drop,weak link with overall performance in tricot trials,crop,,,False,
 suitability_fufu,Root suitable for Fufu,consumption,drop,weak link with overall performance in tricot trials,crop,,,False,
+ease_of_peeling,Ease of peeling,processing,required,asked in the boiled roots module; the project uses the module of its product,crop,,,False,CO_334:0000116
+cooking_time,Cooking time,consumption,required,asked in the boiled roots module; the project uses the module of its product,crop,,,False,
+mealiness,Mealiness,consumption,required,asked in the boiled roots module; the project uses the module of its product,crop,,,False,CO_334:0003028
+taste_boiled_roots,Taste of boiled roots,consumption,required,asked in the boiled roots module; the project uses the module of its product,crop,,,False,CO_334:0000498
+water_release_pressing,Water release when pressing,processing,required,asked in the gari and eba module; the project uses the module of its product,crop,,,False,
+gari_yield,Gari yield,yield,required,asked in the gari and eba module; the project uses the module of its product,crop,,,False,CO_334:0000096
+swelling_toasting,Gari swelling,processing,required,asked in the gari and eba module; the project uses the module of its product,crop,,,False,CO_334:0000497
+eba_stretchability,Eba stretchability,consumption,required,asked in the gari and eba module; the project uses the module of its product,crop,,,False,CO_334:0003137
+fufu_stretchability,Fufu stretchability,consumption,required,asked in the fufu module; the project uses the module of its product,crop,,,False,CO_334:0003197
+smoothness,Fufu smoothness,consumption,required,asked in the fufu module; the project uses the module of its product,crop,,,False,
+fufu_taste,Fufu taste,consumption,required,asked in the fufu module; the project uses the module of its product,crop,,,False,

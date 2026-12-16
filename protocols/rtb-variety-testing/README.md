@@ -28,7 +28,7 @@ On-farm testing of roots, tubers and bananas with the tricot approach. The surve
 | Grow again | Obligatory | obligatory in every tricot protocol |
 | Bunch weight | Core | core trait; drove overall performance in tricot trials of the crop group |
 | Marketability | Core | core trait; drove overall performance in tricot trials of the crop group |
-| Swelling of pulp (toasting) | Required | drove overall performance in tricot trials of the crop group |
+| Gari swelling | Required | drove overall performance in tricot trials of the crop group |
 | Softness (firmness) | Required | drove overall performance in tricot trials of the crop group |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.

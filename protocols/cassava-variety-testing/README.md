@@ -33,7 +33,17 @@ On-farm testing of cassava with the tricot approach. The survey asks only what d
 | Root shape | Required | essential in 66% of GloMIP TPPs; drove overall performance in tricot trials |
 | Germination | Required | essential in 66% of GloMIP TPPs; drove overall performance in tricot trials |
 | Plant architecture | Required | essential in 69% of GloMIP TPPs; no tricot data yet |
-| Swelling of pulp (toasting) | Required | drove overall performance in tricot trials |
+| Ease of peeling | Required | asked in the boiled roots module; the project uses the module of its product |
+| Cooking time | Required | asked in the boiled roots module; the project uses the module of its product |
+| Mealiness | Required | asked in the boiled roots module; the project uses the module of its product |
+| Taste of boiled roots | Required | asked in the boiled roots module; the project uses the module of its product |
+| Water release when pressing | Required | asked in the gari and eba module; the project uses the module of its product |
+| Gari yield | Required | asked in the gari and eba module; the project uses the module of its product |
+| Gari swelling | Required | asked in the gari and eba module; the project uses the module of its product |
+| Eba stretchability | Required | asked in the gari and eba module; the project uses the module of its product |
+| Fufu stretchability | Required | asked in the fufu module; the project uses the module of its product |
+| Fufu smoothness | Required | asked in the fufu module; the project uses the module of its product |
+| Fufu taste | Required | asked in the fufu module; the project uses the module of its product |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.
 

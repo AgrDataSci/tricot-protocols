@@ -10,3 +10,7 @@ banana,CO_325,robustness,Robustness,How robust the plant of the option seems to 
 banana,CO_325,anchorage,Anchorage,How well the plant of the option is anchored against toppling,Morphological (e.g. descriptors plant architecture),CIRAD dessert banana trial,to propose
 banana,CO_325,pith_quality,Pith quality,Quality of the pith of the option at peeling,Quality (e.g. food quality traits),Alliance cooking banana trial (Tanzania),to propose
 banana,CO_325,bunch_price,Bunch price,Price the bunch of the option fetched at market,Other,Alliance cooking banana trial (Tanzania),to propose
+cassava,CO_334,cooking_time,Cooking time of boiled roots,How long the roots of the option take to boil,Quality (e.g. food quality traits),cassava-variety-testing,to propose
+cassava,CO_334,water_release_pressing,Water release when pressing,How easily the grated mash of the option releases water when pressed for gari,Quality (e.g. food quality traits),cassava-variety-testing,to propose
+cassava,CO_334,fufu_smoothness,Fufu smoothness,How smooth the fufu of the option is,Quality (e.g. food quality traits),cassava-variety-testing,to propose
+cassava,CO_334,fufu_taste,Fufu taste,How the fufu of the option tastes,Quality (e.g. food quality traits),cassava-variety-testing,to propose
