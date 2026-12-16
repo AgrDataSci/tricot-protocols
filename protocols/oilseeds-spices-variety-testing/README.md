@@ -26,7 +26,7 @@ On-farm testing of oilseeds and spices with the tricot approach. The survey asks
 | Overall preference | Obligatory | obligatory in every tricot protocol |
 | Overall vs Local | Obligatory | obligatory in every tricot protocol |
 | Grow again | Obligatory | obligatory in every tricot protocol |
-| Yield | Core | core trait; drove overall performance in tricot trials of the crop group; stable across Africa, Asia |
+| Bunch weight | Core | core trait; drove overall performance in tricot trials of the crop group; stable across Africa, Asia |
 | Marketability | Core | core trait; drove overall performance in tricot trials of the crop group |
 | Diseases resistance | Required | drove overall performance in tricot trials of the crop group |
 

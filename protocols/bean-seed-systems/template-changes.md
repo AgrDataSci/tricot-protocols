@@ -4,6 +4,7 @@ Apply these changes to the ClimMob template `beanshort` on server `1000farms`, t
 
 ## Ranked traits to add
 
+- Bunch weight (ClimMob ID 1558, Harvest)
 - Grain size (ClimMob ID 1559, Harvest)
 - Overall vs Local (ClimMob ID 205, Harvest)
 
@@ -12,6 +13,7 @@ Apply these changes to the ClimMob template `beanshort` on server `1000farms`, t
 - Germination (1st Collection). drove overall performance in tricot trials
 - Vigor (1st Collection). drove overall performance in tricot trials
 - Pest resistance (2nd Collection). drove overall performance in tricot trials; essential in 12% of TPPs
+- Yield (Harvest). not in the data-driven set
 - Grain quality (Harvest). not in the data-driven set
 - Adapted to the environment (Harvest). not in the data-driven set
 - Marketability after storage (Post-harvest 2). not in the data-driven set
@@ -24,7 +26,6 @@ Apply these changes to the ClimMob template `beanshort` on server `1000farms`, t
 - Grow again
 - Marketability
 - Overall preference
-- Yield
 
 ## Questions to add to the ClimMob library
 

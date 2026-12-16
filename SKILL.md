@@ -32,6 +32,7 @@ Protocols change as templates are revised. Read the files you need from `https:/
 | `docs/design-rules.md` | The rules that decide what every protocol asks, when and how, and the open decisions |
 | `docs/review-guide.md` | How to review a protocol and record the review in `review.md` |
 | `protocols/<protocol_id>/review.md` | A reviewer's proposed changes to the protocol, where one exists |
+| `data/crop-ontology-requests.csv` | Traits asked in the protocols that have no Crop Ontology term yet, to propose to the curators |
 | `data/question-wording-fixes.csv` | Wording fixes for existing ClimMob library questions |
 | `data/socioeconomic-questions.csv` | Socio-economic questions asked in every protocol, and why |
 | `data/tpp/glomip-tpp-traits.csv` | GloMIP target product profile traits mapped to traits farmers can rank |

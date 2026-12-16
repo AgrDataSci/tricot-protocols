@@ -31,6 +31,8 @@ question_id,question_name,field,current,proposed,reason
 2322,Root shape,worst statement,Which variety has the worst shaped roots?,Which option has the worst shaped roots?,"options are blind, say option"
 2333,Swelling of pulp (toasting),best statement,Which variety swells the best during toasting?,Which option swells the best during toasting?,"options are blind, say option"
 2333,Swelling of pulp (toasting),worst statement,Which variety swells the worst during  toasting?,Which option swells the worst during toasting?,"options are blind, say option; double space"
+2335,Ease of peeling,best statement,Which variety is easier to peel?,Which option is the easiest to peel?,"options are blind, say option"
+2335,Ease of peeling,worst statement,Which variety is hardest to peel?,Which option is the hardest to peel?,"options are blind, say option"
 2341,Colour,best statement,Which variety has the best colour?,Which option has the best colour?,"options are blind, say option"
 2341,Colour,worst statement,Which variety has the worst colour?,Which option has the worst colour?,"options are blind, say option"
 2345,Softness (firmness),best statement,Which variety has the best combination of softness and firmness?,Which option has the best combination of softness and firmness?,"options are blind, say option"

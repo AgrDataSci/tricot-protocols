@@ -5,7 +5,8 @@ Apply these changes to the ClimMob template `riceshort` on server `1000farms`, t
 ## Ranked traits to add
 
 - Lodging tolerance (ClimMob ID 1788, Vegetative)
-- Maturity (ClimMob ID 1557, Harvest)
+- Bunch weight (ClimMob ID 1558, Harvest)
+- Time to harvest (ClimMob ID 1557, Harvest)
 
 ## Ranked traits to remove
 
@@ -24,6 +25,7 @@ Apply these changes to the ClimMob template `riceshort` on server `1000farms`, t
 - Panicle per m2 (Harvest). not in the data-driven set
 - Insects (Harvest). not in the data-driven set
 - Diseases resistance (Harvest). drove overall performance in tricot trials; essential in 100% of TPPs; covers virus resistance
+- Yield (Harvest). not in the data-driven set
 - GENERAL appreciation (Harvest). not in the data-driven set
 - Grain quality (Post-harvest). drove overall performance in tricot trials; moved to optional to keep the survey short
 - Dry grain yield (Post-harvest). not in the data-driven set
@@ -31,7 +33,7 @@ Apply these changes to the ClimMob template `riceshort` on server `1000farms`, t
 - Water required for cooking (Cooking quality). not in the data-driven set
 - Aroma (smell) (Cooking quality). not in the data-driven set
 - Texture after cooking  (Cooking quality). not in the data-driven set
-- Taste (Cooking quality). drove overall performance in tricot trials
+- Taste (Cooking quality). not in the data-driven set
 - Overall satisfaction  (Cooking quality). not in the data-driven set
 - Yield after cooking (Cooking quality). not in the data-driven set
 - Cooking uniformity (Cooking quality). not in the data-driven set
@@ -42,7 +44,6 @@ Apply these changes to the ClimMob template `riceshort` on server `1000farms`, t
 - Marketability
 - Overall preference
 - Overall vs Local
-- Yield
 
 ## Questions to add to the ClimMob library
 

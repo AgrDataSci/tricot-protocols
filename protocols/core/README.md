@@ -26,7 +26,7 @@ On-farm testing of any crop with the tricot approach. The survey asks only what 
 | Overall preference | Obligatory | obligatory in every tricot protocol |
 | Overall vs Local | Obligatory | obligatory in every tricot protocol |
 | Grow again | Obligatory | obligatory in every tricot protocol |
-| Yield | Core | core trait of every tricot protocol; check it against the crop or crop group protocol |
+| Bunch weight | Core | core trait of every tricot protocol; check it against the crop or crop group protocol |
 | Marketability | Core | core trait of every tricot protocol; check it against the crop or crop group protocol |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.

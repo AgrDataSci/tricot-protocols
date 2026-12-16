@@ -29,10 +29,10 @@ Harvest,3,new,Rainfall distribution,select one,How was the rainfall during the s
 Harvest,3,new,Temperature,select one,"Compared with a normal season, how was the temperature?",warmer than usual; as usual; colder than usual
 Harvest,4,new,Soil quality,select one,How good is the soil of the trial plot?,good; regular; poor
 Harvest,4,new,Soil texture,select one,What is the soil texture of the trial plot?,sandy; loamy; clayey
-Harvest,5,1558,Yield,ranked trait,Which option has the higher yield?; Which option has the lower yield?,
+Harvest,5,1558,Bunch weight,ranked trait,Which option has the higher yield?; Which option has the lower yield?,
 Harvest,6,1561,Marketability,ranked trait,Which option is easier to sell?; Which option is more difficult to sell?,
-Harvest,7,1557,Maturity,ranked trait,Which option matured earliest?; Which option matured latest?,
-Post-harvest,1,1562,Taste,ranked trait,Which option has the best taste?; Which option has the worst taste?,
+Harvest,7,1557,Time to harvest,ranked trait,Which option matured earliest?; Which option matured latest?,
+Post-harvest,1,1562,Taste when ripe,ranked trait,Which option has the best taste?; Which option has the worst taste?,
 Post-harvest,2,204,Overall preference,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?",
 Post-harvest,3,205,Overall vs Local,ranked trait,"Overall, is A, B, C better or worse than the one that you currently grow?",
 Post-harvest,4,1739,Grow again,ranked trait,Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season?,

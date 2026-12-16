@@ -26,7 +26,7 @@ On-farm testing of maize with the tricot approach. The survey asks only what dri
 | Overall preference | Obligatory | obligatory in every tricot protocol |
 | Overall vs Local | Obligatory | obligatory in every tricot protocol |
 | Grow again | Obligatory | obligatory in every tricot protocol |
-| Yield | Core | core trait; drove overall performance in tricot trials of the crop |
+| Bunch weight | Core | core trait; drove overall performance in tricot trials of the crop |
 | Marketability | Core | core trait; drove overall performance in tricot trials of the crop |
 | Drought tolerance | Required | drove overall performance in tricot trials |
 | Grain colour | Required | essential in 71% of GloMIP TPPs; drove overall performance in tricot trials |

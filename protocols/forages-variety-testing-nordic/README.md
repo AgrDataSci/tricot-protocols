@@ -26,7 +26,7 @@ On-farm testing of forages with the tricot approach. The survey asks only what d
 | Overall preference | Obligatory | obligatory in every tricot protocol |
 | Overall vs Local | Obligatory | obligatory in every tricot protocol |
 | Grow again | Obligatory | obligatory in every tricot protocol |
-| Yield | Core | core trait; drove overall performance in tricot trials of the crop |
+| Bunch weight | Core | core trait; drove overall performance in tricot trials of the crop |
 | Marketability | Core | core trait; too few tricot trials of this crop or its group to test it, kept by rule |
 | Biomass yield | Required | essential in 80% of GloMIP TPPs; no tricot data yet |
 | Drought tolerance | Required | essential in 80% of GloMIP TPPs; drove overall performance in tricot trials |

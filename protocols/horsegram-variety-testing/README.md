@@ -26,7 +26,7 @@ On-farm testing of horse gram with the tricot approach. The survey asks only wha
 | Overall preference | Obligatory | obligatory in every tricot protocol |
 | Overall vs Local | Obligatory | obligatory in every tricot protocol |
 | Grow again | Obligatory | obligatory in every tricot protocol |
-| Yield | Core | core trait; drove overall performance in tricot trials of the crop group |
+| Bunch weight | Core | core trait; drove overall performance in tricot trials of the crop group |
 | Marketability | Core | core trait; drove overall performance in tricot trials of the crop group |
 | Seeds per pod | Required | drove overall performance in tricot trials of the crop group |
 | Plant architecture | Required | drove overall performance in tricot trials of the crop group |

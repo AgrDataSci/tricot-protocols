@@ -1,34 +1,34 @@
-trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft
-overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop,,,False
-overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,crop,,,False
-grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop,,,False
-yield_rank,Yield,yield,core,"core trait; drove overall performance in tricot trials of the crop; stable across Eastern Africa, Western Africa",crop,1.000,Total storage roots yield,False
-marketability,Marketability,marketability,core,"core trait; drove overall performance in tricot trials of the crop; stable across Eastern Africa, Western Africa",crop,,,False
-taste,Taste,consumption,required,"drove overall performance in tricot trials; stable across Eastern Africa, Western Africa",crop,1.000,Boiled root sweetness,False
-maturity,Maturity,phenology,required,essential in 86% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.857,Maturity,False
-root_shape,Root shape,appearance,required,essential in 100% of GloMIP TPPs; drove overall performance in tricot trials of the crop group,crop group,1.000,Storage root primary shape,False
-cooking_time,Cooking time,consumption,required,essential in 100% of GloMIP TPPs; no tricot data yet,none,1.000,Storage root cooking time,False
-flesh_color,Flesh color,appearance,required,essential in 100% of GloMIP TPPs; no tricot data yet,none,1.000,Storage root predominant Flesh color,False
-virus_resistance,Virus resistance,biotic,required,essential in 100% of GloMIP TPPs; drove overall performance in tricot trials,crop,1.000,Virus symptoms,False
-germination,Germination,establishment,optional,drove overall performance in tricot trials; essential in 100% of TPPs,crop group,1.000,Survival index,False
-mealiness,Mealiness,consumption,optional,essential in 100% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,1.000,Boiled Sweet Potato Mealiness In Mouth Scale,False
-storability,Storability,processing,optional,essential in 100% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,1.000,Reduced Oxidation,False
-texture_cooked,Texture after cooking,consumption,optional,essential in 100% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,1.000,Boiled root hardness in mouth,False
-root_size,Root size,yield_components,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,0.429,Storage root size,False
-vigor,Vigor,establishment,optional,essential in 71% of GloMIP TPPs; drove overall performance in tricot trials; moved to optional to keep the survey short,crop,0.714,Vine Vigor,False
-biomass_yield,Biomass yield,biomass,optional,essential in 71% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,0.714,Total foliage yield,False
-root_number,Root number,yield_components,optional,drove overall performance in tricot trials; essential in 43% of TPPs,crop,0.429,Number of storage roots per harvested plant,False
-cooking_quality,Cooking quality,consumption,optional,essential in 43% of TPPs,none,0.429,Boiled Sweet Potato Uniformity Of Cooking,False
-skin_color,Skin color,appearance,optional,drove overall performance in tricot trials,crop,,Storage root skin predominant color,False
-aroma,Aroma (smell),consumption,optional,essential in 29% of TPPs,none,0.286,Aroma,False
-pest_resistance,Pest resistance,biotic,optional,essential in 29% of TPPs; covers pod borer damage,none,0.286,Millipede damage,False
-vine_yield,Haulm yield (biomass),biomass,optional,drove overall performance in tricot trials,crop,,,False
-drought_tolerance,Drought tolerance,abiotic,optional,drove overall performance in tricot trials,crop,,,False
-appearance,Appearance,appearance,optional,drove overall performance in tricot trials,crop group,,,False
-weevil_resistance,Pest resistance,biotic,folded,folded into pest resistance (just enough); drove overall performance in tricot trials; essential in 100% of TPPs,crop,1.000,Reaction to sweet potato weevil,False
-pod_borer_resistance,Pod borer damage,biotic,folded,folded into pest resistance (just enough); essential in 57% of GloMIP TPPs; no tricot data yet,none,0.571,Caterpillar Resistance,False
-pest_disease_resistance,Pests and Diseases,biotic,folded,folded into pest resistance (just enough); drove overall performance in tricot trials,crop group,,,False
-leaf_retention,Leaf retention,abiotic,drop,farmers rarely told varieties apart,crop,,,False
-virus_symptoms,Virus symptoms,biotic,drop,weak link with overall performance in tricot trials,crop,,,False
-drought_sensitivity,Drought sensitivity,abiotic,drop,weak link with overall performance in tricot trials,crop,,,False
-other_damage,Other damage,biotic,drop,weak link with overall performance in tricot trials,crop,,,False
+trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft,co_id
+overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop,,,False,
+overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,crop,,,False,
+grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop,,,False,
+yield_rank,Yield,yield,core,"core trait; drove overall performance in tricot trials of the crop; stable across Eastern Africa, Western Africa",crop,1.000,Total storage roots yield,False,
+marketability,Marketability,marketability,core,"core trait; drove overall performance in tricot trials of the crop; stable across Eastern Africa, Western Africa",crop,,,False,
+taste,Taste,consumption,required,"drove overall performance in tricot trials; stable across Eastern Africa, Western Africa",crop,1.000,Boiled root sweetness,False,
+maturity,Maturity,phenology,required,essential in 86% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.857,Maturity,False,
+root_shape,Root shape,appearance,required,essential in 100% of GloMIP TPPs; drove overall performance in tricot trials of the crop group,crop group,1.000,Storage root primary shape,False,
+cooking_time,Cooking time,consumption,required,essential in 100% of GloMIP TPPs; no tricot data yet,none,1.000,Storage root cooking time,False,
+flesh_color,Flesh color,appearance,required,essential in 100% of GloMIP TPPs; no tricot data yet,none,1.000,Storage root predominant Flesh color,False,
+virus_resistance,Virus resistance,biotic,required,essential in 100% of GloMIP TPPs; drove overall performance in tricot trials,crop,1.000,Virus symptoms,False,
+germination,Germination,establishment,optional,drove overall performance in tricot trials; essential in 100% of TPPs,crop group,1.000,Survival index,False,
+mealiness,Mealiness,consumption,optional,essential in 100% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,1.000,Boiled Sweet Potato Mealiness In Mouth Scale,False,
+storability,Storability,processing,optional,essential in 100% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,1.000,Reduced Oxidation,False,
+texture_cooked,Texture after cooking,consumption,optional,essential in 100% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,1.000,Boiled root hardness in mouth,False,
+root_size,Root size,yield_components,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,0.429,Storage root size,False,
+vigor,Vigor,establishment,optional,essential in 71% of GloMIP TPPs; drove overall performance in tricot trials; moved to optional to keep the survey short,crop,0.714,Vine Vigor,False,
+biomass_yield,Biomass yield,biomass,optional,essential in 71% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,0.714,Total foliage yield,False,
+root_number,Root number,yield_components,optional,drove overall performance in tricot trials; essential in 43% of TPPs,crop,0.429,Number of storage roots per harvested plant,False,
+cooking_quality,Cooking quality,consumption,optional,essential in 43% of TPPs,none,0.429,Boiled Sweet Potato Uniformity Of Cooking,False,
+skin_color,Skin color,appearance,optional,drove overall performance in tricot trials,crop,,Storage root skin predominant color,False,
+aroma,Aroma (smell),consumption,optional,essential in 29% of TPPs,none,0.286,Aroma,False,
+pest_resistance,Pest resistance,biotic,optional,essential in 29% of TPPs; covers pod borer damage,none,0.286,Millipede damage,False,
+vine_yield,Haulm yield (biomass),biomass,optional,drove overall performance in tricot trials,crop,,,False,
+drought_tolerance,Drought tolerance,abiotic,optional,drove overall performance in tricot trials,crop,,,False,
+appearance,Appearance,appearance,optional,drove overall performance in tricot trials,crop group,,,False,
+weevil_resistance,Pest resistance,biotic,folded,folded into pest resistance (just enough); drove overall performance in tricot trials; essential in 100% of TPPs,crop,1.000,Reaction to sweet potato weevil,False,
+pod_borer_resistance,Pod borer damage,biotic,folded,folded into pest resistance (just enough); essential in 57% of GloMIP TPPs; no tricot data yet,none,0.571,Caterpillar Resistance,False,
+pest_disease_resistance,Pests and Diseases,biotic,folded,folded into pest resistance (just enough); drove overall performance in tricot trials,crop group,,,False,
+leaf_retention,Leaf retention,abiotic,drop,farmers rarely told varieties apart,crop,,,False,
+virus_symptoms,Virus symptoms,biotic,drop,weak link with overall performance in tricot trials,crop,,,False,
+drought_sensitivity,Drought sensitivity,abiotic,drop,weak link with overall performance in tricot trials,crop,,,False,
+other_damage,Other damage,biotic,drop,weak link with overall performance in tricot trials,crop,,,False,

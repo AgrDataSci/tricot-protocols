@@ -1,12 +1,12 @@
-trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft
-overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop group,,,False
-overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,crop group,,,False
-grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop group,,,False
-yield_rank,Yield,yield,core,core trait; drove overall performance in tricot trials of the crop group,crop group,,,False
-marketability,Marketability,marketability,core,core trait; drove overall performance in tricot trials of the crop group,crop group,,,False
-root_width,Root width,yield_components,optional,drove overall performance in tricot trials,crop group,,,False
-maturity,Maturity,phenology,optional,drove overall performance in tricot trials,crop group,,,False
-germination,Germination,establishment,optional,drove overall performance in tricot trials,crop group,,,False
-seedling_health,Seedling health,establishment,optional,drove overall performance in tricot trials,crop group,,,False
-vigor,Vigor,establishment,optional,drove overall performance in tricot trials,crop group,,,False
-root_length,Root length,yield_components,drop,weak link with overall performance in tricot trials,crop group,,,False
+trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft,co_id
+overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop group,,,False,
+overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,crop group,,,False,
+grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop group,,,False,
+yield_rank,Bunch weight,yield,core,core trait; drove overall performance in tricot trials of the crop group,crop group,,,False,
+marketability,Marketability,marketability,core,core trait; drove overall performance in tricot trials of the crop group,crop group,,,False,
+root_width,Root width,yield_components,optional,drove overall performance in tricot trials,crop group,,,False,
+maturity,Time to harvest,phenology,optional,drove overall performance in tricot trials,crop group,,,False,
+germination,Germination,establishment,optional,drove overall performance in tricot trials,crop group,,,False,
+seedling_health,Seedling health,establishment,optional,drove overall performance in tricot trials,crop group,,,False,
+vigor,Vigor,establishment,optional,drove overall performance in tricot trials,crop group,,,False,
+root_length,Root length,yield_components,drop,weak link with overall performance in tricot trials,crop group,,,False,

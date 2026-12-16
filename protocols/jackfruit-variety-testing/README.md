@@ -26,7 +26,7 @@ On-farm testing of jackfruit with the tricot approach. The survey asks only what
 | Overall preference | Obligatory | obligatory in every tricot protocol |
 | Overall vs Local | Obligatory | obligatory in every tricot protocol |
 | Grow again | Obligatory | obligatory in every tricot protocol |
-| Yield | Core | core trait; too few tricot trials of this crop or its group to test it, kept by rule |
+| Bunch weight | Core | core trait; too few tricot trials of this crop or its group to test it, kept by rule |
 | Marketability | Core | core trait; too few tricot trials of this crop or its group to test it, kept by rule |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.

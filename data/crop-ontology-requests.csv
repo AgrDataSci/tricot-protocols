@@ -1,0 +1,12 @@
+crop,ontology,trait,label,definition,trait_class,asked_in,status
+banana,CO_325,marketability,Marketability,How easily the farmer could sell the harvest of the option,Agronomic (e.g. yield root weight),banana-variety-testing,to propose
+banana,CO_325,ease_of_peeling,Ease of peeling,How easily the fruit of the option is peeled before cooking,Quality (e.g. food quality traits),banana-variety-testing,to propose
+banana,CO_325,storability,Shelf life,How long the fruit of the option keeps after ripening,Quality (e.g. food quality traits),banana-variety-testing,to propose
+banana,CO_325,cooking_time,Cooking time,How long the fruit of the option takes to cook,Quality (e.g. food quality traits),banana-variety-testing,to propose
+banana,CO_325,labour_needs,Labour needs,How much maintenance the option needs,Other,CIRAD dessert banana trial,to propose
+banana,CO_325,weed_tolerance,Weed tolerance,How well the option grows under weed pressure,Biotic Stress (e.g. disease tolerance),CIRAD dessert banana trial,to propose
+banana,CO_325,suitability_intercropping,Suitability for intercropping,How well the option suits intercropping,Agronomic (e.g. yield root weight),CIRAD dessert banana trial,to propose
+banana,CO_325,robustness,Robustness,How robust the plant of the option seems to the farmer,Morphological (e.g. descriptors plant architecture),CIRAD dessert banana trial,to propose
+banana,CO_325,anchorage,Anchorage,How well the plant of the option is anchored against toppling,Morphological (e.g. descriptors plant architecture),CIRAD dessert banana trial,to propose
+banana,CO_325,pith_quality,Pith quality,Quality of the pith of the option at peeling,Quality (e.g. food quality traits),Alliance cooking banana trial (Tanzania),to propose
+banana,CO_325,bunch_price,Bunch price,Price the bunch of the option fetched at market,Other,Alliance cooking banana trial (Tanzania),to propose

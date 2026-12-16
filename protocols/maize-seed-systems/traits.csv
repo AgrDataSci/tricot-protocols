@@ -1,36 +1,36 @@
-trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft
-overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop,,,False
-overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,crop,,,False
-grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop,,,False
-yield_rank,Yield,yield,core,core trait; drove overall performance in tricot trials of the crop,crop,0.767,Yield Under Full Irrigation; Yield Under MET; Yield Under Optimum Conditions; Yield Under Random Stress; Yield in spring season evaluation at high VPD locs; Yield in spring season ,False
-marketability,Marketability,marketability,core,core trait; drove overall performance in tricot trials of the crop,crop,,,False
-drought_tolerance,Drought tolerance,abiotic,required,drove overall performance in tricot trials,crop,0.849,Yield Under Drought,False
-grain_color,Grain colour,appearance,required,essential in 71% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.709,Flour Colour; Grain Color,False
-lodging_tolerance,Lodging tolerance,architecture,optional,drove overall performance in tricot trials; essential in 98% of TPPs,crop,0.977,Root Lodging; Stem Lodging,False
-maturity,Maturity,phenology,optional,drove overall performance in tricot trials; essential in 95% of TPPs,crop,0.953,Maturity (FAO Scale),False
-plant_height_rank,Plant height,architecture,optional,drove overall performance in tricot trials; essential in 94% of TPPs,crop group,0.942,Ear Position (=Ear height/plant height); Plant Height,False
-cob_size,Cob size,yield_components,optional,essential in 73% of GloMIP TPPs; drove overall performance in tricot trials; optional in the short seed-systems survey,crop,0.733,Bad Husk Cover; Cob Size/ Length; Tip-Filling,False
-taste,Taste,consumption,optional,drove overall performance in tricot trials; optional in the short seed-systems survey,crop,,,False
-flour_baking_quality,Flour baking quality,consumption,optional,drove overall performance in tricot trials of the crop group; optional in the short seed-systems survey,crop group,,,False
-grain_quality,Grain quality,appearance,optional,essential in 63% of GloMIP TPPs; no tricot data yet; optional in the short seed-systems survey,none,0.628,Grain Texture,False
-nutritional_quality,Nutritional quality,consumption,optional,drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short,crop group,,,False
-biomass_yield,Biomass yield,biomass,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False
-pest_resistance,Pest resistance,biotic,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False
-heat_tolerance,Heat tolerance,abiotic,optional,essential in 46% of TPPs,none,0.465,Yield Under Heat,False
-plant_architecture,Plant architecture,architecture,optional,drove overall performance in tricot trials; essential in 15% of TPPs,crop,0.151,Ear Aspect; Plant Aspect,False
-soil_environment_suitability,Adaptation to soil and environment,abiotic,optional,essential in 44% of TPPs,none,0.442,Yield Under Acid Soil Stress; Yield Under Low N,False
-ears_per_plant,Ears per plant,yield_components,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False
-grain_size,Grain size,appearance,optional,drove overall performance in tricot trials,crop,,100 grain weight; 1000 grain weight,False
-disease_resistance,Diseases resistance,biotic,optional,farmers rarely told varieties apart; kept as optional because it covers TPP diseases and pests; covers rust resistance,crop,0.023,Banded Leaf And Sheath Blight (BLSB) Resistance; Charcoal Rot Resistance; Fusarium Stalk Rot (FSR) Percentage; Fusarium Stalk Rot (FSR) Resistance; Maydis Leaf Blight (MLB) Resista,False
-vigor,Vigor,establishment,optional,drove overall performance in tricot trials,crop,,,False
-straw_yield_rank,Stover yield,biomass,optional,drove overall performance in tricot trials,crop,,,False
-germination,Germination,establishment,optional,drove overall performance in tricot trials,crop,,,False
-bean_stakes,Bean stakes,architecture,optional,drove overall performance in tricot trials,crop,,,False
-msv_resistance,Msv resistance,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 80% of TPPs,crop,0.802,Maize Streak Virus (MSV) Resistance,False
-nclb_resistance,Nclb resistance,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 79% of TPPs,crop,0.791,Turcicum Leaf Blight (TLB) Resistance,False
-ear_rot_resistance,Ear rot resistance,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 73% of TPPs,crop,0.733,Diplodia Ear Rot Resistance; Fusarium Ear Rot (FER) Percentage; Fusarium Ear Rot (FER) Rating,False
-rust_resistance,Rust resistance,biotic,folded,folded into diseases resistance (just enough); essential in 69% of GloMIP TPPs; no tricot data yet,none,0.686,Common Rust (Ps) Resistance; Southern Leaf Rust,False
-gls_resistance,Gls resistance,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 69% of TPPs,crop,0.686,Gray Leaf Spot (GLS) Resistance,False
-striga_resistance,Striga resistance,biotic,folded,folded into pest resistance (just enough); essential in 49% of TPPs,none,0.488,Striga Tolerance; Yield Under Striga,False
-fall_armyworm_resistance,Fall armyworm resistance,biotic,folded,folded into pest resistance (just enough); drove overall performance in tricot trials; essential in 30% of TPPs,crop,0.302,Fall Armyworm (FAW) Resistance Cob; Fall Armyworm (FAW) Resistance Leaf,False
-ear_length,Ear length,yield_components,drop,weak link with overall performance in tricot trials,crop,,,False
+trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft,co_id
+overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop,,,False,
+overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,crop,,,False,
+grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop,,,False,
+yield_rank,Bunch weight,yield,core,core trait; drove overall performance in tricot trials of the crop,crop,0.767,Yield Under Full Irrigation; Yield Under MET; Yield Under Optimum Conditions; Yield Under Random Stress; Yield in spring season evaluation at high VPD locs; Yield in spring season ,False,
+marketability,Marketability,marketability,core,core trait; drove overall performance in tricot trials of the crop,crop,,,False,
+drought_tolerance,Drought tolerance,abiotic,required,drove overall performance in tricot trials,crop,0.849,Yield Under Drought,False,
+grain_color,Grain colour,appearance,required,essential in 71% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.709,Flour Colour; Grain Color,False,
+lodging_tolerance,Lodging tolerance,architecture,optional,drove overall performance in tricot trials; essential in 98% of TPPs,crop,0.977,Root Lodging; Stem Lodging,False,
+maturity,Time to harvest,phenology,optional,drove overall performance in tricot trials; essential in 95% of TPPs,crop,0.953,Maturity (FAO Scale),False,
+plant_height_rank,Plant height,architecture,optional,drove overall performance in tricot trials; essential in 94% of TPPs,crop group,0.942,Ear Position (=Ear height/plant height); Plant Height,False,
+cob_size,Cob size,yield_components,optional,essential in 73% of GloMIP TPPs; drove overall performance in tricot trials; optional in the short seed-systems survey,crop,0.733,Bad Husk Cover; Cob Size/ Length; Tip-Filling,False,
+taste,Taste when ripe,consumption,optional,drove overall performance in tricot trials; optional in the short seed-systems survey,crop,,,False,
+flour_baking_quality,Flour baking quality,consumption,optional,drove overall performance in tricot trials of the crop group; optional in the short seed-systems survey,crop group,,,False,
+grain_quality,Grain quality,appearance,optional,essential in 63% of GloMIP TPPs; no tricot data yet; optional in the short seed-systems survey,none,0.628,Grain Texture,False,
+nutritional_quality,Nutritional quality,consumption,optional,drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short,crop group,,,False,
+biomass_yield,Biomass yield,biomass,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False,
+pest_resistance,Pest resistance,biotic,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False,
+heat_tolerance,Heat tolerance,abiotic,optional,essential in 46% of TPPs,none,0.465,Yield Under Heat,False,
+plant_architecture,Plant architecture,architecture,optional,drove overall performance in tricot trials; essential in 15% of TPPs,crop,0.151,Ear Aspect; Plant Aspect,False,
+soil_environment_suitability,Adaptation to soil and environment,abiotic,optional,essential in 44% of TPPs,none,0.442,Yield Under Acid Soil Stress; Yield Under Low N,False,
+ears_per_plant,Ears per plant,yield_components,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False,
+grain_size,Grain size,appearance,optional,drove overall performance in tricot trials,crop,,100 grain weight; 1000 grain weight,False,
+disease_resistance,Diseases resistance,biotic,optional,farmers rarely told varieties apart; kept as optional because it covers TPP diseases and pests; covers rust resistance,crop,0.023,Banded Leaf And Sheath Blight (BLSB) Resistance; Charcoal Rot Resistance; Fusarium Stalk Rot (FSR) Percentage; Fusarium Stalk Rot (FSR) Resistance; Maydis Leaf Blight (MLB) Resista,False,
+vigor,Vigor,establishment,optional,drove overall performance in tricot trials,crop,,,False,
+straw_yield_rank,Stover yield,biomass,optional,drove overall performance in tricot trials,crop,,,False,
+germination,Germination,establishment,optional,drove overall performance in tricot trials,crop,,,False,
+bean_stakes,Bean stakes,architecture,optional,drove overall performance in tricot trials,crop,,,False,
+msv_resistance,Msv resistance,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 80% of TPPs,crop,0.802,Maize Streak Virus (MSV) Resistance,False,
+nclb_resistance,Nclb resistance,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 79% of TPPs,crop,0.791,Turcicum Leaf Blight (TLB) Resistance,False,
+ear_rot_resistance,Ear rot resistance,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 73% of TPPs,crop,0.733,Diplodia Ear Rot Resistance; Fusarium Ear Rot (FER) Percentage; Fusarium Ear Rot (FER) Rating,False,
+rust_resistance,Rust resistance,biotic,folded,folded into diseases resistance (just enough); essential in 69% of GloMIP TPPs; no tricot data yet,none,0.686,Common Rust (Ps) Resistance; Southern Leaf Rust,False,
+gls_resistance,Gls resistance,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 69% of TPPs,crop,0.686,Gray Leaf Spot (GLS) Resistance,False,
+striga_resistance,Striga resistance,biotic,folded,folded into pest resistance (just enough); essential in 49% of TPPs,none,0.488,Striga Tolerance; Yield Under Striga,False,
+fall_armyworm_resistance,Fall armyworm resistance,biotic,folded,folded into pest resistance (just enough); drove overall performance in tricot trials; essential in 30% of TPPs,crop,0.302,Fall Armyworm (FAW) Resistance Cob; Fall Armyworm (FAW) Resistance Leaf,False,
+ear_length,Ear length,yield_components,drop,weak link with overall performance in tricot trials,crop,,,False,

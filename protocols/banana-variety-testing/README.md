@@ -26,14 +26,21 @@ On-farm testing of banana and plantain with the tricot approach. The survey asks
 | Overall preference | Obligatory | obligatory in every tricot protocol |
 | Overall vs Local | Obligatory | obligatory in every tricot protocol |
 | Grow again | Obligatory | obligatory in every tricot protocol |
-| Yield | Core | core trait; drove overall performance in tricot trials of the crop group |
-| Marketability | Core | core trait; drove overall performance in tricot trials of the crop group |
-| Plant height | Required | essential in 100% of GloMIP TPPs; drove overall performance in tricot trials of the crop group |
-| Maturity | Required | essential in 50% of GloMIP TPPs; drove overall performance in tricot trials of the crop group |
-| Root size | Required | essential in 50% of GloMIP TPPs; drove overall performance in tricot trials of the crop group |
-| Taste | Required | essential in 50% of GloMIP TPPs; drove overall performance in tricot trials of the crop group |
-| Root number | Required | essential in 50% of GloMIP TPPs; drove overall performance in tricot trials of the crop group |
-| Root shape | Required | essential in 50% of GloMIP TPPs; drove overall performance in tricot trials of the crop group |
+| Bunch weight | Core | core trait; banana yield is the bunch weight (bunch weight in the CIRAD trial, bunch size in the Tanzania trial, yield in both TPPs) |
+| Marketability | Core | core trait of every on-farm protocol |
+| Finger size | Required | finger length, width, circumference and weight in the TPPs; finger length in the Tanzania trial; fruit shape in the CIRAD trial |
+| Bunch shape | Required | bunch shape in the CIRAD trial, bunch appeal in the Tanzania trial; bunch orientation in the TPPs |
+| Time to harvest | Required | time to harvest in the TPPs; harvest synchrony in the CIRAD trial; maturity in the Tanzania trial |
+| Pest resistance | Required | weevils and burrowing nematodes are essential in both TPPs; covers both |
+| Plant height | Required | plant stature essential in both TPPs; asked in the CIRAD and Tanzania trials |
+| Suckers | Required | number of suckers in the TPPs; suckering and desuckering in the CIRAD trial |
+| Taste when ripe | Required | taste in the TPPs; dessert banana is eaten ripe and raw (unmashed pulp taste) |
+| Pulp texture when ripe | Required | texture and mouth feel in the TPPs (unmashed pulp texture) |
+| Pulp colour | Required | flesh colour essential in both TPPs (unmashed pulp colour) |
+| Ease of peeling | Required | ease of peeling in the TPPs; peeling and processing in the Tanzania trial |
+| Taste after cooking | Required | taste in the TPPs and the Tanzania trial; cooking banana and plantain are eaten cooked (mashed pulp taste) |
+| Texture after cooking | Required | texture and mouth feel in the TPPs (mashed pulp texture) |
+| Pulp colour after cooking | Required | flesh colour essential in both TPPs; colour after cooking in the Tanzania trial (mashed pulp colour) |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.
 

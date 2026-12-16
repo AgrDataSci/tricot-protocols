@@ -26,13 +26,13 @@ On-farm testing of pumpkin with the tricot approach. The survey asks only what d
 | Overall preference | Obligatory | obligatory in every tricot protocol |
 | Overall vs Local | Obligatory | obligatory in every tricot protocol |
 | Grow again | Obligatory | obligatory in every tricot protocol |
-| Yield | Core | core trait; drove overall performance in tricot trials of the crop group |
+| Bunch weight | Core | core trait; drove overall performance in tricot trials of the crop group |
 | Marketability | Core | core trait; drove overall performance in tricot trials of the crop group |
 | Vigor | Required | asked by the crop team in the project draft; tricot data too thin to test it yet |
 | Germination | Required | asked by the crop team in the project draft; tricot data too thin to test it yet |
 | Diseases resistance | Required | asked by the crop team in the project draft; tricot data too thin to test it yet |
 | Drought tolerance | Required | asked by the crop team in the project draft; no tricot data to test it yet |
-| Flesh color | Required | asked by the crop team in the project draft; no tricot data to test it yet |
+| Pulp colour | Required | asked by the crop team in the project draft; no tricot data to test it yet |
 | Fruit size | Required | asked by the crop team in the project draft; tricot data too thin to test it yet |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.

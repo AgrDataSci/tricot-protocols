@@ -1,40 +1,40 @@
-trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft
-overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop group,,,False
-overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,crop group,,,False
-grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop group,,,False
-yield_rank,Yield,yield,core,"core trait; drove overall performance in tricot trials of the crop group; stable across Africa, Americas, Asia",crop group,,,False
-marketability,Marketability,marketability,core,"core trait; drove overall performance in tricot trials of the crop group; stable across Africa, Americas, Asia",crop group,,,False
-seeds_per_pod,Seeds per pod,yield_components,required,drove overall performance in tricot trials of the crop group,crop group,,,False
-plant_architecture,Plant architecture,architecture,required,"drove overall performance in tricot trials of the crop group; stable across Africa, Americas",crop group,,,False
-grain_size,Grain size,appearance,required,drove overall performance in tricot trials of the crop group,crop group,,,False
-biomass_yield,Biomass yield,biomass,required,drove overall performance in tricot trials of the crop group,crop group,,,False
-harvest_labour,Harvest labour,processing,required,drove overall performance in tricot trials of the crop group,crop group,,,False
-nutritional_quality,Nutritional quality,consumption,optional,drove overall performance in tricot trials,crop group,,,False
-flour_baking_quality,Flour baking quality,consumption,optional,drove overall performance in tricot trials,crop group,,,False
-disease_resistance,Diseases resistance,biotic,optional,drove overall performance in tricot trials of the crop group but is weak in Asia; ask it where it applies,crop group,,,False
-grain_color,Grain colour,appearance,optional,drove overall performance in tricot trials,crop group,,,False
-taste,Taste,consumption,optional,drove overall performance in tricot trials,crop group,,,False
-tillering,Tillering,yield_components,optional,drove overall performance in tricot trials,crop group,,,False
-pods_per_plant_rank,Pods per plant,yield_components,optional,drove overall performance in tricot trials,crop group,,,False
-drought_tolerance,Drought tolerance,abiotic,optional,drove overall performance in tricot trials,crop group,,,False
-pest_resistance,Pest resistance,biotic,optional,drove overall performance in tricot trials,crop group,,,False
-flood_tolerance,Flood tolerance,abiotic,optional,drove overall performance in tricot trials,crop group,,,False
-haulm_yield,Haulm yield (biomass),biomass,optional,drove overall performance in tricot trials,crop group,,,False
-plant_survival,Plant survival,establishment,optional,drove overall performance in tricot trials,crop group,,,False
-leaf_quality,Leaf quality,consumption,optional,drove overall performance in tricot trials,crop group,,,False
-pod_size,Pod size,yield_components,optional,drove overall performance in tricot trials,crop group,,,False
-maturity,Maturity,phenology,optional,drove overall performance in tricot trials,crop group,,,False
-vigor,Vigor,establishment,optional,drove overall performance in tricot trials,crop group,,,False
-plant_height_rank,Plant height,architecture,optional,drove overall performance in tricot trials,crop group,,,False
-germination,Germination,establishment,optional,drove overall performance in tricot trials,crop group,,,False
-shelling,Shelling,processing,optional,drove overall performance in tricot trials,crop group,,,False
-flowering,Flowering,phenology,optional,drove overall performance in tricot trials,crop group,,,False
-cooking_time,Cooking time,consumption,optional,drove overall performance in tricot trials,crop group,,,False
-emergence,Emergence,establishment,optional,drove overall performance in tricot trials,crop group,,,False
-replanting,Replanting (supply),establishment,optional,drove overall performance in tricot trials,crop group,,,False
-striga_resistance,Striga resistance,biotic,folded,folded into pest resistance (just enough); drove overall performance in tricot trials,crop group,,,False
-lodging_tolerance,Lodging tolerance,architecture,drop,farmers rarely told varieties apart,crop group,,,False
-oil_content,Oil content,consumption,drop,farmers rarely told varieties apart,crop group,,,False
-branching,Branching,architecture,drop,weak link with overall performance in tricot trials,crop group,,,False
-branches_per_plant_rank,Branches per plant,yield_components,drop,weak link with overall performance in tricot trials,crop group,,,False
-foliar_disease_resistance,Foliar disease resistance,biotic,drop,farmers rarely told varieties apart,crop group,,,False
+trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft,co_id
+overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop group,,,False,
+overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,crop group,,,False,
+grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop group,,,False,
+yield_rank,Bunch weight,yield,core,"core trait; drove overall performance in tricot trials of the crop group; stable across Africa, Americas, Asia",crop group,,,False,
+marketability,Marketability,marketability,core,"core trait; drove overall performance in tricot trials of the crop group; stable across Africa, Americas, Asia",crop group,,,False,
+seeds_per_pod,Seeds per pod,yield_components,required,drove overall performance in tricot trials of the crop group,crop group,,,False,
+plant_architecture,Plant architecture,architecture,required,"drove overall performance in tricot trials of the crop group; stable across Africa, Americas",crop group,,,False,
+grain_size,Grain size,appearance,required,drove overall performance in tricot trials of the crop group,crop group,,,False,
+biomass_yield,Biomass yield,biomass,required,drove overall performance in tricot trials of the crop group,crop group,,,False,
+harvest_labour,Harvest labour,processing,required,drove overall performance in tricot trials of the crop group,crop group,,,False,
+nutritional_quality,Nutritional quality,consumption,optional,drove overall performance in tricot trials,crop group,,,False,
+flour_baking_quality,Flour baking quality,consumption,optional,drove overall performance in tricot trials,crop group,,,False,
+disease_resistance,Diseases resistance,biotic,optional,drove overall performance in tricot trials of the crop group but is weak in Asia; ask it where it applies,crop group,,,False,
+grain_color,Grain colour,appearance,optional,drove overall performance in tricot trials,crop group,,,False,
+taste,Taste when ripe,consumption,optional,drove overall performance in tricot trials,crop group,,,False,
+tillering,Tillering,yield_components,optional,drove overall performance in tricot trials,crop group,,,False,
+pods_per_plant_rank,Pods per plant,yield_components,optional,drove overall performance in tricot trials,crop group,,,False,
+drought_tolerance,Drought tolerance,abiotic,optional,drove overall performance in tricot trials,crop group,,,False,
+pest_resistance,Pest resistance,biotic,optional,drove overall performance in tricot trials,crop group,,,False,
+flood_tolerance,Flood tolerance,abiotic,optional,drove overall performance in tricot trials,crop group,,,False,
+haulm_yield,Haulm yield (biomass),biomass,optional,drove overall performance in tricot trials,crop group,,,False,
+plant_survival,Plant survival,establishment,optional,drove overall performance in tricot trials,crop group,,,False,
+leaf_quality,Leaf quality,consumption,optional,drove overall performance in tricot trials,crop group,,,False,
+pod_size,Pod size,yield_components,optional,drove overall performance in tricot trials,crop group,,,False,
+maturity,Time to harvest,phenology,optional,drove overall performance in tricot trials,crop group,,,False,
+vigor,Vigor,establishment,optional,drove overall performance in tricot trials,crop group,,,False,
+plant_height_rank,Plant height,architecture,optional,drove overall performance in tricot trials,crop group,,,False,
+germination,Germination,establishment,optional,drove overall performance in tricot trials,crop group,,,False,
+shelling,Shelling,processing,optional,drove overall performance in tricot trials,crop group,,,False,
+flowering,Flowering,phenology,optional,drove overall performance in tricot trials,crop group,,,False,
+cooking_time,Cooking time,consumption,optional,drove overall performance in tricot trials,crop group,,,False,
+emergence,Emergence,establishment,optional,drove overall performance in tricot trials,crop group,,,False,
+replanting,Replanting (supply),establishment,optional,drove overall performance in tricot trials,crop group,,,False,
+striga_resistance,Striga resistance,biotic,folded,folded into pest resistance (just enough); drove overall performance in tricot trials,crop group,,,False,
+lodging_tolerance,Lodging tolerance,architecture,drop,farmers rarely told varieties apart,crop group,,,False,
+oil_content,Oil content,consumption,drop,farmers rarely told varieties apart,crop group,,,False,
+branching,Branching,architecture,drop,weak link with overall performance in tricot trials,crop group,,,False,
+branches_per_plant_rank,Branches per plant,yield_components,drop,weak link with overall performance in tricot trials,crop group,,,False,
+foliar_disease_resistance,Foliar disease resistance,biotic,drop,farmers rarely told varieties apart,crop group,,,False,

@@ -1,28 +1,28 @@
-trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft
-overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop,,,False
-overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,crop,,,False
-grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop,,,False
-yield_rank,Yield,yield,core,"core trait; drove overall performance in tricot trials of the crop; stable across Eastern Africa, Southern Asia",crop,0.643,High And Stable Yield Potential; Yield At TPE; Yield Under Conservation Agriculture; Yield Under High Potential,False
-marketability,Marketability,marketability,core,core trait; drove overall performance in tricot trials of the crop,crop,,,False
-grain_color,Grain colour,appearance,required,drove overall performance in tricot trials,crop,0.786,Color,False
-tillering,Tillering,yield_components,required,essential in 52% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.524,Ground Coverage (Tillering),False
-drought_tolerance,Drought tolerance,abiotic,required,drove overall performance in tricot trials,crop,0.405,Drought Tolerance; Yield Under Drought,False
-germination,Germination,establishment,required,essential in 52% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.524,Emergence From Soil,False
-maturity,Maturity,phenology,required,essential in 64% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.643,Earliness; Maturity,False
-biomass_yield,Biomass yield,biomass,required,drove overall performance in tricot trials,crop,0.238,Biomass,False
-disease_resistance,Diseases resistance,biotic,optional,drove overall performance in tricot trials; covers rust resistance; moved to optional to keep the survey short,crop,0.238,Crown Rot/Fusarium Severity; Fusarium Culmorum; Fusarium Head Scab; Resistance To Diseases; Septoria Tritici Blotch; Septoria Tritici Blotch Rating; Spot Blotch Incidence; Tan Spot,False
-flour_baking_quality,Flour baking quality,consumption,optional,drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short,crop group,,,False
-taste,Taste,consumption,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False
-lodging_tolerance,Lodging tolerance,architecture,optional,drove overall performance in tricot trials; essential in 62% of TPPs,crop,0.619,Lodging; Lodging Rating,False
-grain_quality,Grain quality,appearance,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False
-nutritional_quality,Nutritional quality,consumption,optional,drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short,crop group,,,False
-grain_size,Grain size,appearance,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False
-vigor,Vigor,establishment,optional,drove overall performance in tricot trials; essential in 24% of TPPs,crop,0.238,Early Vigor,False
-soil_environment_suitability,Adaptation to soil and environment,abiotic,optional,drove overall performance in tricot trials,crop,,,False
-pest_resistance,Pest resistance,biotic,optional,"drove overall performance in tricot trials; stable across Eastern Africa, Southern Asia; moved to optional to keep the survey short",crop,0.048,Hessian Fly Resistance; Nematodes; Sunn Pest,False
-straw_yield_rank,Stover yield,biomass,optional,drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short,crop group,,,False
-plant_height_rank,Plant height,architecture,optional,drove overall performance in tricot trials; essential in 38% of TPPs,crop,0.381,Plant Height,False
-spike_quality,Spike quality,appearance,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False
-plant_architecture,Plant architecture,architecture,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False
-rust_resistance,Rust resistance,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials,crop,0.524,Leaf Rust; Leaf Rust Rating; Stem Rust; Stem Rust Rating; Stripe Rust; Yellow Rust,False
-spike_length_rank,Spike length,yield_components,drop,weak link with overall performance in tricot trials,crop,,,False
+trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft,co_id
+overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop,,,False,
+overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,crop,,,False,
+grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop,,,False,
+yield_rank,Yield,yield,core,"core trait; drove overall performance in tricot trials of the crop; stable across Eastern Africa, Southern Asia",crop,0.643,High And Stable Yield Potential; Yield At TPE; Yield Under Conservation Agriculture; Yield Under High Potential,False,
+marketability,Marketability,marketability,core,core trait; drove overall performance in tricot trials of the crop,crop,,,False,
+grain_color,Grain colour,appearance,required,drove overall performance in tricot trials,crop,0.786,Color,False,
+tillering,Tillering,yield_components,required,essential in 52% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.524,Ground Coverage (Tillering),False,
+drought_tolerance,Drought tolerance,abiotic,required,drove overall performance in tricot trials,crop,0.405,Drought Tolerance; Yield Under Drought,False,
+germination,Germination,establishment,required,essential in 52% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.524,Emergence From Soil,False,
+maturity,Maturity,phenology,required,essential in 64% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.643,Earliness; Maturity,False,
+biomass_yield,Biomass yield,biomass,required,drove overall performance in tricot trials,crop,0.238,Biomass,False,
+disease_resistance,Diseases resistance,biotic,optional,drove overall performance in tricot trials; covers rust resistance; moved to optional to keep the survey short,crop,0.238,Crown Rot/Fusarium Severity; Fusarium Culmorum; Fusarium Head Scab; Resistance To Diseases; Septoria Tritici Blotch; Septoria Tritici Blotch Rating; Spot Blotch Incidence; Tan Spot,False,
+flour_baking_quality,Flour baking quality,consumption,optional,drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short,crop group,,,False,
+taste,Taste,consumption,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False,
+lodging_tolerance,Lodging tolerance,architecture,optional,drove overall performance in tricot trials; essential in 62% of TPPs,crop,0.619,Lodging; Lodging Rating,False,
+grain_quality,Grain quality,appearance,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False,
+nutritional_quality,Nutritional quality,consumption,optional,drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short,crop group,,,False,
+grain_size,Grain size,appearance,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False,
+vigor,Vigor,establishment,optional,drove overall performance in tricot trials; essential in 24% of TPPs,crop,0.238,Early Vigor,False,
+soil_environment_suitability,Adaptation to soil and environment,abiotic,optional,drove overall performance in tricot trials,crop,,,False,
+pest_resistance,Pest resistance,biotic,optional,"drove overall performance in tricot trials; stable across Eastern Africa, Southern Asia; moved to optional to keep the survey short",crop,0.048,Hessian Fly Resistance; Nematodes; Sunn Pest,False,
+straw_yield_rank,Stover yield,biomass,optional,drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short,crop group,,,False,
+plant_height_rank,Plant height,architecture,optional,drove overall performance in tricot trials; essential in 38% of TPPs,crop,0.381,Plant Height,False,
+spike_quality,Spike quality,appearance,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False,
+plant_architecture,Plant architecture,architecture,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False,
+rust_resistance,Rust resistance,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials,crop,0.524,Leaf Rust; Leaf Rust Rating; Stem Rust; Stem Rust Rating; Stripe Rust; Yellow Rust,False,
+spike_length_rank,Spike length,yield_components,drop,weak link with overall performance in tricot trials,crop,,,False,

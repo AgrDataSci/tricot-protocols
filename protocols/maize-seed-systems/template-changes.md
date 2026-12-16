@@ -5,6 +5,7 @@ Apply these changes to the ClimMob template `maizeshort` on server `1000farms`, 
 ## Ranked traits to add
 
 - Drought tolerance (ClimMob ID 1555, Vegetative)
+- Bunch weight (ClimMob ID 1558, Harvest)
 - Grain colour (ClimMob ID 1560, Harvest)
 - Overall vs Local (ClimMob ID 205, Harvest)
 
@@ -18,6 +19,7 @@ Apply these changes to the ClimMob template `maizeshort` on server `1000farms`, 
 - Diseases resistance (2nd Collection). farmers rarely told varieties apart; kept as optional because it covers TPP diseases and pests; covers rust resistance
 - Pest resistance (2nd Collection). drove overall performance in tricot trials; moved to optional to keep the survey short
 - Healthy cobs (Harvest). not in the data-driven set
+- Yield (Harvest). not in the data-driven set
 - Adapted to the environment (Harvest). not in the data-driven set
 - Grain yield (Post-harvest). not in the data-driven set
 - Dry grain yield (Post-harvest). not in the data-driven set
@@ -30,7 +32,6 @@ Apply these changes to the ClimMob template `maizeshort` on server `1000farms`, 
 - Grow again
 - Marketability
 - Overall preference
-- Yield
 
 ## Questions to add to the ClimMob library
 

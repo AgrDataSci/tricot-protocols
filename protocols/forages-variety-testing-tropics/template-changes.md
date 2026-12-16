@@ -4,8 +4,10 @@ Apply these changes to the ClimMob template `foragetemp` on server `1000farms`, 
 
 ## Ranked traits to add
 
+- Bunch weight (ClimMob ID 1558, Harvest 1)
 - Marketability (ClimMob ID 1561, Harvest 1)
 - Biomass yield (ClimMob ID 1583, Harvest 1)
+- Bunch weight (ClimMob ID 1558, Harvest 2)
 - Marketability (ClimMob ID 1561, Harvest 2)
 - Biomass yield (ClimMob ID 1583, Harvest 2)
 - Adaptation to soil and environment (ClimMob ID 2303, End of season)
@@ -21,6 +23,7 @@ Apply these changes to the ClimMob template `foragetemp` on server `1000farms`, 
 - Shade tolerance (First harvest). not in the data-driven set
 - Frost tolerance (First harvest). not in the data-driven set
 - Leaf Stem ratio (First harvest). drove overall performance in tricot trials
+- Yield (First harvest). not in the data-driven set
 - Livestock feeding (First harvest). not in the data-driven set
 - GENERAL appreciation (First harvest). not in the data-driven set
 - Plant density (Second harvest). not in the data-driven set
@@ -29,6 +32,7 @@ Apply these changes to the ClimMob template `foragetemp` on server `1000farms`, 
 - Shade tolerance (Second harvest). not in the data-driven set
 - Frost tolerance (Second harvest). not in the data-driven set
 - Leaf Stem ratio (Second harvest). drove overall performance in tricot trials
+- Yield (Second harvest). not in the data-driven set
 - Livestock feeding (Second harvest). not in the data-driven set
 - GENERAL appreciation (Second harvest). not in the data-driven set
 - Plant density (Third harvest). not in the data-driven set
@@ -37,6 +41,7 @@ Apply these changes to the ClimMob template `foragetemp` on server `1000farms`, 
 - Shade tolerance (Third harvest). not in the data-driven set
 - Frost tolerance (Third harvest). not in the data-driven set
 - Leaf Stem ratio (Third harvest). drove overall performance in tricot trials
+- Yield (Third harvest). not in the data-driven set
 - Livestock feeding (Third harvest). not in the data-driven set
 
 ## Ranked traits kept
@@ -45,7 +50,6 @@ Apply these changes to the ClimMob template `foragetemp` on server `1000farms`, 
 - Overall preference
 - Overall vs Local
 - Regrowth
-- Yield
 
 ## Questions to add to the ClimMob library
 

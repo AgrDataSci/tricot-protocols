@@ -26,9 +26,9 @@ On-farm testing of rice with the tricot approach. The survey asks only what driv
 | Overall preference | Obligatory | obligatory in every tricot protocol |
 | Overall vs Local | Obligatory | obligatory in every tricot protocol |
 | Grow again | Obligatory | obligatory in every tricot protocol |
-| Yield | Core | core trait; drove overall performance in tricot trials of the crop |
+| Bunch weight | Core | core trait; drove overall performance in tricot trials of the crop |
 | Marketability | Core | core trait; drove overall performance in tricot trials of the crop |
-| Maturity | Required | drove overall performance in tricot trials |
+| Time to harvest | Required | drove overall performance in tricot trials |
 | Lodging tolerance | Required | essential in 83% of GloMIP TPPs; drove overall performance in tricot trials of the crop group |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.
