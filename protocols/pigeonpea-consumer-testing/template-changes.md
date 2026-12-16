@@ -4,7 +4,7 @@ No ClimMob template yet. Create one from `questions-en.csv`, using the ClimMob l
 
 ## Questions to add to the ClimMob library
 
-- Venue. Where does the session take place?
+- Session GPS. Please register the GPS location of the tasting session
 - Intention to buy. If these were sold in the market, which sample would you most like to buy?; If these were sold in the market, which sample would you least like to buy?
 - Sample texture. Which sample has the best texture?; Which sample has the worst texture?
 - Overall vs Usual. Is option A, B, C better or worse than the one you usually eat?
