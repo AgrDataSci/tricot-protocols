@@ -30,10 +30,10 @@ On-farm testing of leafy amaranth with the tricot approach. The survey asks only
 | Marketability | Core | core trait; drove overall performance in tricot trials of the crop |
 | Leaf size | Required | essential in 100% of GloMIP TPPs; drove overall performance in tricot trials |
 | Colour  | Required | essential in 100% of GloMIP TPPs; no tricot data yet |
-| Biomass yield | Required | essential in 71% of GloMIP TPPs; no tricot data yet |
 | Drought tolerance | Required | essential in 71% of GloMIP TPPs; drove overall performance in tricot trials |
-| Harvest labour | Required | essential in 71% of GloMIP TPPs; no tricot data yet |
-| Lodging tolerance | Required | essential in 71% of GloMIP TPPs; no tricot data yet |
+| Regrowth | Required | asked by the crop team in the project draft; no tricot data to test it yet |
+| Taste | Required | drove overall performance in tricot trials |
+| Tolerance to abiotic stress | Required | asked by the crop team in the project draft; no tricot data to test it yet |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.
 

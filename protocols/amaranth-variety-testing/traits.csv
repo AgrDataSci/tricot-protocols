@@ -2,27 +2,23 @@ trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft
 overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop,,,False
 overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,crop,,,False
 grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop,,,False
-yield_rank,Yield,yield,core,"core trait; drove overall performance in tricot trials of the crop; stable across Eastern Africa, Western Africa",crop,0.714,Grain Yield,True
+yield_rank,Yield,yield,core,"core trait; drove overall performance in tricot trials of the crop; stable across Eastern Africa, Western Africa",crop,,,True
 marketability,Marketability,marketability,core,core trait; drove overall performance in tricot trials of the crop,crop,,,True
 leaf_size,Leaf size,yield_components,required,essential in 100% of GloMIP TPPs; drove overall performance in tricot trials,crop,1.000,Leaf length; Leaf width; Petiole length; Size,True
 color,Colour ,appearance,required,essential in 100% of GloMIP TPPs; no tricot data yet,none,1.000,Color; Leaf color after cooking; Leaf color after processing (dehydration and pre cooking),False
-biomass_yield,Biomass yield,biomass,required,essential in 71% of GloMIP TPPs; no tricot data yet,none,0.714,Regrowth / branching after cutting,False
 drought_tolerance,Drought tolerance,abiotic,required,essential in 71% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.714,Drought Tolerance,True
-harvest_labour,Harvest labour,processing,required,essential in 71% of GloMIP TPPs; no tricot data yet,none,0.714,Multiple harvest,False
-lodging_tolerance,Lodging tolerance,architecture,required,essential in 71% of GloMIP TPPs; no tricot data yet,none,0.714,Lodging,False
-shattering_resistance,Shattering resistance,processing,optional,essential in 71% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,0.714,Shattering,False
-taste,Taste,consumption,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,True
+regrowth,Regrowth,biomass,required,asked by the crop team in the project draft; no tricot data to test it yet,none,0.714,Multiple harvest; Regrowth / branching after cutting,True
+taste,Taste,consumption,required,drove overall performance in tricot trials,crop,,,True
+abiotic_stress_tolerance,Tolerance to abiotic stress,abiotic,required,asked by the crop team in the project draft; no tricot data to test it yet,none,,,True
 disease_resistance,Diseases resistance,biotic,optional,drove overall performance in tricot trials; essential in 29% of TPPs; covers bacterial wilt,crop,0.286,Leaf spot,False
 maturity,Maturity,phenology,optional,essential in 43% of TPPs,none,0.429,Maturity,False
 storability,Storability,processing,optional,essential in 43% of TPPs,none,0.429,Shelf life,False
 germination,Germination,establishment,optional,drove overall performance in tricot trials; asked in the project draft,crop,,,True
 plant_survival,Plant survival,establishment,optional,drove overall performance in tricot trials,crop,,,False
 branching,Branching,architecture,optional,drove overall performance in tricot trials,crop,,,False
-abiotic_stress_tolerance,Tolerance to abiotic stress,abiotic,optional,asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short,none,,,True
 leaf_quality_consumption,Leaf quality consumption,consumption,optional,asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short,none,,,True
 pest_resistance,Pest resistance,biotic,optional,farmers rarely told varieties apart; kept as optional because it covers TPP diseases and pests; covers pests and diseases,crop,,,False
 plant_height_rank,Plant height,architecture,optional,drove overall performance in tricot trials,crop,,,False
-regrowth,Regrowth,biomass,optional,asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short,none,,,True
 transportability,Transport,processing,optional,asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short,none,,,True
 vigor,Vigor,establishment,optional,drove overall performance in tricot trials; asked in the project draft,crop,,,True
 bacterial_wilt_resistance,Bacterial wilt,biotic,folded,folded into diseases resistance (just enough); essential in 71% of GloMIP TPPs; no tricot data yet,none,0.714,Bacterial Wilt Incidence,False

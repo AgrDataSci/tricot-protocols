@@ -291,8 +291,8 @@ Amaranth,QA,Zinc Content,5,0,7,0.714,amaranth,,False,,2026-12-16
 Amaranth,QA,Vitamins,5,0,7,0.714,amaranth,,False,,2026-12-16
 Amaranth,Mo,Lodging,5,0,7,0.714,amaranth,lodging_tolerance,True,architecture,2026-12-16
 Amaranth,Ab,Drought Tolerance,5,0,7,0.714,amaranth,drought_tolerance,True,abiotic,2026-12-16
-Amaranth,Ag,Regrowth / branching after cutting,5,0,7,0.714,amaranth,biomass_yield,True,biomass,2026-12-16
-Amaranth,Mo,Multiple harvest,5,0,7,0.714,amaranth,harvest_labour,True,processing,2026-12-16
+Amaranth,Ag,Regrowth / branching after cutting,5,0,7,0.714,amaranth,regrowth,True,biomass,2026-12-16
+Amaranth,Mo,Multiple harvest,5,0,7,0.714,amaranth,regrowth,True,biomass,2026-12-16
 Amaranth,BD,Bacterial Wilt Incidence,5,0,7,0.714,amaranth,bacterial_wilt_resistance,True,biotic,2026-12-16
 Amaranth,Py,Seed Longevity,4,1,7,0.571,amaranth,,False,,2026-12-16
 Amaranth,BD,Damping-off Incidence,3,0,7,0.429,amaranth,,False,,2026-12-16
@@ -384,7 +384,7 @@ Barley,QV,Hooded Spike,0,3,10,0.000,barley,,False,,2026-12-16
 Barley,Ag,Yield Potential,3,5,10,0.300,barley,yield_rank,True,yield,2026-12-16
 Barley,Ab,Salinity Tolerance,0,3,10,0.000,barley,soil_environment_suitability,True,abiotic,2026-12-16
 Barley,Ag,Forage Production,3,0,10,0.300,barley,biomass_yield,True,biomass,2026-12-16
-Barley,Ag,Regeneration Capacity,3,0,10,0.300,barley,biomass_yield,True,biomass,2026-12-16
+Barley,Ag,Regeneration Capacity,3,0,10,0.300,barley,regrowth,True,biomass,2026-12-16
 Barley,BD,Scald,3,4,10,0.300,barley,disease_resistance,True,biotic,2026-12-16
 Barley,BD,Leaf Rust,5,4,10,0.500,barley,rust_resistance,True,biotic,2026-12-16
 Barley,BD,Yellow Rust,0,8,10,0.000,barley,rust_resistance,True,biotic,2026-12-16
