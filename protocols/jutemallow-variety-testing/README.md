@@ -30,6 +30,7 @@ On-farm testing of jute mallow with the tricot approach. The survey asks only wh
 | Marketability | Core | core trait; drove overall performance in tricot trials of the crop group |
 | Taste | Required | drove overall performance in tricot trials of the crop group |
 | Leaf size | Required | drove overall performance in tricot trials of the crop group |
+| Regrowth | Required | asked from the second harvest on, in every crop harvested more than once |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.
 

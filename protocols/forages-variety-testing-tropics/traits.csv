@@ -10,3 +10,4 @@ soil_environment_suitability,Adaptation to soil and environment,abiotic,required
 soil_cover,Soil cover,biomass,optional,drove overall performance in tricot trials,crop,,,False
 plant_population_rank,Plant population (tricot),establishment,optional,drove overall performance in tricot trials,crop,,,False
 leaf_stem_ratio,Leaf Stem ratio,biomass,optional,drove overall performance in tricot trials,crop,,,False
+regrowth,Regrowth,biomass,required,"asked from the second harvest on, in every crop harvested more than once",none,,,False

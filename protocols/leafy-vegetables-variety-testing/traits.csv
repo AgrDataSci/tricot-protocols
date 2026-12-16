@@ -17,3 +17,4 @@ disease_resistance,Diseases resistance,biotic,drop,farmers rarely told varieties
 drought_tolerance,Drought tolerance,abiotic,drop,farmers rarely told varieties apart,crop group,,,False
 flood_tolerance,Flood tolerance,abiotic,drop,farmers rarely told varieties apart,crop group,,,False
 flowering,Flowering,phenology,drop,weak link with overall performance in tricot trials,crop group,,,False
+regrowth,Regrowth,biomass,required,"asked from the second harvest on, in every crop harvested more than once",none,,,False

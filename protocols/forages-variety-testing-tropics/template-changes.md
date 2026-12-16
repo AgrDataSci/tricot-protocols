@@ -10,12 +10,6 @@ Apply these changes to the ClimMob template `foragetemp` on server `1000farms`, 
 - Marketability (ClimMob ID 1561, Harvest 2)
 - Biomass yield (ClimMob ID 1583, Harvest 2)
 - Adaptation to soil and environment (ClimMob ID 2303, Harvest 2)
-- Marketability (ClimMob ID 1561, Harvest 3 (optional))
-- Biomass yield (ClimMob ID 1583, Harvest 3 (optional))
-- Adaptation to soil and environment (ClimMob ID 2303, Harvest 3 (optional))
-- Marketability (ClimMob ID 1561, Harvest 4 (optional))
-- Biomass yield (ClimMob ID 1583, Harvest 4 (optional))
-- Adaptation to soil and environment (ClimMob ID 2303, Harvest 4 (optional))
 - Grow again (ClimMob ID 1739, End of season)
 
 ## Ranked traits to remove
@@ -37,7 +31,6 @@ Apply these changes to the ClimMob template `foragetemp` on server `1000farms`, 
 - Frost tolerance (Second harvest). not in the data-driven set
 - Leaf Stem ratio (Second harvest). drove overall performance in tricot trials
 - Livestock feeding (Second harvest). not in the data-driven set
-- Regrowth (Second harvest). not in the data-driven set
 - GENERAL appreciation (Second harvest). not in the data-driven set
 - Plant density (Third harvest). not in the data-driven set
 - Soil cover (Third harvest). drove overall performance in tricot trials
@@ -52,6 +45,7 @@ Apply these changes to the ClimMob template `foragetemp` on server `1000farms`, 
 - Drought tolerance
 - Overall preference
 - Overall vs Local
+- Regrowth
 - Yield
 
 ## Questions to add to the ClimMob library

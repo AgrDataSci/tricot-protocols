@@ -31,6 +31,7 @@ On-farm testing of forages with the tricot approach. The survey asks only what d
 | Biomass yield | Required | essential in 80% of GloMIP TPPs; no tricot data yet |
 | Drought tolerance | Required | essential in 80% of GloMIP TPPs; drove overall performance in tricot trials |
 | Adaptation to soil and environment | Required | essential in 80% of GloMIP TPPs; no tricot data yet |
+| Regrowth | Required | asked from the second harvest on, in every crop harvested more than once |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.
 
