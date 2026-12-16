@@ -75,7 +75,7 @@ protocols/<protocol_id>/
   drafts/                      project drafts that fed the protocol, when there are any
   protocol-metadata.xlsx       metadata, crop, authors, funders and plot size
   CHANGELOG.md                 changes between Zenodo versions
-  questions-<lang>.csv         questions of the protocol by data collection moment (generated)
+  questions-<lang>.csv         questions of the protocol by data collection moment and section (generated)
   sop/                         rendered SOPs, <protocol_id>-sop-<lang>.docx
   logs/<version>/              ClimMob survey, clean question list and session info of each render
   zenodo-metadata.json         DataCite metadata of the standalone record (generated)
@@ -178,7 +178,7 @@ Always cite the concept DOI, never a version DOI.
 ## Adding a protocol
 
 1. Ask the maintainers to add the protocol. Draft protocols are generated from the trait evidence, which stays private until it is published, and the build writes the folder, `traits.csv`, `questions-en.csv` and the English SOP.
-2. Create the project template on ClimMob from `questions-en.csv`.
+2. Create the project template on ClimMob from `questions-en.csv`, one ClimMob section per `section`, so each becomes one screen in ODK Collect.
 3. Add the template code to `protocols.csv`, then render from ClimMob with `script/01-render-protocols.R`.
 4. Follow the steps under Publishing on Zenodo.
 

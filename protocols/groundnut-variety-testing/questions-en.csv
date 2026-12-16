@@ -1,54 +1,52 @@
-form,question_id,question_name,question_type,question_desc
-Registration,2290,Consent,question,Are you willing to participate in the tricot trial?
-Registration,199,Participant name,question,Participant name
-Registration,162,Package code,question,Package code
-Registration,206,Point of delivery,question,Please register the GPS location where the seeds were delivered
-Registration,2296,ADM1,question,"Name of administrative zone level 1 (state, province, region, etc)"
-Registration,2297,ADM2,question,"Name of administrative zone level 2 (city, county, town, local govern area, etc)"
-Registration,2298,ADM3,question,"Name of administrative region level 3 (community, village etc)"
-Registration,2635,Gender,question,Please select your gender
-Registration,1548,Age,question,Please indicate your age
-Registration,1547,Telephone,question,Please indicate your telephone number
-Establishment,1736,On time,question,Was your trial package delivered on time?
-Establishment,1530,Planting date,question,Date of trial establishment
-Establishment,1531,Trial GPS,question,The GPS location of the on-farm trial
-Establishment,1536,Previous land use,question,What was the previous land use of the on-farm plot site?
-Establishment,1745,Slope,question,What is the slope of the area where you established your tricot trial?
-Establishment,1776,Plot size,question,What was the plot size?
-Establishment,1768,Plot size unit,question,What is the unit used to measure the plot size?
-Establishment,1532,Local variety,question,What is the name of the local variety planted in the trial as check?
-Vegetative,1593,Plant damage,question,Did any plant suffer damage during the trial?
-Vegetative,1591,Plant damage how,question,"If any damage, do you know what was the cause for damage in"
-Vegetative,new,Plant architecture,ranked trait,Which option has the best plant architecture?; Which option has the worst plant architecture?
-Vegetative,3555,Stay green,ranked trait,Which option is more tolerant to stay green?; Which option is more susceptible to stay green?
-Harvest,1542,Harvesting date,question,On which day did you harvest the plot?
-Harvest,1606,Plot loss,question,"Did you lose any of your trial plots? If yes, which one?"
-Harvest,2398,Plot loss reason,question,What was the reason for you losing your plot(s)?
-Harvest,1740,Irrigation,question,Did you use an irrigation system on your tricot trial?
-Harvest,1741,Fertilizer,question,Did you use fertilizers on your tricot trial?
-Harvest,1743,Pesticide,question,Did you use pesticides on your tricot trial?
-Harvest,new,Rainfall distribution,question,"How was the rainfall during the season? (steady, intermittent, erratic, no rain)"
-Harvest,new,Temperature,question,"Compared with a normal season, was it warmer, colder or as usual?"
-Harvest,new,Soil quality,question,"How good is the soil of the trial plot? (good, regular, poor)"
-Harvest,new,Soil texture,question,"What is the soil texture of the trial plot? (sand, loam, clay)"
-Harvest,1558,Yield,ranked trait,Which option has the higher yield?; Which option has the lower yield?
-Harvest,1561,Marketability,ranked trait,Which option is easier to sell?; Which option is more difficult to sell?
-Harvest,1559,Grain size,ranked trait,Which option has the best grain/seed size for the target market?; Which option has the worst grain/seed size for the target market?
-Harvest,1560,Grain colour,ranked trait,Which option has the best grain/seed colour for the target market?; Which option has the worst grain/seed colour for the target market?
-Harvest,1568,Threshability,ranked trait,Which option is easier to thresh?; Which option is more difficult to thresh?
-Harvest,3179,Pods per plant,ranked trait,Which option has the best number of pods per plant?; Which option has the worst number of pods per plant?
-Harvest,204,Overall preference,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?"
-Harvest,205,Overall vs Local,ranked trait,"Overall, is A, B, C better or worse than the one that you currently grow?"
-Harvest,1739,Grow again,ranked trait,Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season?
-Harvest,1596,Best why,question,Why did you choose this option as the best?
-Harvest,1704,Worst why,question,Why did you choose this option as the worst?
-Harvest - Technician (optional),1589,Yield (quantitative),question,The yield of
-Harvest - Technician (optional),1841,Yield unit,question,Which unit did you use to measure the yield?
-Socio-economic,1548,Age,question,Please indicate your age
-Socio-economic,2635,Gender,question,Please select your gender
-Socio-economic,1750,Sell share,question,What share of your {your tricot crop} harvest do you usually sell?
-Socio-economic,1549,Education,question,Please select your highest degree obtained
-Socio-economic,new,Household assets,question,Which of these assets does your household own?
-Socio-economic,new,Land owned,question,How much land does your household own?
-Socio-economic,1550,Civil status,question,Please indicate your civil status
-Socio-economic,1756,Varieties source,question,What is the source of {your tricot crop} seed?
+form,section,section_name,question_id,question_name,question_type,question_desc
+Registration,1,Consent,2290,Consent,question,Are you willing to participate in the tricot trial?
+Registration,2,Package code,162,Package code,question,Package code
+Registration,3,Participant,199,Participant name,question,Participant name
+Registration,3,Participant,1547,Telephone,question,Please indicate your telephone number
+Registration,4,Age and gender,2635,Gender,question,Please select your gender
+Registration,4,Age and gender,1548,Age,question,Please indicate your age
+Registration,5,Location,2296,ADM1,question,"Name of administrative zone level 1 (state, province, region, etc)"
+Registration,5,Location,2297,ADM2,question,"Name of administrative zone level 2 (city, county, town, local govern area, etc)"
+Registration,5,Location,2298,ADM3,question,"Name of administrative region level 3 (community, village etc)"
+Registration,6,Delivery GPS,206,Point of delivery,question,Please register the GPS location where the seeds were delivered
+Establishment,1,Delivery and planting,1736,On time,question,Was your trial package delivered on time?
+Establishment,1,Delivery and planting,1530,Planting date,question,Date of trial establishment
+Establishment,2,Trial GPS,1531,Trial GPS,question,The GPS location of the on-farm trial
+Establishment,3,Plot,1536,Previous land use,question,What was the previous land use of the on-farm plot site?
+Establishment,3,Plot,1745,Slope,question,What is the slope of the area where you established your tricot trial?
+Establishment,3,Plot,1776,Plot size,question,What was the plot size?
+Establishment,3,Plot,1768,Plot size unit,question,What is the unit used to measure the plot size?
+Establishment,4,Local variety,1532,Local variety,question,What is the name of the local variety planted in the trial as check?
+Vegetative,1,Plant damage,1593,Plant damage,question,Did any plant suffer damage during the trial?
+Vegetative,1,Plant damage,1591,Plant damage how,question,"If any damage, do you know what was the cause for damage in"
+Vegetative,2,Plant architecture,new,Plant architecture,ranked trait,Which option has the best plant architecture?; Which option has the worst plant architecture?
+Vegetative,3,Stay green,3555,Stay green,ranked trait,Which option is more tolerant to stay green?; Which option is more susceptible to stay green?
+Harvest,1,Harvest and plot loss,1542,Harvesting date,question,On which day did you harvest the plot?
+Harvest,1,Harvest and plot loss,1606,Plot loss,question,"Did you lose any of your trial plots? If yes, which one?"
+Harvest,1,Harvest and plot loss,2398,Plot loss reason,question,What was the reason for you losing your plot(s)?
+Harvest,2,Management,1740,Irrigation,question,Did you use an irrigation system on your tricot trial?
+Harvest,2,Management,1741,Fertilizer,question,Did you use fertilizers on your tricot trial?
+Harvest,2,Management,1743,Pesticide,question,Did you use pesticides on your tricot trial?
+Harvest,3,Season,new,Rainfall distribution,question,"How was the rainfall during the season? (steady, intermittent, erratic, no rain)"
+Harvest,3,Season,new,Temperature,question,"Compared with a normal season, was it warmer, colder or as usual?"
+Harvest,4,Soil,new,Soil quality,question,"How good is the soil of the trial plot? (good, regular, poor)"
+Harvest,4,Soil,new,Soil texture,question,"What is the soil texture of the trial plot? (sand, loam, clay)"
+Harvest,5,Yield,1558,Yield,ranked trait,Which option has the higher yield?; Which option has the lower yield?
+Harvest,6,Marketability,1561,Marketability,ranked trait,Which option is easier to sell?; Which option is more difficult to sell?
+Harvest,7,Grain size,1559,Grain size,ranked trait,Which option has the best grain/seed size for the target market?; Which option has the worst grain/seed size for the target market?
+Harvest,8,Grain colour,1560,Grain colour,ranked trait,Which option has the best grain/seed colour for the target market?; Which option has the worst grain/seed colour for the target market?
+Harvest,9,Threshability,1568,Threshability,ranked trait,Which option is easier to thresh?; Which option is more difficult to thresh?
+Harvest,10,Pods per plant,3179,Pods per plant,ranked trait,Which option has the best number of pods per plant?; Which option has the worst number of pods per plant?
+Harvest,11,Overall preference,204,Overall preference,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?"
+Harvest,12,Overall vs Local,205,Overall vs Local,ranked trait,"Overall, is A, B, C better or worse than the one that you currently grow?"
+Harvest,13,Grow again,1739,Grow again,ranked trait,Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season?
+Harvest,14,Best and worst why,1596,Best why,question,Why did you choose this option as the best?
+Harvest,14,Best and worst why,1704,Worst why,question,Why did you choose this option as the worst?
+Harvest - Technician (optional),1,Measured yield,1589,Yield (quantitative),question,The yield of
+Harvest - Technician (optional),1,Measured yield,1841,Yield unit,question,Which unit did you use to measure the yield?
+Socio-economic,1,Seed and market,1750,Sell share,question,What share of your {your tricot crop} harvest do you usually sell?
+Socio-economic,1,Seed and market,1756,Varieties source,question,What is the source of {your tricot crop} seed?
+Socio-economic,2,Education and household,1549,Education,question,Please select your highest degree obtained
+Socio-economic,2,Education and household,1550,Civil status,question,Please indicate your civil status
+Socio-economic,3,Land and assets,new,Household assets,question,Which of these assets does your household own?
+Socio-economic,3,Land and assets,new,Land owned,question,How much land does your household own?

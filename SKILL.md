@@ -35,7 +35,7 @@ Protocols change as templates are revised. Read the files you need from `https:/
 | `protocols/<protocol_id>/protocol-metadata.xlsx` | Plot size, planting material, authors and funders |
 | `protocols/<protocol_id>/sop/` | The rendered SOP documents, `<protocol_id>-sop-<lang>.docx` |
 
-Question files have the columns `form` (the data collection moment), `question_id` (the ClimMob question ID), `question_name`, `question_type` and `question_desc`. A `ranked trait` is a question farmers answer by ranking the three options, and its description gives the positive and the negative statement. A `question` is any other question.
+Question files have the columns `form` (the data collection moment), `section` and `section_name` (one screen in ODK Collect; each ranked trait has its own, other questions are grouped by theme, at most four a screen), `question_id` (the ClimMob question ID), `question_name`, `question_type` and `question_desc`. A `ranked trait` is a question farmers answer by ranking the three options, and its description gives the positive and the negative statement. A `question` is any other question.
 
 ## Why a protocol asks what it asks
 
