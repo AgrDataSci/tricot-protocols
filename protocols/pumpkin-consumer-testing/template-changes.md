@@ -6,8 +6,7 @@ No ClimMob template yet. Create one from `questions-en.csv`, using the ClimMob l
 
 - Venue. Where does the session take place? (market, school, restaurant, household)
 - Intention to buy. If these were sold in the market, which sample would you most like to buy?; If these were sold in the market, which sample would you least like to buy?
-- Sample texture. Which sample has the best texture?; Which sample has the worst texture?
 - Sweetness. Which sample has the best sweetness?; Which sample has the worst sweetness?
 - Overall vs Usual. Is option A, B, C better or worse than the one you usually eat?
-- Household assets. Which of these assets does your household own?
-- Land owned. How much land does your household own?
+- Product source. Where do you usually get {your tricot crop}? (own farm or garden, local market, supermarket, street vendor or restaurant, other)
+- Consumption frequency. How often do you eat {your tricot crop}? (daily, weekly, monthly, rarely, never)

@@ -4,19 +4,13 @@ Registration,162,Package code,question,Package code
 Registration,2635,Gender,question,Please select your gender
 Registration,1548,Age,question,Please indicate your age
 Registration,new,Venue,question,"Where does the session take place? (market, school, restaurant, household)"
-Evaluation,1562,Sample taste,ranked trait,Which sample tastes the best?; Which sample tastes the worst?
+Evaluation,1562,Sample taste,ranked trait,Which option has the best taste?; Which option has the worst taste?
 Evaluation,new,Intention to buy,ranked trait,"If these were sold in the market, which sample would you most like to buy?; If these were sold in the market, which sample would you least like to buy?"
-Evaluation,new,Sample texture,ranked trait,Which sample has the best texture?; Which sample has the worst texture?
+Evaluation,2803,Sample texture,ranked trait,Which variety did you find to be the softest after cooking?; Which variety did you find to be the roughest/ toughest after cooking?
 Evaluation,new,Sweetness,ranked trait,Which sample has the best sweetness?; Which sample has the worst sweetness?
-Evaluation,204,Overall acceptability,ranked trait,"Overall, which sample did you like the most?; Overall, which sample did you like the least?"
+Evaluation,204,Overall acceptability,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?"
 Evaluation,1596,Best why,question,Why do you indicate this option as the best?
 Evaluation,1704,Worst why,question,Why you indicated this option as the worst?
 Evaluation,new,Overall vs Usual,question,"Is option A, B, C better or worse than the one you usually eat?"
-Socio-economic,1548,Age,question,Please indicate your age
-Socio-economic,2635,Gender,question,Please select your gender
-Socio-economic,1750,Sell share,question,What share of your {your tricot crop} harvest do you usually sell?
-Socio-economic,1549,Education,question,Please select your highest degree obtained
-Socio-economic,new,Household assets,question,Which of these assets does your household own?
-Socio-economic,new,Land owned,question,How much land does your household own?
-Socio-economic,1550,Civil status,question,Please indicate your civil status
-Socio-economic,1756,Varieties source,question,What is the source of {your tricot crop} seed?
+Socio-economic,new,Product source,question,"Where do you usually get {your tricot crop}? (own farm or garden, local market, supermarket, street vendor or restaurant, other)"
+Socio-economic,new,Consumption frequency,question,"How often do you eat {your tricot crop}? (daily, weekly, monthly, rarely, never)"
