@@ -178,7 +178,7 @@ Always cite the concept DOI, never a version DOI.
 ## Adding a protocol
 
 1. Ask the maintainers to add the protocol. Draft protocols are generated from the trait evidence, which stays private until it is published, and the build writes the folder, `traits.csv`, `questions-en.csv` and the English SOP.
-2. Create the project template on ClimMob from `questions-en.csv`, one ClimMob section per `section`, so each becomes one screen in ODK Collect.
+2. Create the project template on ClimMob from `questions-en.csv`, one ClimMob section per `section`, named by its number only, so each becomes one screen in ODK Collect in every language.
 3. Add the template code to `protocols.csv`, then render from ClimMob with `script/01-render-protocols.R`.
 4. Follow the steps under Publishing on Zenodo.
 

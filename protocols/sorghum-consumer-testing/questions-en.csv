@@ -1,16 +1,16 @@
-form,section,section_name,question_id,question_name,question_type,question_desc
-Registration,1,Consent,2290,Consent,question,Are you willing to participate in the tricot trial?
-Registration,2,Package code,162,Package code,question,Package code
-Registration,3,Age and gender,2635,Gender,question,Please select your gender
-Registration,3,Age and gender,1548,Age,question,Please indicate your age
-Registration,4,Venue,new,Venue,question,"Where does the session take place? (market, school, restaurant, household)"
-Registration,5,Sample taste,1562,Sample taste,ranked trait,Which option has the best taste?; Which option has the worst taste?
-Registration,6,Intention to buy,new,Intention to buy,ranked trait,"If these were sold in the market, which sample would you most like to buy?; If these were sold in the market, which sample would you least like to buy?"
-Registration,7,Sample texture,new,Sample texture,ranked trait,Which sample has the best texture?; Which sample has the worst texture?
-Registration,8,Sample sourness,new,Sample sourness,ranked trait,Which sample has the best sourness?; Which sample has the worst sourness?
-Registration,9,Overall acceptability,204,Overall acceptability,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?"
-Registration,10,Best and worst why,1596,Best why,question,Why did you choose this option as the best?
-Registration,10,Best and worst why,1704,Worst why,question,Why did you choose this option as the worst?
-Registration,11,Overall vs Usual,new,Overall vs Usual,question,"Is option A, B, C better or worse than the one you usually eat?"
-Registration,12,Product use,new,Product source,question,"Where do you usually get {your tricot crop}? (own farm or garden, local market, supermarket, street vendor or restaurant, other)"
-Registration,12,Product use,new,Consumption frequency,question,"How often do you eat {your tricot crop}? (daily, weekly, monthly, rarely, never)"
+form,section,question_id,question_name,question_type,question_desc
+Registration,1,2290,Consent,question,Are you willing to participate in the tricot trial?
+Registration,2,162,Package code,question,Package code
+Registration,3,2635,Gender,question,Please select your gender
+Registration,3,1548,Age,question,Please indicate your age
+Registration,4,new,Venue,question,"Where does the session take place? (market, school, restaurant, household)"
+Registration,5,1562,Sample taste,ranked trait,Which option has the best taste?; Which option has the worst taste?
+Registration,6,new,Intention to buy,ranked trait,"If these were sold in the market, which sample would you most like to buy?; If these were sold in the market, which sample would you least like to buy?"
+Registration,7,new,Sample texture,ranked trait,Which sample has the best texture?; Which sample has the worst texture?
+Registration,8,new,Sample sourness,ranked trait,Which sample has the best sourness?; Which sample has the worst sourness?
+Registration,9,204,Overall acceptability,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?"
+Registration,10,1596,Best why,question,Why did you choose this option as the best?
+Registration,10,1704,Worst why,question,Why did you choose this option as the worst?
+Registration,11,new,Overall vs Usual,question,"Is option A, B, C better or worse than the one you usually eat?"
+Registration,12,new,Product source,question,"Where do you usually get {your tricot crop}? (own farm or garden, local market, supermarket, street vendor or restaurant, other)"
+Registration,12,new,Consumption frequency,question,"How often do you eat {your tricot crop}? (daily, weekly, monthly, rarely, never)"
