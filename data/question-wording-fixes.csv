@@ -1,5 +1,5 @@
 question_id,question_name,field,current,proposed,reason
-206,Point of delivery,description,Please register the GPS location where the seeds were delivered,Please register the GPS location where the options were delivered,"options, not seeds, so it also serves consumer tests (samples delivered at the session)"
+206,Point of delivery,description,Please register the GPS location where the seeds were delivered,Please register the GPS location where the package was delivered,"package, not seeds, so it also serves consumer tests (the package of samples delivered at the session)"
 1542,Harvesting date,description,On which day did you harvest the plot,On which day did you harvest the plot?,missing question mark
 1551,Germination,worst statement,Which option germinated less plants?,Which option germinated fewer plants?,grammar
 1557,Maturity,best statement,Which option has the earlier maturity?,Which option matured earliest?,plainer
