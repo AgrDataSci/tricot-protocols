@@ -17,7 +17,7 @@ Establishment,3,1745,Slope,question,What is the slope of the area where you esta
 Establishment,3,1776,Plot size,question,What was the plot size?,
 Establishment,3,1768,Plot size unit,question,What is the unit used to measure the plot size?,
 Establishment,4,1532,Local variety,question,What is the name of the local variety planted in the trial as check?,
-Establishment,5,1551,Germination,ranked trait,Which option germinated more plants?; Which option germinated fewer plants?,
+Establishment,5,new,Sprouting,ranked trait,Which option sprouted best?; Which option sprouted worst?,
 Harvest 1,1,1542,Harvesting date,question,On which day did you harvest the plot?,
 Harvest 1,2,1593,Plant damage,question,Did any plant suffer damage during the trial?,
 Harvest 1,2,1591,Plant damage how,question,"If any damage, do you know what was the cause for damage in",

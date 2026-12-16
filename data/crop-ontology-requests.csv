@@ -14,3 +14,5 @@ cassava,CO_334,cooking_time,Cooking time of boiled roots,How long the roots of t
 cassava,CO_334,water_release_pressing,Water release when pressing,How easily the grated mash of the option releases water when pressed for gari,Quality (e.g. food quality traits),cassava-variety-testing,to propose
 cassava,CO_334,fufu_smoothness,Fufu smoothness,How smooth the fufu of the option is,Quality (e.g. food quality traits),cassava-variety-testing,to propose
 cassava,CO_334,fufu_taste,Fufu taste,How the fufu of the option tastes,Quality (e.g. food quality traits),cassava-variety-testing,to propose
+chayote,none (no chayote trait ontology),sprouting,Sprouting,How well the planted fruit of the option sprouts and establishes,Agronomic,chayote-variety-testing,to propose
+chayote,none (no chayote trait ontology),fruit_spininess,Fruit spininess,"How spiny the fruit of the option is, from smooth to densely spiny",Morphological,chayote-variety-testing,to propose

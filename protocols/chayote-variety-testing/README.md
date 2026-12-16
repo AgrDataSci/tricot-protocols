@@ -32,8 +32,8 @@ On-farm testing of chayote with the tricot approach. The survey asks only what d
 | Fruit color | Required | asked in the okra tricot trials, the model for fruit vegetables without tricot data of their own |
 | Fruit size | Required | asked in the okra tricot trials, the model for fruit vegetables without tricot data of their own |
 | Taste | Required | asked in the okra tricot trials, the model for fruit vegetables without tricot data of their own |
-| Germination | Required | asked in the okra tricot trials, the model for fruit vegetables without tricot data of their own |
 | Pest resistance | Required | asked in the okra tricot trials, the model for fruit vegetables without tricot data of their own |
+| Sprouting | Required | chayote is planted as a whole fruit that sprouts; replaces germination |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.
 

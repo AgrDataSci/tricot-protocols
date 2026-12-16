@@ -12,5 +12,7 @@ fruit_color,Fruit color,appearance,required,"asked in the okra tricot trials, th
 fruit_size,Fruit size,appearance,required,"asked in the okra tricot trials, the model for fruit vegetables without tricot data of their own",crop group,,,False,
 plant_height_rank,Plant height,architecture,optional,drove overall performance in tricot trials,crop group,,,False,
 taste,Taste,consumption,required,"asked in the okra tricot trials, the model for fruit vegetables without tricot data of their own",crop group,,,False,
-germination,Germination,establishment,required,"asked in the okra tricot trials, the model for fruit vegetables without tricot data of their own",crop group,,,False,
+germination,Germination,establishment,drop,"chayote is planted as a whole fruit, so sprouting is asked instead",crop group,,,False,
 pest_resistance,Pest resistance,biotic,required,"asked in the okra tricot trials, the model for fruit vegetables without tricot data of their own",crop group,,,False,
+sprouting,Sprouting,establishment,required,chayote is planted as a whole fruit that sprouts; replaces germination,review,,,False,
+fruit_spininess,Fruit spininess,appearance,optional,markets value smooth or spiny fruit; the project adds it where its market cares,review,,,False,
