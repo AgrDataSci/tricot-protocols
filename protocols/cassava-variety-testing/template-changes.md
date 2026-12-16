@@ -25,9 +25,9 @@ Apply these changes to the ClimMob template `cassavtemp` on server `1000farms`, 
 ## Questions to add to the ClimMob library
 
 - Plant architecture. Which option has the best plant architecture?; Which option has the worst plant architecture?
-- Rainfall distribution. How was the rainfall during the season? (steady, intermittent, erratic, no rain)
-- Temperature. Compared with a normal season, was it warmer, colder or as usual?
-- Soil quality. How good is the soil of the trial plot? (good, regular, poor)
-- Soil texture. What is the soil texture of the trial plot? (sand, loam, clay)
+- Rainfall distribution. How was the rainfall during the season?
+- Temperature. Compared with a normal season, how was the temperature?
+- Soil quality. How good is the soil of the trial plot?
+- Soil texture. What is the soil texture of the trial plot?
 - Household assets. Which of these assets does your household own?
-- Land owned. How much land does your household own?
+- Land owned. How much land does your household own, in hectares?
