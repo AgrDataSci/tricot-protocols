@@ -4,7 +4,6 @@ No ClimMob template yet. Create one from `questions-en.csv`, using the ClimMob l
 
 ## Questions to add to the ClimMob library
 
-- Plant architecture. Which option has the best plant architecture?; Which option has the worst plant architecture?
 - Rainfall distribution. How was the rainfall during the season?
 - Temperature. Compared with a normal season, how was the temperature?
 - Soil quality. How good is the soil of the trial plot?

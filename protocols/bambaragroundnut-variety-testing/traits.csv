@@ -9,7 +9,7 @@ disease_resistance,Diseases resistance,biotic,required,drove overall performance
 pest_resistance,Pest resistance,biotic,required,essential in 100% of GloMIP TPPs; drove overall performance in tricot trials of the crop group; covers aphid tolerance,crop group,1.000,Nematodes tolerance,False
 cooking_time,Cooking time,consumption,required,essential in 100% of GloMIP TPPs; drove overall performance in tricot trials of the crop group,crop group,1.000,Cooking Time,False
 seeds_per_pod,Seeds per pod,yield_components,required,drove overall performance in tricot trials of the crop group,crop group,,,False
-plant_architecture,Plant architecture,architecture,required,drove overall performance in tricot trials of the crop group,crop group,,,False
+plant_architecture,Plant architecture,architecture,drop,"bambara groundnut grows as a bush, so plant architecture does not separate its options; the evidence came from climbing and bush legumes of the crop group",crop group,,,False
 maturity,Maturity,phenology,optional,drove overall performance in tricot trials; essential in 100% of TPPs,crop group,1.000,Maturity,False
 nutritional_quality,Nutritional quality,consumption,optional,drove overall performance in tricot trials,crop group,,,False
 weevil_resistance,Pest resistance,biotic,optional,essential in 100% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,1.000,Weevils tolerance,False
