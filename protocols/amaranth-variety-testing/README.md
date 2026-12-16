@@ -33,7 +33,6 @@ On-farm testing of leafy amaranth with the tricot approach. The survey asks only
 | Drought tolerance | Required | essential in 71% of GloMIP TPPs; drove overall performance in tricot trials |
 | Regrowth | Required | asked by the crop team in the project draft; no tricot data to test it yet |
 | Taste | Required | drove overall performance in tricot trials |
-| Tolerance to abiotic stress | Required | asked by the crop team in the project draft; no tricot data to test it yet |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.
 

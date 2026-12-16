@@ -9,7 +9,7 @@ color,Colour ,appearance,required,essential in 100% of GloMIP TPPs; no tricot da
 drought_tolerance,Drought tolerance,abiotic,required,essential in 71% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.714,Drought Tolerance,True
 regrowth,Regrowth,biomass,required,asked by the crop team in the project draft; no tricot data to test it yet,none,0.714,Multiple harvest; Regrowth / branching after cutting,True
 taste,Taste,consumption,required,drove overall performance in tricot trials,crop,,,True
-abiotic_stress_tolerance,Tolerance to abiotic stress,abiotic,required,asked by the crop team in the project draft; no tricot data to test it yet,none,,,True
+abiotic_stress_tolerance,Tolerance to abiotic stress,abiotic,folded,folded into drought tolerance (just enough); asked by the crop team in the project draft; no tricot data to test it yet,none,,,True
 disease_resistance,Diseases resistance,biotic,optional,drove overall performance in tricot trials; essential in 29% of TPPs; covers bacterial wilt,crop,0.286,Leaf spot,False
 maturity,Maturity,phenology,optional,essential in 43% of TPPs,none,0.429,Maturity,False
 storability,Storability,processing,optional,essential in 43% of TPPs,none,0.429,Shelf life,False
