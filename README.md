@@ -82,6 +82,7 @@ protocols/<protocol_id>/
 data/tpp/                      GloMIP target product profile traits mapped to tricot traits
 data/trait-questions.csv       ClimMob question for each harmonised trait name
 data/socioeconomic-questions.csv  socio-economic questions asked in every protocol, and why
+data/question-wording-fixes.csv  wording fixes for existing ClimMob library questions, to apply once in the library
 data/                          text and figures shared by every SOP
   crops.csv                    crops, aliases, scientific names, crop group and own protocol
   crop-groups.csv              crop groups and their default protocol

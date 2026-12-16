@@ -32,7 +32,7 @@ On-farm testing of sorghum with the tricot approach. The survey asks only what d
 | Grain colour | Required | drove overall performance in tricot trials |
 | Taste | Required | drove overall performance in tricot trials |
 | Maturity | Required | drove overall performance in tricot trials |
-| Threshabilty | Required | essential in 86% of GloMIP TPPs; drove overall performance in tricot trials |
+| Threshability | Required | essential in 86% of GloMIP TPPs; drove overall performance in tricot trials |
 | Striga resistance | Required | drove overall performance in tricot trials |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.

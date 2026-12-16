@@ -6,7 +6,7 @@ yield_rank,Yield,yield,core,"core trait; drove overall performance in tricot tri
 marketability,Marketability,marketability,core,"core trait; drove overall performance in tricot trials of the crop; stable across Eastern Africa, Western Africa",crop,,,False
 grain_size,Grain size,appearance,required,"drove overall performance in tricot trials; stable across Eastern Africa, Western Africa",crop,0.844,100 seed weight; Grain Size; Kernel/seed/grain size,False
 grain_color,Grain colour,appearance,required,"drove overall performance in tricot trials; stable across Eastern Africa, Western Africa",crop,0.844,Kernel/seed/grain color,False
-threshability,Threshabilty,processing,required,essential in 93% of GloMIP TPPs; no tricot data yet,none,0.933,Ease of shelling by hand; Shelling Percentage,False
+threshability,Threshability,processing,required,essential in 93% of GloMIP TPPs; no tricot data yet,none,0.933,Ease of shelling by hand; Shelling Percentage,False
 plant_architecture,Plant architecture,architecture,required,essential in 84% of GloMIP TPPs; no tricot data yet,none,0.844,Growth habit,False
 pods_per_plant_rank,Pods per plant,yield_components,required,essential in 73% of GloMIP TPPs; no tricot data yet,none,0.733,Number of pods/plant; Number of seeds/plant; Number of seeds/pod,False
 stay_green,Stay green,abiotic,required,essential in 53% of GloMIP TPPs; no tricot data yet,none,0.533,Stay-Green,False

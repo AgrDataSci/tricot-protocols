@@ -1,16 +1,16 @@
 form,question_id,question_name,question_type,question_desc
-Registration,2290,Consent,question,Are you willingly to accept hosting a tricot trial and provide required information from the trial?
+Registration,2290,Consent,question,Are you willing to participate in the tricot trial?
 Registration,162,Package code,question,Package code
 Registration,2635,Gender,question,Please select your gender
 Registration,1548,Age,question,Please indicate your age
 Registration,new,Venue,question,"Where does the session take place? (market, school, restaurant, household)"
-Evaluation,1562,Sample taste,ranked trait,Which option has the best taste?; Which option has the worst taste?
-Evaluation,new,Intention to buy,ranked trait,"If these were sold in the market, which sample would you most like to buy?; If these were sold in the market, which sample would you least like to buy?"
-Evaluation,2803,Sample texture,ranked trait,Which variety did you find to be the softest after cooking?; Which variety did you find to be the roughest/ toughest after cooking?
-Evaluation,new,Sample bitterness,ranked trait,Which sample is the least bitter?; Which sample is the most bitter?
-Evaluation,204,Overall acceptability,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?"
-Evaluation,1596,Best why,question,Why do you indicate this option as the best?
-Evaluation,1704,Worst why,question,Why you indicated this option as the worst?
-Evaluation,new,Overall vs Usual,question,"Is option A, B, C better or worse than the one you usually eat?"
-Socio-economic,new,Product source,question,"Where do you usually get {your tricot crop}? (own farm or garden, local market, supermarket, street vendor or restaurant, other)"
-Socio-economic,new,Consumption frequency,question,"How often do you eat {your tricot crop}? (daily, weekly, monthly, rarely, never)"
+Registration,1562,Sample taste,ranked trait,Which option has the best taste?; Which option has the worst taste?
+Registration,new,Intention to buy,ranked trait,"If these were sold in the market, which sample would you most like to buy?; If these were sold in the market, which sample would you least like to buy?"
+Registration,new,Sample texture,ranked trait,Which sample has the best texture?; Which sample has the worst texture?
+Registration,new,Sample bitterness,ranked trait,Which sample is the least bitter?; Which sample is the most bitter?
+Registration,204,Overall acceptability,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?"
+Registration,1596,Best why,question,Why did you choose this option as the best?
+Registration,1704,Worst why,question,Why did you choose this option as the worst?
+Registration,new,Overall vs Usual,question,"Is option A, B, C better or worse than the one you usually eat?"
+Registration,new,Product source,question,"Where do you usually get {your tricot crop}? (own farm or garden, local market, supermarket, street vendor or restaurant, other)"
+Registration,new,Consumption frequency,question,"How often do you eat {your tricot crop}? (daily, weekly, monthly, rarely, never)"

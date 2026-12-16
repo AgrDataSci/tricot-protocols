@@ -30,7 +30,7 @@ On-farm testing of groundnut with the tricot approach. The survey asks only what
 | Marketability | Core | core trait; drove overall performance in tricot trials of the crop; stable across Eastern Africa, Western Africa |
 | Grain size | Required | drove overall performance in tricot trials; stable across Eastern Africa, Western Africa |
 | Grain colour | Required | drove overall performance in tricot trials; stable across Eastern Africa, Western Africa |
-| Threshabilty | Required | essential in 93% of GloMIP TPPs; no tricot data yet |
+| Threshability | Required | essential in 93% of GloMIP TPPs; no tricot data yet |
 | Plant architecture | Required | essential in 84% of GloMIP TPPs; no tricot data yet |
 | Pods per plant | Required | essential in 73% of GloMIP TPPs; no tricot data yet |
 | Stay green | Required | essential in 53% of GloMIP TPPs; no tricot data yet |

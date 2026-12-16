@@ -6,7 +6,7 @@ Apply these changes to the ClimMob template `pigeonpea` on server `1000farms`, t
 
 - Diseases resistance (ClimMob ID 1553, Vegetative)
 - Pods per plant (ClimMob ID 3179, Harvest)
-- Threshabilty (ClimMob ID 1568, Harvest)
+- Threshability (ClimMob ID 1568, Harvest)
 - Grow again (ClimMob ID 1739, Harvest)
 
 ## Ranked traits to remove

@@ -12,7 +12,7 @@ grain_shape,Grain shape,appearance,optional,essential in 96% of GloMIP TPPs; no 
 texture_cooked,Texture after cooking,consumption,optional,essential in 96% of GloMIP TPPs; no tricot data yet; optional in the short seed-systems survey,none,0.958,Cooked Grain Texture,False
 pest_resistance,Pest resistance,biotic,optional,essential in 58% of GloMIP TPPs; drove overall performance in tricot trials; covers stem borer resistance; optional in the short seed-systems survey,crop,0.583,Bird Damage; Brown Plant Hopper; Gall Midge; Green Leaf Hopper; Leaf Folder; Nematode,False
 germination,Germination,establishment,optional,drove overall performance in tricot trials; optional in the short seed-systems survey,crop,0.562,Early and Uniform Emergence,False
-threshability,Threshabilty,processing,optional,essential in 81% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,0.812,Panicle Threshability,False
+threshability,Threshability,processing,optional,essential in 81% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,0.812,Panicle Threshability,False
 vigor,Vigor,establishment,optional,essential in 62% of GloMIP TPPs; drove overall performance in tricot trials; moved to optional to keep the survey short,crop,0.625,Canopy Cover @ 30Das; Early Vigor,False
 grain_quality,Grain quality,appearance,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False
 heat_tolerance,Heat tolerance,abiotic,optional,essential in 65% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,0.646,Heat Tolerance,False

@@ -8,7 +8,7 @@ grain_color,Grain colour,appearance,required,essential in 60% of GloMIP TPPs; no
 taste,Taste,consumption,required,essential in 51% of GloMIP TPPs; no tricot data yet,none,0.511,Taste,False
 maturity,Maturity,phenology,optional,drove overall performance in tricot trials; essential in 98% of TPPs,crop,0.978,Maturity,False
 drought_tolerance,Drought tolerance,abiotic,optional,essential in 44% of TPPs,none,0.444,Drought stress damage; Drought tolerance,False
-threshability,Threshabilty,processing,optional,essential in 44% of TPPs,none,0.444,Ease ot threshing; Threshing ability; Threshing percent,False
+threshability,Threshability,processing,optional,essential in 44% of TPPs,none,0.444,Ease ot threshing; Threshing ability; Threshing percent,False
 disease_resistance,Diseases resistance,biotic,optional,drove overall performance in tricot trials; essential in 20% of TPPs; covers downy mildew,crop group,0.200,Blast resistance; Charcoal Rot Resistance; Grain mold; Leaf blight Resistance,False
 grain_size,Grain size,appearance,optional,essential in 42% of TPPs,none,0.422,100 Seed Weight; 1000 Seed Weight; Grain Size; Panicle length,False
 germination,Germination,establishment,optional,drove overall performance in tricot trials; essential in 20% of TPPs,crop group,0.200,Germination,False

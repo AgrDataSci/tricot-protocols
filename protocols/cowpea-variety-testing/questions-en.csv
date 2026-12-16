@@ -1,5 +1,5 @@
 form,question_id,question_name,question_type,question_desc
-Registration,2290,Consent,question,Are you willingly to accept hosting a tricot trial and provide required information from the trial?
+Registration,2290,Consent,question,Are you willing to participate in the tricot trial?
 Registration,199,Participant name,question,Participant name
 Registration,162,Package code,question,Package code
 Registration,206,Point of delivery,question,Please register the GPS location where the seeds were delivered
@@ -13,13 +13,13 @@ Establishment,1736,On time,question,Was your trial package delivered on time?
 Establishment,1530,Planting date,question,Date of trial establishment
 Establishment,1531,Trial GPS,question,The GPS location of the on-farm trial
 Establishment,1536,Previous land use,question,What was the previous land use of the on-farm plot site?
-Establishment,1745,Slope,question,What is the slope of the area you established your tricot trial?
+Establishment,1745,Slope,question,What is the slope of the area where you established your tricot trial?
 Establishment,1776,Plot size,question,What was the plot size?
-Establishment,1768,Plot size unit,question,What is the unit used the measure the plot size
+Establishment,1768,Plot size unit,question,What is the unit used to measure the plot size?
 Establishment,1532,Local variety,question,What is the name of the local variety planted in the trial as check?
 Vegetative,1593,Plant damage,question,Did any plant suffer damage during the trial?
 Vegetative,1591,Plant damage how,question,"If any damage, do you know what was the cause for damage in"
-Harvest,1542,Harvesting date,question,On which day did you harvest the plot
+Harvest,1542,Harvesting date,question,On which day did you harvest the plot?
 Harvest,1606,Plot loss,question,"Did you lose any of your trial plots? If yes, which one?"
 Harvest,2398,Plot loss reason,question,What was the reason for you losing your plot(s)?
 Harvest,1740,Irrigation,question,Did you use an irrigation system on your tricot trial?
@@ -33,15 +33,15 @@ Harvest,1558,Yield,ranked trait,Which option has the higher yield?; Which option
 Harvest,1561,Marketability,ranked trait,Which option is easier to sell?; Which option is more difficult to sell?
 Harvest,1559,Grain size,ranked trait,Which option has the best grain/seed size for the target market?; Which option has the worst grain/seed size for the target market?
 Harvest,1560,Grain colour,ranked trait,Which option has the best grain/seed colour for the target market?; Which option has the worst grain/seed colour for the target market?
-Harvest,1582,Harvest labour,ranked trait,Which option is easier to harvest?; Which option is the most difficult to harvest?
+Harvest,1582,Harvest labour,ranked trait,Which option is the easiest to harvest?; Which option is the most difficult to harvest?
 Harvest,2581,Shattering resistance,ranked trait,Which option has the best shattering (resistance to shattering)?; Which option has the worst shattering (resistance to shattering)?
-Post-harvest,1563,Cooking time,ranked trait,Which option has the best cooking time?; Which option has the worst cooking time?
+Post-harvest,1563,Cooking time,ranked trait,Which option cooks the fastest?; Which option takes the longest to cook?
 Post-harvest,1562,Taste,ranked trait,Which option has the best taste?; Which option has the worst taste?
 Post-harvest,204,Overall preference,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?"
 Post-harvest,205,Overall vs Local,ranked trait,"Overall, is A, B, C better or worse than the one that you currently grow?"
 Post-harvest,1739,Grow again,ranked trait,Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season?
-Post-harvest,1596,Best why,question,Why do you indicate this option as the best?
-Post-harvest,1704,Worst why,question,Why you indicated this option as the worst?
+Post-harvest,1596,Best why,question,Why did you choose this option as the best?
+Post-harvest,1704,Worst why,question,Why did you choose this option as the worst?
 Harvest - Technician (optional),1589,Yield (quantitative),question,The yield of
 Harvest - Technician (optional),1841,Yield unit,question,Which unit did you use to measure the yield?
 Socio-economic,1548,Age,question,Please indicate your age

@@ -21,7 +21,7 @@ plant_architecture,Plant architecture,architecture,optional,drove overall perfor
 disease_resistance,Diseases resistance,biotic,optional,drove overall performance in tricot trials; asked in the project draft,crop group,,,True
 germination,Germination,establishment,optional,drove overall performance in tricot trials; asked in the project draft,crop group,,,True
 pest_resistance,Pest resistance,biotic,optional,drove overall performance in tricot trials; covers striga resistance; covers weed tolerance,crop group,,,False
-threshability,Threshabilty,processing,optional,drove overall performance in tricot trials; asked in the project draft,crop group,,,True
+threshability,Threshability,processing,optional,drove overall performance in tricot trials; asked in the project draft,crop group,,,True
 plant_survival,Plant survival,establishment,optional,drove overall performance in tricot trials; asked in the project draft,crop group,,,True
 panicle_length_rank,Panicle length,yield_components,optional,drove overall performance in tricot trials; asked in the project draft,crop group,,,True
 stay_green,Stay green,abiotic,optional,drove overall performance in tricot trials,crop group,,,False

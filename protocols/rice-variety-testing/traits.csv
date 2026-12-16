@@ -12,7 +12,7 @@ pest_resistance,Pest resistance,biotic,required,essential in 58% of GloMIP TPPs;
 germination,Germination,establishment,required,drove overall performance in tricot trials,crop,0.562,Early and Uniform Emergence,False
 disease_resistance,Diseases resistance,biotic,optional,drove overall performance in tricot trials; essential in 100% of TPPs; covers virus resistance,crop,1.000,Bacterial Leaf Blight; Bacterial Leaf Streak; Brown Spot; Leaf Blast; Neck Blast; Sheath Blight; Sheath Rot,False
 plant_height_rank,Plant height,architecture,optional,drove overall performance in tricot trials; essential in 100% of TPPs,crop,1.000,Plant Height,False
-threshability,Threshabilty,processing,optional,essential in 81% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,0.812,Panicle Threshability,False
+threshability,Threshability,processing,optional,essential in 81% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,0.812,Panicle Threshability,False
 vigor,Vigor,establishment,optional,essential in 62% of GloMIP TPPs; drove overall performance in tricot trials; moved to optional to keep the survey short,crop,0.625,Canopy Cover @ 30Das; Early Vigor,False
 grain_quality,Grain quality,appearance,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False
 heat_tolerance,Heat tolerance,abiotic,optional,essential in 65% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,0.646,Heat Tolerance,False

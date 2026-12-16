@@ -6,7 +6,7 @@ Apply these changes to the ClimMob template `groundnut` on server `1000farms`, t
 
 - Plant architecture (ClimMob ID new, Vegetative)
 - Stay green (ClimMob ID 3555, Vegetative)
-- Threshabilty (ClimMob ID 1568, Harvest)
+- Threshability (ClimMob ID 1568, Harvest)
 - Pods per plant (ClimMob ID 3179, Harvest)
 - Grow again (ClimMob ID 1739, Harvest)
 

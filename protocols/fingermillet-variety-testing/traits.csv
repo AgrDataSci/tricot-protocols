@@ -11,7 +11,7 @@ grain_size,Grain size,appearance,required,asked by the crop team in the project 
 lodging_tolerance,Lodging tolerance,architecture,required,asked by the crop team in the project draft; no tricot data to test it yet,none,0.067,Lodging,True
 malting_quality,Malting quality,consumption,required,asked by the crop team in the project draft; no tricot data to test it yet,none,,,True
 maturity,Maturity,phenology,optional,drove overall performance in tricot trials but is weak in Southern Asia; ask it where it applies,crop,0.978,Maturity,True
-threshability,Threshabilty,processing,optional,drove overall performance in tricot trials; essential in 44% of TPPs; asked in the project draft,crop group,0.444,Ease ot threshing; Threshing ability; Threshing percent,True
+threshability,Threshability,processing,optional,drove overall performance in tricot trials; essential in 44% of TPPs; asked in the project draft,crop group,0.444,Ease ot threshing; Threshing ability; Threshing percent,True
 plant_height_rank,Plant height,architecture,optional,drove overall performance in tricot trials; essential in 24% of TPPs; asked in the project draft,crop,0.244,Plant Height; Plant height,True
 disease_resistance,Diseases resistance,biotic,optional,drove overall performance in tricot trials; essential in 20% of TPPs; asked in the project draft; covers downy mildew,crop,0.200,Blast resistance; Charcoal Rot Resistance; Grain mold; Leaf blight Resistance,True
 germination,Germination,establishment,optional,drove overall performance in tricot trials; essential in 20% of TPPs; asked in the project draft,crop,0.200,Germination,True

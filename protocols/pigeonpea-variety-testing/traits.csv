@@ -9,7 +9,7 @@ disease_resistance,Diseases resistance,biotic,required,drove overall performance
 grain_color,Grain colour,appearance,required,essential in 62% of GloMIP TPPs; drove overall performance in tricot trials of the crop group,crop group,0.615,Dry grain colour; Fresh grain lustre,True
 pods_per_plant_rank,Pods per plant,yield_components,required,essential in 62% of GloMIP TPPs; drove overall performance in tricot trials of the crop group,crop group,0.615,Number of pods per plant; Number of seeds per pod,False
 seeds_per_pod,Seeds per pod,yield_components,required,drove overall performance in tricot trials of the crop group,crop group,,,True
-threshability,Threshabilty,processing,required,essential in 62% of GloMIP TPPs; no tricot data yet,none,0.615,Dehulling recovery; Ease of shelling; Ease of shelling (green pods); Shelling percent (Green pod),False
+threshability,Threshability,processing,required,essential in 62% of GloMIP TPPs; no tricot data yet,none,0.615,Dehulling recovery; Ease of shelling; Ease of shelling (green pods); Shelling percent (Green pod),False
 nutritional_quality,Nutritional quality,consumption,optional,drove overall performance in tricot trials,crop group,,,False
 flour_baking_quality,Flour baking quality,consumption,optional,drove overall performance in tricot trials,crop group,,,False
 maturity,Maturity,phenology,optional,drove overall performance in tricot trials; essential in 62% of TPPs; asked in the project draft,crop group,0.615,Days To Maturity,True

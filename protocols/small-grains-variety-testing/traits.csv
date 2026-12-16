@@ -21,7 +21,7 @@ plant_architecture,Plant architecture,architecture,optional,drove overall perfor
 disease_resistance,Diseases resistance,biotic,optional,drove overall performance in tricot trials,crop group,,,False
 germination,Germination,establishment,optional,drove overall performance in tricot trials,crop group,,,False
 pest_resistance,Pest resistance,biotic,optional,drove overall performance in tricot trials; covers striga resistance,crop group,,,False
-threshability,Threshabilty,processing,optional,drove overall performance in tricot trials,crop group,,,False
+threshability,Threshability,processing,optional,drove overall performance in tricot trials,crop group,,,False
 panicle_length_rank,Panicle length,yield_components,optional,drove overall performance in tricot trials,crop group,,,False
 stay_green,Stay green,abiotic,optional,drove overall performance in tricot trials,crop group,,,False
 plant_height_rank,Plant height,architecture,optional,drove overall performance in tricot trials,crop group,,,False

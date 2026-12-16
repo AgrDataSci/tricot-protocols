@@ -8,7 +8,7 @@ grain_size,Grain size,appearance,required,drove overall performance in tricot tr
 grain_color,Grain colour,appearance,required,drove overall performance in tricot trials,crop,0.875,Grain color; Plant color,False
 taste,Taste,consumption,required,drove overall performance in tricot trials,crop,0.875,"Taste (Food, 1-5)",False
 maturity,Maturity,phenology,required,drove overall performance in tricot trials,crop,0.938,Maturity,False
-threshability,Threshabilty,processing,required,essential in 86% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.859,Ease of dehulling; Ease of threshing (@<16% moisture); Threshing percent,False
+threshability,Threshability,processing,required,essential in 86% of GloMIP TPPs; drove overall performance in tricot trials,crop,0.859,Ease of dehulling; Ease of threshing (@<16% moisture); Threshing percent,False
 striga_resistance,Striga resistance,biotic,required,drove overall performance in tricot trials,crop,0.594,Striga Tolerance; Striga resistance,False
 pest_resistance,Pest resistance,biotic,optional,essential in 84% of GloMIP TPPs; drove overall performance in tricot trials; moved to optional to keep the survey short,crop,0.844,Midge Tolerance,False
 stay_green,Stay green,abiotic,optional,essential in 88% of GloMIP TPPs; drove overall performance in tricot trials; moved to optional to keep the survey short,crop,0.875,Stay green; Stay-green,False

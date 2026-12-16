@@ -33,7 +33,7 @@ On-farm testing of pigeonpea with the tricot approach. The survey asks only what
 | Grain colour | Required | essential in 62% of GloMIP TPPs; drove overall performance in tricot trials of the crop group |
 | Pods per plant | Required | essential in 62% of GloMIP TPPs; drove overall performance in tricot trials of the crop group |
 | Seeds per pod | Required | drove overall performance in tricot trials of the crop group |
-| Threshabilty | Required | essential in 62% of GloMIP TPPs; no tricot data yet |
+| Threshability | Required | essential in 62% of GloMIP TPPs; no tricot data yet |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.
 

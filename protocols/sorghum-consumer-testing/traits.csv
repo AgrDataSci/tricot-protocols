@@ -2,7 +2,7 @@ trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft
 overall_performance,Overall preference,overall,obligatory,"overall acceptability, obligatory in every tricot protocol",consumer tests,,,
 taste,Taste,consumption,core,"drove overall acceptability in the consumer tests of cassava, potato and sweet potato",consumer tests,,,
 intention_to_buy,Intention to buy,marketability,core,"how willing the consumer is to buy it if it were sold in the market; on-farm protocols ask marketability instead, how easily the farmer could sell the harvest",consumer tests,,,
-texture_cooked,Texture after cooking,consumption,required,texture (firmness) drove acceptability in the consumer tests,consumer tests,,,
+texture,Texture,consumption,required,texture (firmness) drove acceptability in the consumer tests,consumer tests,,,
 sourness,Sourness,other,required,sensory defect or attribute that the crop team flagged in the project draft,consumer tests,,,
 appearance,Appearance,appearance,optional,colour drove acceptability weakly in tricot-data,consumer tests,,,
 color_cooked,Color cooked,consumption,optional,colour drove acceptability weakly in tricot-data,consumer tests,,,

@@ -4,6 +4,7 @@ Apply these changes to the ClimMob template `sorghum` on server `1000farms`, the
 
 ## Ranked traits to add
 
+- Threshability (ClimMob ID 1568, Harvest)
 - Grow again (ClimMob ID 1739, Post-harvest)
 
 ## Ranked traits to remove
@@ -17,6 +18,7 @@ Apply these changes to the ClimMob template `sorghum` on server `1000farms`, the
 - Antracnosis resistance (Physiological maturity). folded into diseases resistance (just enough); essential in 75% of GloMIP TPPs; no tricot data yet
 - Plant survival (Physiological maturity). farmers rarely told varieties apart
 - Panicle length (Physiological maturity). farmers rarely told varieties apart
+- Threshabilty (Farmer assessment - Harvest). not in the data-driven set
 - Stover yield (Farmer assessment - Harvest). drove overall performance in tricot trials
 - Grain hardness (Farmer assessment - Harvest). not in the data-driven set
 - Malting quality (Farmer assessment - Harvest). not in the data-driven set
@@ -31,7 +33,6 @@ Apply these changes to the ClimMob template `sorghum` on server `1000farms`, the
 - Overall vs Local
 - Striga resistance
 - Taste
-- Threshabilty
 - Yield
 
 ## Questions to add to the ClimMob library
