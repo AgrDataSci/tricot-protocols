@@ -4,10 +4,10 @@ Apply these changes to the ClimMob template `foragetemp` on server `1000farms`, 
 
 ## Ranked traits to add
 
-- Adaptation to soil and environment (ClimMob ID 2303, Vegetative)
 - Marketability (ClimMob ID 1561, Harvest)
 - Biomass yield (ClimMob ID 1583, Harvest)
-- Grow again (ClimMob ID 1739, Harvest)
+- Adaptation to soil and environment (ClimMob ID 2303, Harvest)
+- Grow again (ClimMob ID 1739, End of season)
 
 ## Ranked traits to remove
 

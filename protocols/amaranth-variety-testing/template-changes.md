@@ -4,14 +4,14 @@ Apply these changes to the ClimMob template `amarantemp` on server `1000farms`, 
 
 ## Ranked traits to add
 
-- Drought tolerance (ClimMob ID 1555, Vegetative)
-- Lodging tolerance (ClimMob ID 1788, Vegetative)
-- Colour  (ClimMob ID 2341, Harvest)
+- Colour (ClimMob ID 2341, Harvest)
 - Biomass yield (ClimMob ID 1583, Harvest)
+- Drought tolerance (ClimMob ID 1555, Harvest)
 - Harvest labour (ClimMob ID 1582, Harvest)
-- Overall preference (ClimMob ID 204, Harvest)
-- Overall vs Local (ClimMob ID 205, Harvest)
-- Grow again (ClimMob ID 1739, Harvest)
+- Lodging tolerance (ClimMob ID 1788, Harvest)
+- Overall preference (ClimMob ID 204, End of season)
+- Overall vs Local (ClimMob ID 205, End of season)
+- Grow again (ClimMob ID 1739, End of season)
 
 ## Ranked traits to remove
 

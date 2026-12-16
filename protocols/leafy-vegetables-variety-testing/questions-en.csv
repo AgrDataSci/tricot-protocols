@@ -17,27 +17,27 @@ Establishment,3,1745,Slope,question,What is the slope of the area where you esta
 Establishment,3,1776,Plot size,question,What was the plot size?,
 Establishment,3,1768,Plot size unit,question,What is the unit used to measure the plot size?,
 Establishment,4,1532,Local variety,question,What is the name of the local variety planted in the trial as check?,
-Vegetative,1,1593,Plant damage,question,Did any plant suffer damage during the trial?,
-Vegetative,1,1591,Plant damage how,question,"If any damage, do you know what was the cause for damage in",
-Vegetative,2,1608,Leaf size,ranked trait,Which option has the largest leaves?; Which option has the smallest leaves?,
 Harvest,1,1542,Harvesting date,question,On which day did you harvest the plot?,
-Harvest,1,1606,Plot loss,question,"Did you lose any of your trial plots? If yes, which one?",
-Harvest,1,2398,Plot loss reason,question,What was the reason for you losing your plot(s)?,
-Harvest,2,1740,Irrigation,question,Did you use an irrigation system on your tricot trial?,
-Harvest,2,1741,Fertilizer,question,Did you use fertilizers on your tricot trial?,
-Harvest,2,1743,Pesticide,question,Did you use pesticides on your tricot trial?,
-Harvest,3,new,Rainfall distribution,select one,How was the rainfall during the season?,steady; intermittent; erratic; no rain
-Harvest,3,new,Temperature,select one,"Compared with a normal season, how was the temperature?",warmer than usual; as usual; colder than usual
-Harvest,4,new,Soil quality,select one,How good is the soil of the trial plot?,good; regular; poor
-Harvest,4,new,Soil texture,select one,What is the soil texture of the trial plot?,sandy; loamy; clayey
-Harvest,5,1558,Yield,ranked trait,Which option has the higher yield?; Which option has the lower yield?,
-Harvest,6,1561,Marketability,ranked trait,Which option is easier to sell?; Which option is more difficult to sell?,
+Harvest,2,1593,Plant damage,question,Did any plant suffer damage during the trial?,
+Harvest,2,1591,Plant damage how,question,"If any damage, do you know what was the cause for damage in",
+Harvest,3,1558,Yield,ranked trait,Which option has the higher yield?; Which option has the lower yield?,
+Harvest,4,1561,Marketability,ranked trait,Which option is easier to sell?; Which option is more difficult to sell?,
+Harvest,5,1608,Leaf size,ranked trait,Which option has the largest leaves?; Which option has the smallest leaves?,
 Post-harvest,1,1562,Taste,ranked trait,Which option has the best taste?; Which option has the worst taste?,
-Post-harvest,2,204,Overall preference,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?",
-Post-harvest,3,205,Overall vs Local,ranked trait,"Overall, is A, B, C better or worse than the one that you currently grow?",
-Post-harvest,4,1739,Grow again,ranked trait,Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season?,
-Post-harvest,5,1596,Best why,question,Why did you choose this option as the best?,
-Post-harvest,5,1704,Worst why,question,Why did you choose this option as the worst?,
+End of season,1,1606,Plot loss,question,"Did you lose any of your trial plots? If yes, which one?",
+End of season,1,2398,Plot loss reason,question,What was the reason for you losing your plot(s)?,
+End of season,2,1740,Irrigation,question,Did you use an irrigation system on your tricot trial?,
+End of season,2,1741,Fertilizer,question,Did you use fertilizers on your tricot trial?,
+End of season,2,1743,Pesticide,question,Did you use pesticides on your tricot trial?,
+End of season,3,new,Rainfall distribution,select one,How was the rainfall during the season?,steady; intermittent; erratic; no rain
+End of season,3,new,Temperature,select one,"Compared with a normal season, how was the temperature?",warmer than usual; as usual; colder than usual
+End of season,4,new,Soil quality,select one,How good is the soil of the trial plot?,good; regular; poor
+End of season,4,new,Soil texture,select one,What is the soil texture of the trial plot?,sandy; loamy; clayey
+End of season,5,204,Overall preference,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?",
+End of season,6,205,Overall vs Local,ranked trait,"Overall, is A, B, C better or worse than the one that you currently grow?",
+End of season,7,1739,Grow again,ranked trait,Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season?,
+End of season,8,1596,Best why,question,Why did you choose this option as the best?,
+End of season,8,1704,Worst why,question,Why did you choose this option as the worst?,
 Harvest - Technician (optional),1,1589,Yield (quantitative),question,The yield of,
 Harvest - Technician (optional),1,1841,Yield unit,question,Which unit did you use to measure the yield?,
 Socio-economic,1,1750,Sell share,question,What share of your {your tricot crop} harvest do you usually sell?,
