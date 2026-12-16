@@ -5,9 +5,7 @@ Apply these changes to the ClimMob template `amarantemp` on server `1000farms`, 
 ## Ranked traits to add
 
 - Colour (ClimMob ID 2341, Harvest 1)
-- Drought tolerance (ClimMob ID 1555, Harvest 1)
-- Colour (ClimMob ID 2341, Harvest 2)
-- Drought tolerance (ClimMob ID 1555, Harvest 2)
+- Drought tolerance (ClimMob ID 1555, End of season)
 - Overall preference (ClimMob ID 204, End of season)
 - Overall vs Local (ClimMob ID 205, End of season)
 - Grow again (ClimMob ID 1739, End of season)

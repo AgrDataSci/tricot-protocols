@@ -7,14 +7,12 @@ Apply these changes to the ClimMob template `foragenort` on server `1000farms`, 
 - Yield (ClimMob ID 1558, Harvest 1)
 - Marketability (ClimMob ID 1561, Harvest 1)
 - Biomass yield (ClimMob ID 1583, Harvest 1)
-- Drought tolerance (ClimMob ID 1555, Harvest 1)
-- Adaptation to soil and environment (ClimMob ID 2303, Harvest 1)
 - Yield (ClimMob ID 1558, Harvest 2)
 - Marketability (ClimMob ID 1561, Harvest 2)
 - Biomass yield (ClimMob ID 1583, Harvest 2)
-- Drought tolerance (ClimMob ID 1555, Harvest 2)
-- Adaptation to soil and environment (ClimMob ID 2303, Harvest 2)
 - Regrowth (ClimMob ID 2638, Harvest 2)
+- Drought tolerance (ClimMob ID 1555, End of season)
+- Adaptation to soil and environment (ClimMob ID 2303, End of season)
 - Grow again (ClimMob ID 1739, End of season)
 
 ## Ranked traits to remove
