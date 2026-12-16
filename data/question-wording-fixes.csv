@@ -1,7 +1,6 @@
 question_id,question_name,field,current,proposed,reason
-2290,Consent,description,Are you willingly to accept hosting a tricot trial and provide required information from the trial?,Are you willing to participate in the tricot trial?,grammar; one consent for farmers and consumers
-1596,Best why,description,Why do you indicate this option as the best?,Why did you choose this option as the best?,grammar
-1704,Worst why,description,Why you indicated this option as the worst?,Why did you choose this option as the worst?,grammar
+206,Point of delivery,description,Please register the GPS location where the seeds were delivered,Please register the GPS location where the options were delivered,"options, not seeds, so it also serves consumer tests (samples delivered at the session)"
+1542,Harvesting date,description,On which day did you harvest the plot,On which day did you harvest the plot?,missing question mark
 1551,Germination,worst statement,Which option germinated less plants?,Which option germinated fewer plants?,grammar
 1557,Maturity,best statement,Which option has the earlier maturity?,Which option matured earliest?,plainer
 1557,Maturity,worst statement,Which option has the later maturity?,Which option matured latest?,plainer
@@ -9,19 +8,21 @@ question_id,question_name,field,current,proposed,reason
 1563,Cooking time,worst statement,Which option has the worst cooking time?,Which option takes the longest to cook?,best cooking time is ambiguous
 1568,Threshabilty,name,Threshabilty,Threshability,typo
 1569,Malting quality,best statement,Which option has better malting quality?,Which option has the best malting quality?,match the worst statement
+1581,Experience with the crop,description,Please indicate how many years you have growing the crop?,How many years have you been growing {your tricot crop}?,grammar
 1582,Harvest labour,best statement,Which option is easier to harvest?,Which option is the easiest to harvest?,match the worst statement
+1596,Best why,description,Why do you indicate this option as the best?,Why did you choose this option as the best?,grammar
 1608,Leaf size,worst statement,Which option has the smaller leaves?,Which option has the smallest leaves?,match the best statement
+1664,Production last 12 months,description,Did you produced {your tricot crop} during the past 12 months?,Did you produce {your tricot crop} during the past 12 months?,grammar
+1704,Worst why,description,Why you indicated this option as the worst?,Why did you choose this option as the worst?,grammar
 1730,Plant height (tricot),worst statement,Which options has the smallest plants?,Which option has the shortest plants?,typo (options has)
 1735,Overall preference,best statement,"Overall, which option  was the best?","Overall, which option was the best?",double space
 1735,Overall preference,worst statement,"Overall, which option  was the worst?","Overall, which option was the worst?",double space
-1581,Experience with the crop,description,Please indicate how many years you have growing the crop?,How many years have you been growing {your tricot crop}?,grammar
-1542,Harvesting date,description,On which day did you harvest the plot,On which day did you harvest the plot?,missing question mark
-1664,Production last 12 months,description,Did you produced {your tricot crop} during the past 12 months?,Did you produce {your tricot crop} during the past 12 months?,grammar
 1742,Fertilizer frequency,description,"If yes, how many times you applied the fertilizer? Zero if none.","If yes, how many times did you apply fertilizer? Zero if none.",grammar
 1744,Pesticide frequency,description,"If yes, how many times you applied the pesticide? Zero if none.","If yes, how many times did you apply pesticide? Zero if none.",grammar
 1745,Slope,description,What is the slope of the area you established your tricot trial?,What is the slope of the area where you established your tricot trial?,grammar
 1748,Frequency of production,description,How many times per year you usually produce your {tricot crop}?,How many times per year do you usually produce {your tricot crop}?,grammar; placeholder spelled as elsewhere
 1768,Plot size unit,description,What is the unit used the measure the plot size,What is the unit used to measure the plot size?,typo
+2290,Consent,description,Are you willingly to accept hosting a tricot trial and provide required information from the trial?,Are you willing to participate in the tricot trial?,grammar; one consent for farmers and consumers
 2303,Suitability to soil,best statement,Which variety is most suitable to the soil?,Which option is most suitable to the soil?,"options are blind, say option"
 2303,Suitability to soil,worst statement,Which variety is least suitable to the soil?,Which option is least suitable to the soil?,"options are blind, say option"
 2320,Root size,best statement,Which variety has the biggest roots?,Which option has the biggest roots?,"options are blind, say option"
