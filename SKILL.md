@@ -5,7 +5,7 @@ description: Use when asked how to set up, run or survey a tricot or ClimMob on-
 
 # tricot protocols
 
-<!-- version:start -->Skill updated 2026-12-16. 57 protocols in the registry, 55 data-driven drafts (v2026-12-16) with question lists and trait evidence, 1 published (sweet potato breeding), 1 superseded (millet).<!-- version:end -->
+<!-- version:start -->Skill updated 2026-12-16. 57 protocols in the registry: 50 data-driven drafts (v2026-12-16), one per crop or crop group plus the core protocol and the consumer tests, with question lists and trait decisions; 7 superseded (the seed-systems surveys, sweet potato breeding, West African cassava, millet).<!-- version:end -->
 
 Standard operating procedures (SOPs) for tricot on-farm trials, developed by Bioversity International with national and CGIAR partners. Each SOP is generated from a ClimMob project template, so the questions in the SOP are the questions farmers answer. Use this skill to tell the user which protocol fits their trial and which questions it asks, and to point them to the template and the citable SOP.
 
@@ -72,10 +72,8 @@ Resolve the crop in this order and stop at the first level that answers.
 Then check `protocols.csv` for every protocol of that crop or group, and pick by context.
 
 - `variety-testing` is the full SOP for on-farm variety testing and the default.
-- `seed-systems` is a shorter survey for seed system projects. Use it when the user works on seed systems or needs a light survey.
-- `breeding` follows a breeding pipeline.
 - `consumer-testing` is for centralized tasting or market tests with consumers.
-- A protocol with a `region` (west-africa, tropics, nordic) fits that region better than the global one.
+- Each crop has one on-farm protocol. The earlier seed-systems surveys, the sweet potato breeding SOP and the West African cassava protocol are `superseded` and point to the crop's protocol. Forages keep two protocols, tropical and Nordic, as they are different species.
 
 Always tell the user which level answered. For example, "tricot has no teff protocol, so this comes from the small grains protocol, written for finger and pearl millet". Name the crop the protocol was written for, and say which questions may need adapting, such as crop-specific traits, plot size and planting material.
 

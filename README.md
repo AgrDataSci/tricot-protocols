@@ -91,11 +91,9 @@ script/                        rendering and metadata scripts
 docs/                          design rules, review guide, paper describing the repository; figures/ holds the two summary figures
 ```
 
-Protocol IDs follow `<crop>-<use case>[-<region>]`. The use cases are
+Each crop has one on-farm protocol, used by breeding, seed system and variety release projects alike. Protocol IDs follow `<crop>-<use case>[-<region>]`. The use cases are
 
 - `variety-testing`, the full SOP for on-farm variety testing
-- `seed-systems`, a shorter survey for seed system projects
-- `breeding`, on-farm variety testing designed around a breeding pipeline
 - `consumer-testing`, centralized tasting or market tests with consumers
 - `core`, on-farm trials without a defined crop
 
@@ -118,7 +116,6 @@ Protocol IDs follow `<crop>-<use case>[-<region>]`. The use cases are
 | [cowpea-variety-testing](protocols/cowpea-variety-testing) | Grain legumes | variety-testing | draft | crop |  |
 | [pigeonpea-variety-testing](protocols/pigeonpea-variety-testing) | Grain legumes | variety-testing | draft | crop group |  |
 | [cassava-variety-testing](protocols/cassava-variety-testing) | Roots, tubers and bananas | variety-testing | draft | crop |  |
-| [cassava-variety-testing-west-africa](protocols/cassava-variety-testing-west-africa) | Roots, tubers and bananas | variety-testing | draft | crop in Western Africa |  |
 | [sweetpotato-variety-testing](protocols/sweetpotato-variety-testing) | Roots, tubers and bananas | variety-testing | draft | crop |  |
 | [potato-variety-testing](protocols/potato-variety-testing) | Roots, tubers and bananas | variety-testing | draft | crop |  |
 | [yam-variety-testing](protocols/yam-variety-testing) | Roots, tubers and bananas | variety-testing | draft | crop group |  |
@@ -147,10 +144,6 @@ Protocol IDs follow `<crop>-<use case>[-<region>]`. The use cases are
 | [oilseeds-spices-variety-testing](protocols/oilseeds-spices-variety-testing) | Oilseeds and spices | variety-testing | draft | crop group |  |
 | [tree-crops-variety-testing](protocols/tree-crops-variety-testing) | Tree crops | variety-testing | draft | none |  |
 | [core](protocols/core) | all | core | draft | none, crop agnostic |  |
-| [bean-seed-systems](protocols/bean-seed-systems) | Grain legumes | seed-systems | draft | crop |  |
-| [maize-seed-systems](protocols/maize-seed-systems) | Cereals | seed-systems | draft | crop |  |
-| [potato-seed-systems](protocols/potato-seed-systems) | Roots, tubers and bananas | seed-systems | draft | crop |  |
-| [rice-seed-systems](protocols/rice-seed-systems) | Cereals | seed-systems | draft | crop |  |
 | [consumer-testing](protocols/consumer-testing) | all | consumer-testing | draft | consumer tests |  |
 | [amaranth-consumer-testing](protocols/amaranth-consumer-testing) | Leafy vegetables | consumer-testing | draft | consumer tests |  |
 | [fingermillet-consumer-testing](protocols/fingermillet-consumer-testing) | Small grains | consumer-testing | draft | consumer tests |  |
@@ -158,8 +151,13 @@ Protocol IDs follow `<crop>-<use case>[-<region>]`. The use cases are
 | [pigeonpea-consumer-testing](protocols/pigeonpea-consumer-testing) | Grain legumes | consumer-testing | draft | consumer tests |  |
 | [pumpkin-consumer-testing](protocols/pumpkin-consumer-testing) | Fruit vegetables | consumer-testing | draft | consumer tests |  |
 | [sorghum-consumer-testing](protocols/sorghum-consumer-testing) | Small grains | consumer-testing | draft | consumer tests |  |
-| [sweetpotato-breeding](protocols/sweetpotato-breeding) | Roots, tubers and bananas | breeding | published |  | [10.5281/zenodo.20525269](https://doi.org/10.5281/zenodo.20525269) |
 | [millet-variety-testing](protocols/millet-variety-testing) | Small grains | variety-testing | superseded |  |  |
+| [sweetpotato-breeding](protocols/sweetpotato-breeding) | Roots, tubers and bananas | breeding | superseded |  | [10.5281/zenodo.20525269](https://doi.org/10.5281/zenodo.20525269) |
+| [cassava-variety-testing-west-africa](protocols/cassava-variety-testing-west-africa) | Roots, tubers and bananas | variety-testing | superseded |  |  |
+| [bean-seed-systems](protocols/bean-seed-systems) | Grain legumes | seed-systems | superseded |  |  |
+| [maize-seed-systems](protocols/maize-seed-systems) | Cereals | seed-systems | superseded |  |  |
+| [potato-seed-systems](protocols/potato-seed-systems) | Roots, tubers and bananas | seed-systems | superseded |  |  |
+| [rice-seed-systems](protocols/rice-seed-systems) | Cereals | seed-systems | superseded |  |  |
 
 Status moves from `draft` (questions built from the evidence, ClimMob template to create or update) to `rendered` (SOPs rendered from the updated ClimMob template and under review) to `published` (standalone Zenodo record with a DOI). `superseded` marks a protocol replaced by others.
 

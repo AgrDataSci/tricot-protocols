@@ -19,7 +19,7 @@
 
 On-farm testing of sweet potato with the tricot approach. The survey asks only what drives farmers' choice, aligned with the target product profiles of the crop.
 
-Variety testing; the published sweetpotato-breeding SOP stays as it is.
+Replaces the published sweetpotato-breeding SOP.
 
 ## Traits asked
 

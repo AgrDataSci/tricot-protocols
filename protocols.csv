@@ -14,8 +14,7 @@ soybean-variety-testing,Soybean on-farm variety testing,soybean,legumes,variety-
 cowpea-variety-testing,Cowpea on-farm variety testing,cowpea,legumes,variety-testing,global,draft,v2026-12-16,crop,major;bold-pdff,1000farms,cowpea,Cowpea OFT SOP,55771dd30996,18/03/2022,,en,
 pigeonpea-variety-testing,Pigeonpea on-farm variety testing,pigeonpea,legumes,variety-testing,global,draft,v2026-12-16,crop group,major,1000farms,pigeonpea,Pigeonpea OFT,a78584c167d3,21/11/2023,,en,
 cassava-variety-testing,Cassava on-farm variety testing,cassava,rtb,variety-testing,global,draft,v2026-12-16,crop,major,1000farms,cassavtemp,Cassava OFT SOP,9b73106290e7,25/04/2023,,en,
-cassava-variety-testing-west-africa,Cassava on-farm variety testing for West Africa,cassava,rtb,variety-testing,west-africa,draft,v2026-12-16,crop in Western Africa,major,1000farms,casstempWA,Cassava West Africa SOP,ad976fd8cf24,06/11/2023,,en,
-sweetpotato-variety-testing,Sweet potato on-farm variety testing,sweetpotato,rtb,variety-testing,global,draft,v2026-12-16,crop,major,,,,,,,en,Variety testing; the published sweetpotato-breeding SOP stays as it is
+sweetpotato-variety-testing,Sweet potato on-farm variety testing,sweetpotato,rtb,variety-testing,global,draft,v2026-12-16,crop,major,,,,,,,en,Replaces the published sweetpotato-breeding SOP
 potato-variety-testing,Potato on-farm variety testing,potato,rtb,variety-testing,global,draft,v2026-12-16,crop,major,1000farms,potato,Potato OFT SOP,85ef57a52098,07/05/2024,,en,
 yam-variety-testing,Yam on-farm variety testing,yam,rtb,variety-testing,global,draft,v2026-12-16,crop group,major;bold-pdff,,,,,,,en,
 banana-variety-testing,Banana and plantain on-farm variety testing,banana;plantain,rtb,variety-testing,global,draft,v2026-12-16,crop group,major,,,,,,,en,
@@ -43,10 +42,6 @@ root-bulb-vegetables-variety-testing,Root and bulb vegetables on-farm variety te
 oilseeds-spices-variety-testing,Oilseeds and spices on-farm variety testing,oilseeds-spices,oilseeds-spices,variety-testing,global,draft,v2026-12-16,crop group,group,,,,,,,en,
 tree-crops-variety-testing,Tree crops on-farm variety testing,tree-crops,tree-crops,variety-testing,global,draft,v2026-12-16,none,group,,,,,,,en,
 core,Core tricot protocol for on-farm trials without a defined crop,all,all,core,global,draft,v2026-12-16,"none, crop agnostic",group,1000farms,CoreTemp,CoreSOP,f5844149f175,10/01/2026,,en,
-bean-seed-systems,Common bean on-farm testing for seed systems,commonbean,legumes,seed-systems,global,draft,v2026-12-16,crop,major,1000farms,beanshort,Common bean OFT Seed Systems,d19a62377aff,17/09/2025,,en,
-maize-seed-systems,Maize on-farm testing for seed systems,maize,cereals,seed-systems,global,draft,v2026-12-16,crop,major,1000farms,maizeshort,Maize OFT Seed Systems,dcc3e2ed0bf3,17/09/2025,,en,
-potato-seed-systems,Potato on-farm testing for seed systems,potato,rtb,seed-systems,global,draft,v2026-12-16,crop,major,1000farms,potatshort,Potato OFT Seed Systems,410e0fbd70ae,17/09/2025,,en,
-rice-seed-systems,Rice on-farm testing for seed systems,rice,cereals,seed-systems,global,draft,v2026-12-16,crop,major,1000farms,riceshort,Rice OFT Seed Systems,69a6adae7d43,18/09/2025,,en,
 consumer-testing,Core consumer testing with the tricot approach,all,all,consumer-testing,global,draft,v2026-12-16,consumer tests,group,,,,,,,en,
 amaranth-consumer-testing,Leafy amaranth consumer testing,amaranth,leafy-vegetables,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,,,,,,,en,
 fingermillet-consumer-testing,Finger millet consumer testing,fingermillet,small-grains,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,,,,,,,en,
@@ -54,5 +49,10 @@ fonio-consumer-testing,Fonio consumer testing,fonio,small-grains,consumer-testin
 pigeonpea-consumer-testing,Pigeonpea consumer testing,pigeonpea,legumes,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,,,,,,,en,
 pumpkin-consumer-testing,Pumpkin consumer testing,pumpkin,fruit-vegetables,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,,,,,,,en,
 sorghum-consumer-testing,Sorghum consumer testing,sorghum,small-grains,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,,,,,,,en,
-sweetpotato-breeding,Sweet potato on-farm variety testing for breeding,sweetpotato,rtb,breeding,tropics,published,,,major,1000farms,sweetpotat,Sweetpotato OFVT Breeding,a66cabc88baa,23/01/2026,10.5281/zenodo.20525269,en;pt;fr;es;swh,Zenodo v1 holds en es fr pt only; swh pending
 millet-variety-testing,Millet and small grains on-farm variety testing,millet,small-grains,variety-testing,tropics,superseded,,,major,1000farms,millet,Millet OFT SOP,6e2b2e996b89,18/03/2022,,en;pt;fr;es;swh,"Superseded by pearlmillet-variety-testing, fingermillet-variety-testing and small-grains-variety-testing"
+sweetpotato-breeding,Sweet potato on-farm variety testing for breeding,sweetpotato,rtb,breeding,tropics,superseded,,,major,1000farms,sweetpotat,Sweetpotato OFVT Breeding,a66cabc88baa,23/01/2026,10.5281/zenodo.20525269,en;pt;fr;es;swh,Superseded by sweetpotato-variety-testing; one protocol per crop. The published version stays citable
+cassava-variety-testing-west-africa,Cassava on-farm variety testing for West Africa,cassava,rtb,variety-testing,west-africa,superseded,,,major,1000farms,casstempWA,Cassava West Africa SOP,ad976fd8cf24,06/11/2023,,en,"Superseded by cassava-variety-testing; one protocol per crop, with traits that hold only in some regions kept optional"
+bean-seed-systems,Common bean on-farm testing for seed systems,commonbean,legumes,seed-systems,global,superseded,,,major,1000farms,beanshort,Common bean OFT Seed Systems,d19a62377aff,17/09/2025,,en,Superseded by bean-variety-testing; one protocol per crop
+maize-seed-systems,Maize on-farm testing for seed systems,maize,cereals,seed-systems,global,superseded,,,major,1000farms,maizeshort,Maize OFT Seed Systems,dcc3e2ed0bf3,17/09/2025,,en,Superseded by maize-variety-testing; one protocol per crop
+potato-seed-systems,Potato on-farm testing for seed systems,potato,rtb,seed-systems,global,superseded,,,major,1000farms,potatshort,Potato OFT Seed Systems,410e0fbd70ae,17/09/2025,,en,Superseded by potato-variety-testing; one protocol per crop
+rice-seed-systems,Rice on-farm testing for seed systems,rice,cereals,seed-systems,global,superseded,,,major,1000farms,riceshort,Rice OFT Seed Systems,69a6adae7d43,18/09/2025,,en,Superseded by rice-variety-testing; one protocol per crop
