@@ -29,6 +29,10 @@ Protocols change as templates are revised. Read the files you need from `https:/
 | `protocols/<protocol_id>/questions-<lang>.csv` | The questions of the protocol, by data collection moment, in each language |
 | `protocols/<protocol_id>/traits.csv` | Every trait considered for the protocol, its decision and the reason |
 | `protocols/<protocol_id>/template-changes.md` | What to change in the ClimMob template |
+| `docs/design-rules.md` | The rules that decide what every protocol asks, when and how, and the open decisions |
+| `docs/review-guide.md` | How to review a protocol and record the review in `review.md` |
+| `protocols/<protocol_id>/review.md` | A reviewer's proposed changes to the protocol, where one exists |
+| `data/question-wording-fixes.csv` | Wording fixes for existing ClimMob library questions |
 | `data/socioeconomic-questions.csv` | Socio-economic questions asked in every protocol, and why |
 | `data/tpp/glomip-tpp-traits.csv` | GloMIP target product profile traits mapped to traits farmers can rank |
 | `protocols/<protocol_id>/README.md` | Protocol card with status, languages, DOI and purpose |
@@ -38,6 +42,8 @@ Protocols change as templates are revised. Read the files you need from `https:/
 Question files have the columns `form` (the data collection moment), `section` (a number, one screen in ODK Collect; each ranked trait has its own, other questions are grouped by theme, at most four a screen; numbers only, as ClimMob does not translate section names), `question_id` (the ClimMob question ID), `question_name`, `question_type`, `question_desc` and `options`. A `ranked trait` is a question farmers answer by ranking the three options, and its description gives the positive and the negative statement. A `question` is any other question from the ClimMob library, whose answer type ClimMob already defines. New questions carry their answer type (`select one`, `select multiple`, `decimal`, `option comparison`) and their options, separated by semicolons.
 
 ## Why a protocol asks what it asks
+
+The rules are in `docs/design-rules.md`: trait classes, crop and crop-group specificity, the crop-agnostic socio-economic and plot set, consumer tests in one moment with at most five ranked traits and intention to buy in place of marketability, a repeatable harvest for leafy vegetables and forages, numbered sections, and the library wording fixes. Quote them rather than restating them from memory.
 
 The protocols follow three principles. **Data-driven**, traits that drove farmers' overall choice in past tricot trials of the crop, or of its crop group, come first. Trait evidence is never borrowed across crop groups. **Just enough**, a trait that never drove overall, that farmers could not tell apart, or that repeats another is dropped, and specific pests and diseases fold into one question unless a target product profile names them. **Aligned with TPPs**, traits that GloMIP target product profiles hold essential and that farmers can rank stay in.
 

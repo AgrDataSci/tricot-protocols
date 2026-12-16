@@ -60,7 +60,7 @@ Within each crop group, yield and taste drive farmers' overall choice on every c
 
 Season, soil and a few household variables split the rankings; most farmer characteristics do not.
 
-Each protocol's `traits.csv` gives the decision for every trait considered and the reason in words. The full analysis is in preparation for publication and will be linked here once it is out.
+Each protocol's `traits.csv` gives the decision for every trait considered and the reason in words. The full set of rules, including consumer tests, crops harvested more than once, form sections and question wording, is in [docs/design-rules.md](docs/design-rules.md). The full analysis is in preparation for publication and will be linked here once it is out.
 
 ## How the repository is organised
 
@@ -88,7 +88,7 @@ data/                          text and figures shared by every SOP
   crop-groups.csv              crop groups and their default protocol
 metadata/                      metadata of the collection record
 script/                        rendering and metadata scripts
-docs/                          paper describing the repository; figures/ holds the two summary figures
+docs/                          design rules, review guide, paper describing the repository; figures/ holds the two summary figures
 ```
 
 Protocol IDs follow `<crop>-<use case>[-<region>]`. The use cases are
@@ -181,6 +181,10 @@ Always cite the concept DOI, never a version DOI.
 2. Create the project template on ClimMob from `questions-en.csv`, one ClimMob section per `section`, named by its number only, so each becomes one screen in ODK Collect in every language.
 3. Add the template code to `protocols.csv`, then render from ClimMob with `script/01-render-protocols.R`.
 4. Follow the steps under Publishing on Zenodo.
+
+## Review
+
+The protocols of version v2026-12-16 are drafts under review with the crop teams. To review one, follow [docs/review-guide.md](docs/review-guide.md): check its questions, traits and SOP, and write your proposals in `protocols/<protocol_id>/review.md` in a pull request. The maintainers apply them and rebuild.
 
 ## Contribute
 

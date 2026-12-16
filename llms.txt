@@ -12,6 +12,8 @@ Read SKILL.md before answering. It routes a crop to its protocol and explains th
 - [AGENTS.md](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/AGENTS.md): short instructions for AI agents
 - [protocols.csv](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/protocols.csv): registry of protocols, ClimMob templates and DOIs
 - [README.md](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/README.md): how the questions are chosen, with two summary figures
+- [docs/design-rules.md](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/docs/design-rules.md): the rules that decide what every protocol asks, when and how
+- [docs/review-guide.md](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/docs/review-guide.md): how to review a protocol and record the review
 - [data/socioeconomic-questions.csv](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/data/socioeconomic-questions.csv): socio-economic questions asked in every protocol, and why
 - [data/crops.csv](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/data/crops.csv): crops, aliases and crop groups
 - [data/crop-groups.csv](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/data/crop-groups.csv): crop groups and their default protocol
