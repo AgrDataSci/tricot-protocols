@@ -1,0 +1,878 @@
+glomip_crop,trait_type,tpp_trait,n_essential,n_nice,n_tpp,share_essential,crops,tricot_trait,farmer_rankable,family,retrieved
+Sorghum,Ag,Fresh biomass,5,0,64,0.078,sorghum,biomass_yield,True,biomass,2026-12-16
+Sorghum,BD,Ergot Resistance,20,2,64,0.312,sorghum,ergot_resistance,True,biotic,2026-12-16
+Sorghum,BP,Midge Tolerance,54,4,64,0.844,sorghum,pest_resistance,True,biotic,2026-12-16
+Sorghum,BD,Rust Resistance,20,2,64,0.312,sorghum,rust_resistance,True,biotic,2026-12-16
+Sorghum,Ot,Genetic Purity,60,0,64,0.938,sorghum,,False,,2026-12-16
+Sorghum,BD,Smut Resistance,20,2,64,0.312,sorghum,smut_resistance,True,biotic,2026-12-16
+Sorghum,BD,Charcoal Rot Resistance,0,22,64,0.000,sorghum,disease_resistance,True,biotic,2026-12-16
+Sorghum,BD,Leaf Blight Resistance,24,0,64,0.375,sorghum,disease_resistance,True,biotic,2026-12-16
+Sorghum,BD,Anthracnose Resistance,48,12,64,0.750,sorghum,anthracnose_resistance,True,biotic,2026-12-16
+Sorghum,Mo,Plant Height,26,34,64,0.406,sorghum,plant_height_rank,True,architecture,2026-12-16
+Sorghum,BW,Striga Tolerance,22,0,64,0.344,sorghum,striga_resistance,True,biotic,2026-12-16
+Sorghum,Ab,Drought stress damage,22,0,64,0.344,sorghum,drought_tolerance,True,abiotic,2026-12-16
+Sorghum,BP,Fall Army Worm Tolerance (1-9),22,0,64,0.344,sorghum,fall_armyworm_resistance,True,biotic,2026-12-16
+Sorghum,BP,Shootfly resistance (% dead hearts),20,2,64,0.312,sorghum,shoot_fly_resistance,True,biotic,2026-12-16
+Sorghum,Ab,Heat Tolerance,20,2,64,0.312,sorghum,heat_tolerance,True,abiotic,2026-12-16
+Sorghum,Ab,Stay-green,56,4,64,0.875,sorghum,stay_green,True,abiotic,2026-12-16
+Sorghum,Ph,Maturity,60,0,64,0.938,sorghum,maturity,True,phenology,2026-12-16
+Sorghum,BP,Stem borer resistance (% dead hearts),20,2,64,0.312,sorghum,stem_borer_resistance,True,biotic,2026-12-16
+Sorghum,QV,Grain color,56,1,64,0.875,sorghum,grain_color,True,appearance,2026-12-16
+Sorghum,QV,Grain texture,0,20,64,0.000,sorghum,grain_quality,True,appearance,2026-12-16
+Sorghum,Mo,Ease of threshing (@<16% moisture),20,0,64,0.312,sorghum,threshability,True,processing,2026-12-16
+Sorghum,Mo,Threshing percent,55,1,64,0.859,sorghum,threshability,True,processing,2026-12-16
+Sorghum,QA,Ease of dehulling,0,20,64,0.000,sorghum,threshability,True,processing,2026-12-16
+Sorghum,QA,Starch extraction (brewing),41,7,64,0.641,sorghum,,False,,2026-12-16
+Sorghum,QA,Protein content (Food),20,32,64,0.312,sorghum,,False,,2026-12-16
+Sorghum,QA,"Taste (Food, 1-5)",56,0,64,0.875,sorghum,taste,True,consumption,2026-12-16
+Sorghum,QA,Iron content,20,36,64,0.312,sorghum,,False,,2026-12-16
+Sorghum,QA,Zinc content,20,36,64,0.312,sorghum,,False,,2026-12-16
+Sorghum,QA,Tannin level,20,0,64,0.312,sorghum,,False,,2026-12-16
+Sorghum,Ag,Grain yield (at 12.5% moisture content),56,2,64,0.875,sorghum,yield_rank,True,yield,2026-12-16
+Sorghum,BD,Grain Mold Resistance,21,36,64,0.328,sorghum,disease_resistance,True,biotic,2026-12-16
+Sorghum,QA,1000 Seed Weight,57,1,64,0.891,sorghum,grain_size,True,appearance,2026-12-16
+Sorghum,Ph,Parental Nicking,8,0,64,0.125,sorghum,,False,,2026-12-16
+Sorghum,Ag,Female seed yield,8,0,64,0.125,sorghum,,False,,2026-12-16
+Sorghum,Ag,Seed production (seed parent),7,0,64,0.109,sorghum,,False,,2026-12-16
+Sorghum,QA,Grain endosperm structure,21,15,64,0.328,sorghum,,False,,2026-12-16
+Sorghum,QV,Grain Shape,8,28,64,0.125,sorghum,grain_shape,True,appearance,2026-12-16
+Sorghum,Mo,Testa,27,5,64,0.422,sorghum,,False,,2026-12-16
+Sorghum,Mo,Decortication rate,0,36,64,0.000,sorghum,,False,,2026-12-16
+Sorghum,QA,Milling Percentage,2,34,64,0.031,sorghum,,False,,2026-12-16
+Sorghum,QV,Storability of wort,0,36,64,0.000,sorghum,storability,True,processing,2026-12-16
+Sorghum,QV,Consistency of food,14,8,64,0.219,sorghum,texture_cooked,True,consumption,2026-12-16
+Sorghum,QV,Storability of food,35,1,64,0.547,sorghum,storability,True,processing,2026-12-16
+Sorghum,Ag,Fodder yield,22,16,64,0.344,sorghum,biomass_yield,True,biomass,2026-12-16
+Sorghum,QA,Digestibility of Stover,14,24,64,0.219,sorghum,,False,,2026-12-16
+Sorghum,BP,Stem borer resistance (1-9),16,22,64,0.250,sorghum,stem_borer_resistance,True,biotic,2026-12-16
+Sorghum,BW,Striga resistance,38,0,64,0.594,sorghum,striga_resistance,True,biotic,2026-12-16
+Sorghum,Ph,Homogeneity,38,0,64,0.594,sorghum,,False,,2026-12-16
+Sorghum,Py,Germination,38,0,64,0.594,sorghum,germination,True,establishment,2026-12-16
+Sorghum,Mo,Lodging,2,0,64,0.031,sorghum,lodging_tolerance,True,architecture,2026-12-16
+Sorghum,Ab,Post-flowering drought tolerance,4,10,64,0.062,sorghum,drought_tolerance,True,abiotic,2026-12-16
+Sorghum,Ab,Cold tolerance at flowering,1,0,64,0.016,sorghum,frost_tolerance,True,abiotic,2026-12-16
+Sorghum,Ag,Dry biomass,2,0,64,0.031,sorghum,biomass_yield,True,biomass,2026-12-16
+Sorghum,QA,Grain Fe and Zn content,0,1,64,0.000,sorghum,,False,,2026-12-16
+Sorghum,Mo,Stay green,1,0,64,0.016,sorghum,stay_green,True,abiotic,2026-12-16
+Sorghum,QA,IVOMD,0,1,64,0.000,sorghum,,False,,2026-12-16
+Sorghum,Mo,Plant color,1,0,64,0.016,sorghum,grain_color,True,appearance,2026-12-16
+Sorghum,Mo,Tillering,1,0,64,0.016,sorghum,tillering,True,yield_components,2026-12-16
+Sorghum,QA,HCN content,0,1,64,0.000,sorghum,,False,,2026-12-16
+Sorghum,BD,Leaf diseases (Anthracnose and leaf blight) resistance,1,0,64,0.016,sorghum,anthracnose_resistance,True,biotic,2026-12-16
+Sorghum,Ag,"Nitrogen use efficiency, NUE",0,1,64,0.000,sorghum,,False,,2026-12-16
+Cassava,QV,Flesh Color,17,0,29,0.586,cassava,flesh_color,True,appearance,2026-12-16
+Cassava,QA,Cyanogenic Potential (CNP),13,0,29,0.448,cassava,,False,,2026-12-16
+Cassava,QA,Mealiness,12,4,29,0.414,cassava,mealiness,True,consumption,2026-12-16
+Cassava,QA,Post-Harvest Physiological Deterioration,5,11,29,0.172,cassava,storability,True,processing,2026-12-16
+Cassava,QA,Cooking Time (Boiling),6,6,29,0.207,cassava,cooking_time,True,consumption,2026-12-16
+Cassava,QA,Water Absorption (Softness) After 30Min Boiling,11,0,29,0.379,cassava,texture_cooked,True,consumption,2026-12-16
+Cassava,Ag,Fresh Yield,29,0,29,1.000,cassava,yield_rank,True,yield,2026-12-16
+Cassava,Ag,Dry Yield,13,0,29,0.448,cassava,yield_rank,True,yield,2026-12-16
+Cassava,QA,Dry Matter Content,25,4,29,0.862,cassava,,False,,2026-12-16
+Cassava,Ag,Commercial Marketable yield,5,1,29,0.172,cassava,marketability,True,marketability,2026-12-16
+Cassava,QV,Root Shape (No Constrictions),1,3,29,0.034,cassava,root_shape,True,appearance,2026-12-16
+Cassava,QV,Root Size,7,4,29,0.241,cassava,root_size,True,yield_components,2026-12-16
+Cassava,Py,Stay-Green,0,10,29,0.000,cassava,stay_green,True,abiotic,2026-12-16
+Cassava,Mo,Harvest Index,11,2,29,0.379,cassava,,False,,2026-12-16
+Cassava,QA,In-Ground Storability,0,21,29,0.000,cassava,storability,True,processing,2026-12-16
+Cassava,Mo,Plant Height,16,11,29,0.552,cassava,plant_height_rank,True,architecture,2026-12-16
+Cassava,Mo,Plant Architecture,20,1,29,0.690,cassava,plant_architecture,True,architecture,2026-12-16
+Cassava,Mo,Height Of The 1st Branch,8,14,29,0.276,cassava,plant_height_rank,True,architecture,2026-12-16
+Cassava,Py,Stem Longevity,8,5,29,0.276,cassava,,False,,2026-12-16
+Cassava,Mo,Lodging,17,5,29,0.586,cassava,lodging_tolerance,True,architecture,2026-12-16
+Cassava,Py,Sprouting,19,0,29,0.655,cassava,germination,True,establishment,2026-12-16
+Cassava,Mo,Weed Competitiveness /Canopy,5,8,29,0.172,cassava,vigor,True,establishment,2026-12-16
+Cassava,BD,Cassava Mosaic Disease (CMD),28,0,29,0.966,cassava,cmd_resistance,True,biotic,2026-12-16
+Cassava,BD,Cassava Brown Streak Disease (CBSD),4,11,29,0.138,cassava,cbsd_resistance,True,biotic,2026-12-16
+Cassava,BD,Cassava Bacterial Blight (CBB),20,3,29,0.690,cassava,disease_resistance,True,biotic,2026-12-16
+Cassava,BP,Green Mite,22,5,29,0.759,cassava,pest_resistance,True,biotic,2026-12-16
+Cassava,Ph,Early Bulking,2,14,29,0.069,cassava,maturity,True,phenology,2026-12-16
+Cassava,Mo,Amenability To HTP Multiplication,4,10,29,0.138,cassava,,False,,2026-12-16
+Cassava,QV,Root Skin Color,3,5,29,0.103,cassava,skin_color,True,appearance,2026-12-16
+Cassava,QA,Easy Peel,7,12,29,0.241,cassava,ease_of_peeling,True,processing,2026-12-16
+Cassava,QV,Root Type,4,1,29,0.138,cassava,root_shape,True,appearance,2026-12-16
+Cassava,QV,Root Constriction,1,6,29,0.034,cassava,root_shape,True,appearance,2026-12-16
+Cassava,QV,Root Shape,19,2,29,0.655,cassava,root_shape,True,appearance,2026-12-16
+Cassava,QV,Root Length (Visual),4,2,29,0.138,cassava,root_size,True,yield_components,2026-12-16
+Cassava,Mo,Root Number Per Plant,1,5,29,0.034,cassava,,False,,2026-12-16
+Cassava,QA,Starch Content,8,6,29,0.276,cassava,,False,,2026-12-16
+Cassava,Mo,Plant Vigor,6,8,29,0.207,cassava,vigor,True,establishment,2026-12-16
+Cassava,Mo,Plant Type,3,3,29,0.103,cassava,plant_architecture,True,architecture,2026-12-16
+Cassava,Mo,Branching level,5,2,29,0.172,cassava,plant_architecture,True,architecture,2026-12-16
+Cassava,Mo,Stem Length With Leaves,0,3,29,0.000,cassava,plant_architecture,True,architecture,2026-12-16
+Cassava,Mo,Easy Harvest,2,6,29,0.069,cassava,harvest_labour,True,processing,2026-12-16
+Cassava,Mo,Peduncle Length (Visual),6,0,29,0.207,cassava,root_size,True,yield_components,2026-12-16
+Cassava,BD,Rotted Root,7,0,29,0.241,cassava,root_rot_resistance,True,biotic,2026-12-16
+Cassava,BP,Thrips,3,6,29,0.103,cassava,pest_resistance,True,biotic,2026-12-16
+Cassava,BP,Red Spider Mite,3,4,29,0.103,cassava,pest_resistance,True,biotic,2026-12-16
+Cassava,BP,Mealybug,3,5,29,0.103,cassava,pest_resistance,True,biotic,2026-12-16
+Cassava,BP,Whitefly,5,8,29,0.172,cassava,pest_resistance,True,biotic,2026-12-16
+Cassava,Mo,Number Of stakes Available Per Plant,8,2,29,0.276,cassava,planting_material_quality,True,establishment,2026-12-16
+Cassava,QV,Root Flesh Color,12,0,29,0.414,cassava,flesh_color,True,appearance,2026-12-16
+Cassava,QA,Fiber content,1,6,29,0.034,cassava,,False,,2026-12-16
+Cassava,QA,Product Conversion Rate,5,0,29,0.172,cassava,,False,,2026-12-16
+Cassava,QA,Peel Loss,2,3,29,0.069,cassava,ease_of_peeling,True,processing,2026-12-16
+Cassava,Ag,Food Product Yield,1,0,29,0.034,cassava,,False,,2026-12-16
+Cassava,QA,Gari Color,5,0,29,0.172,cassava,cooking_quality,True,consumption,2026-12-16
+Cassava,Mo,Stem Vigor,4,1,29,0.138,cassava,vigor,True,establishment,2026-12-16
+Cassava,Mo,Root Formation,0,1,29,0.000,cassava,,False,,2026-12-16
+Cassava,Mo,Commercial Root Number Per Plant,0,1,29,0.000,cassava,,False,,2026-12-16
+Cassava,QA,Sweetness,1,0,29,0.034,cassava,taste,True,consumption,2026-12-16
+Cassava,QA,Hydrogen Cyanide (HCN) Content,11,0,29,0.379,cassava,,False,,2026-12-16
+Cassava,BD,Cassava Brown Streak Disease (CBSD) (Leaf),1,0,29,0.034,cassava,cbsd_resistance,True,biotic,2026-12-16
+Cassava,BD,Cassava Brown Streak Disease (CBSD) Root,11,0,29,0.379,cassava,cbsd_resistance,True,biotic,2026-12-16
+Cassava,BD,Cassava root necrosis disease,1,0,29,0.034,cassava,root_rot_resistance,True,biotic,2026-12-16
+Cassava,BD,Cassava anthracnose disease,1,0,29,0.034,cassava,anthracnose_resistance,True,biotic,2026-12-16
+Cassava,QA,Retting Ability (Fufu),4,0,29,0.138,cassava,,False,,2026-12-16
+Cassava,QA,Quantity Of Insoluble Fiber (Fufu),4,0,29,0.138,cassava,,False,,2026-12-16
+Cassava,QA,Eba Texture,4,0,29,0.138,cassava,texture_cooked,True,consumption,2026-12-16
+Cassava,QA,Eba Color,4,0,29,0.138,cassava,cooking_quality,True,consumption,2026-12-16
+Cassava,Ag,Commercial Marketable Yield,4,2,29,0.138,cassava,marketability,True,marketability,2026-12-16
+Cassava,QA,Food Product Yield,4,0,29,0.138,cassava,,False,,2026-12-16
+Cassava,QA,Processing time - peeling,2,2,29,0.069,cassava,ease_of_peeling,True,processing,2026-12-16
+Cassava,QA,Processing time - toasting,2,2,29,0.069,cassava,,False,,2026-12-16
+Cassava,QA,Processing time - sieving,2,2,29,0.069,cassava,,False,,2026-12-16
+Cassava,QA,Taste,2,8,29,0.069,cassava,taste,True,consumption,2026-12-16
+Cassava,Ab,Drought tolerance,0,11,29,0.000,cassava,drought_tolerance,True,abiotic,2026-12-16
+Cassava,Ph,Maturity,0,2,29,0.000,cassava,maturity,True,phenology,2026-12-16
+Cassava,Py,Germination,3,0,29,0.103,cassava,germination,True,establishment,2026-12-16
+Cassava,BD,Cassava Witches' Broom Disease,0,2,29,0.000,cassava,disease_resistance,True,biotic,2026-12-16
+Cassava,BD,Cassava Frogskin Disease,0,3,29,0.000,cassava,disease_resistance,True,biotic,2026-12-16
+Cassava,QA,Aroma,0,6,29,0.000,cassava,aroma,True,consumption,2026-12-16
+Cassava,QV,Color of boiled roots,0,6,29,0.000,cassava,cooking_quality,True,consumption,2026-12-16
+Cassava,QA,Amylose content,0,6,29,0.000,cassava,,False,,2026-12-16
+Cassava,BP,Scales,0,2,29,0.000,cassava,pest_resistance,True,biotic,2026-12-16
+Cassava,BP,Termites,2,0,29,0.069,cassava,pest_resistance,True,biotic,2026-12-16
+Cassava,QV,Lumpy Dough,2,0,29,0.069,cassava,texture_cooked,True,consumption,2026-12-16
+Cassava,QA,Total Carotenoid Content,4,0,29,0.138,cassava,,False,,2026-12-16
+Cassava,BD,Cassava Super Elongation,0,1,29,0.000,cassava,,False,,2026-12-16
+Maize,QV,Grain Texture,54,28,86,0.628,maize,grain_quality,True,appearance,2026-12-16
+Maize,Ag,Yield Under Optimum Conditions,66,0,86,0.767,maize,yield_rank,True,yield,2026-12-16
+Maize,Ab,Yield Under Drought,73,5,86,0.849,maize,drought_tolerance,True,abiotic,2026-12-16
+Maize,Ab,Yield Under Low N,38,18,86,0.442,maize,soil_environment_suitability,True,abiotic,2026-12-16
+Maize,Ab,Yield Under Heat,40,14,86,0.465,maize,heat_tolerance,True,abiotic,2026-12-16
+Maize,Ab,Yield Under Acid Soil Stress,0,8,86,0.000,maize,soil_environment_suitability,True,abiotic,2026-12-16
+Maize,Mo,Stem Lodging,84,0,86,0.977,maize,lodging_tolerance,True,architecture,2026-12-16
+Maize,Mo,Root Lodging,84,0,86,0.977,maize,lodging_tolerance,True,architecture,2026-12-16
+Maize,Ph,Grain Moisture,84,0,86,0.977,maize,,False,,2026-12-16
+Maize,Py,ASI - Anthesis Silking Interval (Drought adapative trait),74,10,86,0.860,maize,,False,,2026-12-16
+Maize,Ab,Stay-Green,19,50,86,0.221,maize,stay_green,True,abiotic,2026-12-16
+Maize,Mo,Plant Height,81,3,86,0.942,maize,plant_height_rank,True,architecture,2026-12-16
+Maize,Mo,Ear Position (=Ear height/plant height),78,6,86,0.907,maize,plant_height_rank,True,architecture,2026-12-16
+Maize,Mo,Bad Husk Cover,47,6,86,0.547,maize,cob_size,True,yield_components,2026-12-16
+Maize,BD,Gray Leaf Spot (GLS) Resistance,59,4,86,0.686,maize,gls_resistance,True,biotic,2026-12-16
+Maize,BD,Fusarium Ear Rot (FER) Percentage,63,2,86,0.733,maize,ear_rot_resistance,True,biotic,2026-12-16
+Maize,BD,Maize Lethal Necrosis (MLN) Resistance,11,45,86,0.128,maize,virus_resistance,True,biotic,2026-12-16
+Maize,BD,Yield Under Artificial MLN,14,37,86,0.163,maize,virus_resistance,True,biotic,2026-12-16
+Maize,BD,Maize Streak Virus (MSV) Resistance,69,7,86,0.802,maize,msv_resistance,True,biotic,2026-12-16
+Maize,BD,Common Rust (Ps) Resistance,59,19,86,0.686,maize,rust_resistance,True,biotic,2026-12-16
+Maize,BD,Turcicum Leaf Blight (TLB) Resistance,68,12,86,0.791,maize,nclb_resistance,True,biotic,2026-12-16
+Maize,BD,Diplodia Ear Rot Resistance,29,6,86,0.337,maize,ear_rot_resistance,True,biotic,2026-12-16
+Maize,BP,Fall Armyworm (FAW) Resistance Leaf,26,54,86,0.302,maize,fall_armyworm_resistance,True,biotic,2026-12-16
+Maize,BP,Fall Armyworm (FAW) Resistance Cob,26,54,86,0.302,maize,fall_armyworm_resistance,True,biotic,2026-12-16
+Maize,BW,Yield Under Striga,42,16,86,0.488,maize,striga_resistance,True,biotic,2026-12-16
+Maize,QV,Tip-Filling,63,14,86,0.733,maize,cob_size,True,yield_components,2026-12-16
+Maize,Ph,Maturity (FAO Scale),82,0,86,0.953,maize,maturity,True,phenology,2026-12-16
+Maize,Ag,Female Inbred Seed Yield,63,0,86,0.733,maize,,False,,2026-12-16
+Maize,Ag,Female Single Cross Seed Yield,71,0,86,0.826,maize,,False,,2026-12-16
+Maize,Mo,Male plant height : female ear height ratio,64,0,86,0.744,maize,,False,,2026-12-16
+Maize,QV,Grain Color,61,0,86,0.709,maize,grain_color,True,appearance,2026-12-16
+Maize,Ph,Parental Nicking,33,0,86,0.384,maize,,False,,2026-12-16
+Maize,QA,Provitamin A Carotenoid Content,11,8,86,0.128,maize,,False,,2026-12-16
+Maize,QA,Grain Zinc Content,7,0,86,0.081,maize,,False,,2026-12-16
+Maize,Ab,Yield Under Random Stress,25,15,86,0.291,maize,yield_rank,True,yield,2026-12-16
+Maize,BW,Striga Tolerance,2,5,86,0.023,maize,striga_resistance,True,biotic,2026-12-16
+Maize,BD,Sorghum Downy Mildew (DM) Resistance,2,5,86,0.023,maize,downy_mildew_resistance,True,biotic,2026-12-16
+Maize,Py,ASI - Anthesis Silking Interval (Seed production trait),28,0,86,0.326,maize,,False,,2026-12-16
+Maize,QA,Suitability for Green Mealie,0,16,86,0.000,maize,cooking_quality,True,consumption,2026-12-16
+Maize,Mo,Ear Aspect,13,0,86,0.151,maize,plant_architecture,True,architecture,2026-12-16
+Maize,Mo,Plant Aspect,5,0,86,0.058,maize,plant_architecture,True,architecture,2026-12-16
+Maize,BD,Aflatoxin resistance,5,0,86,0.058,maize,,False,,2026-12-16
+Maize,QA,Flour Volume,0,24,86,0.000,maize,,False,,2026-12-16
+Maize,BD,Southern Leaf Rust,2,0,86,0.023,maize,rust_resistance,True,biotic,2026-12-16
+Maize,BD,Tar Spot Complex (TSC) Resistance,2,0,86,0.023,maize,disease_resistance,True,biotic,2026-12-16
+Maize,BD,Maydis Leaf Blight (MLB) Resistance,2,1,86,0.023,maize,disease_resistance,True,biotic,2026-12-16
+Maize,QV,Kernel hardness (floation index),0,3,86,0.000,maize,,False,,2026-12-16
+Maize,QA,1000 grain weight,0,3,86,0.000,maize,grain_size,True,appearance,2026-12-16
+Maize,QA,Test Weight,0,3,86,0.000,maize,,False,,2026-12-16
+Maize,BD,Fusarium Stalk Rot (FSR) Percentage,1,0,86,0.012,maize,disease_resistance,True,biotic,2026-12-16
+Maize,Ab,Yield Under Waterlogging Stress,1,0,86,0.012,maize,flood_tolerance,True,abiotic,2026-12-16
+Maize,BD,Fusarium Stalk Rot (FSR) Resistance,1,1,86,0.012,maize,disease_resistance,True,biotic,2026-12-16
+Maize,BD,Charcoal Rot Resistance,1,1,86,0.012,maize,disease_resistance,True,biotic,2026-12-16
+Maize,BD,Banded Leaf And Sheath Blight (BLSB) Resistance,0,1,86,0.000,maize,disease_resistance,True,biotic,2026-12-16
+Maize,BD,Fusarium Ear Rot (FER) Rating,0,1,86,0.000,maize,ear_rot_resistance,True,biotic,2026-12-16
+Maize,QA,100 grain weight,0,2,86,0.000,maize,grain_size,True,appearance,2026-12-16
+Maize,Ag,Male Seed Yield,2,0,86,0.023,maize,,False,,2026-12-16
+Maize,Ag,Yield in spring season evaluation at medium VPD lo,1,0,86,0.012,maize,yield_rank,True,yield,2026-12-16
+Maize,Ag,Yield in spring season evaluation at high VPD locs,1,0,86,0.012,maize,yield_rank,True,yield,2026-12-16
+Maize,QV,Cob Size/ Length,0,12,86,0.000,maize,cob_size,True,yield_components,2026-12-16
+Maize,Py,Pollen Sheding Capacity,17,0,86,0.198,maize,,False,,2026-12-16
+Maize,Ph,Pollen Sheding Period,16,0,86,0.186,maize,,False,,2026-12-16
+Maize,Ab,Yield Under MET,20,0,86,0.233,maize,yield_rank,True,yield,2026-12-16
+Maize,Ag,Yield Under Full Irrigation,20,0,86,0.233,maize,yield_rank,True,yield,2026-12-16
+Maize,QV,Flour Colour,5,0,86,0.058,maize,grain_color,True,appearance,2026-12-16
+Groundnut,BD,Aflatoxin content,8,4,45,0.178,groundnut,,False,,2026-12-16
+Groundnut,Ag,Yield,44,0,45,0.978,groundnut,yield_rank,True,yield,2026-12-16
+Groundnut,Ag,Shelling Percentage,42,0,45,0.933,groundnut,threshability,True,processing,2026-12-16
+Groundnut,Ph,Maturity period,38,0,45,0.844,groundnut,maturity,True,phenology,2026-12-16
+Groundnut,Mo,Number of pods/plant,32,0,45,0.711,groundnut,pods_per_plant_rank,True,yield_components,2026-12-16
+Groundnut,Mo,Number of seeds/plant,32,0,45,0.711,groundnut,pods_per_plant_rank,True,yield_components,2026-12-16
+Groundnut,Ph,Uniformity in maturity,6,26,45,0.133,groundnut,maturity,True,phenology,2026-12-16
+Groundnut,Mo,Number of seeds/pod,33,0,45,0.733,groundnut,pods_per_plant_rank,True,yield_components,2026-12-16
+Groundnut,Mo,Growth habit,38,0,45,0.844,groundnut,plant_architecture,True,architecture,2026-12-16
+Groundnut,BD,Rosette disease resistance,37,0,45,0.822,groundnut,disease_resistance,True,biotic,2026-12-16
+Groundnut,BD,Early Leaf Spot Resistance,36,0,45,0.800,groundnut,disease_resistance,True,biotic,2026-12-16
+Groundnut,BD,Late Leaf spot resistance,34,0,45,0.756,groundnut,disease_resistance,True,biotic,2026-12-16
+Groundnut,BD,Rust resistance,29,4,45,0.644,groundnut,rust_resistance,True,biotic,2026-12-16
+Groundnut,QV,Kernel/seed/grain color,38,0,45,0.844,groundnut,grain_color,True,appearance,2026-12-16
+Groundnut,Ot,Genetic Purity,32,0,45,0.711,groundnut,,False,,2026-12-16
+Groundnut,QA,Flour Content,15,13,45,0.333,groundnut,,False,,2026-12-16
+Groundnut,QA,Butter yield,30,1,45,0.667,groundnut,,False,,2026-12-16
+Groundnut,Ag,Haulm yield,21,11,45,0.467,groundnut,biomass_yield,True,biomass,2026-12-16
+Groundnut,QA,Oleic acid,6,32,45,0.133,groundnut,,False,,2026-12-16
+Groundnut,Mo,Plant Vigor,1,31,45,0.022,groundnut,vigor,True,establishment,2026-12-16
+Groundnut,Py,Seed dormancy,23,13,45,0.511,groundnut,,False,,2026-12-16
+Groundnut,Py,Stay-Green,24,8,45,0.533,groundnut,stay_green,True,abiotic,2026-12-16
+Groundnut,Ab,Drought tolerance,25,12,45,0.556,groundnut,drought_tolerance,True,abiotic,2026-12-16
+Groundnut,QA,100 seed weight,38,0,45,0.844,groundnut,grain_size,True,appearance,2026-12-16
+Groundnut,QA,Oil content,27,11,45,0.600,groundnut,,False,,2026-12-16
+Groundnut,QV,Kernel/seed/grain size,32,0,45,0.711,groundnut,grain_size,True,appearance,2026-12-16
+Groundnut,QA,Protein Content,31,1,45,0.689,groundnut,,False,,2026-12-16
+Groundnut,Mo,Ease of shelling by hand,31,0,45,0.689,groundnut,threshability,True,processing,2026-12-16
+Groundnut,QA,Zinc Content,0,32,45,0.000,groundnut,,False,,2026-12-16
+Groundnut,QA,Iron,0,32,45,0.000,groundnut,,False,,2026-12-16
+Groundnut,QA,Flavour,3,27,45,0.067,groundnut,taste,True,consumption,2026-12-16
+Groundnut,QV,Blanchability,29,4,45,0.644,groundnut,,False,,2026-12-16
+Groundnut,Ag,Biomass,21,0,45,0.467,groundnut,biomass_yield,True,biomass,2026-12-16
+Groundnut,Ph,Homogeneity,21,0,45,0.467,groundnut,,False,,2026-12-16
+Groundnut,BD,Alfatoxin,0,25,45,0.000,groundnut,,False,,2026-12-16
+Groundnut,Mo,Foliage Cover,0,20,45,0.000,groundnut,biomass_yield,True,biomass,2026-12-16
+Groundnut,QA,Haulm / Fodder Quality - IVOMD?,0,18,45,0.000,groundnut,,False,,2026-12-16
+Groundnut,QV,Grain Size,2,0,45,0.044,groundnut,grain_size,True,appearance,2026-12-16
+Groundnut,Ph,Seed dormancy,0,1,45,0.000,groundnut,,False,,2026-12-16
+Taro,QA,Low acridity,4,1,6,0.667,taro,taste,True,consumption,2026-12-16
+Taro,QA,Shelf-life,3,3,6,0.500,taro,storability,True,processing,2026-12-16
+Taro,QA,Mealiness,5,0,6,0.833,taro,mealiness,True,consumption,2026-12-16
+Taro,QA,Taste,5,0,6,0.833,taro,taste,True,consumption,2026-12-16
+Taro,QA,Oxalate,0,5,6,0.000,taro,,False,,2026-12-16
+Taro,QA,Alkaloid,0,5,6,0.000,taro,,False,,2026-12-16
+Taro,QA,Phenols,0,5,6,0.000,taro,,False,,2026-12-16
+Taro,QA,Cooking time,6,0,6,1.000,taro,cooking_time,True,consumption,2026-12-16
+Taro,QV,Flesh colour,1,5,6,0.167,taro,flesh_color,True,appearance,2026-12-16
+Taro,QA,Dry matter,6,0,6,1.000,taro,,False,,2026-12-16
+Taro,QA,Stretchability,1,0,6,0.167,taro,cooking_quality,True,consumption,2026-12-16
+Taro,QA,Ease of peel,2,0,6,0.333,taro,ease_of_peeling,True,processing,2026-12-16
+Taro,QV,Number of cormels,5,0,6,0.833,taro,root_number,True,yield_components,2026-12-16
+Taro,QA,Weight of cormels,5,0,6,0.833,taro,root_size,True,yield_components,2026-12-16
+Taro,QA,Firmness,1,4,6,0.167,taro,texture_cooked,True,consumption,2026-12-16
+Taro,Ab,Drought tolerance,0,6,6,0.000,taro,drought_tolerance,True,abiotic,2026-12-16
+Taro,Ag,Dry cormel yield,2,0,6,0.333,taro,yield_rank,True,yield,2026-12-16
+Taro,QV,Cormel skin surface,0,1,6,0.000,taro,skin_color,True,appearance,2026-12-16
+Taro,QV,Cormel shape,0,4,6,0.000,taro,root_shape,True,appearance,2026-12-16
+Taro,BD,Taro Leaf Blight (TLB),3,0,6,0.500,taro,disease_resistance,True,biotic,2026-12-16
+Taro,Ph,Maturity,3,3,6,0.500,taro,maturity,True,phenology,2026-12-16
+Taro,QA,Starch,1,0,6,0.167,taro,,False,,2026-12-16
+Taro,QA,Nutrient profiling,0,3,6,0.000,taro,,False,,2026-12-16
+Taro,Mo,Cortex color (skin color),0,2,6,0.000,taro,skin_color,True,appearance,2026-12-16
+Taro,Ag,Corm diameter,2,0,6,0.333,taro,root_number,True,yield_components,2026-12-16
+Taro,Ag,Corm length,2,0,6,0.333,taro,root_size,True,yield_components,2026-12-16
+Taro,Ag,Number of daughter corms,2,0,6,0.333,taro,root_number,True,yield_components,2026-12-16
+Amaranth,QV,Color,7,0,7,1.000,amaranth,color,True,appearance,2026-12-16
+Amaranth,Mo,Size,7,0,7,1.000,amaranth,leaf_size,True,yield_components,2026-12-16
+Amaranth,Mo,Leaf length,7,0,7,1.000,amaranth,leaf_size,True,yield_components,2026-12-16
+Amaranth,Mo,Leaf width,7,0,7,1.000,amaranth,leaf_size,True,yield_components,2026-12-16
+Amaranth,Mo,Petiole length,7,0,7,1.000,amaranth,leaf_size,True,yield_components,2026-12-16
+Amaranth,Mo,Leaf color after processing (dehydration and pre cooking),7,0,7,1.000,amaranth,color,True,appearance,2026-12-16
+Amaranth,QA,Dry Matter Content,7,0,7,1.000,amaranth,,False,,2026-12-16
+Amaranth,Mo,Leaf color after cooking,7,0,7,1.000,amaranth,color,True,appearance,2026-12-16
+Amaranth,Py,Shelf life,3,2,7,0.429,amaranth,storability,True,processing,2026-12-16
+Amaranth,QA,Iron Content,5,0,7,0.714,amaranth,,False,,2026-12-16
+Amaranth,QA,Zinc Content,5,0,7,0.714,amaranth,,False,,2026-12-16
+Amaranth,QA,Vitamins,5,0,7,0.714,amaranth,,False,,2026-12-16
+Amaranth,Mo,Lodging,5,0,7,0.714,amaranth,lodging_tolerance,True,architecture,2026-12-16
+Amaranth,Ab,Drought Tolerance,5,0,7,0.714,amaranth,drought_tolerance,True,abiotic,2026-12-16
+Amaranth,Ag,Regrowth / branching after cutting,5,0,7,0.714,amaranth,biomass_yield,True,biomass,2026-12-16
+Amaranth,Mo,Multiple harvest,5,0,7,0.714,amaranth,harvest_labour,True,processing,2026-12-16
+Amaranth,BD,Bacterial Wilt Incidence,5,0,7,0.714,amaranth,bacterial_wilt_resistance,True,biotic,2026-12-16
+Amaranth,Py,Seed Longevity,4,1,7,0.571,amaranth,,False,,2026-12-16
+Amaranth,BD,Damping-off Incidence,3,0,7,0.429,amaranth,,False,,2026-12-16
+Amaranth,Ag,Grain Yield,5,0,7,0.714,amaranth,yield_rank,True,yield,2026-12-16
+Amaranth,Mo,Shattering,5,0,7,0.714,amaranth,shattering_resistance,True,processing,2026-12-16
+Amaranth,Ph,Maturity,3,0,7,0.429,amaranth,maturity,True,phenology,2026-12-16
+Amaranth,BD,Leaf spot,2,0,7,0.286,amaranth,disease_resistance,True,biotic,2026-12-16
+Amaranth,Ph,Days to flowering,1,0,7,0.143,amaranth,flowering,True,phenology,2026-12-16
+Bambara groundnut,Ag,Yield,5,0,5,1.000,bambaragroundnut,yield_rank,True,yield,2026-12-16
+Bambara groundnut,QV,Kernel/seed/grain color,0,5,5,0.000,bambaragroundnut,grain_color,True,appearance,2026-12-16
+Bambara groundnut,Ph,Maturity,5,0,5,1.000,bambaragroundnut,maturity,True,phenology,2026-12-16
+Bambara groundnut,BD,Fusarium wilt resistance,5,0,5,1.000,bambaragroundnut,disease_resistance,True,biotic,2026-12-16
+Bambara groundnut,BD,Cercospora wilt resistance,5,0,5,1.000,bambaragroundnut,disease_resistance,True,biotic,2026-12-16
+Bambara groundnut,BP,Nematodes tolerance,5,0,5,1.000,bambaragroundnut,pest_resistance,True,biotic,2026-12-16
+Bambara groundnut,BD,Aphids tolerance,5,0,5,1.000,bambaragroundnut,aphid_resistance,True,biotic,2026-12-16
+Bambara groundnut,BP,Weevils tolerance,5,0,5,1.000,bambaragroundnut,weevil_resistance,True,biotic,2026-12-16
+Bambara groundnut,QV,Grain Size,5,0,5,1.000,bambaragroundnut,grain_size,True,appearance,2026-12-16
+Bambara groundnut,QA,Beany flavour,0,5,5,0.000,bambaragroundnut,taste,True,consumption,2026-12-16
+Bambara groundnut,QA,Swelling capacity,0,5,5,0.000,bambaragroundnut,swelling_preparing,True,processing,2026-12-16
+Bambara groundnut,QA,Bitter (after taste) - total phenolic content,0,5,5,0.000,bambaragroundnut,,False,,2026-12-16
+Bambara groundnut,QA,Cooking Time,5,0,5,1.000,bambaragroundnut,cooking_time,True,consumption,2026-12-16
+Bambara groundnut,QA,Less flatulence (oligosaccharides content),5,0,5,1.000,bambaragroundnut,,False,,2026-12-16
+Bambara groundnut,QA,Mealiness,0,5,5,0.000,bambaragroundnut,mealiness,True,consumption,2026-12-16
+Bambara groundnut,QA,Flour volume,0,5,5,0.000,bambaragroundnut,,False,,2026-12-16
+Banana,QV,Flesh Color,2,0,2,1.000,banana;plantain,flesh_color,True,appearance,2026-12-16
+Banana,QA,Aroma,1,0,2,0.500,banana;plantain,aroma,True,consumption,2026-12-16
+Banana,QA,Taste,1,0,2,0.500,banana;plantain,taste,True,consumption,2026-12-16
+Banana,QA,Mouth Feel,1,0,2,0.500,banana;plantain,texture_cooked,True,consumption,2026-12-16
+Banana,QV,Texture,1,0,2,0.500,banana;plantain,texture_cooked,True,consumption,2026-12-16
+Banana,Ag,Bunch Weight,1,0,2,0.500,banana;plantain,yield_rank,True,yield,2026-12-16
+Banana,QV,Fingers On Hand,1,0,2,0.500,banana;plantain,root_size,True,yield_components,2026-12-16
+Banana,Mo,Number Of Hands,1,0,2,0.500,banana;plantain,root_size,True,yield_components,2026-12-16
+Banana,QV,Finger Length,1,0,2,0.500,banana;plantain,root_size,True,yield_components,2026-12-16
+Banana,QV,Finger Circumference,1,0,2,0.500,banana;plantain,root_size,True,yield_components,2026-12-16
+Banana,Mo,Plant Stature,0,2,2,0.000,banana;plantain,plant_height_rank,True,architecture,2026-12-16
+Banana,Mo,Plant Girth,0,1,2,0.000,banana;plantain,plant_height_rank,True,architecture,2026-12-16
+Banana,Mo,Plant Height,0,1,2,0.000,banana;plantain,plant_height_rank,True,architecture,2026-12-16
+Banana,Mo,Bunch Orientation,2,0,2,1.000,banana;plantain,plant_height_rank,True,architecture,2026-12-16
+Banana,BD,Black Sigatoka Resistance,0,2,2,0.000,banana;plantain,sigatoka_resistance,True,biotic,2026-12-16
+Banana,BP,Weevil Resistance,2,0,2,1.000,banana;plantain,weevil_resistance,True,biotic,2026-12-16
+Banana,BP,Radopholus Similis Resistance,2,0,2,1.000,banana;plantain,pest_resistance,True,biotic,2026-12-16
+Banana,BD,Bacterial Wilt Resistance,0,1,2,0.000,banana;plantain,bacterial_wilt_resistance,True,biotic,2026-12-16
+Banana,Ph,Time To Harvest,1,1,2,0.500,banana;plantain,maturity,True,phenology,2026-12-16
+Banana,BD,Banana Bunchy Top Virus (BBTV) Resistance,0,2,2,0.000,banana;plantain,virus_resistance,True,biotic,2026-12-16
+Banana,Ag,Multiplication ratio,1,0,2,0.500,banana;plantain,,False,,2026-12-16
+Banana,BD,Fusarium (TR4),0,1,2,0.000,banana;plantain,disease_resistance,True,biotic,2026-12-16
+Banana,BD,Fusarium (FoCR1),0,1,2,0.000,banana;plantain,disease_resistance,True,biotic,2026-12-16
+Banana,QV,Finger width,1,0,2,0.500,banana;plantain,root_size,True,yield_components,2026-12-16
+Banana,QV,Finger shape,1,0,2,0.500,banana;plantain,root_shape,True,appearance,2026-12-16
+Banana,QV,Overall consumer acceptability,1,0,2,0.500,banana;plantain,cooking_quality,True,consumption,2026-12-16
+Banana,Ag,Yield,2,0,2,1.000,banana;plantain,yield_rank,True,yield,2026-12-16
+Banana,Ab,Drought tolerance,0,1,2,0.000,banana;plantain,drought_tolerance,True,abiotic,2026-12-16
+Banana,BP,Thrips,0,1,2,0.000,banana;plantain,pest_resistance,True,biotic,2026-12-16
+Banana,QA,Ease of peeling,0,1,2,0.000,banana;plantain,ease_of_peeling,True,processing,2026-12-16
+Banana,Py,Sap content,0,1,2,0.000,banana;plantain,,False,,2026-12-16
+Banana,Mo,Peel to pulp ratio,0,1,2,0.000,banana;plantain,,False,,2026-12-16
+Banana,Py,Shelf life (normal conditions),0,1,2,0.000,banana;plantain,storability,True,processing,2026-12-16
+Banana,Mo,Number of suckers,1,0,2,0.500,banana;plantain,root_number,True,yield_components,2026-12-16
+Banana,QA,Table Quality,1,0,2,0.500,banana;plantain,cooking_quality,True,consumption,2026-12-16
+Banana,QA,Fruit Weight,1,0,2,0.500,banana;plantain,root_size,True,yield_components,2026-12-16
+Banana,QA,Storage Duration Of Fruits,1,0,2,0.500,banana;plantain,storability,True,processing,2026-12-16
+Banana,QA,Provitamin A Content,0,1,2,0.000,banana;plantain,,False,,2026-12-16
+Banana,Ab,Drought Tolerance,0,1,2,0.000,banana;plantain,drought_tolerance,True,abiotic,2026-12-16
+Banana,Mo,Suckering Behavior,0,1,2,0.000,banana;plantain,,False,,2026-12-16
+Banana,BD,Banana Xanthomonas Wilt (BXW) Resistance,0,1,2,0.000,banana;plantain,bacterial_wilt_resistance,True,biotic,2026-12-16
+Banana,Py,Fruit Parthenocarpy,1,0,2,0.500,banana;plantain,,False,,2026-12-16
+Banana,QA,Dry Matter Content,1,0,2,0.500,banana;plantain,,False,,2026-12-16
+Banana,Py,Seed set,1,0,2,0.500,banana;plantain,,False,,2026-12-16
+Barley,QV,Black Grain,0,4,10,0.000,barley,,False,,2026-12-16
+Barley,QA,Grain TKW,5,4,10,0.500,barley,grain_size,True,appearance,2026-12-16
+Barley,QA,% Of Protein In Dry Straw,0,9,10,0.000,barley,,False,,2026-12-16
+Barley,QA,Protein Content,0,7,10,0.000,barley,,False,,2026-12-16
+Barley,QA,Non-Digestible Fiber (NDF),0,9,10,0.000,barley,,False,,2026-12-16
+Barley,Ag,Grain Yield At TPE,10,0,10,1.000,barley,yield_rank,True,yield,2026-12-16
+Barley,Ag,Yield Stability (AMMI),6,4,10,0.600,barley,,False,,2026-12-16
+Barley,Ab,Drought Tolerance,3,5,10,0.300,barley,drought_tolerance,True,abiotic,2026-12-16
+Barley,Ag,Straw Yield At TPE,6,4,10,0.600,barley,biomass_yield,True,biomass,2026-12-16
+Barley,Ab,Extreme Drought Tolerance,0,3,10,0.000,barley,drought_tolerance,True,abiotic,2026-12-16
+Barley,Ph,Earliness,0,7,10,0.000,barley,maturity,True,phenology,2026-12-16
+Barley,Ab,Cold Tolerance,0,8,10,0.000,barley,frost_tolerance,True,abiotic,2026-12-16
+Barley,Mo,Lodging,3,6,10,0.300,barley,lodging_tolerance,True,architecture,2026-12-16
+Barley,BD,Net Form Of Net Blotch,10,0,10,1.000,barley,disease_resistance,True,biotic,2026-12-16
+Barley,BD,Spot Form Of Net Blotch,4,6,10,0.400,barley,disease_resistance,True,biotic,2026-12-16
+Barley,BD,Spot Blotch,0,10,10,0.000,barley,disease_resistance,True,biotic,2026-12-16
+Barley,BD,BYDV,0,6,10,0.000,barley,virus_resistance,True,biotic,2026-12-16
+Barley,BP,Hessian Fly Resistance,0,3,10,0.000,barley,pest_resistance,True,biotic,2026-12-16
+Barley,BP,Aphid Tolerance,0,9,10,0.000,barley,aphid_resistance,True,biotic,2026-12-16
+Barley,QV,Hooded Spike,0,3,10,0.000,barley,,False,,2026-12-16
+Barley,Ag,Yield Potential,3,5,10,0.300,barley,yield_rank,True,yield,2026-12-16
+Barley,Ab,Salinity Tolerance,0,3,10,0.000,barley,soil_environment_suitability,True,abiotic,2026-12-16
+Barley,Ag,Forage Production,3,0,10,0.300,barley,biomass_yield,True,biomass,2026-12-16
+Barley,Ag,Regeneration Capacity,3,0,10,0.300,barley,biomass_yield,True,biomass,2026-12-16
+Barley,BD,Scald,3,4,10,0.300,barley,disease_resistance,True,biotic,2026-12-16
+Barley,BD,Leaf Rust,5,4,10,0.500,barley,rust_resistance,True,biotic,2026-12-16
+Barley,BD,Yellow Rust,0,8,10,0.000,barley,rust_resistance,True,biotic,2026-12-16
+Barley,BD,Powdery Mildew,0,7,10,0.000,barley,disease_resistance,True,biotic,2026-12-16
+Barley,QV,Blue Grain,0,2,10,0.000,barley,,False,,2026-12-16
+Barley,QV,Naked Grain,1,2,10,0.100,barley,,False,,2026-12-16
+Barley,QA,Zinc Content,0,2,10,0.000,barley,,False,,2026-12-16
+Barley,QA,Iron Content,0,2,10,0.000,barley,,False,,2026-12-16
+Barley,QA,B-Glucan Content,3,0,10,0.300,barley,,False,,2026-12-16
+Barley,BD,Stem Rust,0,5,10,0.000,barley,rust_resistance,True,biotic,2026-12-16
+Barley,QA,Proportion Of Plump Grain,0,3,10,0.000,barley,,False,,2026-12-16
+Barley,QA,Proportion Of Thin Grain,3,0,10,0.300,barley,,False,,2026-12-16
+Barley,QA,Grain Germination Capacity,3,0,10,0.300,barley,,False,,2026-12-16
+Barley,QA,B-Glucan Content In Malt,3,0,10,0.300,barley,,False,,2026-12-16
+Barley,QA,Malt Friability,3,0,10,0.300,barley,,False,,2026-12-16
+Barley,QA,Kolbach Index,0,3,10,0.000,barley,,False,,2026-12-16
+Barley,QA,Malt Extract,3,0,10,0.300,barley,,False,,2026-12-16
+Barley,QA,Free Amino-Nitrogen (FAN),3,0,10,0.300,barley,,False,,2026-12-16
+Barley,QA,Diastatic Power (⁰L.V.),0,3,10,0.000,barley,,False,,2026-12-16
+Beans,QV,Color Retention,1,16,17,0.059,commonbean,cooking_quality,True,consumption,2026-12-16
+Beans,BD,Common Bacterial Blight Resistance,15,0,17,0.882,commonbean,disease_resistance,True,biotic,2026-12-16
+Beans,QA,Canning Quality,3,14,17,0.176,commonbean,,False,,2026-12-16
+Beans,BP,Bean Stem Maggot Resistance,0,15,17,0.000,commonbean,stem_borer_resistance,True,biotic,2026-12-16
+Beans,QA,Cooking Time Reduction,15,2,17,0.882,commonbean,cooking_time,True,consumption,2026-12-16
+Beans,Mo,Seeds per Pod,16,1,17,0.941,commonbean,pods_per_plant_rank,True,yield_components,2026-12-16
+Beans,QV,Grain Color,16,1,17,0.941,commonbean,grain_color,True,appearance,2026-12-16
+Beans,QA,Taste,11,6,17,0.647,commonbean,taste,True,consumption,2026-12-16
+Beans,QV,Seed Brilliance,2,15,17,0.118,commonbean,grain_color,True,appearance,2026-12-16
+Beans,QA,Grain Swelling On Cooking,0,17,17,0.000,commonbean,swelling_preparing,True,processing,2026-12-16
+Beans,QV,Soup Thickness,0,17,17,0.000,commonbean,cooking_quality,True,consumption,2026-12-16
+Beans,QV,Soup/Post-Cooking Colour,0,17,17,0.000,commonbean,cooking_quality,True,consumption,2026-12-16
+Beans,QV,Bean Coat After Cooking,0,17,17,0.000,commonbean,cooking_quality,True,consumption,2026-12-16
+Beans,QA,Shelf Life After Cooking,0,17,17,0.000,commonbean,,False,,2026-12-16
+Beans,BP,Storage Pest Resistance,0,9,17,0.000,commonbean,bruchid_resistance,True,biotic,2026-12-16
+Beans,QA,Grain Iron Content,16,1,17,0.941,commonbean,,False,,2026-12-16
+Beans,QA,Grain Zinc Content,14,3,17,0.824,commonbean,,False,,2026-12-16
+Beans,Ag,Grain Yield,17,0,17,1.000,commonbean,yield_rank,True,yield,2026-12-16
+Beans,Ab,Yield Under Drought,5,9,17,0.294,commonbean,drought_tolerance,True,abiotic,2026-12-16
+Beans,Ab,Yield Under Excessive Rains,0,10,17,0.000,commonbean,flood_tolerance,True,abiotic,2026-12-16
+Beans,Ab,Yield Under Low Fertility,1,13,17,0.059,commonbean,soil_environment_suitability,True,abiotic,2026-12-16
+Beans,QA,Seed Density,9,1,17,0.529,commonbean,,False,,2026-12-16
+Beans,Ph,Early Maturity,17,0,17,1.000,commonbean,maturity,True,phenology,2026-12-16
+Beans,Ph,Uniform Maturity,0,14,17,0.000,commonbean,maturity,True,phenology,2026-12-16
+Beans,BD,Angular Leaf Spot Resistance,17,0,17,1.000,commonbean,angular_leaf_spot_resistance,True,biotic,2026-12-16
+Beans,BD,Anthracnose Resistance,16,0,17,0.941,commonbean,anthracnose_resistance,True,biotic,2026-12-16
+Beans,BD,Bean Common Mosaic (Necrotic) Virus Resistance,16,1,17,0.941,commonbean,virus_resistance,True,biotic,2026-12-16
+Beans,BD,Root Rot Resistance,14,3,17,0.824,commonbean,root_rot_resistance,True,biotic,2026-12-16
+Beans,QV,Seed Size,17,0,17,1.000,commonbean,grain_size,True,appearance,2026-12-16
+Beans,BP,Bruchid Resistance,0,17,17,0.000,commonbean,bruchid_resistance,True,biotic,2026-12-16
+Beans,Mo,Pods per plant,2,1,17,0.118,commonbean,pods_per_plant_rank,True,yield_components,2026-12-16
+Beans,BD,Fusarium,0,1,17,0.000,commonbean,disease_resistance,True,biotic,2026-12-16
+Beans,BD,Pythium,0,1,17,0.000,commonbean,,False,,2026-12-16
+Beans,BD,"Sclerotinia sclerotiorum (white mold, white rot)",0,1,17,0.000,commonbean,disease_resistance,True,biotic,2026-12-16
+Beans,BD,Rust tolerance,2,1,17,0.118,commonbean,rust_resistance,True,biotic,2026-12-16
+Beans,Mo,Plant height,0,1,17,0.000,commonbean,plant_height_rank,True,architecture,2026-12-16
+Beans,BD,Bean Golden Yellow Mosiac Virus (Dorado) resistance,2,0,17,0.118,commonbean,virus_resistance,True,biotic,2026-12-16
+Beans,Ab,Yield Under Heat (heat tolerance),0,2,17,0.000,commonbean,heat_tolerance,True,abiotic,2026-12-16
+Beans,BD,Web blight resistance,2,0,17,0.118,commonbean,disease_resistance,True,biotic,2026-12-16
+Beans,BP,Asian Bean Flower Thrips Resistance,2,0,17,0.118,commonbean,pest_resistance,True,biotic,2026-12-16
+Chickpea,QA,100-Grain Weight,15,0,15,1.000,chickpea,grain_size,True,appearance,2026-12-16
+Chickpea,QA,Protein Content,0,15,15,0.000,chickpea,,False,,2026-12-16
+Chickpea,QA,Iron Content,0,15,15,0.000,chickpea,,False,,2026-12-16
+Chickpea,QA,Zinc Content,0,15,15,0.000,chickpea,,False,,2026-12-16
+Chickpea,QV,Grain Color,15,0,15,1.000,chickpea,grain_color,True,appearance,2026-12-16
+Chickpea,Ag,High And Stable Yield,15,0,15,1.000,chickpea,yield_rank,True,yield,2026-12-16
+Chickpea,Ph,Crop Duration,15,0,15,1.000,chickpea,maturity,True,phenology,2026-12-16
+Chickpea,Mo,Machine Harvestability,13,2,15,0.867,chickpea,harvest_labour,True,processing,2026-12-16
+Chickpea,Ab,Drought Tolerance,5,10,15,0.333,chickpea,drought_tolerance,True,abiotic,2026-12-16
+Chickpea,Ab,Heat Tolerance,5,10,15,0.333,chickpea,heat_tolerance,True,abiotic,2026-12-16
+Chickpea,Py,Herbicide Tolerance,2,13,15,0.133,chickpea,,False,,2026-12-16
+Chickpea,BD,Collar Root Rot Resistance,1,5,15,0.067,chickpea,root_rot_resistance,True,biotic,2026-12-16
+Chickpea,BD,Fusarium Wilt Resistance,15,0,15,1.000,chickpea,disease_resistance,True,biotic,2026-12-16
+Chickpea,BD,Ascochyta Blight Resistance,11,0,15,0.733,chickpea,disease_resistance,True,biotic,2026-12-16
+Chickpea,BP,Pod Borer Resistance,0,15,15,0.000,chickpea,pod_borer_resistance,True,biotic,2026-12-16
+Chickpea,QA,Cooking Time,4,6,15,0.267,chickpea,cooking_time,True,consumption,2026-12-16
+Chickpea,BD,Virus Resistance,3,0,15,0.200,chickpea,virus_resistance,True,biotic,2026-12-16
+Chickpea,BP,Leaf Miner Resistance,4,0,15,0.267,chickpea,pest_resistance,True,biotic,2026-12-16
+Cowpea,QV,Grain Color,12,0,12,1.000,cowpea,grain_color,True,appearance,2026-12-16
+Cowpea,QV,Seed Architecture,0,12,12,0.000,cowpea,plant_architecture,True,architecture,2026-12-16
+Cowpea,QA,Flour Volume,3,9,12,0.250,cowpea,,False,,2026-12-16
+Cowpea,QV,Seed Size,0,12,12,0.000,cowpea,grain_size,True,appearance,2026-12-16
+Cowpea,Ag,Grain Yield,12,0,12,1.000,cowpea,yield_rank,True,yield,2026-12-16
+Cowpea,Ab,Yield Under Drought,1,10,12,0.083,cowpea,drought_tolerance,True,abiotic,2026-12-16
+Cowpea,Mo,Growth Habit,0,12,12,0.000,cowpea,plant_architecture,True,architecture,2026-12-16
+Cowpea,Ph,Days To Maturity,12,0,12,1.000,cowpea,maturity,True,phenology,2026-12-16
+Cowpea,QA,Cooking Time,2,10,12,0.167,cowpea,cooking_time,True,consumption,2026-12-16
+Cowpea,QA,Protein Content,0,12,12,0.000,cowpea,,False,,2026-12-16
+Cowpea,Ab,Seedling Stage Drought Tolerance,0,12,12,0.000,cowpea,drought_tolerance,True,abiotic,2026-12-16
+Cowpea,BD,Bacterial Blight Resistance,10,2,12,0.833,cowpea,disease_resistance,True,biotic,2026-12-16
+Cowpea,BD,Virus Complex Resistance,0,12,12,0.000,cowpea,virus_resistance,True,biotic,2026-12-16
+Cowpea,BW,Striga Resistance,12,0,12,1.000,cowpea,striga_resistance,True,biotic,2026-12-16
+Cowpea,BP,Aphids Damage Score,12,0,12,1.000,cowpea,aphid_resistance,True,biotic,2026-12-16
+Cowpea,Ag,Fodder yield,4,3,12,0.333,cowpea,biomass_yield,True,biomass,2026-12-16
+Cowpea,BP,Maruca damage,2,0,12,0.167,cowpea,pod_borer_resistance,True,biotic,2026-12-16
+Cowpea,QA,100-Grain Weight,11,0,12,0.917,cowpea,grain_size,True,appearance,2026-12-16
+Cowpea,QA,Iron concentration,8,0,12,0.667,cowpea,,False,,2026-12-16
+Cowpea,QA,Zinc (Zn),8,0,12,0.667,cowpea,,False,,2026-12-16
+Cowpea,Ag,Yield Under Intercropping,4,5,12,0.333,cowpea,yield_rank,True,yield,2026-12-16
+Cowpea,BP,Thrips resistance,8,0,12,0.667,cowpea,pest_resistance,True,biotic,2026-12-16
+Cowpea,BP,Bruchids,8,0,12,0.667,cowpea,bruchid_resistance,True,biotic,2026-12-16
+Cowpea,BW,Alectra Resistance,7,0,12,0.583,cowpea,striga_resistance,True,biotic,2026-12-16
+Cowpea,BD,Cowpea Scab Resistance,7,1,12,0.583,cowpea,disease_resistance,True,biotic,2026-12-16
+Cowpea,QA,Swelling capacity,0,1,12,0.000,cowpea,swelling_preparing,True,processing,2026-12-16
+Cowpea,Mo,Ease of seedcoat removal,1,0,12,0.083,cowpea,threshability,True,processing,2026-12-16
+Cowpea,QA,Water Absorption,0,1,12,0.000,cowpea,texture_cooked,True,consumption,2026-12-16
+Faba bean,QA,100-Grain Weight,3,0,3,1.000,fababean,grain_size,True,appearance,2026-12-16
+Faba bean,QA,Cooking Time,3,0,3,1.000,fababean,cooking_time,True,consumption,2026-12-16
+Faba bean,QA,Iron Content,0,3,3,0.000,fababean,,False,,2026-12-16
+Faba bean,QA,Vicine And Covicine,2,1,3,0.667,fababean,,False,,2026-12-16
+Faba bean,QA,Protein Content,1,2,3,0.333,fababean,,False,,2026-12-16
+Faba bean,Ag,High And Stable Grain Yield,3,0,3,1.000,fababean,yield_rank,True,yield,2026-12-16
+Faba bean,Ag,Biological Yield,0,3,3,0.000,fababean,biomass_yield,True,biomass,2026-12-16
+Faba bean,Mo,Machine Harvestability,0,3,3,0.000,fababean,harvest_labour,True,processing,2026-12-16
+Faba bean,Py,Herbicide Tolerance,0,2,3,0.000,fababean,,False,,2026-12-16
+Faba bean,Ph,Crop Duration,3,0,3,1.000,fababean,maturity,True,phenology,2026-12-16
+Faba bean,BD,Chocolate Spot Resistance,3,0,3,1.000,fababean,disease_resistance,True,biotic,2026-12-16
+Faba bean,BD,Ascochyta Blight Resistance,2,0,3,0.667,fababean,disease_resistance,True,biotic,2026-12-16
+Faba bean,BP,Stem Borer,0,1,3,0.000,fababean,stem_borer_resistance,True,biotic,2026-12-16
+Faba bean,Mo,Homogeneity,3,0,3,1.000,fababean,,False,,2026-12-16
+Faba bean,Ab,Heat Tolerance,0,1,3,0.000,fababean,heat_tolerance,True,abiotic,2026-12-16
+Faba bean,BD,FBNYV Virus Resistance,1,0,3,0.333,fababean,virus_resistance,True,biotic,2026-12-16
+Faba bean,BD,Fusarium Wilt Resistance,1,0,3,0.333,fababean,disease_resistance,True,biotic,2026-12-16
+Faba bean,BP,Orobanche Resistance,1,0,3,0.333,fababean,striga_resistance,True,biotic,2026-12-16
+Forages,QA,Forage Quality Protein,5,0,5,1.000,forages,,False,,2026-12-16
+Forages,QA,Forage Quality Digestibility,5,0,5,1.000,forages,,False,,2026-12-16
+Forages,Ag,Forage Yield Under Optimum Conditions,4,0,5,0.800,forages,biomass_yield,True,biomass,2026-12-16
+Forages,Ab,Forage Yield Under Drought,4,1,5,0.800,forages,drought_tolerance,True,abiotic,2026-12-16
+Forages,Ab,Forage Yield Under Acid Soils,4,0,5,0.800,forages,soil_environment_suitability,True,abiotic,2026-12-16
+Forages,Ab,Forage Yield Under Waterlogging,1,4,5,0.200,forages,flood_tolerance,True,abiotic,2026-12-16
+Forages,Ab,Forage Yield Under Heat,0,5,5,0.000,forages,heat_tolerance,True,abiotic,2026-12-16
+Forages,Ab,Forage Yield Under Low N,0,4,5,0.000,forages,soil_environment_suitability,True,abiotic,2026-12-16
+Forages,Ot,BNI,0,3,5,0.000,forages,,False,,2026-12-16
+Forages,Ph,Male-Female Split,5,0,5,1.000,forages,,False,,2026-12-16
+Forages,Ag,Seed Yield,3,0,5,0.600,forages,yield_rank,True,yield,2026-12-16
+Forages,BP,Spittle Bug Tolerance,2,0,5,0.400,forages,,False,,2026-12-16
+Forages,BP,Spittle Bug Antibiosis,2,0,5,0.400,forages,,False,,2026-12-16
+Forages,Ab,Shade Tolerance,0,2,5,0.000,forages,soil_environment_suitability,True,abiotic,2026-12-16
+Forages,BD,Rhizoctonia Foliar Blight,0,1,5,0.000,forages,disease_resistance,True,biotic,2026-12-16
+Forages,BP,Spidermite Resistance,1,0,5,0.200,forages,pest_resistance,True,biotic,2026-12-16
+Forages,BD,Rust Severity,1,0,5,0.200,forages,rust_resistance,True,biotic,2026-12-16
+Grasspea,QV,Grain Color,0,2,2,0.000,grasspea,grain_color,True,appearance,2026-12-16
+Grasspea,QA,ODAP Content,2,0,2,1.000,grasspea,,False,,2026-12-16
+Grasspea,QA,Protein Content,0,2,2,0.000,grasspea,,False,,2026-12-16
+Grasspea,QA,Iron Content,0,2,2,0.000,grasspea,,False,,2026-12-16
+Grasspea,Ag,Grain Yield,2,0,2,1.000,grasspea,yield_rank,True,yield,2026-12-16
+Grasspea,Ag,Biological Yield,0,2,2,0.000,grasspea,biomass_yield,True,biomass,2026-12-16
+Grasspea,Ph,Crop Duration,2,0,2,1.000,grasspea,maturity,True,phenology,2026-12-16
+Grasspea,Ab,Drought Tolerance,2,0,2,1.000,grasspea,drought_tolerance,True,abiotic,2026-12-16
+Grasspea,Ab,Heat Tolerance,2,0,2,1.000,grasspea,heat_tolerance,True,abiotic,2026-12-16
+Grasspea,BD,Downy Mildew Tolerance,2,0,2,1.000,grasspea,downy_mildew_resistance,True,biotic,2026-12-16
+Grasspea,BP,Bruchids,0,2,2,0.000,grasspea,bruchid_resistance,True,biotic,2026-12-16
+Lentil,QV,Seed Coat Color,3,2,5,0.600,lentil,grain_color,True,appearance,2026-12-16
+Lentil,QV,Cotyledon Color,3,2,5,0.600,lentil,grain_color,True,appearance,2026-12-16
+Lentil,QA,100-Grain Weight,5,0,5,1.000,lentil,grain_size,True,appearance,2026-12-16
+Lentil,QV,Grain Shape,4,1,5,0.800,lentil,grain_shape,True,appearance,2026-12-16
+Lentil,QA,Protein Content,1,4,5,0.200,lentil,,False,,2026-12-16
+Lentil,QA,Iron Content,1,4,5,0.200,lentil,,False,,2026-12-16
+Lentil,QA,Zinc Content,0,5,5,0.000,lentil,,False,,2026-12-16
+Lentil,Ag,High And Stable Yield,5,0,5,1.000,lentil,yield_rank,True,yield,2026-12-16
+Lentil,Ph,Crop Duration,5,0,5,1.000,lentil,maturity,True,phenology,2026-12-16
+Lentil,Mo,Machine Harvestability,3,2,5,0.600,lentil,harvest_labour,True,processing,2026-12-16
+Lentil,Ab,Drought Tolerance,4,1,5,0.800,lentil,drought_tolerance,True,abiotic,2026-12-16
+Lentil,Ab,Heat Tolerance,1,4,5,0.200,lentil,heat_tolerance,True,abiotic,2026-12-16
+Lentil,Py,Herbicide Tolerance,1,3,5,0.200,lentil,,False,,2026-12-16
+Lentil,Ab,Winter Hardiness,2,0,5,0.400,lentil,frost_tolerance,True,abiotic,2026-12-16
+Lentil,BD,Fusarium Wilt Resistance,5,0,5,1.000,lentil,disease_resistance,True,biotic,2026-12-16
+Lentil,BD,Ascochyta Blight Resistance,4,0,5,0.800,lentil,disease_resistance,True,biotic,2026-12-16
+Lentil,BW,Orobanche Tolerance,0,3,5,0.000,lentil,striga_resistance,True,biotic,2026-12-16
+Lentil,BD,Rust Resistance,3,0,5,0.600,lentil,rust_resistance,True,biotic,2026-12-16
+Lentil,QA,Milling Recovery,2,0,5,0.400,lentil,,False,,2026-12-16
+Lentil,BD,Stemphylium Blight Resistance,1,0,5,0.200,lentil,disease_resistance,True,biotic,2026-12-16
+Lentil,BD,Root Rot Tolerance,1,0,5,0.200,lentil,root_rot_resistance,True,biotic,2026-12-16
+Lentil,BP,Aphid Tolerance,0,2,5,0.000,lentil,aphid_resistance,True,biotic,2026-12-16
+Lentil,Ab,Waterlogging Tolerance,1,0,5,0.200,lentil,flood_tolerance,True,abiotic,2026-12-16
+Millet,QV,Grain color,21,0,45,0.467,pearlmillet;fingermillet,grain_color,True,appearance,2026-12-16
+Millet,QV,Grain Color,27,13,45,0.600,pearlmillet;fingermillet,grain_color,True,appearance,2026-12-16
+Millet,Mo,Ease ot threshing,20,0,45,0.444,pearlmillet;fingermillet,threshability,True,processing,2026-12-16
+Millet,Ag,Threshing percent,11,0,45,0.244,pearlmillet;fingermillet,threshability,True,processing,2026-12-16
+Millet,QA,Starch extraction (brewing),11,0,45,0.244,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,QA,Taste,23,16,45,0.511,pearlmillet;fingermillet,taste,True,consumption,2026-12-16
+Millet,Ag,Grain Yield,44,0,45,0.978,pearlmillet;fingermillet,yield_rank,True,yield,2026-12-16
+Millet,Ph,Maturity,44,1,45,0.978,pearlmillet;fingermillet,maturity,True,phenology,2026-12-16
+Millet,Ab,Drought stress damage,11,0,45,0.244,pearlmillet;fingermillet,drought_tolerance,True,abiotic,2026-12-16
+Millet,BP,Shootfly resistance (% dead hearts),0,20,45,0.000,pearlmillet;fingermillet,shoot_fly_resistance,True,biotic,2026-12-16
+Millet,BP,Stem borer resistance,1,30,45,0.022,pearlmillet;fingermillet,stem_borer_resistance,True,biotic,2026-12-16
+Millet,BP,Fall Army Worm Tolerance,0,20,45,0.000,pearlmillet;fingermillet,fall_armyworm_resistance,True,biotic,2026-12-16
+Millet,BW,Striga tolerance,11,0,45,0.244,pearlmillet;fingermillet,striga_resistance,True,biotic,2026-12-16
+Millet,Mo,Plant height,11,0,45,0.244,pearlmillet;fingermillet,plant_height_rank,True,architecture,2026-12-16
+Millet,BP,Midge Tolerance,0,11,45,0.000,pearlmillet;fingermillet,pest_resistance,True,biotic,2026-12-16
+Millet,BD,Rust Resistance,1,20,45,0.022,pearlmillet;fingermillet,rust_resistance,True,biotic,2026-12-16
+Millet,QA,1000 Seed Weight,11,0,45,0.244,pearlmillet;fingermillet,grain_size,True,appearance,2026-12-16
+Millet,Ot,Genetic Purity,31,8,45,0.689,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,QA,Grain Size,4,17,45,0.089,pearlmillet;fingermillet,grain_size,True,appearance,2026-12-16
+Millet,QA,Milling,3,18,45,0.067,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,QA,"Iron, Fe",9,4,45,0.200,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,QA,Zinc (Zn),9,4,45,0.200,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,QA,Calcium content,5,0,45,0.111,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,BD,Blast resistance,9,0,45,0.200,pearlmillet;fingermillet,disease_resistance,True,biotic,2026-12-16
+Millet,Mo,Tiller Synchrony,3,9,45,0.067,pearlmillet;fingermillet,tillering,True,yield_components,2026-12-16
+Millet,Mo,Lodging,3,9,45,0.067,pearlmillet;fingermillet,lodging_tolerance,True,architecture,2026-12-16
+Millet,QA,Digestibility - Flour,0,11,45,0.000,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,QA,Grain endosperm structrue,0,19,45,0.000,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,QA,Decortication rate,0,19,45,0.000,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,QV,Grain Shape,0,11,45,0.000,pearlmillet;fingermillet,grain_shape,True,appearance,2026-12-16
+Millet,Mo,Panicle length,19,0,45,0.422,pearlmillet;fingermillet,grain_size,True,appearance,2026-12-16
+Millet,QA,Protein,1,11,45,0.022,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,QA,Storability (Shelflife),0,19,45,0.000,pearlmillet;fingermillet,storability,True,processing,2026-12-16
+Millet,Mo,Plant Height,9,19,45,0.200,pearlmillet;fingermillet,plant_height_rank,True,architecture,2026-12-16
+Millet,Mo,Threshing ability,20,8,45,0.444,pearlmillet;fingermillet,threshability,True,processing,2026-12-16
+Millet,Ag,Fresh Biomass,9,11,45,0.200,pearlmillet;fingermillet,biomass_yield,True,biomass,2026-12-16
+Millet,Ab,Stay Green,0,28,45,0.000,pearlmillet;fingermillet,stay_green,True,abiotic,2026-12-16
+Millet,BP,Headminer resistance,3,16,45,0.067,pearlmillet;fingermillet,pod_borer_resistance,True,biotic,2026-12-16
+Millet,BD,Smut resistance,2,17,45,0.044,pearlmillet;fingermillet,smut_resistance,True,biotic,2026-12-16
+Millet,Ab,Drought tolerance,20,3,45,0.444,pearlmillet;fingermillet,drought_tolerance,True,abiotic,2026-12-16
+Millet,Mo,Homogeneity,11,8,45,0.244,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,Py,Germination,9,10,45,0.200,pearlmillet;fingermillet,germination,True,establishment,2026-12-16
+Millet,BP,Fall Army Worm (FAW),0,11,45,0.000,pearlmillet;fingermillet,fall_armyworm_resistance,True,biotic,2026-12-16
+Millet,BD,Leaf blight Resistance,0,11,45,0.000,pearlmillet;fingermillet,disease_resistance,True,biotic,2026-12-16
+Millet,QA,Consistency,0,19,45,0.000,pearlmillet;fingermillet,texture_cooked,True,consumption,2026-12-16
+Millet,BW,Striga resistance,16,3,45,0.356,pearlmillet;fingermillet,striga_resistance,True,biotic,2026-12-16
+Millet,QA,Vitamin A,0,13,45,0.000,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,QA,Digestibility - Forage,1,9,45,0.022,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,BD,Downy Mildew Resistance,32,0,45,0.711,pearlmillet;fingermillet,downy_mildew_resistance,True,biotic,2026-12-16
+Millet,BD,Ergot,0,20,45,0.000,pearlmillet;fingermillet,ergot_resistance,True,biotic,2026-12-16
+Millet,BD,Grain mold,0,20,45,0.000,pearlmillet;fingermillet,disease_resistance,True,biotic,2026-12-16
+Millet,QA,Grain Iron Content,9,11,45,0.200,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,QA,Grain Zinc Content,9,11,45,0.200,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,QV,Grain texture,9,0,45,0.200,pearlmillet;fingermillet,grain_quality,True,appearance,2026-12-16
+Millet,QA,Ease of milling,9,0,45,0.200,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,BD,Smut Resistance,0,9,45,0.000,pearlmillet;fingermillet,smut_resistance,True,biotic,2026-12-16
+Millet,QA,100 Seed Weight,9,0,45,0.200,pearlmillet;fingermillet,grain_size,True,appearance,2026-12-16
+Millet,BD,Charcoal Rot Resistance,0,9,45,0.000,pearlmillet;fingermillet,disease_resistance,True,biotic,2026-12-16
+Millet,Ag,Hybrid seed production,8,0,45,0.178,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,Ph,Parental Nicking,8,0,45,0.178,pearlmillet;fingermillet,,False,,2026-12-16
+Millet,Ab,Seedset under heat stress,1,0,45,0.022,pearlmillet;fingermillet,heat_tolerance,True,abiotic,2026-12-16
+Pigeonpea,Ag,Yield Under Optimum Conditions,13,0,13,1.000,pigeonpea,yield_rank,True,yield,2026-12-16
+Pigeonpea,QA,100 Seed Weight,12,0,13,0.923,pigeonpea,grain_size,True,appearance,2026-12-16
+Pigeonpea,BD,Fusarium Wilt Incidence,13,0,13,1.000,pigeonpea,disease_resistance,True,biotic,2026-12-16
+Pigeonpea,QV,Dry grain colour,8,0,13,0.615,pigeonpea,grain_color,True,appearance,2026-12-16
+Pigeonpea,QA,Taste,0,8,13,0.000,pigeonpea,taste,True,consumption,2026-12-16
+Pigeonpea,Ph,Days To Maturity,8,0,13,0.615,pigeonpea,maturity,True,phenology,2026-12-16
+Pigeonpea,QA,Fresh grain lustre,0,8,13,0.000,pigeonpea,grain_color,True,appearance,2026-12-16
+Pigeonpea,Mo,Ease of shelling,0,8,13,0.000,pigeonpea,threshability,True,processing,2026-12-16
+Pigeonpea,Ag,Shelling percent (Green pod),8,0,13,0.615,pigeonpea,threshability,True,processing,2026-12-16
+Pigeonpea,Ag,Dehulling recovery,2,6,13,0.154,pigeonpea,threshability,True,processing,2026-12-16
+Pigeonpea,QA,Cooking Time,0,8,13,0.000,pigeonpea,cooking_time,True,consumption,2026-12-16
+Pigeonpea,QA,Protein Content,0,8,13,0.000,pigeonpea,,False,,2026-12-16
+Pigeonpea,QA,"Iron, Fe",0,8,13,0.000,pigeonpea,,False,,2026-12-16
+Pigeonpea,QA,Zinc,0,8,13,0.000,pigeonpea,,False,,2026-12-16
+Pigeonpea,QA,Calcium,0,8,13,0.000,pigeonpea,,False,,2026-12-16
+Pigeonpea,QA,Magnesium,0,8,13,0.000,pigeonpea,,False,,2026-12-16
+Pigeonpea,BP,Pod Borer Resistance,0,8,13,0.000,pigeonpea,pod_borer_resistance,True,biotic,2026-12-16
+Pigeonpea,BP,Pod Fly Resistance,0,8,13,0.000,pigeonpea,pod_borer_resistance,True,biotic,2026-12-16
+Pigeonpea,BP,Pod sucking bugs resisistance,8,0,13,0.615,pigeonpea,pod_borer_resistance,True,biotic,2026-12-16
+Pigeonpea,Mo,Growth habit,0,8,13,0.000,pigeonpea,plant_architecture,True,architecture,2026-12-16
+Pigeonpea,Mo,Number of pods per plant,0,8,13,0.000,pigeonpea,pods_per_plant_rank,True,yield_components,2026-12-16
+Pigeonpea,Mo,Number of seeds per pod,8,0,13,0.615,pigeonpea,pods_per_plant_rank,True,yield_components,2026-12-16
+Pigeonpea,Ot,Genetic Purity,8,0,13,0.615,pigeonpea,,False,,2026-12-16
+Pigeonpea,Mo,Ease of shelling (green pods),8,0,13,0.615,pigeonpea,threshability,True,processing,2026-12-16
+Pigeonpea,Ag,Seed size,8,0,13,0.615,pigeonpea,grain_size,True,appearance,2026-12-16
+Potato,QV,Predominant Tuber Flesh Color,10,0,10,1.000,potato,flesh_color,True,appearance,2026-12-16
+Potato,QV,Chips Color,1,9,10,0.100,potato,cooking_quality,True,consumption,2026-12-16
+Potato,QV,French Fries Color,0,8,10,0.000,potato,cooking_quality,True,consumption,2026-12-16
+Potato,QA,Tuber Dry Matter Content,10,0,10,1.000,potato,,False,,2026-12-16
+Potato,QV,Tuber Depth Eyes,10,0,10,1.000,potato,skin_color,True,appearance,2026-12-16
+Potato,QA,Tuber Flavor After Cooking,9,1,10,0.900,potato,taste,True,consumption,2026-12-16
+Potato,QV,Tuber Texture After Cooking,10,0,10,1.000,potato,texture_cooked,True,consumption,2026-12-16
+Potato,QA,Tuber Cooking Quality,1,9,10,0.100,potato,cooking_quality,True,consumption,2026-12-16
+Potato,QA,Tuber Cooking Time,6,1,10,0.600,potato,cooking_time,True,consumption,2026-12-16
+Potato,QA,Tuber Glycoalkaloid Concentration,10,0,10,1.000,potato,,False,,2026-12-16
+Potato,Ag,Total Tuber Yield,0,8,10,0.000,potato,yield_rank,True,yield,2026-12-16
+Potato,Ag,Marketable Tuber Yield,10,0,10,1.000,potato,marketability,True,marketability,2026-12-16
+Potato,Ph,Tuber Dormancy Period,10,0,10,1.000,potato,,False,,2026-12-16
+Potato,QV,Tuber Appearance,10,0,10,1.000,potato,,False,,2026-12-16
+Potato,QV,Tuber Shape,10,0,10,1.000,potato,root_shape,True,appearance,2026-12-16
+Potato,QV,Tuber Uniformity,9,1,10,0.900,potato,root_shape,True,appearance,2026-12-16
+Potato,BD,Late Blight Susceptibility,9,0,10,0.900,potato,disease_resistance,True,biotic,2026-12-16
+Potato,BD,Potato Virus Y Resistance,10,0,10,1.000,potato,virus_resistance,True,biotic,2026-12-16
+Potato,BD,Potato Virus X Resistance,0,10,10,0.000,potato,virus_resistance,True,biotic,2026-12-16
+Potato,BD,Bacterial Wilt Resistance,0,8,10,0.000,potato,bacterial_wilt_resistance,True,biotic,2026-12-16
+Potato,BP,Potato Cyst Nematodes (PCN),0,7,10,0.000,potato,pest_resistance,True,biotic,2026-12-16
+Potato,QV,Predominant Tuber Skin Color,9,1,10,0.900,potato,skin_color,True,appearance,2026-12-16
+Potato,QA,Tuber Iron Concentration,1,8,10,0.100,potato,,False,,2026-12-16
+Potato,Ph,Plant Growing Period,10,0,10,1.000,potato,maturity,True,phenology,2026-12-16
+Potato,QA,Chips Oil Absorption Rate,2,0,10,0.200,potato,,False,,2026-12-16
+Potato,Ab,Tuber Yield Under Heat,0,2,10,0.000,potato,heat_tolerance,True,abiotic,2026-12-16
+Potato,Ab,Marketable Tuber Yield Under Heat,1,2,10,0.100,potato,heat_tolerance,True,abiotic,2026-12-16
+Potato,BD,Potato Roll Virus Resistance,0,3,10,0.000,potato,virus_resistance,True,biotic,2026-12-16
+Potato,Ab,Marketable Tuber Yield Under Drought,1,2,10,0.100,potato,drought_tolerance,True,abiotic,2026-12-16
+Potato,Ab,Marketable Tuber Yield Under Salinity,0,2,10,0.000,potato,soil_environment_suitability,True,abiotic,2026-12-16
+Potato,BD,Late Blight Relative AUDPC,1,0,10,0.100,potato,disease_resistance,True,biotic,2026-12-16
+Potato,QV,Tuber Size,1,0,10,0.100,potato,root_size,True,yield_components,2026-12-16
+Potato,Mo,Number of marketable tubers per plot,1,0,10,0.100,potato,marketability,True,marketability,2026-12-16
+Potato,Mo,Non-marketable tuber number per plot,1,0,10,0.100,potato,marketability,True,marketability,2026-12-16
+Potato,Mo,Tuber number of tubers per plant,1,0,10,0.100,potato,root_number,True,yield_components,2026-12-16
+Potato,Mo,Growth Cracks,1,0,10,0.100,potato,root_shape,True,appearance,2026-12-16
+Potato,Mo,Secondary growth,1,0,10,0.100,potato,root_shape,True,appearance,2026-12-16
+Potato,Mo,Hollow heart,1,0,10,0.100,potato,root_shape,True,appearance,2026-12-16
+Potato,QV,Appearance after cooking,1,0,10,0.100,potato,cooking_quality,True,consumption,2026-12-16
+Rice,QV,Grain Shape (L:B),46,0,48,0.958,rice,grain_shape,True,appearance,2026-12-16
+Rice,QV,Cooked Grain Texture,46,0,48,0.958,rice,texture_cooked,True,consumption,2026-12-16
+Rice,QA,Amylose Content,48,0,48,1.000,rice,,False,,2026-12-16
+Rice,QV,Chalkiness,47,0,48,0.979,rice,,False,,2026-12-16
+Rice,QA,Gel Consistency,46,0,48,0.958,rice,,False,,2026-12-16
+Rice,QA,Grain Zinc Content (Polished Rice),8,35,48,0.167,rice,,False,,2026-12-16
+Rice,Ag,Yield,48,0,48,1.000,rice,yield_rank,True,yield,2026-12-16
+Rice,QA,Head Rice Recovery,45,2,48,0.938,rice,,False,,2026-12-16
+Rice,Mo,Panicle Threshability,39,0,48,0.812,rice,threshability,True,processing,2026-12-16
+Rice,Mo,Phenotypic Acceptability (PACP),41,0,48,0.854,rice,,False,,2026-12-16
+Rice,Mo,Plant Height,48,0,48,1.000,rice,plant_height_rank,True,architecture,2026-12-16
+Rice,BD,Bacterial Leaf Blight,47,0,48,0.979,rice,disease_resistance,True,biotic,2026-12-16
+Rice,BD,Bacterial Leaf Streak,17,1,48,0.354,rice,disease_resistance,True,biotic,2026-12-16
+Rice,BD,Leaf Blast,48,0,48,1.000,rice,disease_resistance,True,biotic,2026-12-16
+Rice,BD,Neck Blast,45,2,48,0.938,rice,disease_resistance,True,biotic,2026-12-16
+Rice,BD,Brown Spot,45,1,48,0.938,rice,disease_resistance,True,biotic,2026-12-16
+Rice,BD,False Smut,17,0,48,0.354,rice,smut_resistance,True,biotic,2026-12-16
+Rice,BD,Sheath Blight,13,12,48,0.271,rice,disease_resistance,True,biotic,2026-12-16
+Rice,BD,Sheath Rot,33,4,48,0.688,rice,disease_resistance,True,biotic,2026-12-16
+Rice,Ab,Cold Tolerance Seedling,5,18,48,0.104,rice,frost_tolerance,True,abiotic,2026-12-16
+Rice,Ab,Cold Tolerance Vegetative,5,18,48,0.104,rice,frost_tolerance,True,abiotic,2026-12-16
+Rice,Ab,Cold Tolerance Reproductive,5,21,48,0.104,rice,frost_tolerance,True,abiotic,2026-12-16
+Rice,Ab,Drought Tolerance Seedling/Vegetative,20,0,48,0.417,rice,drought_tolerance,True,abiotic,2026-12-16
+Rice,Ab,Yield Under Late Stage Drought,20,1,48,0.417,rice,drought_tolerance,True,abiotic,2026-12-16
+Rice,Ab,Heat Tolerance,31,3,48,0.646,rice,heat_tolerance,True,abiotic,2026-12-16
+Rice,BD,Rice Hoja Blanca Virus (RHBV),4,0,48,0.083,rice,virus_resistance,True,biotic,2026-12-16
+Rice,Ag,Seed Yield,7,0,48,0.146,rice,yield_rank,True,yield,2026-12-16
+Rice,Ph,Parental Nicking,4,0,48,0.083,rice,,False,,2026-12-16
+Rice,QA,Aroma,4,32,48,0.083,rice,aroma,True,consumption,2026-12-16
+Rice,QA,Parboiling Aptitude,1,20,48,0.021,rice,,False,,2026-12-16
+Rice,QA,Grain Iron Content (Polished Rice),6,27,48,0.125,rice,,False,,2026-12-16
+Rice,Mo,Lodging,40,1,48,0.833,rice,lodging_tolerance,True,architecture,2026-12-16
+Rice,BP,Stem Borer,31,9,48,0.646,rice,stem_borer_resistance,True,biotic,2026-12-16
+Rice,BP,Leaf Folder,22,13,48,0.458,rice,pest_resistance,True,biotic,2026-12-16
+Rice,Ph,Maturity,40,0,48,0.833,rice,maturity,True,phenology,2026-12-16
+Rice,BD,Rice Yellow Mottle Virus (RYMV),25,0,48,0.521,rice,virus_resistance,True,biotic,2026-12-16
+Rice,BP,Nematode,14,21,48,0.292,rice,pest_resistance,True,biotic,2026-12-16
+Rice,BP,Gall Midge,13,22,48,0.271,rice,pest_resistance,True,biotic,2026-12-16
+Rice,Ph,Early and Uniform Emergence,27,0,48,0.562,rice,germination,True,establishment,2026-12-16
+Rice,Mo,Early Vigor,27,0,48,0.562,rice,vigor,True,establishment,2026-12-16
+Rice,Mo,Canopy Cover @ 30Das,30,0,48,0.625,rice,vigor,True,establishment,2026-12-16
+Rice,Ab,Submergence,18,12,48,0.375,rice,flood_tolerance,True,abiotic,2026-12-16
+Rice,Ab,Salinity Reproductive,6,17,48,0.125,rice,soil_environment_suitability,True,abiotic,2026-12-16
+Rice,Ab,Iron Toxicity,11,13,48,0.229,rice,,False,,2026-12-16
+Rice,Ab,Anaerobic Germination,22,4,48,0.458,rice,flood_tolerance,True,abiotic,2026-12-16
+Rice,Ab,Salinity Seedling,3,17,48,0.062,rice,soil_environment_suitability,True,abiotic,2026-12-16
+Rice,BP,Brown Plant Hopper,28,0,48,0.583,rice,pest_resistance,True,biotic,2026-12-16
+Rice,QA,Grain Protein Content (Unpolished Rice),6,15,48,0.125,rice,,False,,2026-12-16
+Rice,Mo,Bird Damage,4,14,48,0.083,rice,pest_resistance,True,biotic,2026-12-16
+Rice,Ab,Stagnant Flooding,8,1,48,0.167,rice,flood_tolerance,True,abiotic,2026-12-16
+Rice,QV,Grain color,6,0,48,0.125,rice,grain_color,True,appearance,2026-12-16
+Rice,QV,Grain Length,3,0,48,0.062,rice,grain_size,True,appearance,2026-12-16
+Rice,BD,Tungro,1,0,48,0.021,rice,virus_resistance,True,biotic,2026-12-16
+Rice,BP,Green Leaf Hopper,3,0,48,0.062,rice,pest_resistance,True,biotic,2026-12-16
+Rice,Ot,Ratio of male to female in hybrid production field,2,0,48,0.042,rice,,False,,2026-12-16
+Soybean,QV,Hilum Colour,0,14,14,0.000,soybean,grain_color,True,appearance,2026-12-16
+Soybean,Ag,Yield,14,0,14,1.000,soybean,yield_rank,True,yield,2026-12-16
+Soybean,Mo,Plant Height,0,14,14,0.000,soybean,plant_height_rank,True,architecture,2026-12-16
+Soybean,QA,Oil Content,0,14,14,0.000,soybean,,False,,2026-12-16
+Soybean,QA,Protein Content,1,13,14,0.071,soybean,,False,,2026-12-16
+Soybean,QA,100 Seed Weight,14,0,14,1.000,soybean,grain_size,True,appearance,2026-12-16
+Soybean,Mo,Lodging tolerance,14,0,14,1.000,soybean,lodging_tolerance,True,architecture,2026-12-16
+Soybean,Mo,Pod Shattering,14,0,14,1.000,soybean,shattering_resistance,True,processing,2026-12-16
+Soybean,Mo,Pod Clearance,14,0,14,1.000,soybean,plant_height_rank,True,architecture,2026-12-16
+Soybean,Ph,Moisture At Harvest,0,14,14,0.000,soybean,,False,,2026-12-16
+Soybean,Ph,Days To Maturity,14,0,14,1.000,soybean,maturity,True,phenology,2026-12-16
+Soybean,BD,Asian Soybean Rust (Phakopsora Pachyrhizi),13,1,14,0.929,soybean,rust_resistance,True,biotic,2026-12-16
+Soybean,BD,Brown Spot,0,14,14,0.000,soybean,disease_resistance,True,biotic,2026-12-16
+Soybean,BD,Frog Eye Leaf Spot,14,0,14,1.000,soybean,disease_resistance,True,biotic,2026-12-16
+Soybean,BD,Red Leaf Blotch,0,14,14,0.000,soybean,disease_resistance,True,biotic,2026-12-16
+Soybean,BP,Web Worm,0,14,14,0.000,soybean,pest_resistance,True,biotic,2026-12-16
+Soybean,Mo,Branching / Tillering,1,0,14,0.071,soybean,plant_architecture,True,architecture,2026-12-16
+Sweetpotato,QV,Storage root skin predominant color,0,7,7,0.000,sweetpotato,skin_color,True,appearance,2026-12-16
+Sweetpotato,QV,Storage root predominant Flesh color,7,0,7,1.000,sweetpotato,flesh_color,True,appearance,2026-12-16
+Sweetpotato,QA,Storage root cooking time,7,0,7,1.000,sweetpotato,cooking_time,True,consumption,2026-12-16
+Sweetpotato,QV,Reduced Oxidation,7,0,7,1.000,sweetpotato,storability,True,processing,2026-12-16
+Sweetpotato,QV,Boiled Sweet Potato Uniformity Of Cooking,3,4,7,0.429,sweetpotato,cooking_quality,True,consumption,2026-12-16
+Sweetpotato,QA,Boiled Sweet Potato Ease To Peel By Hand,0,3,7,0.000,sweetpotato,ease_of_peeling,True,processing,2026-12-16
+Sweetpotato,QA,Storage root dry matter content,7,0,7,1.000,sweetpotato,,False,,2026-12-16
+Sweetpotato,QA,Boiled Sweet Potato Mealiness In Mouth Scale,7,0,7,1.000,sweetpotato,mealiness,True,consumption,2026-12-16
+Sweetpotato,QA,Boiled root hardness in mouth,7,0,7,1.000,sweetpotato,texture_cooked,True,consumption,2026-12-16
+Sweetpotato,QA,Boiled root sweetness,7,0,7,1.000,sweetpotato,taste,True,consumption,2026-12-16
+Sweetpotato,QA,Storage root iron concentration,1,5,7,0.143,sweetpotato,,False,,2026-12-16
+Sweetpotato,QA,Storage root zinc concentration,1,4,7,0.143,sweetpotato,,False,,2026-12-16
+Sweetpotato,Ag,Total storage roots yield,7,0,7,1.000,sweetpotato,yield_rank,True,yield,2026-12-16
+Sweetpotato,Mo,Number of storage roots per harvested plant,3,4,7,0.429,sweetpotato,root_number,True,yield_components,2026-12-16
+Sweetpotato,QV,Storage root size,3,4,7,0.429,sweetpotato,root_size,True,yield_components,2026-12-16
+Sweetpotato,QV,Storage root primary shape,7,0,7,1.000,sweetpotato,root_shape,True,appearance,2026-12-16
+Sweetpotato,Ag,Total foliage yield,5,0,7,0.714,sweetpotato,biomass_yield,True,biomass,2026-12-16
+Sweetpotato,Ag,Vine Vigor,5,2,7,0.714,sweetpotato,vigor,True,establishment,2026-12-16
+Sweetpotato,Mo,Plant Growth Habit,0,3,7,0.000,sweetpotato,plant_architecture,True,architecture,2026-12-16
+Sweetpotato,BD,Virus symptoms,7,0,7,1.000,sweetpotato,virus_resistance,True,biotic,2026-12-16
+Sweetpotato,BP,Reaction to sweet potato weevil,7,0,7,1.000,sweetpotato,weevil_resistance,True,biotic,2026-12-16
+Sweetpotato,Ph,Maturity,6,1,7,0.857,sweetpotato,maturity,True,phenology,2026-12-16
+Sweetpotato,Py,Survival index,7,0,7,1.000,sweetpotato,germination,True,establishment,2026-12-16
+Sweetpotato,BP,Millipede damage,2,0,7,0.286,sweetpotato,pest_resistance,True,biotic,2026-12-16
+Sweetpotato,BP,Caterpillar Resistance,4,0,7,0.571,sweetpotato,pod_borer_resistance,True,biotic,2026-12-16
+Sweetpotato,QA,Raw Sweet Potato Ease To Peel By Knife,0,4,7,0.000,sweetpotato,ease_of_peeling,True,processing,2026-12-16
+Sweetpotato,BD,Reaction to Alternaria spp,4,0,7,0.571,sweetpotato,,False,,2026-12-16
+Sweetpotato,QV,Aroma,2,0,7,0.286,sweetpotato,aroma,True,consumption,2026-12-16
+Sweetpotato,Ag,Harvest Index,3,0,7,0.429,sweetpotato,,False,,2026-12-16
+Sweetpotato,QA,Storage root beta-carotene concentration,3,0,7,0.429,sweetpotato,,False,,2026-12-16
+Wheat,QV,Color,33,0,42,0.786,breadwheat;durumwheat,grain_color,True,appearance,2026-12-16
+Wheat,QA,Test Weight,12,11,42,0.286,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,QA,GW_M_G1000GRN,26,15,42,0.619,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,QA,Protein Content,24,17,42,0.571,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,QA,Gluten Quality,12,15,42,0.286,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,Ag,High And Stable Yield Potential,27,0,42,0.643,breadwheat;durumwheat,yield_rank,True,yield,2026-12-16
+Wheat,Ab,Drought Tolerance,17,10,42,0.405,breadwheat;durumwheat,drought_tolerance,True,abiotic,2026-12-16
+Wheat,Ab,Heat Tolerance,10,17,42,0.238,breadwheat;durumwheat,heat_tolerance,True,abiotic,2026-12-16
+Wheat,Ph,Maturity,27,0,42,0.643,breadwheat;durumwheat,maturity,True,phenology,2026-12-16
+Wheat,Mo,Ground Coverage (Tillering),22,5,42,0.524,breadwheat;durumwheat,tillering,True,yield_components,2026-12-16
+Wheat,Mo,Lodging,26,1,42,0.619,breadwheat;durumwheat,lodging_tolerance,True,architecture,2026-12-16
+Wheat,BD,Stem Rust,15,11,42,0.357,breadwheat;durumwheat,rust_resistance,True,biotic,2026-12-16
+Wheat,BD,Stripe Rust,22,5,42,0.524,breadwheat;durumwheat,rust_resistance,True,biotic,2026-12-16
+Wheat,BD,Leaf Rust,19,6,42,0.452,breadwheat;durumwheat,rust_resistance,True,biotic,2026-12-16
+Wheat,BD,Septoria Tritici Blotch,7,4,42,0.167,breadwheat;durumwheat,disease_resistance,True,biotic,2026-12-16
+Wheat,BD,Fusarium Head Scab,2,11,42,0.048,breadwheat;durumwheat,disease_resistance,True,biotic,2026-12-16
+Wheat,BD,Spot Blotch Incidence,4,5,42,0.095,breadwheat;durumwheat,disease_resistance,True,biotic,2026-12-16
+Wheat,QA,Yellow Pigment,3,3,42,0.071,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,QA,Gluten Strength,9,9,42,0.214,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,QA,Pasta Firmness,5,3,42,0.119,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,Ag,Yield At TPE,8,0,42,0.190,breadwheat;durumwheat,yield_rank,True,yield,2026-12-16
+Wheat,Ag,Yield Stability (AMMI),10,0,42,0.238,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,Mo,Plant Height,16,2,42,0.381,breadwheat;durumwheat,plant_height_rank,True,architecture,2026-12-16
+Wheat,Ag,Yield Under Conservation Agriculture,0,2,42,0.000,breadwheat;durumwheat,yield_rank,True,yield,2026-12-16
+Wheat,BD,Stem Rust Rating,14,1,42,0.333,breadwheat;durumwheat,rust_resistance,True,biotic,2026-12-16
+Wheat,BD,Leaf Rust Rating,7,4,42,0.167,breadwheat;durumwheat,rust_resistance,True,biotic,2026-12-16
+Wheat,BD,Yellow Rust,11,6,42,0.262,breadwheat;durumwheat,rust_resistance,True,biotic,2026-12-16
+Wheat,BD,Fusarium Culmorum,1,2,42,0.024,breadwheat;durumwheat,disease_resistance,True,biotic,2026-12-16
+Wheat,Mo,Uniformity For Product Registration,18,0,42,0.429,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,Ab,Yield Under Heat,7,11,42,0.167,breadwheat;durumwheat,heat_tolerance,True,abiotic,2026-12-16
+Wheat,QV,Special Red Grains,2,1,42,0.048,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,Ab,Yield Under Drought,12,2,42,0.286,breadwheat;durumwheat,drought_tolerance,True,abiotic,2026-12-16
+Wheat,BP,Hessian Fly Resistance,2,0,42,0.048,breadwheat;durumwheat,pest_resistance,True,biotic,2026-12-16
+Wheat,Ph,Earliness,11,0,42,0.262,breadwheat;durumwheat,maturity,True,phenology,2026-12-16
+Wheat,QA,Hardness,18,0,42,0.429,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,QA,End-Use Type,3,15,42,0.071,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,QA,Grain Zinc Content,17,6,42,0.405,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,QA,Grain Iron Content,9,14,42,0.214,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,Ph,Emergence From Soil,22,2,42,0.524,breadwheat;durumwheat,germination,True,establishment,2026-12-16
+Wheat,BD,Wheat Blast,3,4,42,0.071,breadwheat;durumwheat,disease_resistance,True,biotic,2026-12-16
+Wheat,Ag,Agronomic Score,10,0,42,0.238,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,Ag,Biomass,10,0,42,0.238,breadwheat;durumwheat,biomass_yield,True,biomass,2026-12-16
+Wheat,Ag,Yield Stability,10,0,42,0.238,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,Ag,Yield Under High Potential,7,0,42,0.167,breadwheat;durumwheat,yield_rank,True,yield,2026-12-16
+Wheat,BD,Resistance To Diseases,10,0,42,0.238,breadwheat;durumwheat,disease_resistance,True,biotic,2026-12-16
+Wheat,BD,Tan Spot,6,0,42,0.143,breadwheat;durumwheat,disease_resistance,True,biotic,2026-12-16
+Wheat,Mo,Early Vigor,10,0,42,0.238,breadwheat;durumwheat,vigor,True,establishment,2026-12-16
+Wheat,Mo,Lodging Rating,9,0,42,0.214,breadwheat;durumwheat,lodging_tolerance,True,architecture,2026-12-16
+Wheat,QA,Flour Water Absorption,0,9,42,0.000,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,QA,French Bread,10,0,42,0.238,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,QA,Glu-D1,8,2,42,0.190,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,Ab,Cold Tolerance,4,2,42,0.095,breadwheat;durumwheat,frost_tolerance,True,abiotic,2026-12-16
+Wheat,BD,Septoria Tritici Blotch Rating,4,0,42,0.095,breadwheat;durumwheat,disease_resistance,True,biotic,2026-12-16
+Wheat,BP,Russian Wheat Aphid,0,5,42,0.000,breadwheat;durumwheat,aphid_resistance,True,biotic,2026-12-16
+Wheat,QA,Falling Number,0,1,42,0.000,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,QA,Hardness (PSI),6,0,42,0.143,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,QA,Arabic Bread,6,0,42,0.143,breadwheat;durumwheat,,False,,2026-12-16
+Wheat,BP,Sunn Pest,2,0,42,0.048,breadwheat;durumwheat,pest_resistance,True,biotic,2026-12-16
+Wheat,BP,Nematodes,1,0,42,0.024,breadwheat;durumwheat,pest_resistance,True,biotic,2026-12-16
+Wheat,BD,Crown Rot/Fusarium Severity,1,0,42,0.024,breadwheat;durumwheat,disease_resistance,True,biotic,2026-12-16
+Yam,QV,Oxidative Browning,3,0,3,1.000,yam,storability,True,processing,2026-12-16
+Yam,QA,Peel Loss,0,3,3,0.000,yam,ease_of_peeling,True,processing,2026-12-16
+Yam,QA,Boiled Yam Quality,3,0,3,1.000,yam,cooking_quality,True,consumption,2026-12-16
+Yam,QA,Pounded Yam Quality,3,0,3,1.000,yam,cooking_quality,True,consumption,2026-12-16
+Yam,Ph,Maturity,3,0,3,1.000,yam,maturity,True,phenology,2026-12-16
+Yam,Mo,Sprout Establishment,1,2,3,0.333,yam,germination,True,establishment,2026-12-16
+Yam,BD,Anthracnose Severity Score,3,0,3,1.000,yam,anthracnose_resistance,True,biotic,2026-12-16
+Yam,BD,Mosaic Virus Severity Score,3,0,3,1.000,yam,virus_resistance,True,biotic,2026-12-16
+Yam,BP,Nematode Severity Score,3,0,3,1.000,yam,pest_resistance,True,biotic,2026-12-16
+Yam,QA,Tuber Dry Matter Content,3,0,3,1.000,yam,,False,,2026-12-16
+Yam,QV,Tuber Flesh Color,3,0,3,1.000,yam,flesh_color,True,appearance,2026-12-16
+Yam,Ag,Fresh Tuber Yield,3,0,3,1.000,yam,yield_rank,True,yield,2026-12-16
+Yam,QV,Tuber Shape,2,1,3,0.667,yam,root_shape,True,appearance,2026-12-16
+Yam,QV,Tuber Size,1,2,3,0.333,yam,root_size,True,yield_components,2026-12-16
+Yam,Py,High Ratio Multiplication,0,3,3,0.000,yam,,False,,2026-12-16
+Yam,Mo,Plant Vigor,1,2,3,0.333,yam,vigor,True,establishment,2026-12-16
+Yam,Mo,Plant architecture,1,2,3,0.333,yam,plant_architecture,True,architecture,2026-12-16
+Yam,BP,Beetle tolerance,0,3,3,0.000,yam,pest_resistance,True,biotic,2026-12-16
+Yam,BP,Mealybug tolerance,0,3,3,0.000,yam,pest_resistance,True,biotic,2026-12-16
+Yam,BD,Brown spot,0,3,3,0.000,yam,disease_resistance,True,biotic,2026-12-16
+Yam,QA,Pounded yam color,0,1,3,0.000,yam,cooking_quality,True,consumption,2026-12-16
+Yam,QA,Mealiness,2,0,3,0.667,yam,mealiness,True,consumption,2026-12-16
+Yam,QA,Pounded yam stretchability/extensibility,3,0,3,1.000,yam,cooking_quality,True,consumption,2026-12-16
+Yam,Py,Tuber shelf life,3,0,3,1.000,yam,storability,True,processing,2026-12-16
+Yam,QA,Flour yield,1,1,3,0.333,yam,yield_rank,True,yield,2026-12-16
+Yam,QV,Hairs on tubers,0,2,3,0.000,yam,root_shape,True,appearance,2026-12-16
+Yam,Ph,Flowering intensity,2,1,3,0.667,yam,flowering,True,phenology,2026-12-16
+Yam,Ph,Days to flowering,2,1,3,0.667,yam,flowering,True,phenology,2026-12-16
+Yam,QV,Pounded yam color,0,2,3,0.000,yam,cooking_quality,True,consumption,2026-12-16
+Yam,QV,Mealiness,1,0,3,0.333,yam,mealiness,True,consumption,2026-12-16

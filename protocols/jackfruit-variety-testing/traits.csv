@@ -1,0 +1,16 @@
+trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft
+overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,none,,,False
+overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,none,,,False
+grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,none,,,False
+yield_rank,Yield,yield,core,"core trait; too few tricot trials of this crop or its group to test it, kept by rule",none,,,False
+marketability,Marketability,marketability,core,"core trait; too few tricot trials of this crop or its group to test it, kept by rule",none,,,False
+disease_resistance,Diseases resistance,biotic,optional,candidate for the crop team to confirm; no tricot data for this crop or its group,none,,,False
+drought_tolerance,Drought tolerance,abiotic,optional,candidate for the crop team to confirm; no tricot data for this crop or its group,none,,,False
+fruit_color,Fruit color,appearance,optional,candidate for the crop team to confirm; no tricot data for this crop or its group,none,,,False
+fruit_size,Fruit size,appearance,optional,candidate for the crop team to confirm; no tricot data for this crop or its group,none,,,False
+maturity,Maturity,phenology,optional,candidate for the crop team to confirm; no tricot data for this crop or its group,none,,,False
+pest_resistance,Pest resistance,biotic,optional,candidate for the crop team to confirm; no tricot data for this crop or its group,none,,,False
+plant_survival,Plant survival,establishment,optional,candidate for the crop team to confirm; no tricot data for this crop or its group,none,,,False
+storability,Storability,processing,optional,candidate for the crop team to confirm; no tricot data for this crop or its group,none,,,False
+taste,Taste,consumption,optional,candidate for the crop team to confirm; no tricot data for this crop or its group,none,,,False
+vigor,Vigor,establishment,optional,candidate for the crop team to confirm; no tricot data for this crop or its group,none,,,False

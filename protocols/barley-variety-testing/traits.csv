@@ -1,0 +1,18 @@
+trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft
+overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop,,,False
+overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,crop,,,False
+grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop,,,False
+yield_rank,Yield,yield,core,core trait; drove overall performance in tricot trials of the crop,crop,1.000,Grain Yield At TPE; Yield Potential,False
+marketability,Marketability,marketability,core,core trait; drove overall performance in tricot trials of the crop,crop,,,False
+disease_resistance,Diseases resistance,biotic,required,essential in 100% of GloMIP TPPs; drove overall performance in tricot trials; covers rust resistance,crop,1.000,Net Form Of Net Blotch; Powdery Mildew; Scald; Spot Blotch; Spot Form Of Net Blotch,False
+grain_size,Grain size,appearance,required,drove overall performance in tricot trials,crop,0.500,Grain TKW,False
+lodging_tolerance,Lodging tolerance,architecture,required,drove overall performance in tricot trials,crop,0.300,Lodging,False
+drought_tolerance,Drought tolerance,abiotic,required,drove overall performance in tricot trials,crop,0.300,Drought Tolerance; Extreme Drought Tolerance,False
+pest_resistance,Pest resistance,biotic,required,drove overall performance in tricot trials,crop,,Hessian Fly Resistance,False
+biomass_yield,Biomass yield,biomass,required,essential in 60% of GloMIP TPPs; no tricot data yet,none,0.600,Forage Production; Regeneration Capacity; Straw Yield At TPE,False
+straw_yield_rank,Stover yield,biomass,optional,drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short,crop group,,,False
+rust_resistance,Rust resistance,biotic,folded,folded into diseases resistance (just enough); essential in 50% of GloMIP TPPs; no tricot data yet,none,0.500,Leaf Rust; Stem Rust; Yellow Rust,False
+plant_architecture,Plant architecture,architecture,drop,weak link with overall performance in tricot trials,crop,,,False
+spike_length_rank,Spike length,yield_components,drop,weak link with overall performance in tricot trials,crop group,,,False
+maturity,Maturity,phenology,drop,weak link with overall performance in tricot trials,crop,,Earliness,False
+plant_height_rank,Plant height,architecture,drop,weak link with overall performance in tricot trials,crop group,,,False

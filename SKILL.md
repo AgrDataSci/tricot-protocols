@@ -5,7 +5,7 @@ description: Use when asked how to set up, run or survey a tricot or ClimMob on-
 
 # tricot protocols
 
-<!-- version:start -->Skill updated 2026-11-03. 19 protocols in the registry, 2 with question lists (sorghum, sweet potato).<!-- version:end -->
+<!-- version:start -->Skill updated 2026-12-16. 57 protocols in the registry, 55 data-driven drafts (v2026-12-16) with question lists and trait evidence, 1 published (sweet potato breeding), 1 superseded (millet).<!-- version:end -->
 
 Standard operating procedures (SOPs) for tricot on-farm trials, developed by Bioversity International with national and CGIAR partners. Each SOP is generated from a ClimMob project template, so the questions in the SOP are the questions farmers answer. Use this skill to tell the user which protocol fits their trial and which questions it asks, and to point them to the template and the citable SOP.
 
@@ -27,25 +27,47 @@ Protocols change as templates are revised. Read the files you need from `https:/
 | `data/crops.csv` | Crop names, aliases and scientific names, with their crop group and own protocol |
 | `data/crop-groups.csv` | Crop groups and the default protocol of each |
 | `protocols/<protocol_id>/questions-<lang>.csv` | The questions of the protocol, by data collection moment, in each language |
+| `protocols/<protocol_id>/traits.csv` | Every trait considered for the protocol, its decision and the reason |
+| `protocols/<protocol_id>/template-changes.md` | What to change in the ClimMob template |
+| `data/socioeconomic-questions.csv` | Socio-economic questions asked in every protocol, and why |
+| `data/tpp/glomip-tpp-traits.csv` | GloMIP target product profile traits mapped to traits farmers can rank |
 | `protocols/<protocol_id>/README.md` | Protocol card with status, languages, DOI and purpose |
 | `protocols/<protocol_id>/protocol-metadata.xlsx` | Plot size, planting material, authors and funders |
 | `protocols/<protocol_id>/sop/` | The rendered SOP documents, `<protocol_id>-sop-<lang>.docx` |
 
 Question files have the columns `form` (the data collection moment), `question_id` (the ClimMob question ID), `question_name`, `question_type` and `question_desc`. A `ranked trait` is a question farmers answer by ranking the three options, and its description gives the positive and the negative statement. A `question` is any other question.
 
+## Why a protocol asks what it asks
+
+The protocols follow three principles. **Data-driven**, traits that drove farmers' overall choice in past tricot trials of the crop, or of its crop group, come first. Trait evidence is never borrowed across crop groups. **Just enough**, a trait that never drove overall, that farmers could not tell apart, or that repeats another is dropped, and specific pests and diseases fold into one question unless a target product profile names them. **Aligned with TPPs**, traits that GloMIP target product profiles hold essential and that farmers can rank stay in.
+
+`traits.csv` gives each trait a decision.
+
+- `obligatory`, asked in every protocol (overall performance, overall versus the farmer's own variety, grow again)
+- `core`, yield and marketability, asked in every protocol with their evidence for the crop
+- `required`, asked in this protocol, with the reason
+- `optional`, add it when the project needs it
+- `folded`, covered by a generic question (for example a specific disease by "pests and diseases")
+- `drop`, left out, with the reason
+
+When the user asks why a trait is in or out, quote the `reason` and the `tpp_share`, and say the `evidence_level`. "crop" means the crop's own trials decided, "crop group" means the crop has few trials of that trait and its crop group decided, and "none" means the decision rests on the target product profiles and the crop team's draft. The estimates behind each decision are unpublished and not in this repository. If asked for them, say that the analysis is in preparation for publication and that the README shows the two summary figures.
+
+Only the socio-economic and plot questions are crop agnostic. Every protocol asks the same socio-economic set (gender and age, education, civil status, seed source, share sold, land owned, household assets) and, at harvest, rainfall distribution, temperature, soil quality and soil texture, because these split farmers' rankings most often.
+
 ## Find the protocol for a crop
 
 Resolve the crop in this order and stop at the first level that answers.
 
 1. **The crop's own protocol.** Look up the crop in `data/crops.csv` by name, alias or scientific name. If it has a `protocol_id`, use it.
-2. **The crop group.** If the crop has no protocol of its own, use the `default_protocol_id` of its `crop_group` in `data/crop-groups.csv`. Groups are cereals, small grains, legumes, roots tubers and bananas (rtb), leafy vegetables and forages.
-3. **The core protocol.** If the crop is in no group, use `core`, the protocol for on-farm trials without a defined crop.
+2. **The crop group.** If the crop has no protocol of its own, use the `default_protocol_id` of its `crop_group` in `data/crop-groups.csv`. Groups are cereals, small grains, legumes, roots tubers and bananas (rtb), leafy vegetables, fruit vegetables, root and bulb vegetables, oilseeds and spices, tree crops and forages. Each has its own generic protocol.
+3. **The core protocol.** If the crop is in no group, use `core`, the protocol for on-farm trials without a defined crop. It asks only the obligatory and core traits, so tell the user to add crop traits with their crop team.
 
 Then check `protocols.csv` for every protocol of that crop or group, and pick by context.
 
 - `variety-testing` is the full SOP for on-farm variety testing and the default.
 - `seed-systems` is a shorter survey for seed system projects. Use it when the user works on seed systems or needs a light survey.
 - `breeding` follows a breeding pipeline.
+- `consumer-testing` is for centralized tasting or market tests with consumers.
 - A protocol with a `region` (west-africa, tropics, nordic) fits that region better than the global one.
 
 Always tell the user which level answered. For example, "tricot has no teff protocol, so this comes from the small grains protocol, written for finger and pearl millet". Name the crop the protocol was written for, and say which questions may need adapting, such as crop-specific traits, plot size and planting material.
@@ -53,7 +75,8 @@ Always tell the user which level answered. For example, "tricot has no teff prot
 ## Answer which questions a protocol uses
 
 1. Check the `status` of the protocol in `protocols.csv`.
-   - `published` or `rendered` means its question files exist. Read `questions-en.csv`, or the user's language when it is listed.
+   - `published`, `rendered` or `draft` means its question files exist. Read `questions-en.csv`, or the user's language when it is listed. A `draft` was built from the evidence and its ClimMob template still has to be created or updated. Say so.
+   - `superseded` means the protocol was replaced. Use the protocols named in its notes.
    - `placeholder` means the ClimMob template exists but its questions are not yet published here. Say so, give the ClimMob template name and code, and offer the questions of the nearest protocol with question files, preferring the same crop group. Label them clearly as coming from another crop.
 2. Group the questions by `form`, in the order of the file. The forms are the data collection moments, from registration to harvest and the socio-economic baseline.
 3. Separate ranked traits from other questions when the user asks about traits.

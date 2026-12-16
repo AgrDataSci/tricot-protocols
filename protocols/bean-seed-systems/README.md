@@ -3,26 +3,39 @@
 | Field | Value |
 |---|---|
 | Protocol ID | `bean-seed-systems` |
-| Status | placeholder |
-| Crop | bean |
+| Status | draft |
+| Crop | common bean |
+| Crop group | Grain legumes |
 | Use case | seed-systems |
 | Region | global |
-| ClimMob template | `beanshort` on server `1000farms` |
-| Languages | To be defined |
+| ClimMob template | `beanshort` on server `1000farms`, to update |
+| Version | v2026-12-16, data-driven |
+| Evidence level | crop |
+| Languages | en |
 | DOI (all versions) | Not yet published |
 | Part of | [tricot protocols collection](https://doi.org/10.5281/zenodo.18428279) |
 
 ## Purpose
 
-<!-- Two or three sentences. Who runs this trial, which decision it informs, how it differs from the related protocols. -->
+On-farm testing of common bean with the tricot approach. The survey asks only what drives farmers' choice, aligned with the target product profiles of the crop.
 
-## Traits and data collection moments
+## Traits asked
 
-<!-- Generated from the ClimMob template on each render. See the latest file in logs/. -->
+| Trait | Decision | Reason |
+|---|---|---|
+| Overall preference | Obligatory | obligatory in every tricot protocol |
+| Overall vs Local | Obligatory | obligatory in every tricot protocol |
+| Grow again | Obligatory | obligatory in every tricot protocol |
+| Yield | Core | core trait; drove overall performance in tricot trials of the crop; stable across Central America, Eastern Africa |
+| Marketability | Core | core trait; drove overall performance in tricot trials of the crop; stable across Central America, Eastern Africa |
+| Grain size | Required | essential in 100% of GloMIP TPPs; drove overall performance in tricot trials |
+| Diseases resistance | Required | drove overall performance in tricot trials; stable across Central America, Eastern Africa; covers angular leaf spot resistance; covers antracnosis resistance; covers root rot  |
+
+All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.
 
 ## To do
 
-- [ ] Fill `protocol-metadata.xlsx` (sheets metadata, crop, authors, funders, plotsize)
-- [ ] Check the ClimMob template and add the language columns it supports
-- [ ] Render the SOP with `script/01-render-protocols.R` and review the documents in `sop/`, then convert them with `script/02-render-pdf.R`
-- [ ] Publish on Zenodo as a standalone record, add the concept DOI to `protocols.csv`, set status to published
+- [ ] Review the traits and the questions with the crop team
+- [ ] Apply `template-changes.md` in ClimMob and re-render with `script/01-render-protocols.R`
+- [ ] Confirm plot size and planting material in `protocol-metadata.xlsx`
+- [ ] Translate and publish on Zenodo

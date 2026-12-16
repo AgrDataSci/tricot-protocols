@@ -30,3 +30,6 @@ token/api-key.txt
 
 # SOP figures used by script/render-sop.rmd
 !data/img/*.png
+
+# Figures of docs/
+!docs/figures/*.png

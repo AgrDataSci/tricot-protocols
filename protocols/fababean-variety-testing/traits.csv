@@ -1,0 +1,21 @@
+trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft
+overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop,,,False
+overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,crop,,,False
+grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop,,,False
+yield_rank,Yield,yield,core,core trait; drove overall performance in tricot trials of the crop,crop,1.000,High And Stable Grain Yield,False
+marketability,Marketability,marketability,core,core trait; drove overall performance in tricot trials of the crop,crop,,,False
+grain_size,Grain size,appearance,required,essential in 100% of GloMIP TPPs; drove overall performance in tricot trials,crop,1.000,100-Grain Weight,False
+disease_resistance,Diseases resistance,biotic,required,drove overall performance in tricot trials,crop,1.000,Ascochyta Blight Resistance; Chocolate Spot Resistance; Fusarium Wilt Resistance,False
+maturity,Maturity,phenology,required,essential in 100% of GloMIP TPPs; drove overall performance in tricot trials,crop,1.000,Crop Duration,False
+cooking_time,Cooking time,consumption,required,essential in 100% of GloMIP TPPs; no tricot data yet,none,1.000,Cooking Time,False
+seeds_per_pod,Seeds per pod,yield_components,required,drove overall performance in tricot trials,crop,,,False
+pest_resistance,Pest resistance,biotic,required,drove overall performance in tricot trials,crop,,,False
+drought_tolerance,Drought tolerance,abiotic,optional,drove overall performance in tricot trials; moved to optional to keep the survey short,crop,,,False
+pods_per_plant_rank,Pods per plant,yield_components,optional,drove overall performance in tricot trials,crop,,,False
+vigor,Vigor,establishment,optional,drove overall performance in tricot trials,crop group,,,False
+germination,Germination,establishment,optional,drove overall performance in tricot trials,crop group,,,False
+striga_resistance,Striga resistance,biotic,folded,folded into pest resistance (just enough); essential in 33% of TPPs,none,0.333,Orobanche Resistance,False
+virus_resistance,Virus resistance,biotic,folded,folded into diseases resistance (just enough); essential in 33% of TPPs,none,0.333,FBNYV Virus Resistance,False
+taste,Taste,consumption,drop,weak link with overall performance in tricot trials,crop,,,False
+plant_architecture,Plant architecture,architecture,drop,weak link with overall performance in tricot trials,crop,,,False
+lodging_tolerance,Lodging tolerance,architecture,drop,farmers rarely told varieties apart,crop,,,False

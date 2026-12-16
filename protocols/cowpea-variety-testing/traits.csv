@@ -1,0 +1,27 @@
+trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft
+overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop,,,False
+overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,crop,,,False
+grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop,,,False
+yield_rank,Yield,yield,core,core trait; drove overall performance in tricot trials of the crop,crop,1.000,Grain Yield; Yield Under Intercropping,True
+marketability,Marketability,marketability,core,core trait; drove overall performance in tricot trials of the crop,crop,,,True
+grain_size,Grain size,appearance,required,drove overall performance in tricot trials,crop,0.917,100-Grain Weight; Seed Size,True
+grain_color,Grain colour,appearance,required,essential in 100% of GloMIP TPPs; drove overall performance in tricot trials,crop,1.000,Grain Color,True
+cooking_time,Cooking time,consumption,required,asked by the crop team in the project draft; no tricot data to test it yet,none,0.167,Cooking Time,True
+harvest_labour,Harvest labour,processing,required,asked by the crop team in the project draft; no tricot data to test it yet,none,,,True
+shattering_resistance,Shattering resistance,processing,required,asked by the crop team in the project draft; no tricot data to test it yet,none,,,True
+taste,Taste,consumption,required,asked by the crop team in the project draft; no tricot data to test it yet,none,,,True
+maturity,Maturity,phenology,optional,drove overall performance in tricot trials; essential in 100% of TPPs; asked in the project draft,crop,1.000,Days To Maturity,True
+disease_resistance,Diseases resistance,biotic,optional,drove overall performance in tricot trials; essential in 83% of TPPs; asked in the project draft,crop,0.833,Bacterial Blight Resistance; Cowpea Scab Resistance,True
+pest_resistance,Pest resistance,biotic,optional,drove overall performance in tricot trials; essential in 67% of TPPs; asked in the project draft; covers aphid tolerance; covers bruchid tolerance; covers pod borer damage,crop,0.667,Thrips resistance,True
+biomass_yield,Biomass yield,biomass,optional,essential in 33% of TPPs,none,0.333,Fodder yield,False
+flood_tolerance,Flood tolerance,abiotic,optional,drove overall performance in tricot trials,crop group,,,False
+vigor,Vigor,establishment,optional,drove overall performance in tricot trials; asked in the project draft,crop,,,True
+plant_survival,Plant survival,establishment,optional,drove overall performance in tricot trials; asked in the project draft,crop,,,True
+drought_tolerance,Drought tolerance,abiotic,optional,drove overall performance in tricot trials; essential in 8% of TPPs; asked in the project draft,crop,0.083,Seedling Stage Drought Tolerance; Yield Under Drought,True
+germination,Germination,establishment,optional,drove overall performance in tricot trials; asked in the project draft,crop,,,True
+flowering,Flowering,phenology,optional,drove overall performance in tricot trials,crop,,,False
+replanting,Replanting (supply),establishment,optional,drove overall performance in tricot trials,crop,,,False
+striga_resistance,Striga resistance,biotic,folded,folded into pest resistance (just enough); drove overall performance in tricot trials; essential in 100% of TPPs,crop,1.000,Alectra Resistance; Striga Resistance,False
+aphid_resistance,Aphid tolerance,biotic,folded,folded into pest resistance (just enough); asked by the crop team in the project draft; no tricot data to test it yet,none,1.000,Aphids Damage Score,True
+bruchid_resistance,Bruchid tolerance,biotic,folded,folded into pest resistance (just enough); essential in 67% of GloMIP TPPs; no tricot data yet,none,0.667,Bruchids,False
+pod_borer_resistance,Pod borer damage,biotic,folded,folded into pest resistance (just enough); asked by the crop team in the project draft; no tricot data to test it yet,none,0.167,Maruca damage,True

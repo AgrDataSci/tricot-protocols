@@ -1,0 +1,49 @@
+form,question_id,question_name,question_type,question_desc
+Registration,2290,Consent,question,Are you willingly to accept hosting a tricot trial and provide required information from the trial?
+Registration,199,Participant name,question,Participant name
+Registration,162,Package code,question,Package code
+Registration,206,Point of delivery,question,Please register the GPS location where the seeds were delivered
+Registration,2296,ADM1,question,"Name of administrative zone level 1 (state, province, region, etc)"
+Registration,2297,ADM2,question,"Name of administrative zone level 2 (city, county, town, local govern area, etc)"
+Registration,2298,ADM3,question,"Name of administrative region level 3 (community, village etc)"
+Registration,2635,Gender,question,Please select your gender
+Registration,1548,Age,question,Please indicate your age
+Registration,1547,Telephone,question,Please indicate your telephone number
+Establishment,1736,On time,question,Was your trial package delivered on time?
+Establishment,1530,Planting date,question,Date of trial establishment
+Establishment,1531,Trial GPS,question,The GPS location of the on-farm trial
+Establishment,1536,Previous land use,question,What was the previous land use of the on-farm plot site?
+Establishment,1745,Slope,question,What is the slope of the area you established your tricot trial?
+Establishment,1776,Plot size,question,What was the plot size?
+Establishment,1768,Plot size unit,question,What is the unit used the measure the plot size
+Establishment,1532,Local variety,question,What is the name of the local variety planted in the trial as check?
+Vegetative,1593,Plant damage,question,Did any plant suffer damage during the trial?
+Vegetative,1591,Plant damage how,question,"If any damage, do you know what was the cause for damage in"
+Vegetative,1553,Diseases resistance,ranked trait,Which option is more resistant to diseases?; Which option is more susceptible to diseases?
+Harvest,1542,Harvesting date,question,On which day did you harvest the plot
+Harvest,1606,Plot loss,question,"Did you lose any of your trial plots? If yes, which one?"
+Harvest,2398,Plot loss reason,question,What was the reason for you losing your plot(s)?
+Harvest,1740,Irrigation,question,Did you use an irrigation system on your tricot trial?
+Harvest,1741,Fertilizer,question,Did you use fertilizers on your tricot trial?
+Harvest,1743,Pesticide,question,Did you use pesticides on your tricot trial?
+Harvest,new,Rainfall distribution,question,"How was the rainfall during the season? (steady, intermittent, erratic, no rain)"
+Harvest,new,Temperature,question,"Compared with a normal season, was it warmer, colder or as usual?"
+Harvest,new,Soil quality,question,"How good is the soil of the trial plot? (good, regular, poor)"
+Harvest,new,Soil texture,question,"What is the soil texture of the trial plot? (sand, loam, clay)"
+Harvest,1558,Yield,ranked trait,Which option has the higher yield?; Which option has the lower yield?
+Harvest,1561,Marketability,ranked trait,Which option is easier to sell?; Which option is more difficult to sell?
+Harvest,204,Overall preference,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?"
+Harvest,205,Overall vs Local,ranked trait,"Overall, is A, B, C better or worse than the one that you currently grow?"
+Harvest,1739,Grow again,ranked trait,Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season?
+Harvest,1596,Best why,question,Why do you indicate this option as the best?
+Harvest,1704,Worst why,question,Why you indicated this option as the worst?
+Harvest - Technician (optional),1589,Yield (quantitative),question,The yield of
+Harvest - Technician (optional),1841,Yield unit,question,Which unit did you use to measure the yield?
+Socio-economic,1548,Age,question,Please indicate your age
+Socio-economic,2635,Gender,question,Please select your gender
+Socio-economic,1750,Sell share,question,What share of your {your tricot crop} harvest do you usually sell?
+Socio-economic,1549,Education,question,Please select your highest degree obtained
+Socio-economic,new,Household assets,question,Which of these assets does your household own?
+Socio-economic,new,Land owned,question,How much land does your household own?
+Socio-economic,1550,Civil status,question,Please indicate your civil status
+Socio-economic,1756,Varieties source,question,What is the source of {your tricot crop} seed?

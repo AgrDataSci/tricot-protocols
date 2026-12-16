@@ -1,0 +1,26 @@
+variable,decision,reason,question
+age,obligatory,kept for disaggregation by gender and age; splits farmers' rankings in tricot trials,Age
+farmer_gender,obligatory,kept for disaggregation by gender and age; splits farmers' rankings in tricot trials,Gender
+crop_share_sold,required,splits farmers' rankings in tricot trials,Sell share
+education,required,splits farmers' rankings in tricot trials,Education
+household_assets,required,splits farmers' rankings in tricot trials,Household assets
+land_owned,required,splits farmers' rankings in tricot trials,Land owned
+married,required,splits farmers' rankings in tricot trials,Civil status
+own_seed,required,splits farmers' rankings in tricot trials,Varieties source
+control_production,optional,splits farmers' rankings in tricot trials,Who controls production
+control_seed_exchange,optional,splits farmers' rankings in tricot trials,Who controls seed exchange
+extension_private,optional,splits farmers' rankings in tricot trials,Private extension service
+farming_main_occupation,optional,splits farmers' rankings in tricot trials,Occupation
+group_member,optional,splits farmers' rankings in tricot trials,Member of an organization
+household_type,optional,splits farmers' rankings in tricot trials,Type of household
+income_share_crop,optional,splits farmers' rankings in tricot trials,Income crop sell
+land_available,optional,splits farmers' rankings in tricot trials,Land available
+land_inherited,optional,splits farmers' rankings in tricot trials,Land acquisition
+market_travel_time,optional,splits farmers' rankings in tricot trials,Distance to market
+reads_local_language,optional,splits farmers' rankings in tricot trials,Reading Local Language
+sells_crop,optional,splits farmers' rankings in tricot trials,Ways of selling
+control_sales,drop,splits rankings no more often than chance,Who controls selling
+crop_experience,drop,splits rankings no more often than chance,Experience with the crop
+education_years,drop,splits rankings no more often than chance,Education years
+extension_public,drop,splits rankings no more often than chance,Public extension service
+reads_english,drop,splits rankings no more often than chance,Reading

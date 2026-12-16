@@ -1,0 +1,24 @@
+trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft
+overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop group,,,False
+overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,crop group,,,False
+grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop group,,,False
+yield_rank,Yield,yield,core,core trait; drove overall performance in tricot trials of the crop group,crop group,,,True
+marketability,Marketability,marketability,core,core trait; drove overall performance in tricot trials of the crop group,crop group,,,True
+vigor,Vigor,establishment,required,asked by the crop team in the project draft; tricot data too thin to test it yet,crop group,,,True
+germination,Germination,establishment,required,asked by the crop team in the project draft; tricot data too thin to test it yet,crop group,,,True
+disease_resistance,Diseases resistance,biotic,required,asked by the crop team in the project draft; tricot data too thin to test it yet,crop group,,,True
+drought_tolerance,Drought tolerance,abiotic,required,asked by the crop team in the project draft; no tricot data to test it yet,none,,,True
+flesh_color,Flesh color,appearance,required,asked by the crop team in the project draft; no tricot data to test it yet,none,,,True
+fruit_size,Fruit size,appearance,required,asked by the crop team in the project draft; tricot data too thin to test it yet,crop group,,,True
+plant_survival,Plant survival,establishment,optional,drove overall performance in tricot trials,crop group,,,False
+flowering,Flowering,phenology,optional,asked by the crop team in the project draft; tricot data too thin to test it yet; moved to optional to keep the survey short,crop group,,,True
+fruit_color,Fruit color,appearance,optional,drove overall performance in tricot trials,crop group,,,False
+fruits_per_plant,Fruits per plant,yield_components,optional,asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short,none,,,True
+marketability_storage,Marketability after storage,marketability,optional,asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short,none,,,True
+maturity,Maturity,phenology,optional,asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short,none,,,True
+pest_resistance,Pest resistance,biotic,optional,weak link with overall performance in tricot trials; kept as optional because it covers TPP diseases and pests; covers insect resistance,crop group,,,False
+plant_height_rank,Plant height,architecture,optional,drove overall performance in tricot trials,crop group,,,False
+storability,Storability,processing,optional,asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short,none,,,True
+sweetness,Sweetness,consumption,optional,asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short,none,,,True
+taste,Taste,consumption,optional,asked by the crop team in the project draft; tricot data too thin to test it yet; moved to optional to keep the survey short,crop group,,,True
+insect_resistance,Insect resistance,biotic,folded,folded into pest resistance (just enough); asked by the crop team in the project draft; no tricot data to test it yet,none,,,True

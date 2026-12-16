@@ -1,0 +1,68 @@
+trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft
+overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop group,,,False
+overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,crop group,,,False
+grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop group,,,False
+yield_rank,Yield,yield,core,core trait; drove overall performance in tricot trials of the crop group,crop group,1.000,Bunch Weight; Yield,False
+marketability,Marketability,marketability,core,core trait; drove overall performance in tricot trials of the crop group,crop group,,,False
+plant_height_rank,Plant height,architecture,required,essential in 100% of GloMIP TPPs; drove overall performance in tricot trials of the crop group,crop group,1.000,Bunch Orientation; Plant Girth; Plant Height; Plant Stature,False
+maturity,Maturity,phenology,required,essential in 50% of GloMIP TPPs; drove overall performance in tricot trials of the crop group,crop group,0.500,Time To Harvest,False
+root_size,Root size,yield_components,required,essential in 50% of GloMIP TPPs; drove overall performance in tricot trials of the crop group,crop group,0.500,Finger Circumference; Finger Length; Finger width; Fingers On Hand; Fruit Weight; Number Of Hands,False
+taste,Taste,consumption,required,essential in 50% of GloMIP TPPs; drove overall performance in tricot trials of the crop group,crop group,0.500,Taste,False
+root_number,Root number,yield_components,required,essential in 50% of GloMIP TPPs; drove overall performance in tricot trials of the crop group,crop group,0.500,Number of suckers,False
+root_shape,Root shape,appearance,required,essential in 50% of GloMIP TPPs; drove overall performance in tricot trials of the crop group,crop group,0.500,Finger shape,False
+tuber_quality,Tuber quality,consumption,optional,drove overall performance in tricot trials,crop group,,,False
+flesh_color,Flesh color,appearance,optional,drove overall performance in tricot trials; essential in 100% of TPPs,crop group,1.000,Flesh Color,False
+pest_resistance,Pest resistance,biotic,optional,drove overall performance in tricot trials; essential in 100% of TPPs,crop group,1.000,Radopholus Similis Resistance; Thrips,False
+aroma,Aroma (smell),consumption,optional,essential in 50% of GloMIP TPPs; drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short,crop group,0.500,Aroma,False
+cooking_quality,Cooking quality,consumption,optional,essential in 50% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,0.500,Overall consumer acceptability; Table Quality,False
+storability,Storability,processing,optional,essential in 50% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,0.500,Shelf life (normal conditions); Storage Duration Of Fruits,False
+texture_cooked,Texture after cooking,consumption,optional,essential in 50% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short,none,0.500,Mouth Feel; Texture,False
+skin_color,Skin color,appearance,optional,drove overall performance in tricot trials,crop group,,,False
+color,Colour ,appearance,optional,drove overall performance in tricot trials,crop group,,,False
+swelling_toasting,Swelling of pulp (toasting),processing,optional,drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short,crop group,,,False
+marketability_storage,Marketability after storage,marketability,optional,drove overall performance in tricot trials,crop group,,,False
+softness,Softness (firmness),consumption,optional,drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short,crop group,,,False
+tuber_appearance,Tuber appearance,appearance,optional,drove overall performance in tricot trials,crop group,,,False
+swelling_preparing,Swelling,processing,optional,drove overall performance in tricot trials,crop group,,,False
+vine_yield,Haulm yield (biomass),biomass,optional,drove overall performance in tricot trials,crop group,,,False
+stretchability,Stretchability ,consumption,optional,drove overall performance in tricot trials,crop group,,,False
+disease_resistance,Diseases resistance,biotic,optional,drove overall performance in tricot trials; covers root rot ,crop group,,Fusarium (FoCR1); Fusarium (TR4),False
+drought_tolerance,Drought tolerance,abiotic,optional,drove overall performance in tricot trials,crop group,,Drought Tolerance; Drought tolerance,False
+mouldability,Mouldability,consumption,optional,drove overall performance in tricot trials,crop group,,,False
+ease_of_peeling,Ease of peeling ,processing,optional,drove overall performance in tricot trials,crop group,,Ease of peeling,False
+planting_material_quality,Planting material,establishment,optional,drove overall performance in tricot trials,crop group,,,False
+woody_fibre,Woody fibre,consumption,optional,drove overall performance in tricot trials,crop group,,,False
+canopy_formation,Canopy formation,biomass,optional,drove overall performance in tricot trials,crop group,,,False
+mash_discoloration,Pulp discoloration,processing,optional,drove overall performance in tricot trials,crop group,,,False
+tuber_size,Tuber size,yield_components,optional,drove overall performance in tricot trials,crop group,,,False
+water_release_pressing,Water release during pressing ,processing,optional,drove overall performance in tricot trials,crop group,,,False
+vigor,Vigor,establishment,optional,drove overall performance in tricot trials,crop group,,,False
+stickiness,Stickiness,consumption,optional,drove overall performance in tricot trials,crop group,,,False
+germination,Germination,establishment,optional,drove overall performance in tricot trials,crop group,,,False
+appearance,Appearance,appearance,optional,drove overall performance in tricot trials,crop group,,,False
+branching,Branching,architecture,optional,drove overall performance in tricot trials,crop group,,,False
+fibrousness,Fibrousness,consumption,optional,drove overall performance in tricot trials,crop group,,,False
+gari_dryness,Dryness ,consumption,optional,drove overall performance in tricot trials,crop group,,,False
+gari_heaviness,Heaviness,consumption,optional,drove overall performance in tricot trials,crop group,,,False
+gari_yield,Gari yield ,yield,optional,drove overall performance in tricot trials,crop group,,,False
+mealiness,Mealiness,consumption,optional,drove overall performance in tricot trials,crop group,,,False
+plant_survival,Plant survival,establishment,optional,drove overall performance in tricot trials,crop group,,,False
+root_formation,Root formation,yield_components,optional,drove overall performance in tricot trials,crop group,,,False
+smoothness,Smoothness ,consumption,optional,drove overall performance in tricot trials,crop group,,,False
+weevil_resistance,Pest resistance,biotic,folded,folded into pest resistance (just enough); drove overall performance in tricot trials; essential in 100% of TPPs,crop group,1.000,Weevil Resistance,False
+root_rot_resistance,Root rot ,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials of the crop group,crop group,,,False
+bacterial_wilt_resistance,Bacterial wilt,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials,crop group,,Bacterial Wilt Resistance; Banana Xanthomonas Wilt (BXW) Resistance,False
+pest_disease_resistance,Pests and Diseases,biotic,folded,folded into pest resistance (just enough); drove overall performance in tricot trials,crop group,,,False
+virus_resistance,Virus resistance,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials,crop group,,Banana Bunchy Top Virus (BBTV) Resistance,False
+soil_environment_suitability,Adaptation to soil and environment,abiotic,drop,weak link with overall performance in tricot trials,crop group,,,False
+leaf_retention,Leaf retention,abiotic,drop,farmers rarely told varieties apart,crop group,,,False
+leaf_quality_consumption,Leaf quality consumption,consumption,drop,weak link with overall performance in tricot trials,crop group,,,False
+root_food_content,Root food content,consumption,drop,weak link with overall performance in tricot trials,crop group,,,False
+establishment,Plant establishment,establishment,drop,weak link with overall performance in tricot trials,crop group,,,False
+in_ground_storability,Inground storability,processing,drop,weak link with overall performance in tricot trials,crop group,,,False
+marketability_harvest,Marketability at harvest,marketability,drop,weak link with overall performance in tricot trials,crop group,,,False
+suitability_fufu,Root suitable for Fufu,consumption,drop,weak link with overall performance in tricot trials,crop group,,,False
+virus_symptoms,Virus symptoms,biotic,drop,weak link with overall performance in tricot trials,crop group,,,False
+drought_sensitivity,Drought sensitivity,abiotic,drop,weak link with overall performance in tricot trials,crop group,,,False
+dormancy,Dormancy,phenology,drop,weak link with overall performance in tricot trials,crop group,,,False
+other_damage,Other damage,biotic,drop,weak link with overall performance in tricot trials,crop group,,,False
