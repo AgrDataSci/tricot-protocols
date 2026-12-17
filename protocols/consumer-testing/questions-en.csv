@@ -11,5 +11,6 @@ Registration,8,204,Overall acceptability,ranked trait,"Overall, which option was
 Registration,9,1596,Best why,question,Why did you choose this option as the best?,
 Registration,9,1704,Worst why,question,Why did you choose this option as the worst?,
 Registration,10,new,Overall vs Usual,option comparison,"Is option A, B, C better or worse than the one you usually eat?",better; worse
-Registration,11,new,Product source,select multiple,Where do you usually get {your tricot crop}?,own farm or garden; local market; supermarket; street vendor or restaurant; other
-Registration,11,new,Consumption frequency,select one,How often do you eat {your tricot crop}?,daily; weekly; monthly; rarely; never
+Registration,11,new,Perceived difference,select one,Did you notice a difference between the three samples?,"yes, clearly; yes, slightly; no"
+Registration,12,new,Product source,select multiple,Where do you usually get {your tricot crop}?,own farm or garden; local market; supermarket; street vendor or restaurant; other
+Registration,12,new,Consumption frequency,select one,How often do you eat {your tricot crop}?,daily; weekly; monthly; rarely; never

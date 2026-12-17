@@ -1,0 +1,18 @@
+form,section,question_id,question_name,question_type,question_desc,options
+Registration,1,2290,Consent,question,Are you willing to participate in the tricot trial?,
+Registration,2,162,Package code,question,Package code,
+Registration,3,2635,Gender,question,Please select your gender,
+Registration,3,1548,Age,question,Please indicate your age,
+Registration,4,206,Point of delivery,question,Please register the GPS location where the package was delivered,
+Registration,5,1562,Taste,ranked trait,Which option has the best taste?; Which option has the worst taste?,
+Registration,6,new,Texture,ranked trait,Which sample has the best texture?; Which sample has the worst texture?,
+Registration,7,new,Bitterness,ranked trait,Which sample is the least bitter?; Which sample is the most bitter?,
+Registration,8,new,Fruit size,ranked trait,Which sample has the best fruit size?; Which sample has the worst fruit size?,
+Registration,9,new,Shelf life,ranked trait,Which sample stays fresh the longest?; Which sample spoils the soonest?,
+Registration,10,204,Overall acceptability,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?",
+Registration,11,1596,Best why,question,Why did you choose this option as the best?,
+Registration,11,1704,Worst why,question,Why did you choose this option as the worst?,
+Registration,12,new,Overall vs Usual,option comparison,"Is option A, B, C better or worse than the one you usually eat?",better; worse
+Registration,13,new,Perceived difference,select one,Did you notice a difference between the three samples?,"yes, clearly; yes, slightly; no"
+Registration,14,new,Product source,select multiple,Where do you usually get {your tricot crop}?,own farm or garden; local market; supermarket; street vendor or restaurant; other
+Registration,14,new,Consumption frequency,select one,How often do you eat {your tricot crop}?,daily; weekly; monthly; rarely; never

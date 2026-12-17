@@ -5,7 +5,7 @@ description: Use when asked how to set up, run or survey a tricot or ClimMob on-
 
 # tricot protocols
 
-<!-- version:start -->Skill updated 2026-12-16. 50 protocols in the registry, all data-driven drafts (v2026-12-16), one per crop or crop group plus the core protocol and the consumer tests, with question lists and trait decisions. Seven earlier protocols are retired (`data/retired-protocols.csv`).<!-- version:end -->
+<!-- version:start -->Skill updated 2026-12-16. 55 protocols in the registry, all data-driven drafts (v2026-12-16), one per crop or crop group plus the core protocol and the consumer tests, with question lists and trait decisions. Seven earlier protocols are retired (`data/retired-protocols.csv`).<!-- version:end -->
 
 Standard operating procedures (SOPs) for tricot on-farm trials, developed by Bioversity International with national and CGIAR partners. Each SOP is generated from a ClimMob project template, so the questions in the SOP are the questions farmers answer. Use this skill to tell the user which protocol fits their trial and which questions it asks, and to point them to the template and the citable SOP.
 
@@ -32,6 +32,7 @@ Protocols change as templates are revised. Read the files you need from `https:/
 | `docs/design-rules.md` | The rules that decide what every protocol asks, when and how, and the open decisions |
 | `docs/review-guide.md` | How to review a protocol and record the review in `review.md` |
 | `protocols/<protocol_id>/review.md` | A reviewer's proposed changes to the protocol, where one exists |
+| `data/subproject-profiles.csv` | Traits each PDFF sub-project's mini project names, by protocol, with whether the protocol asks them; forms in `protocols/<id>/profiles/` |
 | `data/retired-protocols.csv` | Retired protocols, each with the protocol that replaces it, the reason and any published DOI |
 | `data/crop-ontology-requests.csv` | Traits asked in the protocols that have no Crop Ontology term yet, to propose to the curators |
 | `data/question-wording-fixes.csv` | Wording fixes for existing ClimMob library questions |
@@ -75,6 +76,7 @@ Then check `protocols.csv` for every protocol of that crop or group, and pick by
 - `variety-testing` is the full SOP for on-farm variety testing and the default.
 - `consumer-testing` is for centralized tasting or market tests with consumers.
 - Each crop has one on-farm protocol. The earlier seed-systems surveys, the sweet potato breeding SOP, the West African cassava protocol and the millet protocol are retired and removed; `data/retired-protocols.csv` names each replacement. Forages keep two protocols, tropical and Nordic, as they are different species.
+- A PDFF sub-project uses its profile: `protocols/<id>/profiles/<sub-project>-questions-en.csv` asks the crop protocol plus the traits its mini project names (consumer tests: the mini project's traits only). See `data/subproject-profiles.csv`.
 - What differs by goal is an optional moment. `Harvest - Technician (optional)` holds the measured data that breeding and seed system goals need (plant population, row layout, weighed yield; root and tuber crops add plants harvested and marketable roots; sweet potato adds foliage yield). Rice has `Nursery (optional)` for transplanted rice.
 - Crops eaten as different products have one post-harvest module per product, and the project uses the module of its product. Banana has dessert and cooking banana and plantain modules; cassava has boiled roots, gari and eba, and fufu. Their traits carry Crop Ontology ids (`co_id`).
 

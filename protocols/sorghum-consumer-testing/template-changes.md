@@ -8,5 +8,6 @@ No ClimMob template yet. Create one from `questions-en.csv`, using the ClimMob l
 - Texture. Which sample has the best texture?; Which sample has the worst texture?
 - Sourness. Which sample has the best sourness?; Which sample has the worst sourness?
 - Overall vs Usual. Is option A, B, C better or worse than the one you usually eat?
+- Perceived difference. Did you notice a difference between the three samples?
 - Product source. Where do you usually get {your tricot crop}?
 - Consumption frequency. How often do you eat {your tricot crop}?

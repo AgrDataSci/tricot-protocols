@@ -1,0 +1,71 @@
+sub_project,country,protocol_id,trait,label,in_protocol
+BEN-FON-TRI-01,Benin,,,"stability of performance (analysis); processing suitability is asked as threshing, dehulling and grain recovery; the consumer test is a visual evaluation of raw grain at markets, without tasting",not ranked
+BEN-FON-TRI-01,Benin,fonio-consumer-testing,appearance,Appearance,"optional, switched on"
+BEN-FON-TRI-01,Benin,fonio-consumer-testing,grain_color,Grain colour,"new, switched on"
+BEN-FON-TRI-01,Benin,fonio-consumer-testing,grain_size,Grain size,"new, switched on"
+BEN-FON-TRI-01,Benin,fonio-consumer-testing,intention_to_buy,Intention to buy,asked
+BEN-FON-TRI-01,Benin,fonio-variety-testing,maturity,Maturity,"optional, switched on"
+BEN-FON-TRI-01,Benin,fonio-variety-testing,lodging_tolerance,Lodging tolerance,"optional, switched on"
+BEN-FON-TRI-01,Benin,fonio-variety-testing,threshability,Threshability,"optional, switched on"
+BEN-FON-TRI-01,Benin,fonio-variety-testing,ease_of_dehulling,Ease of dehulling,"new, switched on"
+BEN-FON-TRI-01,Benin,fonio-variety-testing,grain_recovery,Grain recovery,"new, switched on"
+BEN-JUT-TRI-01,Benin,,,nutritional value (lab); stability of performance (analysis),not ranked
+BEN-JUT-TRI-01,Benin,jutemallow-consumer-testing,sliminess,Sliminess,asked
+BEN-JUT-TRI-01,Benin,jutemallow-consumer-testing,color_cooked,Colour,"optional, switched on"
+BEN-JUT-TRI-01,Benin,jutemallow-consumer-testing,taste,Taste,asked
+BEN-JUT-TRI-01,Benin,jutemallow-consumer-testing,bitterness,Bitterness,"optional, switched on"
+BEN-JUT-TRI-01,Benin,jutemallow-variety-testing,disease_resistance,Diseases resistance,"optional, switched on"
+BEN-JUT-TRI-01,Benin,jutemallow-variety-testing,branching,Branching,"optional, switched on"
+BEN-JUT-TRI-01,Benin,jutemallow-variety-testing,vigor,Vigor,"optional, switched on"
+GHA-AMA-TRI-01,Ghana,,,leaf quality is asked as leaf size and colour,not ranked
+GHA-AMA-TRI-01,Ghana,amaranth-consumer-testing,taste,Taste,asked
+GHA-AMA-TRI-01,Ghana,amaranth-consumer-testing,bitterness,Bitterness,asked
+GHA-AMA-TRI-01,Ghana,amaranth-consumer-testing,texture,Texture,asked
+GHA-AMA-TRI-01,Ghana,amaranth-variety-testing,heat_tolerance,Heat tolerance,"new, switched on"
+GHA-AMA-TRI-01,Ghana,amaranth-variety-testing,pest_resistance,Pest resistance,"optional, switched on"
+GHA-AMA-TRI-01,Ghana,amaranth-variety-testing,disease_resistance,Diseases resistance,"optional, switched on"
+GHA-TUR-TRI-01,Ghana,,,"uniqueness, utilization potential and conservation value (analysis and genebank records)",not ranked
+GHA-TUR-TRI-01,Ghana,turkeyberry-consumer-testing,taste,Taste,asked
+GHA-TUR-TRI-01,Ghana,turkeyberry-consumer-testing,bitterness,Bitterness,asked
+GHA-TUR-TRI-01,Ghana,turkeyberry-consumer-testing,texture,Texture,asked
+GHA-TUR-TRI-01,Ghana,turkeyberry-consumer-testing,fruit_size_raw,Fruit size,"optional, switched on"
+GHA-TUR-TRI-01,Ghana,turkeyberry-consumer-testing,shelf_life,Shelf life,"optional, switched on"
+GHA-TUR-TRI-01,Ghana,turkeyberry-variety-testing,fruits_per_plant,Fruits per plant,"new, switched on"
+GHA-TUR-TRI-01,Ghana,turkeyberry-variety-testing,harvest_labour,Harvest labour,"new, switched on"
+GHA-TUR-TRI-01,Ghana,turkeyberry-variety-testing,vigor,Vigor,"optional, switched on"
+TAN-BAM-TRI-01,Tanzania,,,"cooking time per entry is recorded by the cook, not ranked; stability of performance (analysis)",not ranked
+TAN-BAM-TRI-01,Tanzania,bambaragroundnut-consumer-testing,taste,Taste,asked
+TAN-BAM-TRI-01,Tanzania,bambaragroundnut-consumer-testing,color_cooked,Colour,"optional, switched on"
+TAN-BAM-TRI-01,Tanzania,bambaragroundnut-consumer-testing,texture,Texture,asked
+TAN-BAM-TRI-01,Tanzania,bambaragroundnut-variety-testing,drought_tolerance,Drought tolerance,"optional, switched on"
+TAN-BAM-TRI-01,Tanzania,bambaragroundnut-variety-testing,harvest_labour,Harvest labour,"optional, switched on"
+TAN-BAM-TRI-01,Tanzania,bambaragroundnut-variety-testing,grain_color,Grain colour,"optional, switched on"
+TAN-BAM-TRI-01,Tanzania,bambaragroundnut-variety-testing,taste,Taste,"optional, switched on"
+TAN-JUT-TRI-01,Tanzania,,,"growth rate is folded into vigour; mucilage, iron and zinc (lab); stability of performance (analysis)",not ranked
+TAN-JUT-TRI-01,Tanzania,jutemallow-consumer-testing,sliminess,Sliminess,asked
+TAN-JUT-TRI-01,Tanzania,jutemallow-consumer-testing,aroma,Aroma,"optional, switched on"
+TAN-JUT-TRI-01,Tanzania,jutemallow-consumer-testing,taste,Taste,asked
+TAN-JUT-TRI-01,Tanzania,jutemallow-consumer-testing,bitterness,Bitterness,"optional, switched on"
+TAN-JUT-TRI-01,Tanzania,jutemallow-variety-testing,vigor,Vigor,"optional, switched on"
+TAN-JUT-TRI-01,Tanzania,jutemallow-variety-testing,drought_tolerance,Drought tolerance,"optional, switched on"
+TAN-SWE-TRI-01,Tanzania,,,sweet potato leaves use the standard leafy vegetables consumer test; consumer segments come from the participant profile; perceived nutritional value is not ranked,not ranked
+UGA-AMA-TRI-01,Uganda,,,harvest frequency is counted from the harvest dates; adaptation (analysis with climate data); nutritional quality (lab),not ranked
+UGA-AMA-TRI-01,Uganda,amaranth-consumer-testing,color_cooked,Colour,"optional, switched on"
+UGA-AMA-TRI-01,Uganda,amaranth-consumer-testing,texture,Texture,asked
+UGA-AMA-TRI-01,Uganda,amaranth-consumer-testing,taste,Taste,asked
+UGA-AMA-TRI-01,Uganda,amaranth-variety-testing,vigor,Vigor,"optional, switched on"
+UGA-AMA-TRI-01,Uganda,amaranth-variety-testing,heat_tolerance,Heat tolerance,"new, switched on"
+UGA-JAC-TRI-01,Uganda,,,"fruit size and pulp quality are recorded per mother tree, with its GPS and harvest date; processing suitability needs a processing test; conservation value (analysis)",not ranked
+UGA-JAC-TRI-01,Uganda,jackfruit-consumer-testing,taste,Taste,asked
+UGA-JAC-TRI-01,Uganda,jackfruit-consumer-testing,sweetness,Sweetness,asked
+UGA-JAC-TRI-01,Uganda,jackfruit-consumer-testing,texture,Texture,asked
+UGA-JAC-TRI-01,Uganda,jackfruit-consumer-testing,aroma,Aroma,"optional, switched on"
+UGA-JAC-TRI-01,Uganda,jackfruit-consumer-testing,pulp_color,Pulp colour,"optional, switched on"
+UGA-PUM-TRI-01,Uganda,,,nutritional quality (lab); processing suitability needs a processing test,not ranked
+UGA-PUM-TRI-01,Uganda,pumpkin-consumer-testing,taste,Taste,asked
+UGA-PUM-TRI-01,Uganda,pumpkin-consumer-testing,sweetness,Sweetness,asked
+UGA-PUM-TRI-01,Uganda,pumpkin-consumer-testing,color_cooked,Colour,"optional, switched on"
+UGA-PUM-TRI-01,Uganda,pumpkin-consumer-testing,texture,Texture,asked
+UGA-PUM-TRI-01,Uganda,pumpkin-variety-testing,maturity,Maturity,"optional, switched on"
+UGA-PUM-TRI-01,Uganda,pumpkin-variety-testing,storability,Storability,"optional, switched on"
+UGA-PUM-TRI-01,Uganda,pumpkin-variety-testing,sweetness,Sweetness,"optional, switched on"

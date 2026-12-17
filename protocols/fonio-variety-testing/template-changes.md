@@ -12,3 +12,8 @@ No ClimMob template yet. Create one from `questions-en.csv`, using the ClimMob l
 - Nutritional quality. Which option has the best nutritional quality?; Which option has the worst nutritional quality?
 - Household assets. Which of these assets does your household own?
 - Land owned. How much land does your household own, in hectares?
+
+## Questions for sub-project BEN-FON-TRI-01 to add to the ClimMob library
+
+- Ease of dehulling. Which option is the easiest to dehull?; Which option is the hardest to dehull?
+- Grain recovery. Which option gave the most clean grain after dehulling?; Which option gave the least clean grain after dehulling?

@@ -82,6 +82,7 @@ protocols/<protocol_id>/
 data/tpp/                      GloMIP target product profile traits mapped to tricot traits
 data/trait-questions.csv       ClimMob question for each harmonised trait name
 data/socioeconomic-questions.csv  socio-economic questions asked in every protocol, and why
+data/subproject-profiles.csv   traits each PDFF sub-project names, and its form in protocols/<id>/profiles/
 data/question-wording-fixes.csv  wording fixes for existing ClimMob library questions, to apply once in the library
 data/                          text and figures shared by every SOP
   crops.csv                    crops, aliases, scientific names, crop group and own protocol
@@ -150,6 +151,11 @@ Each crop has one on-farm protocol, used by breeding, seed system and variety re
 | [fonio-consumer-testing](protocols/fonio-consumer-testing) | Small grains | consumer-testing | draft | consumer tests |  |
 | [pigeonpea-consumer-testing](protocols/pigeonpea-consumer-testing) | Grain legumes | consumer-testing | draft | consumer tests |  |
 | [pumpkin-consumer-testing](protocols/pumpkin-consumer-testing) | Fruit vegetables | consumer-testing | draft | consumer tests |  |
+| [jutemallow-consumer-testing](protocols/jutemallow-consumer-testing) | Leafy vegetables | consumer-testing | draft | consumer tests |  |
+| [turkeyberry-consumer-testing](protocols/turkeyberry-consumer-testing) | Fruit vegetables | consumer-testing | draft | consumer tests |  |
+| [bambaragroundnut-consumer-testing](protocols/bambaragroundnut-consumer-testing) | Grain legumes | consumer-testing | draft | consumer tests |  |
+| [jackfruit-consumer-testing](protocols/jackfruit-consumer-testing) | Tree crops | consumer-testing | draft | consumer tests |  |
+| [leafy-vegetables-consumer-testing](protocols/leafy-vegetables-consumer-testing) | Leafy vegetables | consumer-testing | draft | consumer tests |  |
 | [sorghum-consumer-testing](protocols/sorghum-consumer-testing) | Small grains | consumer-testing | draft | consumer tests |  |
 
 Status moves from `draft` (questions built from the evidence, ClimMob template to create or update) to `rendered` (SOPs rendered from the updated ClimMob template and under review) to `published` (standalone Zenodo record with a DOI). Earlier protocols merged into one protocol per crop (the seed-systems surveys, sweet potato breeding, West African cassava, millet) are retired: [data/retired-protocols.csv](data/retired-protocols.csv) names the protocol that replaces each one, and the published sweet potato breeding SOP stays citable at its DOI.

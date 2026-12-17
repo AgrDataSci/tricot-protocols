@@ -45,3 +45,11 @@ Apply these changes to the ClimMob template `amarantemp` on server `1000farms`, 
 - Soil texture. What is the soil texture of the trial plot?
 - Household assets. Which of these assets does your household own?
 - Land owned. How much land does your household own, in hectares?
+
+## Questions for sub-project GHA-AMA-TRI-01 to add to the ClimMob library
+
+- Heat tolerance. Which option is more tolerant to heat?; Which option is more susceptible to heat?
+
+## Questions for sub-project UGA-AMA-TRI-01 to add to the ClimMob library
+
+- Heat tolerance. Which option is more tolerant to heat?; Which option is more susceptible to heat?
