@@ -76,7 +76,7 @@ protocols/<protocol_id>/
   protocol-metadata.xlsx       metadata, crop, authors, funders and plot size
   CHANGELOG.md                 changes between Zenodo versions
   questions-<lang>.csv         questions of the protocol by data collection moment and section (generated)
-  sop/                         rendered SOPs, <protocol_id>-sop-<lang>.docx
+  sop/                         SOPs, <protocol_id>-sop-<lang>.md to read and review, and the same as .docx
   logs/<version>/              ClimMob survey, clean question list and session info of each render
   zenodo-metadata.json         DataCite metadata of the standalone record (generated)
 data/tpp/                      GloMIP target product profile traits mapped to tricot traits

@@ -8,7 +8,7 @@ For a protocol `protocols/<protocol_id>/`:
 
 - `questions-en.csv`, the questions by data collection moment and section, with types and options.
 - `traits.csv`, every trait considered, its decision (`obligatory`, `core`, `required`, `optional`, `folded`, `drop`), the reason in words, the evidence level (`crop`, `crop group`, `none`), the share of GloMIP target product profiles that hold it essential, and whether it was in the crop team's draft.
-- `sop/<protocol_id>-sop-en.docx`, the English SOP.
+- `sop/<protocol_id>-sop-en.md`, the English SOP as GitHub renders it. Review this one: comment on its lines in the pull request. The `.docx` beside it is the same text, built for download.
 - `template-changes.md`, what changes against the current ClimMob template.
 - `drafts/`, the crop team's original drafts, where they exist. Keep their trial design, timing and partner text for the project's own SOP.
 

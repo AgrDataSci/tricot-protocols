@@ -40,7 +40,7 @@ Protocols change as templates are revised. Read the files you need from `https:/
 | `data/tpp/glomip-tpp-traits.csv` | GloMIP target product profile traits mapped to traits farmers can rank |
 | `protocols/<protocol_id>/README.md` | Protocol card with status, languages, DOI and purpose |
 | `protocols/<protocol_id>/protocol-metadata.xlsx` | Plot size, planting material, authors and funders |
-| `protocols/<protocol_id>/sop/` | The rendered SOP documents, `<protocol_id>-sop-<lang>.docx` |
+| `protocols/<protocol_id>/sop/` | The SOP documents, `<protocol_id>-sop-<lang>.md` (read and review this one) and the same text as `.docx` |
 
 Question files have the columns `form` (the data collection moment), `section` (a number, one screen in ODK Collect; each ranked trait has its own, other questions are grouped by theme, at most four a screen; numbers only, as ClimMob does not translate section names), `question_id` (the ClimMob question ID), `question_name`, `question_type`, `question_desc` and `options`. A `ranked trait` is a question farmers answer by ranking the three options, and its description gives the positive and the negative statement. A `question` is any other question from the ClimMob library, whose answer type ClimMob already defines. New questions carry their answer type (`select one`, `select multiple`, `decimal`, `option comparison`) and their options, separated by semicolons.
 
