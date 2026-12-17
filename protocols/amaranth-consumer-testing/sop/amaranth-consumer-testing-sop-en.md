@@ -3,7 +3,7 @@
 Version: v2026-12-16 (data-driven draft)  
 Crop: leafy amaranth  
 Protocol ID: amaranth-consumer-testing  
-Authors: Sognigbé N'Danikou, Abdul Shango, Lys Aglingo, Mathieu Ayenan, Almendra Cremaschi (DataCurator), Marie-Angélique Laporte (DataManager), Kauê de Sousa (Editor)  
+Authors: Sognigbé N'Danikou, Lys Aglingo, Mathieu Ayenan, Almendra Cremaschi (DataCurator), Marie-Angélique Laporte (DataManager), Kauê de Sousa (Editor)  
 Institution: World Vegetable Center, Bioversity International  
 DOI: cite the tricot protocols collection, 10.5281/zenodo.18428279
 
