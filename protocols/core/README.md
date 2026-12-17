@@ -3,28 +3,37 @@
 | Field | Value |
 |---|---|
 | Protocol ID | `core` |
-| Status | placeholder |
-| Crop | any |
+| Status | draft |
+| Crop | any crop |
+| Crop group | all |
 | Use case | core |
 | Region | global |
-| ClimMob template | `CoreTemp` on server `1000farms` |
-| Languages | To be defined |
+| ClimMob template | `CoreTemp` on server `1000farms`, to update |
+| Version | v2026-12-16, data-driven |
+| Evidence level | none, crop agnostic |
+| Languages | en |
 | DOI (all versions) | Not yet published |
 | Part of | [tricot protocols collection](https://doi.org/10.5281/zenodo.18428279) |
 
 ## Purpose
 
-For on-farm trials without a defined crop.
+On-farm testing of any crop with the tricot approach. The survey asks only what drives farmers' choice, aligned with the target product profiles of the crop.
 
-<!-- Complete with who runs this trial and which decision it informs. -->
+## Traits asked
 
-## Traits and data collection moments
+| Trait | Decision | Reason |
+|---|---|---|
+| Overall preference | Obligatory | obligatory in every tricot protocol |
+| Overall vs Local | Obligatory | obligatory in every tricot protocol |
+| Grow again | Obligatory | obligatory in every tricot protocol |
+| Yield | Core | core trait of every tricot protocol; check it against the crop or crop group protocol |
+| Marketability | Core | core trait of every tricot protocol; check it against the crop or crop group protocol |
 
-<!-- Generated from the ClimMob template on each render. See the latest file in logs/. -->
+All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.
 
 ## To do
 
-- [ ] Fill `protocol-metadata.xlsx` (sheets metadata, crop, authors, funders, plotsize)
-- [ ] Check the ClimMob template and add the language columns it supports
-- [ ] Render the SOP with `script/01-render-protocols.R` and review the documents in `sop/`, then convert them with `script/02-render-pdf.R`
-- [ ] Publish on Zenodo as a standalone record, add the concept DOI to `protocols.csv`, set status to published
+- [ ] Review the traits and the questions with the crop team
+- [ ] Apply `template-changes.md` in ClimMob and re-render with `script/01-render-protocols.R`
+- [ ] Confirm plot size and planting material in `protocol-metadata.xlsx`
+- [ ] Translate and publish on Zenodo

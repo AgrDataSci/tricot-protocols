@@ -1,7 +1,11 @@
 crop_group,label,default_protocol_id,notes
-cereals,Cereals,maize-variety-testing,
-small-grains,Small grains,millet-variety-testing,Finger and pearl millet and other small grains such as fonio and teff; sorghum has its own protocol
-legumes,Legumes,bean-variety-testing,Grain legumes; cowpea groundnut and pigeonpea have their own protocols
-rtb,"Roots, tubers and bananas",cassava-variety-testing,Vegetatively propagated crops; plot size and planting material differ between crops
-leafy-vegetables,Leafy vegetables,amaranth-variety-testing,Crops harvested for their leaves
-forages,Forages,forages-variety-testing-tropics,Use the Nordic protocol for Nordic conditions
+cereals,Cereals,cereals-variety-testing,
+small-grains,Small grains,small-grains-variety-testing,
+legumes,Grain legumes,legumes-variety-testing,
+rtb,"Roots, tubers and bananas",rtb-variety-testing,
+leafy-vegetables,Leafy vegetables,leafy-vegetables-variety-testing,
+fruit-vegetables,Fruit vegetables,fruit-vegetables-variety-testing,
+root-bulb-vegetables,Root and bulb vegetables,root-bulb-vegetables-variety-testing,
+oilseeds-spices,Oilseeds and spices,oilseeds-spices-variety-testing,
+tree-crops,Tree crops,tree-crops-variety-testing,
+forages,Forages,forages-variety-testing-tropics,

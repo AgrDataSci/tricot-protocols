@@ -3,26 +3,47 @@
 | Field | Value |
 |---|---|
 | Protocol ID | `pigeonpea-variety-testing` |
-| Status | placeholder |
+| Status | draft |
 | Crop | pigeonpea |
+| Crop group | Grain legumes |
 | Use case | variety-testing |
 | Region | global |
-| ClimMob template | `pigeonpea` on server `1000farms` |
-| Languages | To be defined |
+| ClimMob template | `pigeonpea` on server `1000farms`, to update |
+| Version | v2026-12-16, data-driven |
+| Evidence level | crop group |
+| Languages | en |
 | DOI (all versions) | Not yet published |
 | Part of | [tricot protocols collection](https://doi.org/10.5281/zenodo.18428279) |
 
 ## Purpose
 
-<!-- Two or three sentences. Who runs this trial, which decision it informs, how it differs from the related protocols. -->
+On-farm testing of pigeonpea with the tricot approach. The survey asks only what drives farmers' choice, aligned with the target product profiles of the crop.
 
-## Traits and data collection moments
+## Traits asked
 
-<!-- Generated from the ClimMob template on each render. See the latest file in logs/. -->
+| Trait | Decision | Reason |
+|---|---|---|
+| Overall preference | Obligatory | obligatory in every tricot protocol |
+| Overall vs Local | Obligatory | obligatory in every tricot protocol |
+| Grow again | Obligatory | obligatory in every tricot protocol |
+| Yield | Core | core trait; drove overall performance in tricot trials of the crop group |
+| Marketability | Core | core trait; drove overall performance in tricot trials of the crop group |
+| Grain size | Required | drove overall performance in tricot trials of the crop group |
+| Diseases resistance | Required | drove overall performance in tricot trials of the crop group |
+| Grain colour | Required | essential in 62% of GloMIP TPPs; drove overall performance in tricot trials of the crop group |
+| Pods per plant | Required | essential in 62% of GloMIP TPPs; drove overall performance in tricot trials of the crop group |
+| Seeds per pod | Required | drove overall performance in tricot trials of the crop group |
+| Threshability | Required | essential in 62% of GloMIP TPPs; no tricot data yet |
+
+All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.
+
+## Project drafts
+
+`drafts/` holds the guiding SOP that Almendra Cremaschi drafted for a PDFF or BOLD sub-project (December 2026), with its trial design, timing and partner details marked [TBC]. Its trait list was one input of this version. Where the draft and `questions-en.csv` differ, the questions here follow the evidence; keep the draft's design text for the project's own SOP.
 
 ## To do
 
-- [ ] Fill `protocol-metadata.xlsx` (sheets metadata, crop, authors, funders, plotsize)
-- [ ] Check the ClimMob template and add the language columns it supports
-- [ ] Render the SOP with `script/01-render-protocols.R` and review the documents in `sop/`, then convert them with `script/02-render-pdf.R`
-- [ ] Publish on Zenodo as a standalone record, add the concept DOI to `protocols.csv`, set status to published
+- [ ] Review the traits and the questions with the crop team
+- [ ] Apply `template-changes.md` in ClimMob and re-render with `script/01-render-protocols.R`
+- [ ] Confirm plot size and planting material in `protocol-metadata.xlsx`
+- [ ] Translate and publish on Zenodo

@@ -1,6 +1,6 @@
 # tricot protocols
 
-> Standard operating procedures for tricot on-farm trials, generated from ClimMob templates, with the questions of each protocol in five languages and a crop lookup that falls back to crop groups.
+> Standard operating procedures for tricot on-farm trials and consumer tests. Each protocol asks the traits that drove farmers' choice in ten years of tricot data, aligned with GloMIP target product profiles, with a crop lookup that falls back to crop groups and a core protocol.
 
 Write maniva and tricot in lowercase, always, including at the start of a sentence. tricot stands for triadic comparison of technology options.
 
@@ -11,6 +11,10 @@ Read SKILL.md before answering. It routes a crop to its protocol and explains th
 - [SKILL.md](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/SKILL.md): how to find the protocol for a crop and answer which questions it uses
 - [AGENTS.md](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/AGENTS.md): short instructions for AI agents
 - [protocols.csv](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/protocols.csv): registry of protocols, ClimMob templates and DOIs
+- [README.md](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/README.md): how the questions are chosen, with two summary figures
+- [docs/design-rules.md](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/docs/design-rules.md): the rules that decide what every protocol asks, when and how
+- [docs/review-guide.md](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/docs/review-guide.md): how to review a protocol and record the review
+- [data/socioeconomic-questions.csv](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/data/socioeconomic-questions.csv): socio-economic questions asked in every protocol, and why
 - [data/crops.csv](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/data/crops.csv): crops, aliases and crop groups
 - [data/crop-groups.csv](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/data/crop-groups.csv): crop groups and their default protocol
 - [version.json](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/version.json): version and commit SHA of the current files
@@ -21,3 +25,4 @@ Read SKILL.md before answering. It routes a crop to its protocol and explains th
 - [tricot-knowledge-base](https://raw.githubusercontent.com/AgrDataSci/tricot-knowledge-base/main/SKILL.md): the published evidence, as verified paper cards
 - [tricot-data](https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/SKILL.md): the open trial data, one file per trial and three Parquet tables for questions across trials
 - [tricot-workshop](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/SKILL.md): workshop materials on designing trials with farmers and consumers
+- [tricot-analysis-workflows](https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/SKILL.md): the analytical approach behind the trait decisions (which-traits-drive-preference)

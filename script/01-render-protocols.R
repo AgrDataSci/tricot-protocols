@@ -22,10 +22,11 @@ user = "bioversity"
 
 registry = read.csv("protocols.csv", na.strings = "")
 
-ids = NULL # NULL renders every protocol that is not a placeholder
+ids = NULL # NULL renders every protocol with a ClimMob template that is not superseded
 
 if (is.null(ids)) {
-  registry = registry[registry$status != "placeholder", ]
+  registry = registry[!registry$status %in% c("placeholder", "superseded") &
+                         !is.na(registry$climmob_project_code), ]
 } else {
   registry = registry[registry$protocol_id %in% ids, ]
 }

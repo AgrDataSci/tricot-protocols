@@ -35,13 +35,32 @@ You need no installation and no code.
 2. Paste it into Claude or ChatGPT, on the website or the phone app. These are the assistants we test maniva with. Gemini and Copilot give weaker answers for now, and others such as DeepSeek are untested. If you try one, [tell us how it went](https://forms.gle/iJqjqCWhWVify6mH6).
 3. Ask your question in your own words, for example "Which questions should I ask farmers in a cowpea tricot trial?"
 
-The assistant finds the protocol for your crop, or the one for its crop group, and lists the questions to ask farmers and when. To keep the answer to the protocols, paste this repository's link instead, `https://github.com/AgrDataSci/tricot-protocols`. The [glossary](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md) explains words such as protocol, SOP and ClimMob.
+The assistant finds the protocol for your crop, or the one for its crop group, and lists the questions to ask farmers and when, with the evidence behind each question. To keep the answer to the protocols, paste this repository's link instead, `https://github.com/AgrDataSci/tricot-protocols`. The [glossary](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md) explains words such as protocol, SOP and ClimMob.
 
 **AI assistants.** Read [`AGENTS.md`](AGENTS.md), then [`SKILL.md`](SKILL.md).
 
 ---
 
 *The rest of this page is for people who work with the files and code directly.*
+
+## How the questions are chosen
+
+The protocols are data-driven, ask just enough, and align with target product profiles. The trait sets come from an analysis of ten years of tricot trials in tricot-data (733 trials, 131,281 farms, 59 crops), which asked which traits drove farmers' overall choice and which farmer and plot characteristics split their rankings.
+
+- **Obligatory.** Overall performance, overall versus the farmer's own variety and grow again are asked in every protocol.
+- **Core.** Yield and marketability are asked in every on-farm protocol. Consumer tests ask intention to buy, the consumer counterpart of marketability.
+- **Crop or crop group.** Every other trait is crop or crop-group specific. It stays when the trials of that crop, or of its crop group, show that it drove overall choice, or when a GloMIP target product profile holds it essential. A trait that drives choice in one region of the crop but not in another is optional.
+- **Crop agnostic.** Only the socio-economic and plot questions are the same for every crop. They are the ones that split farmers' rankings into distinct groups in more trials than chance would.
+
+![Trait stability within crop groups](docs/figures/trait-stability-by-crop-group.png)
+
+Within each crop group, yield and taste drive farmers' overall choice on every continent with data, while other traits hold in some regions only.
+
+![Socio-economic and plot variables that split the rankings](docs/figures/socioeconomic-splits.png)
+
+Season, soil and a few household variables split the rankings; most farmer characteristics do not.
+
+Each protocol's `traits.csv` gives the decision for every trait considered and the reason in words. The full set of rules, including consumer tests, crops harvested more than once, form sections and question wording, is in [docs/design-rules.md](docs/design-rules.md). The full analysis is in preparation for publication and will be linked here once it is out.
 
 ## How the repository is organised
 
@@ -51,52 +70,89 @@ version.json                   version and commit, stamped on every push to main
 protocols.csv                  registry, one row per protocol, the single source of truth
 protocols/<protocol_id>/
   README.md                    protocol card with status, ClimMob template, DOI and languages
+  traits.csv                   every trait considered, its decision (obligatory, core, required, optional, folded, drop) and why
+  template-changes.md          what to change in the ClimMob template
+  drafts/                      project drafts that fed the protocol, when there are any
   protocol-metadata.xlsx       metadata, crop, authors, funders and plot size
   CHANGELOG.md                 changes between Zenodo versions
-  questions-<lang>.csv         questions of the protocol by data collection moment (generated)
+  questions-<lang>.csv         questions of the protocol by data collection moment and section (generated)
   sop/                         rendered SOPs, <protocol_id>-sop-<lang>.docx
   logs/<version>/              ClimMob survey, clean question list and session info of each render
   zenodo-metadata.json         DataCite metadata of the standalone record (generated)
+data/tpp/                      GloMIP target product profile traits mapped to tricot traits
+data/trait-questions.csv       ClimMob question for each harmonised trait name
+data/socioeconomic-questions.csv  socio-economic questions asked in every protocol, and why
+data/question-wording-fixes.csv  wording fixes for existing ClimMob library questions, to apply once in the library
 data/                          text and figures shared by every SOP
   crops.csv                    crops, aliases, scientific names, crop group and own protocol
   crop-groups.csv              crop groups and their default protocol
 metadata/                      metadata of the collection record
 script/                        rendering and metadata scripts
-docs/                          paper describing the repository
+docs/                          design rules, review guide, paper describing the repository; figures/ holds the two summary figures
 ```
 
-Protocol IDs follow `<crop>-<use case>[-<region>]`. The use cases are
+Each crop has one on-farm protocol, used by breeding, seed system and variety release projects alike. What differs by goal is an optional moment, such as the technician measurements for breeding and seed system goals, and crops eaten as different products (banana, cassava) have one post-harvest module per product. Protocol IDs follow `<crop>-<use case>[-<region>]`. The use cases are
 
 - `variety-testing`, the full SOP for on-farm variety testing
-- `seed-systems`, a shorter survey for seed system projects
-- `breeding`, on-farm variety testing designed around a breeding pipeline
+- `consumer-testing`, centralized tasting or market tests with consumers
 - `core`, on-farm trials without a defined crop
 
 ## Protocols
 
-| Protocol | ClimMob template | Status | DOI |
-|---|---|---|---|
-| [sweetpotato-breeding](protocols/sweetpotato-breeding) | `sweetpotat` | published | [10.5281/zenodo.20525269](https://doi.org/10.5281/zenodo.20525269) |
-| [sorghum-variety-testing](protocols/sorghum-variety-testing) | `sorghum` | rendered | |
-| [amaranth-variety-testing](protocols/amaranth-variety-testing) (leafy amaranth) | `amarantemp` | placeholder | |
-| [bean-variety-testing](protocols/bean-variety-testing) | `beantempl` | placeholder | |
-| [cassava-variety-testing](protocols/cassava-variety-testing) | `cassavtemp` | placeholder | |
-| [cassava-variety-testing-west-africa](protocols/cassava-variety-testing-west-africa) | `casstempWA` | placeholder | |
-| [cowpea-variety-testing](protocols/cowpea-variety-testing) | `cowpea` | placeholder | |
-| [forages-variety-testing-nordic](protocols/forages-variety-testing-nordic) | `foragenort` | placeholder | |
-| [forages-variety-testing-tropics](protocols/forages-variety-testing-tropics) | `foragetemp` | placeholder | |
-| [groundnut-variety-testing](protocols/groundnut-variety-testing) | `groundnut` | placeholder | |
-| [maize-variety-testing](protocols/maize-variety-testing) | `maizetempl` | placeholder | |
-| [millet-variety-testing](protocols/millet-variety-testing) (finger, pearl and other small grains) | `millet` | placeholder | |
-| [pigeonpea-variety-testing](protocols/pigeonpea-variety-testing) | `pigeonpea` | placeholder | |
-| [potato-variety-testing](protocols/potato-variety-testing) | `potato` | placeholder | |
-| [bean-seed-systems](protocols/bean-seed-systems) | `beanshort` | placeholder | |
-| [maize-seed-systems](protocols/maize-seed-systems) | `maizeshort` | placeholder | |
-| [potato-seed-systems](protocols/potato-seed-systems) | `potatshort` | placeholder | |
-| [rice-seed-systems](protocols/rice-seed-systems) | `riceshort` | placeholder | |
-| [core](protocols/core) | `CoreTemp` | placeholder | |
+| Protocol | Crop group | Use case | Status | Evidence | DOI |
+|---|---|---|---|---|---|
+| [maize-variety-testing](protocols/maize-variety-testing) | Cereals | variety-testing | draft | crop |  |
+| [rice-variety-testing](protocols/rice-variety-testing) | Cereals | variety-testing | draft | crop |  |
+| [wheat-variety-testing](protocols/wheat-variety-testing) | Cereals | variety-testing | draft | crop |  |
+| [barley-variety-testing](protocols/barley-variety-testing) | Cereals | variety-testing | draft | crop |  |
+| [sorghum-variety-testing](protocols/sorghum-variety-testing) | Small grains | variety-testing | draft | crop |  |
+| [pearlmillet-variety-testing](protocols/pearlmillet-variety-testing) | Small grains | variety-testing | draft | crop |  |
+| [bean-variety-testing](protocols/bean-variety-testing) | Grain legumes | variety-testing | draft | crop |  |
+| [groundnut-variety-testing](protocols/groundnut-variety-testing) | Grain legumes | variety-testing | draft | crop |  |
+| [chickpea-variety-testing](protocols/chickpea-variety-testing) | Grain legumes | variety-testing | draft | crop |  |
+| [fababean-variety-testing](protocols/fababean-variety-testing) | Grain legumes | variety-testing | draft | crop |  |
+| [lentil-variety-testing](protocols/lentil-variety-testing) | Grain legumes | variety-testing | draft | crop group |  |
+| [soybean-variety-testing](protocols/soybean-variety-testing) | Grain legumes | variety-testing | draft | crop group |  |
+| [cowpea-variety-testing](protocols/cowpea-variety-testing) | Grain legumes | variety-testing | draft | crop |  |
+| [pigeonpea-variety-testing](protocols/pigeonpea-variety-testing) | Grain legumes | variety-testing | draft | crop group |  |
+| [cassava-variety-testing](protocols/cassava-variety-testing) | Roots, tubers and bananas | variety-testing | draft | crop |  |
+| [sweetpotato-variety-testing](protocols/sweetpotato-variety-testing) | Roots, tubers and bananas | variety-testing | draft | crop |  |
+| [potato-variety-testing](protocols/potato-variety-testing) | Roots, tubers and bananas | variety-testing | draft | crop |  |
+| [yam-variety-testing](protocols/yam-variety-testing) | Roots, tubers and bananas | variety-testing | draft | crop group |  |
+| [banana-variety-testing](protocols/banana-variety-testing) | Roots, tubers and bananas | variety-testing | draft | crop group |  |
+| [forages-variety-testing-tropics](protocols/forages-variety-testing-tropics) | Forages | variety-testing | draft | crop group |  |
+| [forages-variety-testing-nordic](protocols/forages-variety-testing-nordic) | Forages | variety-testing | draft | crop group |  |
+| [amaranth-variety-testing](protocols/amaranth-variety-testing) | Leafy vegetables | variety-testing | draft | crop |  |
+| [jutemallow-variety-testing](protocols/jutemallow-variety-testing) | Leafy vegetables | variety-testing | draft | crop group |  |
+| [bambaragroundnut-variety-testing](protocols/bambaragroundnut-variety-testing) | Grain legumes | variety-testing | draft | crop group |  |
+| [chayote-variety-testing](protocols/chayote-variety-testing) | Fruit vegetables | variety-testing | draft | crop group |  |
+| [fingermillet-variety-testing](protocols/fingermillet-variety-testing) | Small grains | variety-testing | draft | crop |  |
+| [fonio-variety-testing](protocols/fonio-variety-testing) | Small grains | variety-testing | draft | crop group |  |
+| [horsegram-variety-testing](protocols/horsegram-variety-testing) | Grain legumes | variety-testing | draft | crop group |  |
+| [jackfruit-variety-testing](protocols/jackfruit-variety-testing) | Tree crops | variety-testing | draft | none |  |
+| [peachpalm-variety-testing](protocols/peachpalm-variety-testing) | Tree crops | variety-testing | draft | none |  |
+| [pumpkin-variety-testing](protocols/pumpkin-variety-testing) | Fruit vegetables | variety-testing | draft | crop group |  |
+| [turkeyberry-variety-testing](protocols/turkeyberry-variety-testing) | Fruit vegetables | variety-testing | draft | crop group |  |
+| [wingedbean-variety-testing](protocols/wingedbean-variety-testing) | Grain legumes | variety-testing | draft | crop group |  |
+| [cereals-variety-testing](protocols/cereals-variety-testing) | Cereals | variety-testing | draft | crop group |  |
+| [small-grains-variety-testing](protocols/small-grains-variety-testing) | Small grains | variety-testing | draft | crop group |  |
+| [legumes-variety-testing](protocols/legumes-variety-testing) | Grain legumes | variety-testing | draft | crop group |  |
+| [rtb-variety-testing](protocols/rtb-variety-testing) | Roots, tubers and bananas | variety-testing | draft | crop group |  |
+| [leafy-vegetables-variety-testing](protocols/leafy-vegetables-variety-testing) | Leafy vegetables | variety-testing | draft | crop group |  |
+| [fruit-vegetables-variety-testing](protocols/fruit-vegetables-variety-testing) | Fruit vegetables | variety-testing | draft | crop group |  |
+| [root-bulb-vegetables-variety-testing](protocols/root-bulb-vegetables-variety-testing) | Root and bulb vegetables | variety-testing | draft | crop group |  |
+| [oilseeds-spices-variety-testing](protocols/oilseeds-spices-variety-testing) | Oilseeds and spices | variety-testing | draft | crop group |  |
+| [tree-crops-variety-testing](protocols/tree-crops-variety-testing) | Tree crops | variety-testing | draft | none |  |
+| [core](protocols/core) | all | core | draft | none, crop agnostic |  |
+| [consumer-testing](protocols/consumer-testing) | all | consumer-testing | draft | consumer tests |  |
+| [amaranth-consumer-testing](protocols/amaranth-consumer-testing) | Leafy vegetables | consumer-testing | draft | consumer tests |  |
+| [fingermillet-consumer-testing](protocols/fingermillet-consumer-testing) | Small grains | consumer-testing | draft | consumer tests |  |
+| [fonio-consumer-testing](protocols/fonio-consumer-testing) | Small grains | consumer-testing | draft | consumer tests |  |
+| [pigeonpea-consumer-testing](protocols/pigeonpea-consumer-testing) | Grain legumes | consumer-testing | draft | consumer tests |  |
+| [pumpkin-consumer-testing](protocols/pumpkin-consumer-testing) | Fruit vegetables | consumer-testing | draft | consumer tests |  |
+| [sorghum-consumer-testing](protocols/sorghum-consumer-testing) | Small grains | consumer-testing | draft | consumer tests |  |
 
-Status moves from `placeholder` (folder ready, metadata to fill) to `rendered` (SOPs generated and under review) to `published` (standalone Zenodo record with a DOI).
+Status moves from `draft` (questions built from the evidence, ClimMob template to create or update) to `rendered` (SOPs rendered from the updated ClimMob template and under review) to `published` (standalone Zenodo record with a DOI). Earlier protocols merged into one protocol per crop (the seed-systems surveys, sweet potato breeding, West African cassava, millet) are retired: [data/retired-protocols.csv](data/retired-protocols.csv) names the protocol that replaces each one, and the published sweet potato breeding SOP stays citable at its DOI.
 
 ## Publishing on Zenodo
 
@@ -112,10 +168,14 @@ Always cite the concept DOI, never a version DOI.
 
 ## Adding a protocol
 
-1. Create the project template on ClimMob.
-2. Add a row to `protocols.csv` with the template code, and link the crop in `data/crops.csv`.
-3. Copy a placeholder folder from `protocols/` and rename it to the new protocol ID.
+1. Ask the maintainers to add the protocol. Draft protocols are generated from the trait evidence, which stays private until it is published, and the build writes the folder, `traits.csv`, `questions-en.csv` and the English SOP.
+2. Create the project template on ClimMob from `questions-en.csv`, one ClimMob section per `section`, named by its number only, so each becomes one screen in ODK Collect in every language.
+3. Add the template code to `protocols.csv`, then render from ClimMob with `script/01-render-protocols.R`.
 4. Follow the steps under Publishing on Zenodo.
+
+## Review
+
+The protocols of version v2026-12-16 are drafts under review with the crop teams. To review one, follow [docs/review-guide.md](docs/review-guide.md): check its questions, traits and SOP, and write your proposals in `protocols/<protocol_id>/review.md` in a pull request. The maintainers apply them and rebuild.
 
 ## Contribute
 

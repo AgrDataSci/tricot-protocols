@@ -1,0 +1,6 @@
+trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft,co_id
+overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,"none, crop agnostic",,,,
+overall_performance_vs_local,Overall vs Local,overall,obligatory,obligatory in every tricot protocol,"none, crop agnostic",,,,
+grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,"none, crop agnostic",,,,
+yield_rank,Yield,yield,core,core trait of every tricot protocol; check it against the crop or crop group protocol,"none, crop agnostic",,,,
+marketability,Marketability,marketability,core,core trait of every tricot protocol; check it against the crop or crop group protocol,"none, crop agnostic",,,,
