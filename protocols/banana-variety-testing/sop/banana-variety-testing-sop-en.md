@@ -3,8 +3,8 @@
 Version: v2026-12-16 (data-driven draft)  
 Crop: banana and plantain  
 Protocol ID: banana-variety-testing  
-Authors: Almendra Cremaschi (DataCurator), Marie-Angélique Laporte (DataManager), Kauê de Sousa (Editor)  
-Institution: Bioversity International  
+Authors: Lucile Toniutti, Lewis Machida, Almendra Cremaschi (DataCurator), Marie-Angélique Laporte (DataManager), Kauê de Sousa (Editor)  
+Institution: Centre de coopération internationale en recherche agronomique pour le développement; Bioversity International  
 DOI: cite the tricot protocols collection, 10.5281/zenodo.18428279
 
 ## Introduction
