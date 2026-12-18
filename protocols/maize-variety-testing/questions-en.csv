@@ -34,7 +34,7 @@ Harvest,5,1558,Yield,ranked trait,Which option has the higher yield?; Which opti
 Harvest,6,1561,Marketability,ranked trait,Which option is easier to sell?; Which option is more difficult to sell?,
 Harvest,7,1560,Grain colour,ranked trait,Which option has the best grain/seed colour for the target market?; Which option has the worst grain/seed colour for the target market?,
 Harvest,8,1789,Cob size,ranked trait,Which option has the best cob size?; Which option has the worst cob size?,
-Harvest,9,2212,Grain quality,ranked trait,Which option has the best grain quality?; Which option has the worst grain quality?,
+Harvest,9,4363,Grain quality,ranked trait,Which variety had the best grain quality?; Which variety had the poorest grain quality?,
 Post-harvest,1,1562,Taste,ranked trait,Which option has the best taste?; Which option has the worst taste?,
 Post-harvest,2,new,Flour baking quality,ranked trait,Which option has the best flour baking quality?; Which option has the worst flour baking quality?,
 Post-harvest,3,204,Overall preference,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?",

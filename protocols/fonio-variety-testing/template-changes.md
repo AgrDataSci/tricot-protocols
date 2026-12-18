@@ -15,5 +15,4 @@ No ClimMob template yet. Create one from `questions-en.csv`, using the ClimMob l
 
 ## Questions for sub-project BEN-FON-TRI-01 to add to the ClimMob library
 
-- Ease of dehulling. Which option is the easiest to dehull?; Which option is the hardest to dehull?
 - Grain recovery. Which option gave the most clean grain after dehulling?; Which option gave the least clean grain after dehulling?

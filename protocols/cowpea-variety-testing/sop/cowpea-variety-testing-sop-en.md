@@ -115,7 +115,7 @@ Table 4. Harvest questions
 | 7 | Grain size | Which option has the best grain/seed size for the target market?; Which option has the worst grain/seed size for the target market? | ranked trait |  | 1559 |
 | 8 | Grain colour | Which option has the best grain/seed colour for the target market?; Which option has the worst grain/seed colour for the target market? | ranked trait |  | 1560 |
 | 9 | Harvest labour | Which option is the easiest to harvest?; Which option is the most difficult to harvest? | ranked trait |  | 1582 |
-| 10 | Shattering resistance | Which option has the best shattering (resistance to shattering)?; Which option has the worst shattering (resistance to shattering)? | ranked trait |  | 2581 |
+| 10 | Shattering resistance | Which option has the best shattering?; Which option has the worst shattering? | ranked trait |  | 2581 |
 
 ### Post-harvest
 

@@ -94,7 +94,7 @@ Table 3. Vegetative questions
 | 1 | Plant damage | Did any plant suffer damage during the trial? | question |  | 1593 |
 | 1 | Plant damage how | If any damage, do you know what was the cause for damage in | question |  | 1591 |
 | 2 | Drought tolerance | Which option is more tolerant to drought?; Which option is more susceptible to drought? | ranked trait |  | 1555 |
-| 3 | Lodging tolerance | Which option has the best crop lodging (tolerance to lodging)?; Which option has the worst crop lodging (tolerance to lodging)? | ranked trait |  | 1788 |
+| 3 | Lodging tolerance | Which option is more resistant to crop lodging?; Which option is more susceptible to crop lodging? | ranked trait |  | 1788 |
 
 ### Harvest
 
@@ -179,7 +179,7 @@ Every trait considered for this protocol, with the decision and the reason. TPP 
 | Maturity | Optional | 98% | drove overall performance in tricot trials but is weak in Southern Asia; ask it where it applies |
 | Threshability | Optional | 44% | drove overall performance in tricot trials; essential in 44% of TPPs; asked in the project draft |
 | Plant height | Optional | 24% | drove overall performance in tricot trials; essential in 24% of TPPs; asked in the project draft |
-| Diseases resistance | Optional | 20% | drove overall performance in tricot trials; essential in 20% of TPPs; asked in the project draft; covers downy mildew resistance |
+| Diseases resistance | Optional | 20% | drove overall performance in tricot trials; essential in 20% of TPPs; asked in the project draft; covers downy mildew |
 | Germination | Optional | 20% | drove overall performance in tricot trials; essential in 20% of TPPs; asked in the project draft |
 | Tillering | Optional | 7% | drove overall performance in tricot trials; essential in 7% of TPPs; asked in the project draft |
 | Stover yield | Optional |  | drove overall performance in tricot trials; asked in the project draft |
@@ -188,7 +188,7 @@ Every trait considered for this protocol, with the decision and the reason. TPP 
 | Panicle length | Optional |  | asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short |
 | Plant survival | Optional |  | asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short |
 | Vigor | Optional |  | asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short |
-| Downy mildew resistance | Folded | 71% | folded into diseases resistance (just enough); essential in 71% of GloMIP TPPs; no tricot data yet |
+| Downy mildew | Folded | 71% | folded into diseases resistance (just enough); essential in 71% of GloMIP TPPs; no tricot data yet |
 | Striga resistance | Folded | 36% | folded into pest resistance (just enough); asked by the crop team in the project draft; no tricot data to test it yet |
 | Bird damage | Folded |  | folded into pest resistance (just enough); asked by the crop team in the project draft; no tricot data to test it yet |
 | Weed tolerance | Folded |  | folded into pest resistance (just enough); asked by the crop team in the project draft; no tricot data to test it yet |

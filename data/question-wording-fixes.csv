@@ -12,6 +12,9 @@ question_id,question_name,field,current,proposed,reason
 1582,Harvest labour,best statement,Which option is easier to harvest?,Which option is the easiest to harvest?,match the worst statement
 1596,Best why,description,Why do you indicate this option as the best?,Why did you choose this option as the best?,grammar
 1608,Leaf size,worst statement,Which option has the smaller leaves?,Which option has the smallest leaves?,match the best statement
+1617,Slimy,best statement,Which option is more slimy?,Which sample has the best sliminess?,"ranks preference, not intensity, as the other consumer traits do"
+1617,Slimy,name,Slimy,Sliminess,the same name in every protocol; no 'Sample' prefix
+1617,Slimy,worst statement,Which option is less slimy?,Which sample has the worst sliminess?,"ranks preference, not intensity, as the other consumer traits do"
 1664,Production last 12 months,description,Did you produced {your tricot crop} during the past 12 months?,Did you produce {your tricot crop} during the past 12 months?,grammar
 1704,Worst why,description,Why you indicated this option as the worst?,Why did you choose this option as the worst?,grammar
 1730,Plant height (tricot),worst statement,Which options has the smallest plants?,Which option has the shortest plants?,typo (options has)
@@ -23,6 +26,8 @@ question_id,question_name,field,current,proposed,reason
 1748,Frequency of production,description,How many times per year you usually produce your {tricot crop}?,How many times per year do you usually produce {your tricot crop}?,grammar; placeholder spelled as elsewhere
 1768,Plot size unit,description,What is the unit used the measure the plot size,What is the unit used to measure the plot size?,typo
 2290,Consent,description,Are you willingly to accept hosting a tricot trial and provide required information from the trial?,Are you willing to participate in the tricot trial?,grammar; one consent for farmers and consumers
+2302,Sprouting,best statement,Which variety has the earliest germination?,Which option sprouted best?,"sprouting of planted fruit or stakes, not germination"
+2302,Sprouting,worst statement,Which variety has the latest germination?,Which option sprouted worst?,"sprouting of planted fruit or stakes, not germination"
 2303,Suitability to soil,best statement,Which variety is most suitable to the soil?,Which option is most suitable to the soil?,"options are blind, say option"
 2303,Suitability to soil,worst statement,Which variety is least suitable to the soil?,Which option is least suitable to the soil?,"options are blind, say option"
 2320,Root size,best statement,Which variety has the biggest roots?,Which option has the biggest roots?,"options are blind, say option"
@@ -59,3 +64,18 @@ question_id,question_name,field,current,proposed,reason
 4952,Millipede resistance,worst statement,Which genotype is least resistant to milliped damage?,Which option is least resistant to millipede damage?,"options are blind, say option; typo"
 4982,Virus symptoms,best statement,Which variety shows fewer virus symptoms?,Which option shows fewer virus symptoms?,"options are blind, say option"
 4982,Virus symptoms,worst statement,Which variety shows more virus symptoms?,Which option shows more virus symptoms?,"options are blind, say option"
+5484,Appearance,best statement,Which variety has the nicest appearance?,Which sample has the nicest appearance?,consumers rank samples
+5484,Appearance,worst statement,Which variety has the worst appearance?,Which sample has the worst appearance?,consumers rank samples
+5517,Eats crop,name,Eats crop,Consumption frequency,the same name in every protocol; no 'Sample' prefix
+5519,Raw intention to buy,name,Raw intention to buy,Intention to buy,the same name in every protocol; no 'Sample' prefix
+5520,Sample color,name,Sample color,Colour,the same name in every protocol; no 'Sample' prefix
+5521,Sample taste,name,Sample taste,Taste,the same name in every protocol; no 'Sample' prefix
+5522,Sample texture,name,Sample texture,Texture,the same name in every protocol; no 'Sample' prefix
+5524,Sample bitterness,name,Sample bitterness,Bitterness,the same name in every protocol; no 'Sample' prefix
+5536,Sample sweetness,name,Sample sweetness,Sweetness,the same name in every protocol; no 'Sample' prefix
+5539,Sample fibrousness,best statement,Which sample is the most fibrous?,Which sample is the least fibrous?,"best is the least fibrous, as for bitterness and grittiness"
+5539,Sample fibrousness,name,Sample fibrousness,Fibre,the same name in every protocol; no 'Sample' prefix
+5539,Sample fibrousness,worst statement,Which sample is the least fibrous?,Which sample is the most fibrous?,"best is the least fibrous, as for bitterness and grittiness"
+5809,Overall vs Usual crop,name,Overall vs Usual crop,Overall vs Usual,the same name in every protocol; no 'Sample' prefix
+5831,Sample grittiness,name,Sample grittiness,Grittiness,the same name in every protocol; no 'Sample' prefix
+5853,Ease of dehusking,name,Ease of dehusking,Ease of dehulling,the same name in every protocol; no 'Sample' prefix

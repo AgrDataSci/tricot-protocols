@@ -93,7 +93,7 @@ Table 3. Vegetative questions
 | 1 | Plant damage | Did any plant suffer damage during the trial? | question |  | 1593 |
 | 1 | Plant damage how | If any damage, do you know what was the cause for damage in | question |  | 1591 |
 | 2 | Plant architecture | Which option has the best plant architecture?; Which option has the worst plant architecture? | ranked trait |  | new |
-| 3 | Stay green | Which option is more tolerant to stay green?; Which option is more susceptible to stay green? | ranked trait |  | 3555 |
+| 3 | Stay green | Which option stays green the longest?; Which option dries the earliest? | ranked trait |  | new |
 
 ### Harvest
 

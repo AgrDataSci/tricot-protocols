@@ -23,7 +23,7 @@ Establishment,4,1532,Local variety,question,What is the name of the local variet
 Establishment,5,1551,Germination,ranked trait,Which option germinated more plants?; Which option germinated fewer plants?,
 Vegetative,1,1593,Plant damage,question,Did any plant suffer damage during the trial?,
 Vegetative,1,1591,Plant damage how,question,"If any damage, do you know what was the cause for damage in",
-Vegetative,2,1788,Lodging tolerance,ranked trait,Which option has the best crop lodging (tolerance to lodging)?; Which option has the worst crop lodging (tolerance to lodging)?,
+Vegetative,2,1788,Lodging tolerance,ranked trait,Which option is more resistant to crop lodging?; Which option is more susceptible to crop lodging?,
 Vegetative,3,1554,Pest resistance,ranked trait,Which option is more resistant to pests?; Which option is more susceptible to pests?,
 Harvest,1,1542,Harvesting date,question,On which day did you harvest the plot?,
 Harvest,1,1606,Plot loss,question,"Did you lose any of your trial plots? If yes, which one?",

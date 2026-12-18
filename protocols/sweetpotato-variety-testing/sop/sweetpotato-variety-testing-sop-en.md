@@ -93,7 +93,7 @@ Table 3. Vegetative questions
 |---|---|---|---|---|---|
 | 1 | Plant damage | Did any plant suffer damage during the trial? | question |  | 1593 |
 | 1 | Plant damage how | If any damage, do you know what was the cause for damage in | question |  | 1591 |
-| 2 | Virus resistance | Which option is more resistant to resistance to virus symptoms (best has the fewest symptoms)?; Which option is more susceptible to resistance to virus symptoms (best has the fewest symptoms)? | ranked trait |  | 2170 |
+| 2 | Virus resistance | Which option shows fewer virus symptoms?; Which option shows more virus symptoms? | ranked trait |  | 4982 |
 
 ### Harvest
 
@@ -115,7 +115,7 @@ Table 4. Harvest questions
 | 6 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
 | 7 | Maturity | Which option matured earliest?; Which option matured latest? | ranked trait |  | 1557 |
 | 8 | Root shape | Which option has the best shaped roots?; Which option has the worst shaped roots? | ranked trait |  | 2322 |
-| 9 | Flesh color | Which option has the best flesh color?; Which option has the worst flesh color? | ranked trait |  | 2366 |
+| 9 | Flesh color | Which variety has the best flesh color?; Which variety has the worst flesh color? | ranked trait |  | 4855 |
 
 ### Post-harvest
 
@@ -145,13 +145,13 @@ Table 6. Harvest - Technician (optional) questions
 | 6 | Row distance unit | Please select the unit of measure (If Applicable) | question |  | 2396 |
 | 7 | Yield (quantitative) | The yield of | question |  | 1589 |
 | 8 | Yield quantitative unit | What was the unit of measure for yield? | question |  | 2399 |
-| 9 | Number of plants harvested | Number of plants harvested | question |  | 4956 |
-| 10 | Number of plants with roots | Number of plants with roots | question |  | 4955 |
-| 11 | Marketable root count | Marketable root count | question |  | 2313 |
-| 12 | Non-marketable root count | Non-marketable root count | question |  | 2314 |
+| 9 | Number of plants harvested | Total number of plants harvested in the plot | question |  | 4956 |
+| 10 | Number of plants with roots | Number of plants with roots in the plot | question |  | 4955 |
+| 11 | Marketable root count | Total number of commercial roots/tubers harvested in the plot | question |  | 2313 |
+| 12 | Non-marketable root count | Total number of non-commercial roots/tubers harvested in the plot | question |  | 2314 |
 | 13 | Marketable yield | The total marketable yield in the plot | question |  | 2315 |
-| 14 | Non-marketable yield | Non-marketable yield | question |  | 2316 |
-| 15 | Total foliage yield | Total foliage yield | question |  | 4953 |
+| 14 | Non-marketable yield | The total non-marketable yield in the plot | question |  | 2316 |
+| 15 | Total foliage yield | Total foliage yield (kg) of | question |  | 4953 |
 
 ### Socio-economic
 

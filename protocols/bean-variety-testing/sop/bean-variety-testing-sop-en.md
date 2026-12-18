@@ -171,7 +171,7 @@ Every trait considered for this protocol, with the decision and the reason. TPP 
 | Yield | Core | 100% | core trait; drove overall performance in tricot trials of the crop; stable across Central America, Eastern Africa |
 | Marketability | Core |  | core trait; drove overall performance in tricot trials of the crop; stable across Central America, Eastern Africa |
 | Grain size | Required | 100% | essential in 100% of GloMIP TPPs; drove overall performance in tricot trials |
-| Diseases resistance | Required | 88% | drove overall performance in tricot trials; stable across Central America, Eastern Africa; covers angular leaf spot resistance; covers antracnosis resistance; covers root rot resistance |
+| Diseases resistance | Required | 88% | drove overall performance in tricot trials; stable across Central America, Eastern Africa; covers angular leaf spot resistance; covers antracnosis resistance; covers root rot |
 | Maturity | Required | 100% | essential in 100% of GloMIP TPPs; drove overall performance in tricot trials |
 | Grain colour | Required | 94% | essential in 94% of GloMIP TPPs; drove overall performance in tricot trials |
 | Taste | Required | 65% | essential in 65% of GloMIP TPPs; drove overall performance in tricot trials |
@@ -190,7 +190,7 @@ Every trait considered for this protocol, with the decision and the reason. TPP 
 | Angular leaf spot resistance | Folded | 100% | folded into diseases resistance (just enough); essential in 100% of GloMIP TPPs; no tricot data yet |
 | Antracnosis resistance | Folded | 94% | folded into diseases resistance (just enough); essential in 94% of GloMIP TPPs; no tricot data yet |
 | Virus resistance | Folded | 94% | folded into diseases resistance (just enough); essential in 94% of GloMIP TPPs; no tricot data yet |
-| Root rot resistance | Folded | 82% | folded into diseases resistance (just enough); essential in 82% of GloMIP TPPs; no tricot data yet |
+| Root rot | Folded | 82% | folded into diseases resistance (just enough); essential in 82% of GloMIP TPPs; no tricot data yet |
 
 ## Data management and analysis
 

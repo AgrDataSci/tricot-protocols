@@ -5,7 +5,7 @@ Apply these changes to the ClimMob template `groundnut` on server `1000farms`, t
 ## Ranked traits to add
 
 - Plant architecture (ClimMob ID new, Vegetative)
-- Stay green (ClimMob ID 3555, Vegetative)
+- Stay green (ClimMob ID new, Vegetative)
 - Threshability (ClimMob ID 1568, Harvest)
 - Pods per plant (ClimMob ID 3179, Harvest)
 - Grow again (ClimMob ID 1739, Harvest)
@@ -39,6 +39,7 @@ Apply these changes to the ClimMob template `groundnut` on server `1000farms`, t
 ## Questions to add to the ClimMob library
 
 - Plant architecture. Which option has the best plant architecture?; Which option has the worst plant architecture?
+- Stay green. Which option stays green the longest?; Which option dries the earliest?
 - Rainfall distribution. How was the rainfall during the season?
 - Temperature. Compared with a normal season, how was the temperature?
 - Soil quality. How good is the soil of the trial plot?

@@ -179,12 +179,12 @@ Table 9. Harvest - Technician (optional) questions
 | 6 | Row distance unit | Please select the unit of measure (If Applicable) | question |  | 2396 |
 | 7 | Yield (quantitative) | The yield of | question |  | 1589 |
 | 8 | Yield quantitative unit | What was the unit of measure for yield? | question |  | 2399 |
-| 9 | Number of plants harvested | Number of plants harvested | question |  | 4956 |
-| 10 | Number of plants with roots | Number of plants with roots | question |  | 4955 |
-| 11 | Marketable root count | Marketable root count | question |  | 2313 |
-| 12 | Non-marketable root count | Non-marketable root count | question |  | 2314 |
+| 9 | Number of plants harvested | Total number of plants harvested in the plot | question |  | 4956 |
+| 10 | Number of plants with roots | Number of plants with roots in the plot | question |  | 4955 |
+| 11 | Marketable root count | Total number of commercial roots/tubers harvested in the plot | question |  | 2313 |
+| 12 | Non-marketable root count | Total number of non-commercial roots/tubers harvested in the plot | question |  | 2314 |
 | 13 | Marketable yield | The total marketable yield in the plot | question |  | 2315 |
-| 14 | Non-marketable yield | Non-marketable yield | question |  | 2316 |
+| 14 | Non-marketable yield | The total non-marketable yield in the plot | question |  | 2316 |
 
 ### Socio-economic
 
@@ -211,18 +211,18 @@ Every trait considered for this protocol, with the decision and the reason. TPP 
 | Yield | Core | 100% | core trait; drove overall performance in tricot trials of the crop |
 | Marketability | Core | 17% | core trait; too few tricot trials of this crop or its group to test it, kept by rule |
 | Plant height | Required | 55% | essential in 55% of GloMIP TPPs; drove overall performance in tricot trials |
-| Diseases resistance | Required | 69% | drove overall performance in tricot trials; stable across Eastern Africa, Western Africa; covers cmd resistance; covers root rot resistance |
+| Diseases resistance | Required | 69% | drove overall performance in tricot trials; stable across Eastern Africa, Western Africa; covers cmd resistance; covers root rot |
 | Root shape | Required | 66% | essential in 66% of GloMIP TPPs; drove overall performance in tricot trials |
 | Germination | Required | 66% | essential in 66% of GloMIP TPPs; drove overall performance in tricot trials |
 | Plant architecture | Required | 69% | essential in 69% of GloMIP TPPs; no tricot data yet |
 | Pest resistance | Optional | 76% | drove overall performance in tricot trials; essential in 76% of TPPs |
 | Flesh color | Optional | 59% | drove overall performance in tricot trials; essential in 59% of TPPs |
 | Lodging tolerance | Optional | 59% | essential in 59% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short |
-| Planting material quality | Optional | 28% | drove overall performance in tricot trials; essential in 28% of TPPs |
+| Planting material | Optional | 28% | drove overall performance in tricot trials; essential in 28% of TPPs |
 | Texture after cooking | Optional | 38% | essential in 38% of TPPs |
 | Colour | Optional |  | drove overall performance in tricot trials |
 | Root size | Optional | 24% | drove overall performance in tricot trials; essential in 24% of TPPs |
-| Softness | Optional |  | drove overall performance in tricot trials but is weak in Eastern Africa; ask it where it applies |
+| Softness (firmness) | Optional |  | drove overall performance in tricot trials but is weak in Eastern Africa; ask it where it applies |
 | Vigor | Optional | 21% | drove overall performance in tricot trials; essential in 21% of TPPs |
 | Swelling | Optional |  | drove overall performance in tricot trials |
 | Stretchability | Optional |  | drove overall performance in tricot trials |
@@ -230,16 +230,16 @@ Every trait considered for this protocol, with the decision and the reason. TPP 
 | Mouldability | Optional |  | drove overall performance in tricot trials |
 | Woody fibre | Optional |  | drove overall performance in tricot trials |
 | Canopy formation | Optional |  | drove overall performance in tricot trials |
-| Mash discoloration | Optional |  | drove overall performance in tricot trials |
+| Pulp discoloration | Optional |  | drove overall performance in tricot trials |
 | Stickiness | Optional |  | drove overall performance in tricot trials |
 | Aroma (smell) | Optional |  | drove overall performance in tricot trials |
 | Branching | Optional |  | drove overall performance in tricot trials |
-| Gari dryness | Optional |  | drove overall performance in tricot trials |
-| Gari heaviness | Optional |  | drove overall performance in tricot trials |
+| Dryness | Optional |  | drove overall performance in tricot trials |
+| Heaviness | Optional |  | drove overall performance in tricot trials |
 | Plant survival | Optional |  | drove overall performance in tricot trials |
 | Root formation | Optional |  | drove overall performance in tricot trials |
 | Cmd resistance | Folded | 97% | folded into diseases resistance (just enough); essential in 97% of GloMIP TPPs; no tricot data yet |
-| Root rot resistance | Folded | 24% | folded into diseases resistance (just enough); drove overall performance in tricot trials |
+| Root rot | Folded | 24% | folded into diseases resistance (just enough); drove overall performance in tricot trials |
 | Cbsd resistance | Folded | 38% | folded into diseases resistance (just enough); essential in 38% of TPPs |
 | Ease of peeling | Required |  | asked in the boiled roots module; the project uses the module of its product |
 | Cooking time | Required |  | asked in the boiled roots module; the project uses the module of its product |

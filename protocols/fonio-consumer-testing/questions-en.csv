@@ -4,14 +4,14 @@ Registration,2,162,Package code,question,Package code,
 Registration,3,2635,Gender,question,Please select your gender,
 Registration,3,1548,Age,question,Please indicate your age,
 Registration,4,206,Point of delivery,question,Please register the GPS location where the package was delivered,
-Registration,5,1562,Taste,ranked trait,Which option has the best taste?; Which option has the worst taste?,
-Registration,6,new,Intention to buy,ranked trait,"If these were sold in the market, which sample would you most like to buy?; If these were sold in the market, which sample would you least like to buy?",
-Registration,7,new,Texture,ranked trait,Which sample has the best texture?; Which sample has the worst texture?,
-Registration,8,new,Grittiness,ranked trait,Which sample is the least gritty or sandy?; Which sample is the most gritty or sandy?,
-Registration,9,204,Overall acceptability,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?",
+Registration,5,5521,Taste,ranked trait,Which sample has the best taste?; Which sample has the worst taste?,
+Registration,6,5519,Intention to buy,ranked trait,"If all three were sold at the same price, which option would you buy?; Which option would you not buy?",
+Registration,7,5522,Texture,ranked trait,"Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture?",
+Registration,8,5831,Grittiness,ranked trait,Which sample is the least gritty (sand or hard particles)?; Which sample is the most gritty?,
+Registration,9,5525,Overall acceptability,ranked trait,"Overall, which sample did you like most?; Overall, which sample did you like least?",
 Registration,10,1596,Best why,question,Why did you choose this option as the best?,
 Registration,10,1704,Worst why,question,Why did you choose this option as the worst?,
-Registration,11,new,Overall vs Usual,option comparison,"Is option A, B, C better or worse than the one you usually eat?",better; worse
-Registration,12,new,Perceived difference,select one,Did you notice a difference between the three samples?,"yes, clearly; yes, slightly; no"
-Registration,13,new,Product source,select multiple,Where do you usually get {your tricot crop}?,own farm or garden; local market; supermarket; street vendor or restaurant; other
-Registration,13,new,Consumption frequency,select one,How often do you eat {your tricot crop}?,daily; weekly; monthly; rarely; never
+Registration,11,5809,Overall vs Usual,question,-,
+Registration,12,5817,Perceived difference,question,Did you notice a clear difference between the three samples?,
+Registration,13,5528,Product source,question,Where do you usually get this product?,
+Registration,13,5517,Consumption frequency,question,How often do you eat this crop?,

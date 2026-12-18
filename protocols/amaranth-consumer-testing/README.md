@@ -8,7 +8,7 @@
 | Crop group | Leafy vegetables |
 | Use case | consumer-testing |
 | Region | global |
-| ClimMob template | to create |
+| ClimMob template | `amadishtp` on server `1000farms`, to update |
 | Version | v2026-12-16, data-driven |
 | Evidence level | consumer tests |
 | Languages | en |

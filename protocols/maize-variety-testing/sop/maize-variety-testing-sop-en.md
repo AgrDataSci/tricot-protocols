@@ -115,7 +115,7 @@ Table 4. Harvest questions
 | 6 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
 | 7 | Grain colour | Which option has the best grain/seed colour for the target market?; Which option has the worst grain/seed colour for the target market? | ranked trait |  | 1560 |
 | 8 | Cob size | Which option has the best cob size?; Which option has the worst cob size? | ranked trait |  | 1789 |
-| 9 | Grain quality | Which option has the best grain quality?; Which option has the worst grain quality? | ranked trait |  | 2212 |
+| 9 | Grain quality | Which variety had the best grain quality?; Which variety had the poorest grain quality? | ranked trait |  | 4363 |
 
 ### Post-harvest
 

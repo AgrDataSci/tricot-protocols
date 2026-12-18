@@ -8,7 +8,7 @@
 | Crop group | Grain legumes |
 | Use case | variety-testing |
 | Region | global |
-| ClimMob template | to create |
+| ClimMob template | `hgramtemp` on server `1000farms`, to update |
 | Version | v2026-12-16, data-driven |
 | Evidence level | crop group |
 | Languages | en |

@@ -31,7 +31,7 @@ Harvest,4,new,Soil quality,select one,How good is the soil of the trial plot?,go
 Harvest,4,new,Soil texture,select one,What is the soil texture of the trial plot?,sandy; loamy; clayey
 Harvest,5,1558,Yield,ranked trait,Which option has the higher yield?; Which option has the lower yield?,
 Harvest,6,1561,Marketability,ranked trait,Which option is easier to sell?; Which option is more difficult to sell?,
-Harvest,7,2212,Grain quality,ranked trait,Which option has the best grain quality?; Which option has the worst grain quality?,
+Harvest,7,4363,Grain quality,ranked trait,Which variety had the best grain quality?; Which variety had the poorest grain quality?,
 Harvest,8,1559,Grain size,ranked trait,Which option has the best grain/seed size for the target market?; Which option has the worst grain/seed size for the target market?,
 Harvest,9,1583,Biomass yield,ranked trait,Which option has the higher haulm yield (biomass)?; Which option has the lower haulm yield (biomass)?,
 Harvest,10,new,Ears per plant,ranked trait,Which option has the best ears per plant?; Which option has the worst ears per plant?,

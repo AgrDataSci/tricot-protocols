@@ -24,7 +24,7 @@ Harvest 1,2,1591,Plant damage how,question,"If any damage, do you know what was 
 Harvest 1,3,1558,Yield,ranked trait,Which option has the higher yield?; Which option has the lower yield?,
 Harvest 1,4,1561,Marketability,ranked trait,Which option is easier to sell?; Which option is more difficult to sell?,
 Harvest 1,5,1616,Fruit color,ranked trait,Which option has the best fruit color?; Which option has the worst fruit color?,
-Harvest 1,6,1618,Fruit size,ranked trait,Which option has the best fruit size?; Which option has the worst fruit size?,
+Harvest 1,6,1618,Fruit size,ranked trait,Which option has the biggest fruits?; Which option has the smallest  fruits?,
 Harvest 2,1,1542,Harvesting date,question,On which day did you harvest the plot?,
 Harvest 2,2,1593,Plant damage,question,Did any plant suffer damage during the trial?,
 Harvest 2,2,1591,Plant damage how,question,"If any damage, do you know what was the cause for damage in",

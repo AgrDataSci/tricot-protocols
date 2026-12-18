@@ -112,7 +112,7 @@ Table 4. Harvest questions
 | 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | new |
 | 5 | Yield | Which option has the higher yield?; Which option has the lower yield? | ranked trait |  | 1558 |
 | 6 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
-| 7 | Grain quality | Which option has the best grain quality?; Which option has the worst grain quality? | ranked trait |  | 2212 |
+| 7 | Grain quality | Which variety had the best grain quality?; Which variety had the poorest grain quality? | ranked trait |  | 4363 |
 | 8 | Grain size | Which option has the best grain/seed size for the target market?; Which option has the worst grain/seed size for the target market? | ranked trait |  | 1559 |
 | 9 | Biomass yield | Which option has the higher haulm yield (biomass)?; Which option has the lower haulm yield (biomass)? | ranked trait |  | 1583 |
 | 10 | Ears per plant | Which option has the best ears per plant?; Which option has the worst ears per plant? | ranked trait |  | new |

@@ -99,7 +99,7 @@ Table 3. Harvest 1 questions
 | 3 | Yield | Which option has the higher yield?; Which option has the lower yield? | ranked trait |  | 1558 |
 | 4 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
 | 5 | Fruit color | Which option has the best fruit color?; Which option has the worst fruit color? | ranked trait |  | 1616 |
-| 6 | Fruit size | Which option has the best fruit size?; Which option has the worst fruit size? | ranked trait |  | 1618 |
+| 6 | Fruit size | Which option has the biggest fruits?; Which option has the smallest  fruits? | ranked trait |  | 1618 |
 
 ### Harvest 2
 

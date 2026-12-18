@@ -29,7 +29,7 @@ On-farm testing of common bean with the tricot approach. The survey asks only wh
 | Yield | Core | core trait; drove overall performance in tricot trials of the crop; stable across Central America, Eastern Africa |
 | Marketability | Core | core trait; drove overall performance in tricot trials of the crop; stable across Central America, Eastern Africa |
 | Grain size | Required | essential in 100% of GloMIP TPPs; drove overall performance in tricot trials |
-| Diseases resistance | Required | drove overall performance in tricot trials; stable across Central America, Eastern Africa; covers angular leaf spot resistance; covers antracnosis resistance; covers root rot resistance |
+| Diseases resistance | Required | drove overall performance in tricot trials; stable across Central America, Eastern Africa; covers angular leaf spot resistance; covers antracnosis resistance; covers root rot |
 | Maturity | Required | essential in 100% of GloMIP TPPs; drove overall performance in tricot trials |
 | Grain colour | Required | essential in 94% of GloMIP TPPs; drove overall performance in tricot trials |
 | Taste | Required | essential in 65% of GloMIP TPPs; drove overall performance in tricot trials |

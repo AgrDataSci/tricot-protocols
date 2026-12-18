@@ -93,7 +93,7 @@ Table 3. Vegetative questions
 | 1 | Plant damage | Did any plant suffer damage during the trial? | question |  | 1593 |
 | 1 | Plant damage how | If any damage, do you know what was the cause for damage in | question |  | 1591 |
 | 2 | Diseases resistance | Which option is more resistant to diseases?; Which option is more susceptible to diseases? | ranked trait |  | 1553 |
-| 3 | Lodging tolerance | Which option has the best crop lodging (tolerance to lodging)?; Which option has the worst crop lodging (tolerance to lodging)? | ranked trait |  | 1788 |
+| 3 | Lodging tolerance | Which option is more resistant to crop lodging?; Which option is more susceptible to crop lodging? | ranked trait |  | 1788 |
 | 4 | Plant architecture | Which option has the best plant architecture?; Which option has the worst plant architecture? | ranked trait |  | new |
 
 ### Harvest
@@ -115,7 +115,7 @@ Table 4. Harvest questions
 | 5 | Yield | Which option has the higher yield?; Which option has the lower yield? | ranked trait |  | 1558 |
 | 6 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
 | 7 | Grain size | Which option has the best grain/seed size for the target market?; Which option has the worst grain/seed size for the target market? | ranked trait |  | 1559 |
-| 8 | Shattering resistance | Which option has the best shattering (resistance to shattering)?; Which option has the worst shattering (resistance to shattering)? | ranked trait |  | 2581 |
+| 8 | Shattering resistance | Which option has the best shattering?; Which option has the worst shattering? | ranked trait |  | 2581 |
 | 9 | Seeds per pod | Which option has the higher number of seeds per pod?; Which option has the lower number of seeds per pod? | ranked trait |  | 2527 |
 | 10 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
 | 11 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |

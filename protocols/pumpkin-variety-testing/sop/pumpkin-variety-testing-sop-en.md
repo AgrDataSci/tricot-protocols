@@ -115,8 +115,8 @@ Table 4. Harvest questions
 | 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | new |
 | 5 | Yield | Which option has the higher yield?; Which option has the lower yield? | ranked trait |  | 1558 |
 | 6 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
-| 7 | Flesh color | Which option has the best flesh color?; Which option has the worst flesh color? | ranked trait |  | 2366 |
-| 8 | Fruit size | Which option has the best fruit size?; Which option has the worst fruit size? | ranked trait |  | 1618 |
+| 7 | Flesh color | Which variety has the best flesh color?; Which variety has the worst flesh color? | ranked trait |  | 4855 |
+| 8 | Fruit size | Which option has the biggest fruits?; Which option has the smallest  fruits? | ranked trait |  | 1618 |
 | 9 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
 | 10 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
 | 11 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
@@ -172,7 +172,7 @@ Every trait considered for this protocol, with the decision and the reason. TPP 
 | Flowering | Optional |  | asked by the crop team in the project draft; tricot data too thin to test it yet; moved to optional to keep the survey short |
 | Fruit color | Optional |  | drove overall performance in tricot trials |
 | Fruits per plant | Optional |  | asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short |
-| Marketability storage | Optional |  | asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short |
+| Marketability after storage | Optional |  | asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short |
 | Maturity | Optional |  | asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short |
 | Pest resistance | Optional |  | weak link with overall performance in tricot trials; kept as optional because it covers TPP diseases and pests; covers insect resistance |
 | Plant height | Optional |  | drove overall performance in tricot trials |

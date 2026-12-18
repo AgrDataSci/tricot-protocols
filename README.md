@@ -82,6 +82,10 @@ protocols/<protocol_id>/
 data/tpp/                      GloMIP target product profile traits mapped to tricot traits
 data/trait-questions.csv       ClimMob question for each harmonised trait name
 data/socioeconomic-questions.csv  socio-economic questions asked in every protocol, and why
+data/climmob-alignment.csv     each ClimMob project on the 1000farms server: its protocol, what to do with it, and the ranked traits to add or remove
+data/sops-1000farms.csv        ClimMob projects on the 1000farms server, from script/helper/01-get-surveys-from-sops.R
+data/surveys-sops-1000farms.csv  their questions, which the build reads as the question library
+data/protocol-authors.csv      crop-team authors of each protocol, listed before the curators
 data/subproject-profiles.csv   traits each PDFF sub-project names, and its form in protocols/<id>/profiles/
 data/question-wording-fixes.csv  wording fixes for existing ClimMob library questions, to apply once in the library
 data/                          text and figures shared by every SOP

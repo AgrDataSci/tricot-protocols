@@ -14,7 +14,7 @@ plant_survival,Plant survival,establishment,optional,drove overall performance i
 flowering,Flowering,phenology,optional,asked by the crop team in the project draft; tricot data too thin to test it yet; moved to optional to keep the survey short,crop group,,,True,
 fruit_color,Fruit color,appearance,optional,drove overall performance in tricot trials,crop group,,,False,
 fruits_per_plant,Fruits per plant,yield_components,optional,asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short,none,,,True,
-marketability_storage,Marketability storage,marketability,optional,asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short,none,,,True,
+marketability_storage,Marketability after storage,marketability,optional,asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short,none,,,True,
 maturity,Maturity,phenology,optional,asked by the crop team in the project draft; no tricot data to test it yet; moved to optional to keep the survey short,none,,,True,
 pest_resistance,Pest resistance,biotic,optional,weak link with overall performance in tricot trials; kept as optional because it covers TPP diseases and pests; covers insect resistance,crop group,,,False,
 plant_height_rank,Plant height,architecture,optional,drove overall performance in tricot trials,crop group,,,False,

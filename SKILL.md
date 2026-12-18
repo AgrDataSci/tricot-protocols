@@ -32,6 +32,8 @@ Protocols change as templates are revised. Read the files you need from `https:/
 | `docs/design-rules.md` | The rules that decide what every protocol asks, when and how, and the open decisions |
 | `docs/review-guide.md` | How to review a protocol and record the review in `review.md` |
 | `protocols/<protocol_id>/review.md` | A reviewer's proposed changes to the protocol, where one exists |
+| `data/climmob-alignment.csv` | Each ClimMob project on the 1000farms server with its protocol and action (linked, sub-project form, duplicate, remove, protocol to create, training), and the ranked traits to add or remove to bring it in line |
+| `data/protocol-authors.csv` | Crop-team authors of a protocol, listed before the curators in its SOP and metadata |
 | `data/subproject-profiles.csv` | Traits each PDFF sub-project's mini project names, by protocol, with whether the protocol asks them; forms in `protocols/<id>/profiles/` |
 | `data/retired-protocols.csv` | Retired protocols, each with the protocol that replaces it, the reason and any published DOI |
 | `data/crop-ontology-requests.csv` | Traits asked in the protocols that have no Crop Ontology term yet, to propose to the curators |

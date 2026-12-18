@@ -7,7 +7,7 @@ Apply these changes to the ClimMob template `potato` on server `1000farms`, then
 - Diseases resistance (ClimMob ID 1553, Vegetative)
 - Marketability (ClimMob ID 1561, Harvest)
 - Maturity (ClimMob ID 1557, Harvest)
-- Flesh color (ClimMob ID 2366, Harvest)
+- Flesh color (ClimMob ID 4855, Harvest)
 - Root shape (ClimMob ID 2322, Harvest)
 - Taste (ClimMob ID 1562, Post-harvest)
 - Texture after cooking (ClimMob ID 2803, Post-harvest)

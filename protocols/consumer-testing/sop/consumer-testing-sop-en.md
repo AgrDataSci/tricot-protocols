@@ -59,16 +59,16 @@ Table 1. Registration questions
 | 3 | Gender | Please select your gender | question |  | 2635 |
 | 3 | Age | Please indicate your age | question |  | 1548 |
 | 4 | Point of delivery | Please register the GPS location where the package was delivered | question |  | 206 |
-| 5 | Taste | Which option has the best taste?; Which option has the worst taste? | ranked trait |  | 1562 |
-| 6 | Intention to buy | If these were sold in the market, which sample would you most like to buy?; If these were sold in the market, which sample would you least like to buy? | ranked trait |  | new |
-| 7 | Texture | Which sample has the best texture?; Which sample has the worst texture? | ranked trait |  | new |
-| 8 | Overall acceptability | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
+| 5 | Taste | Which sample has the best taste?; Which sample has the worst taste? | ranked trait |  | 5521 |
+| 6 | Intention to buy | If all three were sold at the same price, which option would you buy?; Which option would you not buy? | ranked trait |  | 5519 |
+| 7 | Texture | Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture? | ranked trait |  | 5522 |
+| 8 | Overall acceptability | Overall, which sample did you like most?; Overall, which sample did you like least? | ranked trait |  | 5525 |
 | 9 | Best why | Why did you choose this option as the best? | question |  | 1596 |
 | 9 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
-| 10 | Overall vs Usual | Is option A, B, C better or worse than the one you usually eat? | option comparison | better; worse | new |
-| 11 | Perceived difference | Did you notice a difference between the three samples? | select one | yes, clearly; yes, slightly; no | new |
-| 12 | Product source | Where do you usually get {your tricot crop}? | select multiple | own farm or garden; local market; supermarket; street vendor or restaurant; other | new |
-| 12 | Consumption frequency | How often do you eat {your tricot crop}? | select one | daily; weekly; monthly; rarely; never | new |
+| 10 | Overall vs Usual | - | question |  | 5809 |
+| 11 | Perceived difference | Did you notice a clear difference between the three samples? | question |  | 5817 |
+| 12 | Product source | Where do you usually get this product? | question |  | 5528 |
+| 12 | Consumption frequency | How often do you eat this crop? | question |  | 5517 |
 
 ## Traits and evidence
 

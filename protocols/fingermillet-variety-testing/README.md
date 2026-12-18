@@ -8,7 +8,7 @@
 | Crop group | Small grains |
 | Use case | variety-testing |
 | Region | global |
-| ClimMob template | to create |
+| ClimMob template | `fmilltemp` on server `1000farms`, to update |
 | Version | v2026-12-16, data-driven |
 | Evidence level | crop |
 | Languages | en |

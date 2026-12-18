@@ -114,7 +114,7 @@ Table 4. Harvest questions
 | 5 | Yield | Which option has the higher yield?; Which option has the lower yield? | ranked trait |  | 1558 |
 | 6 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
 | 7 | Maturity | Which option matured earliest?; Which option matured latest? | ranked trait |  | 1557 |
-| 8 | Flesh color | Which option has the best flesh color?; Which option has the worst flesh color? | ranked trait |  | 2366 |
+| 8 | Flesh color | Which variety has the best flesh color?; Which variety has the worst flesh color? | ranked trait |  | 4855 |
 | 9 | Root shape | Which option has the best shaped roots?; Which option has the worst shaped roots? | ranked trait |  | 2322 |
 
 ### Post-harvest
@@ -145,12 +145,12 @@ Table 6. Harvest - Technician (optional) questions
 | 6 | Row distance unit | Please select the unit of measure (If Applicable) | question |  | 2396 |
 | 7 | Yield (quantitative) | The yield of | question |  | 1589 |
 | 8 | Yield quantitative unit | What was the unit of measure for yield? | question |  | 2399 |
-| 9 | Number of plants harvested | Number of plants harvested | question |  | 4956 |
-| 10 | Number of plants with roots | Number of plants with roots | question |  | 4955 |
-| 11 | Marketable root count | Marketable root count | question |  | 2313 |
-| 12 | Non-marketable root count | Non-marketable root count | question |  | 2314 |
+| 9 | Number of plants harvested | Total number of plants harvested in the plot | question |  | 4956 |
+| 10 | Number of plants with roots | Number of plants with roots in the plot | question |  | 4955 |
+| 11 | Marketable root count | Total number of commercial roots/tubers harvested in the plot | question |  | 2313 |
+| 12 | Non-marketable root count | Total number of non-commercial roots/tubers harvested in the plot | question |  | 2314 |
 | 13 | Marketable yield | The total marketable yield in the plot | question |  | 2315 |
-| 14 | Non-marketable yield | Non-marketable yield | question |  | 2316 |
+| 14 | Non-marketable yield | The total non-marketable yield in the plot | question |  | 2316 |
 
 ### Socio-economic
 
@@ -185,7 +185,7 @@ Every trait considered for this protocol, with the decision and the reason. TPP 
 | Tuber quality | Optional |  | drove overall performance in tricot trials |
 | Skin color | Optional | 100% | essential in 100% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short |
 | Cooking time | Optional | 60% | essential in 60% of GloMIP TPPs; no tricot data yet; moved to optional to keep the survey short |
-| Marketability storage | Optional |  | drove overall performance in tricot trials |
+| Marketability after storage | Optional |  | drove overall performance in tricot trials |
 | Tuber appearance | Optional |  | drove overall performance in tricot trials |
 | Tuber size | Optional |  | drove overall performance in tricot trials |
 | Vigor | Optional |  | drove overall performance in tricot trials |

@@ -105,7 +105,7 @@ Table 4. Vegetative questions
 |---|---|---|---|---|---|
 | 1 | Plant damage | Did any plant suffer damage during the trial? | question |  | 1593 |
 | 1 | Plant damage how | If any damage, do you know what was the cause for damage in | question |  | 1591 |
-| 2 | Lodging tolerance | Which option has the best crop lodging (tolerance to lodging)?; Which option has the worst crop lodging (tolerance to lodging)? | ranked trait |  | 1788 |
+| 2 | Lodging tolerance | Which option is more resistant to crop lodging?; Which option is more susceptible to crop lodging? | ranked trait |  | 1788 |
 | 3 | Pest resistance | Which option is more resistant to pests?; Which option is more susceptible to pests? | ranked trait |  | 1554 |
 
 ### Harvest

@@ -171,12 +171,12 @@ Every trait considered for this protocol, with the decision and the reason. TPP 
 | Maturity | Optional | 98% | drove overall performance in tricot trials; essential in 98% of TPPs |
 | Drought tolerance | Optional | 44% | essential in 44% of TPPs |
 | Threshability | Optional | 44% | essential in 44% of TPPs |
-| Diseases resistance | Optional | 20% | drove overall performance in tricot trials; essential in 20% of TPPs; covers downy mildew resistance |
+| Diseases resistance | Optional | 20% | drove overall performance in tricot trials; essential in 20% of TPPs; covers downy mildew |
 | Grain size | Optional | 42% | essential in 42% of TPPs |
 | Germination | Optional | 20% | drove overall performance in tricot trials; essential in 20% of TPPs |
 | Pest resistance | Optional |  | generic question that covers striga resistance |
 | Panicle length | Optional |  | drove overall performance in tricot trials |
-| Downy mildew resistance | Folded | 71% | folded into diseases resistance (just enough); essential in 71% of GloMIP TPPs; no tricot data yet |
+| Downy mildew | Folded | 71% | folded into diseases resistance (just enough); essential in 71% of GloMIP TPPs; no tricot data yet |
 | Striga resistance | Folded | 36% | folded into pest resistance (just enough); essential in 36% of TPPs |
 
 ## Data management and analysis

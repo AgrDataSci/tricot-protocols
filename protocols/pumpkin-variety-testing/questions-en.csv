@@ -35,8 +35,8 @@ Harvest,4,new,Soil quality,select one,How good is the soil of the trial plot?,go
 Harvest,4,new,Soil texture,select one,What is the soil texture of the trial plot?,sandy; loamy; clayey
 Harvest,5,1558,Yield,ranked trait,Which option has the higher yield?; Which option has the lower yield?,
 Harvest,6,1561,Marketability,ranked trait,Which option is easier to sell?; Which option is more difficult to sell?,
-Harvest,7,2366,Flesh color,ranked trait,Which option has the best flesh color?; Which option has the worst flesh color?,
-Harvest,8,1618,Fruit size,ranked trait,Which option has the best fruit size?; Which option has the worst fruit size?,
+Harvest,7,4855,Flesh color,ranked trait,Which variety has the best flesh color?; Which variety has the worst flesh color?,
+Harvest,8,1618,Fruit size,ranked trait,Which option has the biggest fruits?; Which option has the smallest  fruits?,
 Harvest,9,204,Overall preference,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?",
 Harvest,10,205,Overall vs Local,ranked trait,"Overall, is A, B, C better or worse than the one that you currently grow?",
 Harvest,11,1739,Grow again,ranked trait,Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season?,

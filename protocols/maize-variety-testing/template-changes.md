@@ -5,7 +5,7 @@ Apply these changes to the ClimMob template `maizetempl` on server `1000farms`, 
 ## Ranked traits to add
 
 - Cob size (ClimMob ID 1789, Harvest)
-- Grain quality (ClimMob ID 2212, Harvest)
+- Grain quality (ClimMob ID 4363, Harvest)
 - Flour baking quality (ClimMob ID new, Post-harvest)
 
 ## Ranked traits to remove

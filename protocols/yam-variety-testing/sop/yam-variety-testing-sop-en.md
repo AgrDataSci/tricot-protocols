@@ -93,7 +93,7 @@ Table 3. Vegetative questions
 |---|---|---|---|---|---|
 | 1 | Plant damage | Did any plant suffer damage during the trial? | question |  | 1593 |
 | 1 | Plant damage how | If any damage, do you know what was the cause for damage in | question |  | 1591 |
-| 2 | Virus resistance | Which option is more resistant to resistance to virus symptoms (best has the fewest symptoms)?; Which option is more susceptible to resistance to virus symptoms (best has the fewest symptoms)? | ranked trait |  | 2170 |
+| 2 | Virus resistance | Which option shows fewer virus symptoms?; Which option shows more virus symptoms? | ranked trait |  | 4982 |
 
 ### Harvest
 
@@ -145,12 +145,12 @@ Table 6. Harvest - Technician (optional) questions
 | 6 | Row distance unit | Please select the unit of measure (If Applicable) | question |  | 2396 |
 | 7 | Yield (quantitative) | The yield of | question |  | 1589 |
 | 8 | Yield quantitative unit | What was the unit of measure for yield? | question |  | 2399 |
-| 9 | Number of plants harvested | Number of plants harvested | question |  | 4956 |
-| 10 | Number of plants with roots | Number of plants with roots | question |  | 4955 |
-| 11 | Marketable root count | Marketable root count | question |  | 2313 |
-| 12 | Non-marketable root count | Non-marketable root count | question |  | 2314 |
+| 9 | Number of plants harvested | Total number of plants harvested in the plot | question |  | 4956 |
+| 10 | Number of plants with roots | Number of plants with roots in the plot | question |  | 4955 |
+| 11 | Marketable root count | Total number of commercial roots/tubers harvested in the plot | question |  | 2313 |
+| 12 | Non-marketable root count | Total number of non-commercial roots/tubers harvested in the plot | question |  | 2314 |
 | 13 | Marketable yield | The total marketable yield in the plot | question |  | 2315 |
-| 14 | Non-marketable yield | Non-marketable yield | question |  | 2316 |
+| 14 | Non-marketable yield | The total non-marketable yield in the plot | question |  | 2316 |
 
 ### Socio-economic
 
@@ -193,37 +193,37 @@ Every trait considered for this protocol, with the decision and the reason. TPP 
 | Plant architecture | Optional | 33% | essential in 33% of TPPs |
 | Colour | Optional |  | drove overall performance in tricot trials |
 | Taste | Optional |  | drove overall performance in tricot trials |
-| Swelling toasting | Optional |  | drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short |
+| Swelling of pulp (toasting) | Optional |  | drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short |
 | Root number | Optional |  | drove overall performance in tricot trials |
-| Marketability storage | Optional |  | drove overall performance in tricot trials |
-| Softness | Optional |  | drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short |
+| Marketability after storage | Optional |  | drove overall performance in tricot trials |
+| Softness (firmness) | Optional |  | drove overall performance in tricot trials of the crop group; moved to optional to keep the survey short |
 | Tuber appearance | Optional |  | drove overall performance in tricot trials |
 | Swelling | Optional |  | drove overall performance in tricot trials |
 | Haulm yield (biomass) | Optional |  | drove overall performance in tricot trials |
 | Stretchability | Optional |  | drove overall performance in tricot trials |
-| Diseases resistance | Optional |  | drove overall performance in tricot trials; covers antracnosis resistance; covers root rot resistance |
+| Diseases resistance | Optional |  | drove overall performance in tricot trials; covers antracnosis resistance; covers root rot |
 | Drought tolerance | Optional |  | drove overall performance in tricot trials |
 | Mouldability | Optional |  | drove overall performance in tricot trials |
 | Ease of peeling | Optional |  | drove overall performance in tricot trials |
-| Planting material quality | Optional |  | drove overall performance in tricot trials |
+| Planting material | Optional |  | drove overall performance in tricot trials |
 | Woody fibre | Optional |  | drove overall performance in tricot trials |
 | Canopy formation | Optional |  | drove overall performance in tricot trials |
-| Mash discoloration | Optional |  | drove overall performance in tricot trials |
+| Pulp discoloration | Optional |  | drove overall performance in tricot trials |
 | Tuber size | Optional |  | drove overall performance in tricot trials |
-| Water release pressing | Optional |  | drove overall performance in tricot trials |
+| Water release during pressing | Optional |  | drove overall performance in tricot trials |
 | Stickiness | Optional |  | drove overall performance in tricot trials |
 | Appearance | Optional |  | drove overall performance in tricot trials |
 | Aroma (smell) | Optional |  | drove overall performance in tricot trials |
 | Branching | Optional |  | drove overall performance in tricot trials |
 | Fibrousness | Optional |  | drove overall performance in tricot trials |
-| Gari dryness | Optional |  | drove overall performance in tricot trials |
-| Gari heaviness | Optional |  | drove overall performance in tricot trials |
+| Dryness | Optional |  | drove overall performance in tricot trials |
+| Heaviness | Optional |  | drove overall performance in tricot trials |
 | Gari yield | Optional |  | drove overall performance in tricot trials |
 | Plant survival | Optional |  | drove overall performance in tricot trials |
 | Root formation | Optional |  | drove overall performance in tricot trials |
 | Smoothness | Optional |  | drove overall performance in tricot trials |
 | Antracnosis resistance | Folded | 100% | folded into diseases resistance (just enough); essential in 100% of GloMIP TPPs; no tricot data yet |
-| Root rot resistance | Folded |  | folded into diseases resistance (just enough); drove overall performance in tricot trials of the crop group |
+| Root rot | Folded |  | folded into diseases resistance (just enough); drove overall performance in tricot trials of the crop group |
 | Bacterial wilt | Folded |  | folded into diseases resistance (just enough); drove overall performance in tricot trials |
 | Pests and Diseases | Folded |  | folded into pest resistance (just enough); drove overall performance in tricot trials |
 
