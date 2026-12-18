@@ -9,7 +9,11 @@ surveys = data.frame()
 
 for(i in seq_along(sops$project_id)){
 
-  s = getSurveyCM(apiKey, project = sops$project_code[i], user, language = "pt")
+  s = getSurvey(apiKey,
+            project = sops$project_code[i],
+            userowner = sops$user_owner[i],
+            server = "1000FARMS",
+            language = "en")
   
   s$project_name = sops$project_name[i]
   
@@ -24,16 +28,9 @@ for(i in seq_along(sops$project_id)){
 }
 
 
-keep = surveys$project_code == "sweetpotat" 
-
-y = surveys[keep, ]
-
-keep = !duplicated(y$question_id)
-
-y = y[keep, ]
-
 write_csv(surveys, 'data/surveys-sops-1000farms.csv')
 
+write_csv(sops, 'data/sops-1000farms.csv')
 
 
 
