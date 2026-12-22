@@ -63,8 +63,11 @@ user_names = function(id) {
   ifelse(is.na(u), sync$owner, u)
 }
 
-projects = cm_records(cm$get("readProjects"),
-                      c("project_cod", "owner", "project_regstatus"))
+projects = read_projects(cm)
+if (!any(projects$owner %in% sync$owner)) {
+  stop("The API key sees ", nrow(projects), " projects, none owned by ", sync$owner,
+       ". Owners seen: ", paste(unique(projects$owner), collapse = ", "), call. = FALSE)
+}
 projects = projects[projects$owner %in% sync$owner, ]
 
 targets = setNames(lapply(registry$protocol_id, target_template), registry$protocol_id)

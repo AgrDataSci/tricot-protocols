@@ -81,6 +81,24 @@ new_key = function(name, type, desc, options) {
 # 2. The live template
 # ---------------------------------------------------------------------------
 
+# The projects the API key can see. ClimMob returns each project's owner as
+# a nested record (getUserProjects in its source), so the owner's user name
+# is read from inside it
+read_projects = function(cm) {
+  res = cm$get("readProjects")
+  if (!is.list(res)) res = list()
+  res = Filter(is.list, res)
+  pick = function(x) if (is.null(x) || length(x) == 0) NA_character_ else as.character(x[[1]])
+  data.frame(
+    project_cod = vapply(res, function(r) pick(r$project_cod), character(1)),
+    owner = vapply(res, function(r) {
+      o = r$owner
+      if (is.list(o)) pick(o$user_name) else pick(o)
+    }, character(1)),
+    project_regstatus = vapply(res, function(r) pick(r$project_regstatus), character(1)),
+    stringsAsFactors = FALSE)
+}
+
 live_fields = c("section_id", "section_name", "section_order", "question_id",
                 "question_order", "question_name", "user_name", "question_reqinreg",
                 "question_reqinasses")

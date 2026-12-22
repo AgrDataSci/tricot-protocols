@@ -90,8 +90,10 @@ fake_client = function(s, project_cod) {
     a = list(...)
     switch(endpoint,
            readQuestions = records(s$lib),
-           readProjects = list(list(project_cod = project_cod, owner = "bioversity",
-                                    project_regstatus = "0")),
+           readProjects = list(list(project_cod = project_cod,
+                                    owner = list(project_id = "p1", user_name = "bioversity",
+                                                 access_type = 1),
+                                    project_regstatus = 0)),
            readProjectAssessments = {
              f = s$forms[!is.na(s$forms$ass_cod), ]
              lapply(seq_len(nrow(f)), function(i) list(ass_cod = f$ass_cod[i], ass_desc = f$form[i],
@@ -220,6 +222,9 @@ r = target_template("rice-onfarm-testing")
 check(identical(r$posstm[r$question_name == "Yield"][1], "Which option had the highest yield?") ||
         grepl("^Which", r$posstm[r$question_name == "Yield"][1]),
       "a ranked trait splits into best and worst statements")
+
+check(identical(read_projects(fake_client(fake_server("riceoft"), "riceoft"))$owner, "bioversity"),
+      "the owner is read from ClimMob's nested owner record")
 
 # ---------------------------------------------------------------------------
 # A full sync against the fake server
