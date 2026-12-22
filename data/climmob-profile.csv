@@ -1,0 +1,4 @@
+use_case,experiment_site,unit_of_analysis,objective,country,participants,label_a,label_b,label_c
+onfarm-testing,Farm,Genotype,On-farm verification,FR,100000,A,B,C
+core,Farm,Genotype,On-farm verification,FR,100000,A,B,C
+consumer-testing,,,,FR,100000,A,B,C

@@ -102,6 +102,17 @@ read_projects = function(cm) {
       if (is.list(o)) pick(o$user_name) else pick(o)
     }, character(1)),
     project_regstatus = vapply(res, function(r) pick(r$project_regstatus), character(1)),
+    project_name = vapply(res, function(r) pick(r$project_name), character(1)),
+    project_abstract = vapply(res, function(r) pick(r$project_abstract), character(1)),
+    project_tags = vapply(res, function(r) pick(r$project_tags), character(1)),
+    project_cnty = vapply(res, function(r) pick(r$project_cnty), character(1)),
+    project_numobs = vapply(res, function(r) pick(r$project_numobs), character(1)),
+    project_label_a = vapply(res, function(r) pick(r$project_label_a), character(1)),
+    project_label_b = vapply(res, function(r) pick(r$project_label_b), character(1)),
+    project_label_c = vapply(res, function(r) pick(r$project_label_c), character(1)),
+    project_location = vapply(res, function(r) pick(r$project_location), character(1)),
+    project_unit_of_analysis = vapply(res, function(r) pick(r$project_unit_of_analysis),
+                                      character(1)),
     stringsAsFactors = FALSE)
 }
 
@@ -685,6 +696,8 @@ changelog_entry = function(protocol_id, project_cod, server, plan, applied = FAL
       q$action %in% c("remove", "removed with its moment")])),
     if (any(f$action == "create")) c("- New moments", list_of(f$form[f$action == "create"])),
     if (any(f$action == "remove")) c("- Removed moments", list_of(f$form[f$action == "remove"])),
+    if (!is.null(log) && any(log$step == "updateProject" & grepl("^done", log$result)))
+      paste0("- Profile fields set: ", log$target[log$step == "updateProject"][1], "."),
     if (refused > 0) paste0("- Calls refused or not sent: ", refused, ". They are not listed ",
                             "above; see `sync/", protocol_id, "/log.csv` and run the sync again."),
     if (any(nzchar(f$note) & f$action %in% c("keep", "set order"))) c("- To set in ClimMob",
@@ -708,4 +721,108 @@ append_changelog = function(protocol_id, entry) {
   while (length(body) && !nzchar(body[1])) body = body[-1]
   writeLines(c(head, "", entry, body), file, useBytes = TRUE)
   invisible(file)
+}
+
+# ---------------------------------------------------------------------------
+# 6. The project profile
+# ---------------------------------------------------------------------------
+
+# The profile fields the sync keeps in step: the description and keywords come
+# from the protocol, the rest from data/climmob-profile.csv by use case. Name,
+# coordinator, email, affiliation, languages and the SOP template switch are
+# set in the platform and left as they are. Keywords are only added, never
+# removed, so project tags set by hand stay
+target_profile = function(reg, version, file = "data/climmob-profile.csv") {
+  d = read.csv(file, colClasses = "character", na.strings = "")
+  d = d[d$use_case == reg$use_case, ]
+  if (nrow(d) == 0) stop("No row for use case ", reg$use_case, " in ", file, call. = FALSE)
+  crops = strsplit(reg$crop, ";", fixed = TRUE)[[1]]
+  use = c("onfarm-testing" = "on-farm testing", "consumer-testing" = "consumer testing",
+          core = "on-farm testing")[[reg$use_case]]
+  abstract = paste0(
+    "Template of the tricot protocol ", reg$protocol_id, " (", reg$title, "), version ",
+    version, ". It holds the questions of the protocol, kept in step with it by the ",
+    "tricot-protocols sync. Clone it to run a trial and add the questions of your project. ",
+    "SOP, questions and the evidence behind each trait at ",
+    "https://github.com/AgrDataSci/tricot-protocols/tree/main/protocols/", reg$protocol_id, ".")
+  list(project_abstract = abstract,
+       tags = unique(c(crops[crops != "all"], "tricot", use, "template")),
+       project_cnty = d$country, project_numobs = d$participants,
+       project_label_a = d$label_a, project_label_b = d$label_b, project_label_c = d$label_c,
+       experiment_site = d$experiment_site, unit_of_analysis = d$unit_of_analysis,
+       objective = d$objective)
+}
+
+# ClimMob ids of the experiment site, unit of analysis and objective, by name
+profile_ids = function(cm, prof) {
+  if (is.na(prof$experiment_site)) return(NULL)
+  sites = cm_records(cm$get("readListOfExperimentSide"), c("plocation_id", "plocation_name"))
+  loc = sites$plocation_id[same_name(sites$plocation_name, prof$experiment_site)][1]
+  if (is.na(loc)) stop("No experiment site '", prof$experiment_site, "' in ClimMob. It has: ",
+                       paste(sites$plocation_name, collapse = ", "), call. = FALSE)
+  units = cm_records(cm$get("readListOfUnitOfAnalysis", plocation_id = loc),
+                     c("puoa_id", "puoa_name"))
+  unit = units$puoa_id[same_name(units$puoa_name, prof$unit_of_analysis)][1]
+  if (is.na(unit)) stop("No unit of analysis '", prof$unit_of_analysis, "' for ",
+                        prof$experiment_site, ". ClimMob has: ",
+                        paste(units$puoa_name, collapse = ", "), call. = FALSE)
+  objs = cm_records(cm$get("readListOfObjectives", plocation_id = loc, puoa_id = unit),
+                    c("pobjective_id", "pobjective_name"))
+  obj = objs$pobjective_id[same_name(objs$pobjective_name, prof$objective)][1]
+  if (is.na(obj)) stop("No objective '", prof$objective, "' for ", prof$experiment_site, " and ",
+                       prof$unit_of_analysis, ". ClimMob has: ",
+                       paste(objs$pobjective_name, collapse = ", "), call. = FALSE)
+  list(project_location = loc, project_unit_of_analysis = unit, project_objectives = obj)
+}
+
+# The fields to send to updateProject, as a list with one row per field for
+# the plan. ids: profile_ids() or NULL
+plan_profile = function(prof, live, ids = NULL) {
+  sep = if (!is.na(live$project_tags) && grepl(";", live$project_tags)) ";" else ","
+  have = if (is.na(live$project_tags)) character(0) else
+    trimws(strsplit(live$project_tags, "[,;]")[[1]])
+  have = have[nzchar(have)]
+  add = prof$tags[!tolower(prof$tags) %in% tolower(have)]
+  want = list(project_abstract = prof$project_abstract,
+              project_tags = paste(c(have, add), collapse = sep),
+              project_cnty = prof$project_cnty, project_numobs = prof$project_numobs,
+              project_label_a = prof$project_label_a, project_label_b = prof$project_label_b,
+              project_label_c = prof$project_label_c)
+  if (!is.null(ids)) {
+    want$project_location = ids$project_location
+    want$project_unit_of_analysis = ids$project_unit_of_analysis
+  }
+  now = vapply(names(want), function(k) if (is.null(live[[k]])) NA_character_ else
+    as.character(live[[k]]), character(1))
+  rows = data.frame(field = names(want), now = now,
+                    target = vapply(want, as.character, character(1)), stringsAsFactors = FALSE)
+  rows$action = ifelse(!is.na(rows$now) & rows$now == rows$target, "keep", "set")
+  # the objective cannot be read back, so it is sent with the experiment site
+  if (!is.null(ids)) {
+    rows = rbind(rows, data.frame(field = "project_objectives", now = NA,
+                                  target = ids$project_objectives,
+                                  action = if (any(rows$action[rows$field %in%
+                                    c("project_location", "project_unit_of_analysis")] == "set"))
+                                    "set" else "keep", stringsAsFactors = FALSE))
+  }
+  rows
+}
+
+# sends the fields to set in one updateProject call; the site, unit and
+# objective go together, as ClimMob asks
+apply_profile = function(cm, project_cod, owner, rows) {
+  set = rows[rows$action == "set", ]
+  if (nrow(set) == 0) return("nothing to set")
+  geo = c("project_location", "project_unit_of_analysis", "project_objectives")
+  if (any(set$field %in% geo)) set = rbind(set[!set$field %in% geo, ], rows[rows$field %in% geo, ])
+  body = c(list(project_cod = project_cod, user_owner = owner),
+           setNames(as.list(set$target), set$field))
+  if (!is.null(body$project_objectives)) {
+    body$project_objectives = I(as.integer(body$project_objectives))
+    body$project_location = as.integer(body$project_location)
+    body$project_unit_of_analysis = as.integer(body$project_unit_of_analysis)
+  }
+  tryCatch({ cm$post("updateProject", body, as_json = TRUE)
+             if (cm$dry_run) "dry run" else "done" },
+           error = function(e) paste("refused:", conditionMessage(e)))
 }

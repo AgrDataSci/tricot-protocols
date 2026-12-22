@@ -49,14 +49,19 @@ cm_client = function(key, server = "testing", dry_run = TRUE) {
     cm_parse_response(r, endpoint)
   }
 
-  post = function(endpoint, body) {
-    body = Filter(function(x) length(x) > 0 && !is.na(x), body)
-    body = lapply(body, as.character)
+  # as_json = TRUE sends the parameters as one JSON "Body" field, which
+  # ClimMob reads as is, for values that must arrive as lists
+  # (project_objectives of updateProject)
+  post = function(endpoint, body, as_json = FALSE) {
+    body = Filter(function(x) length(x) > 0 && !all(is.na(x)), body)
+    if (!as_json) body = lapply(body, as.character)
     if (dry_run) {
       message("[dry run] POST ", endpoint, " ",
-              paste(names(body), body, sep = "=", collapse = "; "))
+              paste(names(body), vapply(body, paste, "", collapse = ","), sep = "=",
+                    collapse = "; "))
       return(NULL)
     }
+    if (as_json) body = list(Body = as.character(toJSON(body, auto_unbox = TRUE)))
     r = POST(paste0(base, endpoint), query = list(Apikey = key),
              body = body, encode = "multipart", ua, timeout(60))
     cm_parse_response(r, endpoint)

@@ -79,6 +79,16 @@ A refused call is logged and does not stop the rest. Commit `data/climmob-new-qu
 
 Run `script/03-export-templates.R` to record what the templates now hold in `protocols/<protocol_id>/template.csv`, then `script/04-render-protocols.R` and `script/05-render-pdf.R`. A second sync of a template in step plans nothing.
 
+## The project profile
+
+The sync also keeps part of each template's profile in step, in the same plan (rows of level `profile` in `plan.csv`) and the same live run.
+
+- The description says which protocol and version the template holds and links to its SOP.
+- The keywords get the crop, tricot, the use case and template. Keywords set by hand stay.
+- Country, number of participants, the option labels, the experiment site, the unit of analysis and the objective come from `data/climmob-profile.csv`, one row per use case. The site, unit and objective are names as ClimMob shows them, and the sync finds their ids.
+
+The name, coordinator, email, affiliation, languages and the SOP template switch stay as set in the platform. The API cannot set the languages or the trial documentation.
+
 ## What stays in the platform
 
 The API cannot set translations, the confidential flag of personal data questions, or create projects. Create a new template in the platform, add its code to `protocols.csv`, and the sync fills its forms. Set translations and confidential flags in the platform after the sync.
