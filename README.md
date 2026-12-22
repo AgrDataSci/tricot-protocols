@@ -90,6 +90,7 @@ data/socioeconomic-questions.csv  socio-economic questions asked in every protoc
 data/climmob-alignment.csv     each ClimMob project on the 1000farms server: its protocol, what to do with it, and the ranked traits to add or remove
 data/sops-1000farms.csv        ClimMob projects on the 1000farms server, from script/01-get-surveys.R
 data/surveys-sops-1000farms.csv  their questions, which the build reads as the question library
+data/library-1000farms.csv     ids and names of the account's library questions, from script/01-get-surveys.R
 data/protocol-authors.csv      crop-team authors of each protocol, listed before the curators
 data/subproject-profiles.csv   guide to the traits each PDFF sub-project switches on, to add by hand after cloning the template
 data/question-wording-fixes.csv  wording fixes for existing ClimMob library questions, to apply once in the library
@@ -202,7 +203,7 @@ The scripts in `script/` are numbered in the order of the work. All read the Cli
 
 | Script | What it does | Writes to ClimMob |
 |---|---|---|
-| `01-get-surveys.R` | Lists the ClimMob projects and their questions into `data/sops-1000farms.csv` and `data/surveys-sops-1000farms.csv` | No |
+| `01-get-surveys.R` | Lists the ClimMob projects and their questions into `data/sops-1000farms.csv` and `data/surveys-sops-1000farms.csv`, and the library question ids into `data/library-1000farms.csv` | No |
 | `02-sync-templates.R` | Syncs each ClimMob template with its protocol. Its dry run writes the plan and the changelog entry, its live run creates the new questions and applies the plan | Yes, after a dry run |
 | `03-export-templates.R` | Writes `template.csv` for every protocol linked to a ClimMob template, after a sync, to record what it holds | No |
 | `04-render-protocols.R` | Renders the question files and SOPs from ClimMob | No |

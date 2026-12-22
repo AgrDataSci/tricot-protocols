@@ -116,7 +116,7 @@ Table 4. Harvest questions
 | 7 | Grain size | Which option has the best grain/seed size for the target market?; Which option has the worst grain/seed size for the target market? | ranked trait |  | 1559 |
 | 8 | Maturity | Which option matured earliest?; Which option matured latest? | ranked trait |  | 1557 |
 | 9 | Grain colour | Which option has the best grain/seed colour for the target market?; Which option has the worst grain/seed colour for the target market? | ranked trait |  | 1560 |
-| 10 | Pods per plant | Which option has the best number of pods per plant?; Which option has the worst number of pods per plant? | ranked trait |  | 3179 |
+| 10 | Pods per plant | Which option had the most pods per plant?; Which option had the fewest pods per plant? | ranked trait |  | new |
 
 ### Harvest - Technician (optional)
 

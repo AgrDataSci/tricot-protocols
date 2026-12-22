@@ -20,7 +20,7 @@ Establishment,4,1532,Local variety,question,What is the name of the local variet
 Establishment,5,1551,Germination,ranked trait,Which option germinated more plants?; Which option germinated fewer plants?,
 Vegetative,1,1593,Plant damage,question,Did any plant suffer damage during the trial?,
 Vegetative,1,1591,Plant damage how,question,"If any damage, do you know what was the cause for damage in",
-Vegetative,2,3495,Tillering,ranked trait,Which option has the best number of tillers?; Which option has the worst number of tillers?,
+Vegetative,2,new,Tillering,ranked trait,Which option had the most tillers?; Which option had the fewest tillers?,
 Vegetative,3,1555,Drought tolerance,ranked trait,Which option is more tolerant to drought?; Which option is more susceptible to drought?,
 Harvest,1,1542,Harvesting date,question,On which day did you harvest the plot?,
 Harvest,1,1606,Plot loss,question,"Did you lose any of your trial plots? If yes, which one?",

@@ -32,16 +32,12 @@ write_csv(surveys, 'data/surveys-sops-1000farms.csv')
 
 write_csv(sops, 'data/sops-1000farms.csv')
 
-
-
-
-
-
-
-
-
-
-
-
-
+# The account's question library, so the build knows which question ids
+# exist on this server. Ids from trials on other ClimMob servers that are not
+# here become new questions, which script/02-sync-templates.R creates
+source("script/helper/helper-04-climmob-api.R")
+lib = read_library(cm_client(apiKey, "1000farms", dry_run = TRUE))
+lib = lib[order(as.integer(lib$question_id)),
+          c("question_id", "question_code", "question_name", "question_dtype", "user_name")]
+write_csv(lib, "data/library-1000farms.csv")
 

@@ -35,7 +35,7 @@ Harvest,4,new,Soil texture,select one,What is the soil texture of the trial plot
 Harvest,5,1558,Yield,ranked trait,Which option has the higher yield?; Which option has the lower yield?,
 Harvest,6,1561,Marketability,ranked trait,Which option is easier to sell?; Which option is more difficult to sell?,
 Harvest,7,1559,Grain size,ranked trait,Which option has the best grain/seed size for the target market?; Which option has the worst grain/seed size for the target market?,
-Harvest,8,2581,Shattering resistance,ranked trait,Which option has the best shattering?; Which option has the worst shattering?,
+Harvest,8,new,Shattering resistance,ranked trait,Which option shattered the least?; Which option shattered the most?,
 Harvest,9,2527,Seeds per pod,ranked trait,Which option has the higher number of seeds per pod?; Which option has the lower number of seeds per pod?,
 Harvest,10,204,Overall preference,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?",
 Harvest,11,205,Overall vs Local,ranked trait,"Overall, is A, B, C better or worse than the one that you currently grow?",

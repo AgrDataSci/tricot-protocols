@@ -116,7 +116,7 @@ Table 4. Harvest questions
 | 7 | Grain size | Which option has the best grain/seed size for the target market?; Which option has the worst grain/seed size for the target market? | ranked trait |  | 1559 |
 | 8 | Grain colour | Which option has the best grain/seed colour for the target market?; Which option has the worst grain/seed colour for the target market? | ranked trait |  | 1560 |
 | 9 | Threshability | Which option is easier to thresh?; Which option is more difficult to thresh? | ranked trait |  | 1568 |
-| 10 | Pods per plant | Which option has the best number of pods per plant?; Which option has the worst number of pods per plant? | ranked trait |  | 3179 |
+| 10 | Pods per plant | Which option had the most pods per plant?; Which option had the fewest pods per plant? | ranked trait |  | new |
 | 11 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
 | 12 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
 | 13 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |

@@ -9,5 +9,6 @@ No ClimMob template yet. Create one from `questions-en.csv`, using the ClimMob l
 - Temperature. Compared with a normal season, how was the temperature?
 - Soil quality. How good is the soil of the trial plot?
 - Soil texture. What is the soil texture of the trial plot?
+- Shattering resistance. Which option shattered the least?; Which option shattered the most?
 - Household assets. Which of these assets does your household own?
 - Land owned. How much land does your household own, in hectares?

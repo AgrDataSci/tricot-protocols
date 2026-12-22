@@ -30,5 +30,6 @@
 - Temperature. Compared with a normal season, how was the temperature?
 - Soil quality. How good is the soil of the trial plot?
 - Soil texture. What is the soil texture of the trial plot?
+- Pods per plant. Which option had the most pods per plant?; Which option had the fewest pods per plant?
 - Household assets. Which of these assets does your household own?
 - Land owned. How much land does your household own, in hectares?

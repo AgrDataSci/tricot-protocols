@@ -43,7 +43,7 @@ Harvest - Technician (optional),13,2315,Marketable yield,question,The total mark
 Harvest - Technician (optional),14,2316,Non-marketable yield,question,The total non-marketable yield in the plot,
 Post-harvest - Boiled roots,1,2335,Ease of peeling,ranked trait,Which option is the easiest to peel?; Which option is the hardest to peel?,
 Post-harvest - Boiled roots,2,1563,Cooking time,ranked trait,Which option cooks the fastest?; Which option takes the longest to cook?,
-Post-harvest - Boiled roots,3,2886,Mealiness,ranked trait,"Which option has the best “in terms of mealiness of boiled roots, which clone has the best mealiness?”?; Which option has the worst “in terms of mealiness of boiled roots, which clone has the best mealiness?”?",
+Post-harvest - Boiled roots,3,new,Mealiness,ranked trait,Which option was the mealiest after boiling?; Which option was the least mealy after boiling?,
 Post-harvest - Boiled roots,4,new,Taste of boiled roots,ranked trait,Which option has the best taste of boiled roots?; Which option has the worst taste of boiled roots?,
 Post-harvest - Gari and eba,1,2332,Water release when pressing,ranked trait,Which option releases water most easily during pressing?; Which option releases water with the most difficulty during pressing?,
 Post-harvest - Gari and eba,2,2334,Gari yield,ranked trait,Which option has the best gari yield?; Which option has the worst gari yield?,

@@ -93,7 +93,7 @@ Table 3. Vegetative questions
 |---|---|---|---|---|---|
 | 1 | Plant damage | Did any plant suffer damage during the trial? | question |  | 1593 |
 | 1 | Plant damage how | If any damage, do you know what was the cause for damage in | question |  | 1591 |
-| 2 | Tillering | Which option has the best number of tillers?; Which option has the worst number of tillers? | ranked trait |  | 3495 |
+| 2 | Tillering | Which option had the most tillers?; Which option had the fewest tillers? | ranked trait |  | new |
 | 3 | Drought tolerance | Which option is more tolerant to drought?; Which option is more susceptible to drought? | ranked trait |  | 1555 |
 
 ### Harvest

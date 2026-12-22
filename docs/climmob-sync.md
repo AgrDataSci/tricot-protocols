@@ -23,7 +23,7 @@ Every script reads the API key from the `CLIMMOB_API_KEY` environment variable, 
 
 ### 1. Pull
 
-`script/01-get-surveys.R` lists the projects of the 1000farms server and their questions into `data/sops-1000farms.csv` and `data/surveys-sops-1000farms.csv`. The build reads these as the question library, so a question created in ClimMob is found by every protocol that asks it. The sync itself reads each template live from ClimMob, so it needs no export first.
+`script/01-get-surveys.R` lists the projects of the 1000farms server and their questions into `data/sops-1000farms.csv` and `data/surveys-sops-1000farms.csv`. The build reads these as the question library, so a question created in ClimMob is found by every protocol that asks it. It also writes `data/library-1000farms.csv`, the ids of the account's library. A protocol trait whose id comes from a trial on another ClimMob server, and is not in this library, is written as a new question for the sync to create. The sync itself reads each template live from ClimMob, so it needs no export first.
 
 ### 2. Build
 
