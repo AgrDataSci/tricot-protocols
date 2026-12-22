@@ -41,7 +41,8 @@ Each row of `plan.csv` is a moment, a group or a question, with its action.
 
 | Action | Meaning |
 |---|---|
-| `keep` | Already in the right moment and group |
+| `keep` | Already in the right moment and group, or a moment already in its place |
+| `set order` | A moment the template has, with another place in the order |
 | `move` | In the moment but in another group; the order call moves it |
 | `add` | A library question to add |
 | `create` | A question the library does not have yet; created once, then added |
@@ -50,7 +51,7 @@ Each row of `plan.csv` is a moment, a group or a question, with its action.
 | `keep, required by ClimMob` | Not in the protocol, but ClimMob requires it (the package code, for instance); it stays first in its group |
 | `id not in library` | The protocol names a ClimMob id the account's library does not hold; the template is skipped until the build is fixed |
 
-A moment the template lacks is created with the days after registration in `data/moment-days.csv`. A protocol row in that file overrides the default for a moment. A moment the template already has keeps its days. The final moment, on which ClimMob runs its analysis, is the last one that ranks the options and is neither optional, technician nor socio-economic. ClimMob cannot change the final flag of an existing moment, so a mismatch is listed under "To set in ClimMob" in `changes.md`.
+ClimMob's days after registration set the order of the moments, not their timing. The timing is in the SOP, in words, because a number of days gets followed blindly. The sync gives the socio-economic moment 0 and the other moments 1, 2, 3 in the order of the protocol, and sets them again on moments the template already has (`set order` in the plan). The final moment, on which ClimMob runs its analysis, is the last one that ranks the options and is neither optional, technician nor socio-economic. ClimMob cannot change the final flag of an existing moment, so a mismatch is listed under "To set in ClimMob" in `changes.md`.
 
 `changes.md` is the changelog entry of the sync, with the questions added and removed by moment. Read it with the crop team when the change is large.
 
@@ -63,9 +64,9 @@ Before the first live sync, run `script/07-probe-form-editing.R` on a project wi
 Then set `dry_run = FALSE`. Start with one protocol in `ids`. The script
 
 1. creates the new questions, once for all protocols in the run. It reuses a question when the library already holds the same text, type and options, and records every id in `data/climmob-new-questions.csv`;
-2. for each form, creates the missing moments and groups, adds the questions, removes those not in the protocol, orders the form as the protocol does (this also moves questions between groups), and deletes the emptied groups;
+2. for each form, creates the missing moments, sets the order of the others, creates the missing groups, adds the questions, removes those not in the protocol, orders the form as the protocol does (this also moves questions between groups), and deletes the emptied groups;
 3. removes the moments not in the protocol;
-4. reads the template again and writes `sync/<protocol_id>/verify.csv`, which says for each form whether its questions and groups match the protocol, and `log.csv`, with every call and its answer;
+4. reads the template again and writes `sync/<protocol_id>/verify.csv`, which says for each form whether its place in the order, its questions and its groups match the protocol, and `log.csv`, with every call and its answer;
 5. adds the changelog entry to `protocols/<protocol_id>/CHANGELOG.md`.
 
 A refused call is logged and does not stop the rest. Commit `data/climmob-new-questions.csv` and the changelogs.

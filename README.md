@@ -90,7 +90,6 @@ data/surveys-sops-1000farms.csv  their questions, which the build reads as the q
 data/protocol-authors.csv      crop-team authors of each protocol, listed before the curators
 data/subproject-profiles.csv   guide to the traits each PDFF sub-project switches on, to add by hand after cloning the template
 data/question-wording-fixes.csv  wording fixes for existing ClimMob library questions, to apply once in the library
-data/moment-days.csv           days after registration of each data collection moment, for the sync
 data/climmob-new-questions.csv library ids of the questions the sync created, written by script/03-sync-templates.R
 tests/test-sync.R              tests of the sync against a fake ClimMob server, no API key needed
 data/                          text and figures shared by every SOP

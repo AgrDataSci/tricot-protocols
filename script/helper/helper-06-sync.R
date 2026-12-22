@@ -20,22 +20,14 @@ new_types = c("ranked trait" = 9, "select one" = 5, "select multiple" = 6,
               "decimal" = 2, "decimal per option" = 2, "integer" = 3,
               "integer per option" = 3, "date" = 13, "text" = 1)
 
-# days after registration for each data collection moment. A protocol row
-# wins over a default row (empty protocol_id); a moment ending in a dash and
-# a word ("Post-harvest - Fufu") takes the days of the part before the dash
-moment_days = function(protocol_id, forms, file = "data/moment-days.csv") {
-  d = read.csv(file, colClasses = "character", na.strings = "")
-  d$protocol_id[is.na(d$protocol_id)] = ""
-  vapply(forms, function(f) {
-    keys = unique(c(f, sub(" \\(optional\\)$", "", f), sub(" - .*$", "", f)))
-    for (k in keys) {
-      hit = d$ass_days[d$moment == k & d$protocol_id == protocol_id]
-      if (length(hit)) return(hit[1])
-      hit = d$ass_days[d$moment == k & d$protocol_id == ""]
-      if (length(hit)) return(hit[1])
-    }
-    NA_character_
-  }, character(1), USE.NAMES = FALSE)
+# ClimMob's days after registration set the order of the moments, not their
+# timing, which the SOP gives in words. The socio-economic moment is 0 and the
+# other moments are 1, 2, 3 in the order of the protocol
+moment_order = function(forms) {
+  socio = grepl("socio-economic", forms, ignore.case = TRUE)
+  out = integer(length(forms))
+  out[!socio] = seq_len(sum(!socio))
+  out
 }
 
 # The final moment is the last one that ranks the options and is neither
@@ -50,15 +42,14 @@ final_moment = function(q) {
 }
 
 # the protocol as one row per question, in form order
-target_template = function(protocol_id, days_file = "data/moment-days.csv") {
+target_template = function(protocol_id) {
   file = file.path("protocols", protocol_id, "questions-en.csv")
   q = read.csv(file, colClasses = "character", na.strings = "", encoding = "UTF-8")
   q$question_id[q$question_id %in% "new"] = NA
   q$form_type = ifelse(q$form == "Registration", "registration", "assessment")
   q$group = q$section
-  forms = unique(q$form)
-  q$ass_days = moment_days(protocol_id, forms, days_file)[match(q$form, forms)]
-  q$ass_days[q$form_type == "registration"] = NA
+  moments = unique(q$form[q$form_type == "assessment"])
+  q$ass_days = as.character(moment_order(moments)[match(q$form, moments)])
   fin = final_moment(q)
   q$ass_final = as.integer(q$form %in% fin)
   q$ass_final[q$form_type == "registration"] = NA
@@ -166,10 +157,11 @@ plan_sync = function(target, live, automatic = character(0), library = NULL) {
                       tf$ass_final[i], " in the protocol: set it in ClimMob")
       }
     }
-    data.frame(form = tf$form[i], form_type = tf$form_type[i],
-               action = if (length(hit)) "keep" else "create",
+    action = if (length(hit) == 0) "create" else if (tf$form_type[i] == "assessment" &&
+      !identical(as.character(lf$ass_days[hit[1]]), as.character(tf$ass_days[i]))) "set order" else "keep"
+    data.frame(form = tf$form[i], form_type = tf$form_type[i], action = action,
                ass_cod = if (length(hit)) lf$ass_cod[hit[1]] else NA,
-               ass_days = if (length(hit)) lf$ass_days[hit[1]] else tf$ass_days[i],
+               ass_days = tf$ass_days[i],
                ass_final = tf$ass_final[i], note = note, stringsAsFactors = FALSE)
   })
   forms = do.call(rbind, forms)
@@ -261,6 +253,7 @@ plan_sync = function(target, live, automatic = character(0), library = NULL) {
 plan_counts = function(plan) {
   a = plan$questions$action
   c(moments_created = sum(plan$forms$action == "create"),
+    moments_reordered = sum(plan$forms$action == "set order"),
     moments_removed = sum(plan$forms$action == "remove"),
     questions_added = sum(a %in% c("add", "create")),
     questions_created = sum(a == "create"),
@@ -277,8 +270,8 @@ plan_table = function(plan) {
   rbind(
     data.frame(level = "moment", form = f$form, group = NA, position = NA,
                question_id = NA, name = f$form, action = f$action,
-               note = ifelse(f$action == "create",
-                             paste0(trimws(paste("days", f$ass_days)),
+               note = ifelse(f$action %in% c("create", "set order"),
+                             paste0(trimws(paste("order", f$ass_days)),
                                     ifelse(f$ass_final %in% 1, ", final", ""),
                                     ifelse(nzchar(f$note), paste0(". ", f$note), "")),
                              f$note), stringsAsFactors = FALSE),
@@ -486,6 +479,11 @@ apply_plan = function(cm, project_cod, owner, target, plan, new_ids, user_names)
         if (is.na(ass_cod)) { note("createAssessment", f$form, "not found after creation"); next }
       }
     }
+    if (f$action == "set order") {
+      res = try_post("updateProjectAssessment", c(base, list(ass_cod = ass_cod, ass_desc = f$form,
+                                                             ass_days = f$ass_days)))
+      note("updateProjectAssessment", paste(f$form, "order", f$ass_days), res)
+    }
     fb = if (is_reg) base else c(base, list(ass_cod = ass_cod))
 
     tq = target[target$form == f$form, ]
@@ -573,7 +571,10 @@ verify_sync = function(live, target, new_ids, automatic = character(0)) {
     tq = target[target$form == f, ]
     ok_q = identical(as.character(lq$question_id), as.character(tq$question_id))
     ok_g = ok_q && identical(as.character(lq$section_name), as.character(tq$group))
-    data.frame(form = f, in_climmob = !is.na(lf), questions_match = ok_q,
+    days = live$forms$ass_days[same_name(live$forms$form, f)][1]
+    ok_d = tq$form_type[1] == "registration" || identical(as.character(days),
+                                                          as.character(tq$ass_days[1]))
+    data.frame(form = f, in_climmob = !is.na(lf), order_match = ok_d, questions_match = ok_q,
                groups_match = ok_g,
                missing = paste(setdiff(tq$question_name[!tq$question_id %in% lq$question_id], NA),
                                collapse = "; "),
@@ -595,8 +596,8 @@ changelog_entry = function(protocol_id, project_cod, server, plan, applied = FAL
     paste0("Template `", project_cod, "` on server `", server, "`, synced with this protocol by ",
            "`script/03-sync-templates.R`."),
     "",
-    paste0("- Moments created: ", n[["moments_created"]], ". Moments removed: ",
-           n[["moments_removed"]], "."),
+    paste0("- Moments created: ", n[["moments_created"]], ". Reordered: ",
+           n[["moments_reordered"]], ". Removed: ", n[["moments_removed"]], "."),
     paste0("- Questions added: ", n[["questions_added"]], " (", n[["questions_created"]],
            " new in the library). Moved: ", n[["questions_moved"]], ". Removed: ",
            n[["questions_removed"]], "."),
@@ -607,9 +608,8 @@ changelog_entry = function(protocol_id, project_cod, server, plan, applied = FAL
       q$action %in% c("remove", "removed with its moment")])),
     if (any(f$action == "create")) c("- New moments", list_of(f$form[f$action == "create"])),
     if (any(f$action == "remove")) c("- Removed moments", list_of(f$form[f$action == "remove"])),
-    if (any(nzchar(f$note) & f$action == "keep")) c("- To set in ClimMob",
-                                                    list_of(paste0(f$form, ": ", f$note)[
-                                                      nzchar(f$note) & f$action == "keep"])),
+    if (any(nzchar(f$note) & f$action %in% c("keep", "set order"))) c("- To set in ClimMob",
+      list_of(paste0(f$form, ", ", f$note)[nzchar(f$note) & f$action %in% c("keep", "set order")])),
     "")
 }
 

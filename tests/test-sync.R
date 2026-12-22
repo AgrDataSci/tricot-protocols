@@ -128,6 +128,10 @@ fake_client = function(s, project_cod) {
                                             ass_days = body$ass_days, ass_final = body$ass_final))
         NULL
       },
+      updateProjectAssessment = {
+        s$forms$ass_days[same_form(s$forms$ass_cod, body$ass_cod)] = body$ass_days
+        NULL
+      },
       createRegistryGroup = , createAssessmentGroup = {
         id = paste0("g", s$next_id); s$next_id = s$next_id + 1
         n = sum(same_form(s$groups$ass_cod, ass))
@@ -204,8 +208,11 @@ linked = registry[!is.na(registry$climmob_project_code), ]
 targets = lapply(linked$protocol_id, function(p) tryCatch(target_template(p), error = function(e) e))
 names(targets) = linked$protocol_id
 check(!any(vapply(targets, inherits, logical(1), "error")), "every linked protocol builds a target")
-check(all(vapply(targets, function(t) all(!is.na(t$ass_days[t$form_type == "assessment"])),
-                 logical(1))), "every moment has days after registration")
+check(all(vapply(targets, function(t) {
+  d = as.integer(unique(t[t$form_type == "assessment", c("form", "ass_days")])$ass_days)
+  socio = grepl("socio-economic", unique(t$form[t$form_type == "assessment"]), ignore.case = TRUE)
+  all(d[socio] == 0) && identical(d[!socio], seq_len(sum(!socio)))
+}, logical(1))), "moments are ordered 0 for socio-economic, then 1, 2, 3")
 check(all(vapply(targets, function(t) !any(t$form_type == "assessment") ||
                    sum(unique(t[, c("form", "ass_final")])$ass_final %in% 1) == 1, logical(1))),
       "every protocol with moments has one final moment")
@@ -242,7 +249,7 @@ for (p in c("maize-onfarm-testing", "peachpalm-onfarm-testing", "rice-onfarm-tes
                                   if (nrow(refused)) paste(refused$step, refused$result)))
   after = read_live(cm, code, "bioversity")
   v = verify_sync(after, target, ids, automatic = "162")
-  check(all(v$in_climmob & v$questions_match & v$groups_match),
+  check(all(v$in_climmob & v$order_match & v$questions_match & v$groups_match),
         paste(p, "template matches the protocol after the sync"))
   if (!all(v$questions_match)) print(v[!v$questions_match, ])
   check(!"Old group" %in% after$questions$section_name, paste(p, "old groups are removed"))

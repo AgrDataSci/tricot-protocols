@@ -113,7 +113,7 @@ for (i in seq_len(nrow(registry))) {
   writeLines(changelog_entry(p, code, sync$server, plan, applied = FALSE),
              file.path(out, "changes.md"), useBytes = TRUE)
   n = plan_counts(plan)
-  todo = sum(n[c("moments_created", "moments_removed", "questions_added",
+  todo = sum(n[c("moments_created", "moments_reordered", "moments_removed", "questions_added",
                  "questions_moved", "questions_removed")])
 
   if (n[["questions_blocked"]] > 0) {
@@ -128,8 +128,8 @@ for (i in seq_len(nrow(registry))) {
   if (sync$dry_run) {
     status(paste0("planned: ", n[["questions_added"]], " to add, ", n[["questions_moved"]],
                   " to move, ", n[["questions_removed"]], " to remove, ",
-                  n[["moments_created"]], " moments to create, ", n[["moments_removed"]],
-                  " to remove"))
+                  n[["moments_created"]], " moments to create, ", n[["moments_reordered"]],
+                  " to reorder, ", n[["moments_removed"]], " to remove"))
     next
   }
 
@@ -140,7 +140,7 @@ for (i in seq_len(nrow(registry))) {
   write.csv(check, file.path(out, "verify.csv"), row.names = FALSE)
   append_changelog(p, changelog_entry(p, code, sync$server, plan, applied = TRUE))
   refused = sum(grepl("^refused", log$result))
-  status(paste0(if (all(check$questions_match & check$groups_match)) "in step" else
+  status(paste0(if (all(check$order_match & check$questions_match & check$groups_match)) "in step" else
     "applied, but differs from the protocol: see verify.csv",
     if (refused) paste0(", ", refused, " calls refused: see log.csv") else ""))
 }
