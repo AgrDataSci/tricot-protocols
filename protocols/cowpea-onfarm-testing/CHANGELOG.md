@@ -1,9 +1,16 @@
 # Changelog
 
+## v2026-12-16
+
+- Data-driven version. Traits chosen from the trait drivers of tricot-data (data and quarantine), the GloMIP target product profiles and the just enough rule. See `traits.csv`.
+- Socio-economic questions reduced to the crop-agnostic set that splits rankings in tricot-data.
+- Questions in `questions-en.csv` are generated from the trait evidence until the ClimMob template is updated.
+
 ## ClimMob template 2026-12-22
 
 Template `cowpea` on server `1000farms`, synced with this protocol by `script/02-sync-templates.R`.
 
+- Correction: this run could not read the registration form, so the registration questions listed under Added were not added, and the old registration groups were not removed. The next sync records the registration.
 - Moments created: 3. Reordered: 2. Removed: 3.
 - Questions added: 44 (7 new in the library). Moved: 13. Removed: 84.
 - Added
@@ -145,11 +152,6 @@ Template `cowpea` on server `1000farms`, synced with this protocol by `script/02
   - Breeder assessment - Reproductive
   - Breeder assessment - Harvest
 
-## v2026-12-16
-
-- Data-driven version. Traits chosen from the trait drivers of tricot-data (data and quarantine), the GloMIP target product profiles and the just enough rule. See `traits.csv`.
-- Socio-economic questions reduced to the crop-agnostic set that splits rankings in tricot-data.
-- Questions in `questions-en.csv` are generated from the trait evidence until the ClimMob template is updated.
 
 ## Unreleased
 

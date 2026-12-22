@@ -16,7 +16,3 @@
 - Overall acceptability
 - Skin colour
 - Sweetness
-
-## Questions to add to the ClimMob library
-
-- Skin colour. Which sample has the most attractive skin colour?; Which sample has the least attractive skin colour?

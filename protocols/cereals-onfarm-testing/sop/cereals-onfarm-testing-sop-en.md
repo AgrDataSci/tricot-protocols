@@ -106,16 +106,16 @@ Table 4. Harvest questions
 | 2 | Irrigation | Did you use an irrigation system on your tricot trial? | question |  | 1740 |
 | 2 | Fertilizer | Did you use fertilizers on your tricot trial? | question |  | 1741 |
 | 2 | Pesticide | Did you use pesticides on your tricot trial? | question |  | 1743 |
-| 3 | Rainfall distribution | How was the rainfall during the season? | select one | steady; intermittent; erratic; no rain | new |
-| 3 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | new |
-| 4 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | new |
-| 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | new |
+| 3 | Rainfall distribution | How was the rainfall during the season? | select one | steady; intermittent; erratic; no rain | 5866.0 |
+| 3 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | 5867.0 |
+| 4 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | 5868.0 |
+| 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | 5869.0 |
 | 5 | Yield | Which option has the higher yield?; Which option has the lower yield? | ranked trait |  | 1558 |
 | 6 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
 | 7 | Grain quality | Which variety had the best grain quality?; Which variety had the poorest grain quality? | ranked trait |  | 4363 |
 | 8 | Grain size | Which option has the best grain/seed size for the target market?; Which option has the worst grain/seed size for the target market? | ranked trait |  | 1559 |
 | 9 | Biomass yield | Which option has the higher haulm yield (biomass)?; Which option has the lower haulm yield (biomass)? | ranked trait |  | 1583 |
-| 10 | Ears per plant | Which option has the best ears per plant?; Which option has the worst ears per plant? | ranked trait |  | new |
+| 10 | Ears per plant | Which option has the best ears per plant?; Which option has the worst ears per plant? | ranked trait |  |  |
 
 ### Harvest - Technician (optional)
 
@@ -138,8 +138,8 @@ Table 6. Post-harvest questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
-| 1 | Flour baking quality | Which option has the best flour baking quality?; Which option has the worst flour baking quality? | ranked trait |  | new |
-| 2 | Nutritional quality | Which option has the best nutritional quality?; Which option has the worst nutritional quality? | ranked trait |  | new |
+| 1 | Flour baking quality | Which option has the best flour baking quality?; Which option has the worst flour baking quality? | ranked trait |  | 5870.0 |
+| 2 | Nutritional quality | Which option has the best nutritional quality?; Which option has the worst nutritional quality? | ranked trait |  | 5889.0 |
 | 3 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
 | 4 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
 | 5 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
@@ -156,8 +156,8 @@ Table 7. Socio-economic questions
 | 1 | Varieties source | What is the source of {your tricot crop} seed? | question |  | 1756 |
 | 2 | Education | Please select your highest degree obtained | question |  | 1549 |
 | 2 | Civil status | Please indicate your civil status | question |  | 1550 |
-| 3 | Household assets | Which of these assets does your household own? | select multiple | table and chairs; mobile phone; bed; mattress; mat; bicycle; motorbike; car; solar energy system; generator; TV set; fridge; gas or electric stove; piped water; bank account; none | new |
-| 3 | Land owned | How much land does your household own, in hectares? | decimal |  | new |
+| 3 | Household assets | Which of these assets does your household own? | select multiple | table and chairs; mobile phone; bed; mattress; mat; bicycle; motorbike; car; solar energy system; generator; TV set; fridge; gas or electric stove; piped water; bank account; none | 5871.0 |
+| 3 | Land owned | How much land does your household own, in hectares? | decimal |  | 5829.0 |
 
 ## Traits and evidence
 

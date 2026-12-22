@@ -22,7 +22,7 @@ Vegetative,1,1593,Plant damage,question,Did any plant suffer damage during the t
 Vegetative,1,1591,Plant damage how,question,"If any damage, do you know what was the cause for damage in",
 Vegetative,2,1730,Plant height,ranked trait,Which option has the tallest plants?; Which option has the shortest plants?,
 Vegetative,3,1553,Diseases resistance,ranked trait,Which option is more resistant to diseases?; Which option is more susceptible to diseases?,
-Vegetative,4,new,Plant architecture,ranked trait,Which option has the best plant architecture?; Which option has the worst plant architecture?,
+Vegetative,4,5875,Plant architecture,ranked trait,Which option has the best plant architecture?; Which option has the worst plant architecture?,
 Harvest,1,1542,Harvesting date,question,On which day did you harvest the plot?,
 Harvest,2,1558,Yield,ranked trait,Which option has the higher yield?; Which option has the lower yield?,
 Harvest,3,1561,Marketability,ranked trait,Which option is easier to sell?; Which option is more difficult to sell?,
@@ -43,8 +43,8 @@ Harvest - Technician (optional),13,2315,Marketable yield,question,The total mark
 Harvest - Technician (optional),14,2316,Non-marketable yield,question,The total non-marketable yield in the plot,
 Post-harvest - Boiled roots,1,2335,Ease of peeling,ranked trait,Which option is the easiest to peel?; Which option is the hardest to peel?,
 Post-harvest - Boiled roots,2,1563,Cooking time,ranked trait,Which option cooks the fastest?; Which option takes the longest to cook?,
-Post-harvest - Boiled roots,3,new,Mealiness,ranked trait,Which option was the mealiest after boiling?; Which option was the least mealy after boiling?,
-Post-harvest - Boiled roots,4,new,Taste of boiled roots,ranked trait,Which option has the best taste of boiled roots?; Which option has the worst taste of boiled roots?,
+Post-harvest - Boiled roots,3,4835,Mealiness,ranked trait,Which option was the mealiest after boiling?; Which option was the least mealy after boiling?,
+Post-harvest - Boiled roots,4,5878,Taste of boiled roots,ranked trait,Which option has the best taste of boiled roots?; Which option has the worst taste of boiled roots?,
 Post-harvest - Gari and eba,1,2332,Water release when pressing,ranked trait,Which option releases water most easily during pressing?; Which option releases water with the most difficulty during pressing?,
 Post-harvest - Gari and eba,2,2334,Gari yield,ranked trait,Which option has the best gari yield?; Which option has the worst gari yield?,
 Post-harvest - Gari and eba,3,2333,Gari swelling,ranked trait,Which option swells the best during toasting?; Which option swells the worst during toasting?,
@@ -57,10 +57,10 @@ End of season,1,2398,Plot loss reason,question,What was the reason for you losin
 End of season,2,1740,Irrigation,question,Did you use an irrigation system on your tricot trial?,
 End of season,2,1741,Fertilizer,question,Did you use fertilizers on your tricot trial?,
 End of season,2,1743,Pesticide,question,Did you use pesticides on your tricot trial?,
-End of season,3,new,Rainfall distribution,select one,How was the rainfall during the season?,steady; intermittent; erratic; no rain
-End of season,3,new,Temperature,select one,"Compared with a normal season, how was the temperature?",warmer than usual; as usual; colder than usual
-End of season,4,new,Soil quality,select one,How good is the soil of the trial plot?,good; regular; poor
-End of season,4,new,Soil texture,select one,What is the soil texture of the trial plot?,sandy; loamy; clayey
+End of season,3,5866,Rainfall distribution,select one,How was the rainfall during the season?,steady; intermittent; erratic; no rain
+End of season,3,5867,Temperature,select one,"Compared with a normal season, how was the temperature?",warmer than usual; as usual; colder than usual
+End of season,4,5868,Soil quality,select one,How good is the soil of the trial plot?,good; regular; poor
+End of season,4,5869,Soil texture,select one,What is the soil texture of the trial plot?,sandy; loamy; clayey
 End of season,5,204,Overall preference,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?",
 End of season,6,205,Overall vs Local,ranked trait,"Overall, is A, B, C better or worse than the one that you currently grow?",
 End of season,7,1739,Grow again,ranked trait,Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season?,
@@ -70,5 +70,5 @@ Socio-economic,1,1750,Sell share,question,What share of your {your tricot crop} 
 Socio-economic,1,1756,Varieties source,question,What is the source of {your tricot crop} seed?,
 Socio-economic,2,1549,Education,question,Please select your highest degree obtained,
 Socio-economic,2,1550,Civil status,question,Please indicate your civil status,
-Socio-economic,3,new,Household assets,select multiple,Which of these assets does your household own?,table and chairs; mobile phone; bed; mattress; mat; bicycle; motorbike; car; solar energy system; generator; TV set; fridge; gas or electric stove; piped water; bank account; none
-Socio-economic,3,new,Land owned,decimal,"How much land does your household own, in hectares?",
+Socio-economic,3,5871,Household assets,select multiple,Which of these assets does your household own?,table and chairs; mobile phone; bed; mattress; mat; bicycle; motorbike; car; solar energy system; generator; TV set; fridge; gas or electric stove; piped water; bank account; none
+Socio-economic,3,5829,Land owned,decimal,"How much land does your household own, in hectares?",

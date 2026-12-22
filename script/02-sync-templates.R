@@ -31,7 +31,7 @@ sync = list(
   server = "1000farms",          # server of the templates
   owner = "bioversity",          # account that owns the API key and the templates
   ids = NULL,                    # protocol ids, e.g. "rice-onfarm-testing"; NULL for all
-  dry_run = FALSE,
+  dry_run = TRUE,
   remove = TRUE,                 # remove questions, groups and moments not in the protocol
   category = "tricot protocols", # library category for new questions
   lang = "en",                   # language of new questions
@@ -141,7 +141,7 @@ for (i in seq_len(nrow(registry))) {
   after = read_live(cm, code, sync$owner)
   check = verify_sync(after, target, new_ids, automatic)
   write.csv(check, file.path(out, "verify.csv"), row.names = FALSE)
-  append_changelog(p, changelog_entry(p, code, sync$server, plan, applied = TRUE))
+  append_changelog(p, changelog_entry(p, code, sync$server, plan, applied = TRUE, log = log))
   refused = sum(grepl("^refused", log$result))
   status(paste0(if (all(check$order_match & check$questions_match & check$groups_match)) "in step" else
     "applied, but differs from the protocol: see verify.csv",

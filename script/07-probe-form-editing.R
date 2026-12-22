@@ -53,6 +53,7 @@ read_form = function(ass_cod = NULL) {
     reader$get("readProjectAssessmentStructure", project_cod = probe$project_cod,
                user_owner = probe$owner, ass_cod = ass_cod)
   }
+  if (is.list(res) && !is.null(res$data)) res = res$data  # the registration comes wrapped
   x = cm_records(res, fields)
   x = x[!is.na(x$question_id) & nzchar(x$question_id), ]
   x[order(as.numeric(x$section_order), as.numeric(x$question_order)), ]
