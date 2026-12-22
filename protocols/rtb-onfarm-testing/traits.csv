@@ -55,7 +55,7 @@ leaf_retention,Leaf retention,abiotic,drop,farmers rarely told varieties apart,c
 leaf_quality_consumption,Leaf quality consumption,consumption,drop,weak link with overall performance in tricot trials,crop group,,,False,
 root_food_content,Root food content,consumption,drop,weak link with overall performance in tricot trials,crop group,,,False,
 weevil_resistance,Pest resistance,biotic,drop,weak link with overall performance in tricot trials,crop group,,,False,
-establishment,Plant establishment,establishment,drop,weak link with overall performance in tricot trials,crop group,,,False,
+establishment,Establishment speed,establishment,drop,weak link with overall performance in tricot trials,crop group,,,False,
 in_ground_storability,Inground storability,processing,drop,weak link with overall performance in tricot trials,crop group,,,False,
 marketability_harvest,Marketability at harvest,marketability,drop,weak link with overall performance in tricot trials,crop group,,,False,
 suitability_fufu,Root suitable for Fufu,consumption,drop,weak link with overall performance in tricot trials,crop group,,,False,

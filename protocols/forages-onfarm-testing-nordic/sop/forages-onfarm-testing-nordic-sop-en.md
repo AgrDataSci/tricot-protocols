@@ -1,4 +1,4 @@
-# Forages on-farm variety testing for Nordic conditions
+# Forages on-farm testing for Nordic conditions
 
 Version: v2026-12-16 (data-driven draft)  
 Crop: forages  
@@ -43,13 +43,14 @@ Sub-plot size follows the product management team of the crop and is recorded in
 
 | Moment | When |
 |---|---|
-| Registration | At package distribution, before planting |
-| Establishment | Two to four weeks after planting |
-| Harvest 1 | At the first harvest |
-| Harvest 2 | At the second harvest, with regrowth. Further harvests, where planned, repeat this moment (copy it in ClimMob) |
-| End of season | Once, after the last harvest |
-| Harvest - Technician (optional) | Optional. For breeding and seed system goals that need measured data: plant population, row layout and weighed yield, by a technician at harvest |
-| Socio-economic | At or after registration, before the final analysis |
+| Registration | At sowing, with the participant: only age and gender about the person |
+| Advisor input | By the advisor (such as NLR), from the soil analysis of the field |
+| Establishment year - summer | In the summer of the sowing year, once the options have come up |
+| Establishment year - autumn | In the autumn of the sowing year, after the last harvest |
+| Winter | Each winter; ask in early spring if the field cannot be reached |
+| Spring | Each spring, when growth starts |
+| Summer | Each summer of a production year |
+| Autumn | Each autumn of a production year, after the last harvest |
 
 ## Survey components
 
@@ -63,105 +64,101 @@ Table 1. Registration questions
 | 2 | Package code | Package code | question |  | 162 |
 | 3 | Participant name | Participant name | question |  | 199 |
 | 3 | Telephone | Please indicate your telephone number | question |  | 1547 |
-| 4 | Gender | Please select your gender | question |  | 2635 |
 | 4 | Age | Please indicate your age | question |  | 1548 |
-| 5 | ADM1 | Name of administrative zone level 1 (state, province, region, etc) | question |  | 2296 |
-| 5 | ADM2 | Name of administrative zone level 2 (city, county, town, local govern area, etc) | question |  | 2297 |
-| 5 | ADM3 | Name of administrative region level 3 (community, village etc) | question |  | 2298 |
-| 6 | Point of delivery | Please register the GPS location where the package was delivered | question |  | 206 |
+| 4 | Gender | Please select your gender | question |  | 2635 |
+| 5 | e-mail | Participant email address | question |  | 3460 |
+| 6 | Trial GPS | The GPS location of the on-farm trial | question |  | 1531 |
+| 7 | Planting date | Date of trial establishment | question |  | 1530 |
+| 8 | Previous land use | What was the previous land use of the on-farm plot site? | question |  | 1536 |
+| 9 | Fallow | Did you fallow the area before sowing? | question |  | 3511 |
+| 10 | Trial sketch | Submit an image with the sketch of the tricot plots | question |  | 3378 |
 
-### Establishment
+### Advisor input
 
-Table 2. Establishment questions
-
-| Section | Question | Description | Type | Options | ClimMob ID |
-|---|---|---|---|---|---|
-| 1 | On time | Was your trial package delivered on time? | question |  | 1736 |
-| 1 | Planting date | Date of trial establishment | question |  | 1530 |
-| 2 | Trial GPS | The GPS location of the on-farm trial | question |  | 1531 |
-| 3 | Previous land use | What was the previous land use of the on-farm plot site? | question |  | 1536 |
-| 3 | Slope | What is the slope of the area where you established your tricot trial? | question |  | 1745 |
-| 3 | Plot size | What was the plot size? | question |  | 1776 |
-| 3 | Plot size unit | What is the unit used to measure the plot size? | question |  | 1768 |
-| 4 | Local variety | What is the name of the local variety planted in the trial as check? | question |  | 1532 |
-
-### Harvest 1
-
-Table 3. Harvest 1 questions
+Table 2. Advisor input questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
-| 1 | Harvesting date | On which day did you harvest the plot? | question |  | 1542 |
-| 2 | Plant damage | Did any plant suffer damage during the trial? | question |  | 1593 |
-| 2 | Plant damage how | If any damage, do you know what was the cause for damage in | question |  | 1591 |
-| 3 | Yield | Which option has the higher yield?; Which option has the lower yield? | ranked trait |  | 1558 |
-| 4 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
-| 5 | Biomass yield | Which option has the higher haulm yield (biomass)?; Which option has the lower haulm yield (biomass)? | ranked trait |  | 1583 |
+| 1 | Soil type | What type of soil is at the sowing area? | question |  | 3380 |
+| 2 | Soil pH | What is the pH of the soil at sowing area? | question |  | 3379 |
+| 3 | Soil organic matter | What is the soil organic matter content of the experimental plots? | question |  | 4742 |
+| 4 | Soil organic class | Is the soil organic matter assessment stated as loss on ignition, mold content or mold class? | question |  | 4743 |
+| 5 | Soil P-AL | What is the P-AL (soil supply of phosphate) at sowing area? | question |  | 4535 |
+| 6 | Soil K-AL | What is the K-AL (soil supply of potassium) at sowing area? | question |  | 4536 |
+| 7 | Soil Mg-AL | What is the Mg-AL (soil supply of magnesium) at sowing area? | question |  | 4537 |
+| 8 | Soil Ca-AL | What is the Ca-AL (soil supply of calcium) at the sowing area? | question |  | 4538 |
 
-### Harvest 2
+### Establishment year - summer
 
-Table 4. Harvest 2 questions
-
-| Section | Question | Description | Type | Options | ClimMob ID |
-|---|---|---|---|---|---|
-| 1 | Harvesting date | On which day did you harvest the plot? | question |  | 1542 |
-| 2 | Plant damage | Did any plant suffer damage during the trial? | question |  | 1593 |
-| 2 | Plant damage how | If any damage, do you know what was the cause for damage in | question |  | 1591 |
-| 3 | Yield | Which option has the higher yield?; Which option has the lower yield? | ranked trait |  | 1558 |
-| 4 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
-| 5 | Biomass yield | Which option has the higher haulm yield (biomass)?; Which option has the lower haulm yield (biomass)? | ranked trait |  | 1583 |
-| 6 | Regrowth | Which option regrows faster after cutting?; Which option regrows slower after cutting? | ranked trait |  | 2638 |
-
-### End of season
-
-Table 5. End of season questions
+Table 3. Establishment year - summer questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
-| 1 | Plot loss | Did you lose any of your trial plots? If yes, which one? | question |  | 1606 |
-| 1 | Plot loss reason | What was the reason for you losing your plot(s)? | question |  | 2398 |
-| 2 | Irrigation | Did you use an irrigation system on your tricot trial? | question |  | 1740 |
-| 2 | Fertilizer | Did you use fertilizers on your tricot trial? | question |  | 1741 |
-| 2 | Pesticide | Did you use pesticides on your tricot trial? | question |  | 1743 |
-| 3 | Rainfall distribution | How was the rainfall during the season? | select one | steady; intermittent; erratic; no rain | new |
-| 3 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | new |
-| 4 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | new |
-| 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | new |
-| 5 | Drought tolerance | Which option is more tolerant to drought?; Which option is more susceptible to drought? | ranked trait |  | 1555 |
-| 6 | Adaptation to soil and environment | Which option is most suitable to the soil?; Which option is least suitable to the soil? | ranked trait |  | 2303 |
-| 7 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
-| 8 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
-| 9 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
-| 10 | Best why | Why did you choose this option as the best? | question |  | 1596 |
-| 10 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
+| 1 | Assessment date | On which date did you do the assessment of your tricot trial? | question |  | 2301 |
+| 2 | Establishment speed | Which option had the first establishment?; Which option had the last establishment? | ranked trait |  | 3459 |
+| 3 | Adaptation to soil | Which option is most suitable to the soil?; Which option is least suitable to the soil? | ranked trait |  | 2303 |
 
-### Harvest - Technician (optional)
+### Establishment year - autumn
 
-Table 6. Harvest - Technician (optional) questions
+Table 4. Establishment year - autumn questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
-| 1 | Plant population | What is the number of plants in | question |  | 1762 |
-| 2 | Number of rows | How many rows did you plant for each variety? | question |  | 2783 |
-| 3 | Row length | What is the distance between the two most extreme plants in each row? | question |  | 2806 |
-| 4 | Row length unit | Please select the unit of measure (If Applicable) | question |  | 2807 |
-| 5 | Row distance | How much space did you leave between rows? (If Applicable) | question |  | 2395 |
-| 6 | Row distance unit | Please select the unit of measure (If Applicable) | question |  | 2396 |
-| 7 | Yield (quantitative) | The yield of | question |  | 1589 |
-| 8 | Yield quantitative unit | What was the unit of measure for yield? | question |  | 2399 |
+| 1 | Assessment date | On which date did you do the assessment of your tricot trial? | question |  | 2301 |
+| 2 | Number of mowings | Number of mowings in the season (zero if none) | question |  | 4886 |
+| 3 | Number of grazings | Number of grazings | question |  | 4887 |
+| 4 | Herbicide use | Did you use herbicides on your plots? | question |  | 2798 |
+| 5 | Herbicide name | The name of the herbicide used | question |  | 3513 |
+| 6 | Biomass | Which option gave the most biomass?; Which option gave the least biomass? | ranked trait |  | 5025 |
+| 7 | Weed tolerance | Which option has less weed cover?; Which option has more weed cover? | ranked trait |  | 3457 |
 
-### Socio-economic
+### Winter
 
-Table 7. Socio-economic questions
+Table 5. Winter questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
-| 1 | Sell share | What share of your {your tricot crop} harvest do you usually sell? | question |  | 1750 |
-| 1 | Varieties source | What is the source of {your tricot crop} seed? | question |  | 1756 |
-| 2 | Education | Please select your highest degree obtained | question |  | 1549 |
-| 2 | Civil status | Please indicate your civil status | question |  | 1550 |
-| 3 | Household assets | Which of these assets does your household own? | select multiple | table and chairs; mobile phone; bed; mattress; mat; bicycle; motorbike; car; solar energy system; generator; TV set; fridge; gas or electric stove; piped water; bank account; none | new |
-| 3 | Land owned | How much land does your household own, in hectares? | decimal |  | new |
+| 1 | Ice coverage | Has ice covered the plots? | question |  | 3679 |
+| 2 | Ice months | If ice coverage, in which months? | question |  | 4885 |
+| 3 | Snow cover months | In which months were the plots covered by snow? | question |  | new |
+
+### Spring
+
+Table 6. Spring questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Assessment date | On which date did you do the assessment of your tricot trial? | question |  | 2301 |
+| 2 | Plot loss | Did you lose any of your trial plots? If yes, which one? | question |  | 1606 |
+| 2 | Plot loss reason | What was the reason for you losing your plot(s)? | question |  | 2398 |
+| 3 | Frost tolerance | Which option is most tolerant to frost or cold temperatures?; Which option is least tolerant to frost or cold temperatures? | ranked trait |  | 2629 |
+| 4 | Spring regrowth | Which option has started growing the fastest since the spring began?; Which option has started growing the latest since the spring began? | ranked trait |  | 3516 |
+
+### Summer
+
+Table 7. Summer questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Assessment date | On which date did you do the assessment of your tricot trial? | question |  | 2301 |
+| 2 | Herbicide use | Did you use herbicides on your plots? | question |  | 2798 |
+| 3 | Herbicide name | The name of the herbicide used | question |  | 3513 |
+| 4 | Weed tolerance | Which option has less weed cover?; Which option has more weed cover? | ranked trait |  | 3457 |
+
+### Autumn
+
+Table 8. Autumn questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Assessment date | On which date did you do the assessment of your tricot trial? | question |  | 2301 |
+| 2 | Number of mowings | Number of mowings in the season (zero if none) | question |  | 4886 |
+| 3 | Number of grazings | Number of grazings | question |  | 4887 |
+| 4 | Biomass | Which option gave the most biomass?; Which option gave the least biomass? | ranked trait |  | 5025 |
+| 5 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
+| 6 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
+| 7 | Best why | Why did you choose this option as the best? | question |  | 1596 |
+| 7 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
 
 ## Traits and evidence
 
@@ -170,17 +167,13 @@ Every trait considered for this protocol, with the decision and the reason. TPP 
 | Trait | Decision | TPP | Reason |
 |---|---|---|---|
 | Overall preference | Obligatory |  | obligatory in every tricot protocol |
-| Overall vs Local | Obligatory |  | obligatory in every tricot protocol |
 | Grow again | Obligatory |  | obligatory in every tricot protocol |
-| Yield | Core | 60% | core trait; drove overall performance in tricot trials of the crop |
-| Marketability | Core |  | core trait; too few tricot trials of this crop or its group to test it, kept by rule |
-| Biomass yield | Required | 80% | essential in 80% of GloMIP TPPs; no tricot data yet |
-| Drought tolerance | Required | 80% | essential in 80% of GloMIP TPPs; drove overall performance in tricot trials |
-| Adaptation to soil and environment | Required | 80% | essential in 80% of GloMIP TPPs; no tricot data yet |
-| Soil cover | Optional |  | drove overall performance in tricot trials |
-| Plant population (tricot) | Optional |  | drove overall performance in tricot trials |
-| Leaf Stem ratio | Optional |  | drove overall performance in tricot trials |
-| Regrowth | Required |  | asked from the second harvest on, in every crop that is cut and grows back |
+| Establishment speed | Required |  | agreed with the INNOFORAGE team for Nordic conditions |
+| Adaptation to soil | Required |  | agreed with the INNOFORAGE team for Nordic conditions |
+| Biomass | Required |  | agreed with the INNOFORAGE team for Nordic conditions |
+| Weed tolerance | Required |  | agreed with the INNOFORAGE team for Nordic conditions |
+| Frost tolerance | Required |  | agreed with the INNOFORAGE team for Nordic conditions |
+| Spring regrowth | Required |  | agreed with the INNOFORAGE team for Nordic conditions |
 
 ## Data management and analysis
 

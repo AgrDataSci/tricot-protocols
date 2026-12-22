@@ -54,6 +54,12 @@ question_id,question_name,field,current,proposed,reason
 2381,Aroma (smell),worst statement,Which variety has the worst aroma (smell)?,Which option has the worst aroma (smell)?,"options are blind, say option; reused in consumer tests"
 2803,Texture after cooking,best statement,Which variety did you find to be the softest after cooking?,Which option is the softest after cooking?,"options are blind, say option"
 2803,Texture after cooking,worst statement,Which variety did you find to be the roughest/ toughest after cooking?,Which option is the toughest after cooking?,"options are blind, say option"
+3378,Trial sketch,description,Submit a image with the sketch of tricot plots,Submit an image with the sketch of the tricot plots,grammar
+3380,Soil type,description,What type of soil at the sowing area?,What type of soil is at the sowing area?,grammar
+3459,Plant establishment,name,Plant establishment,Establishment speed,the trait ranked is how fast the option establishes
+3516,Spring grow,name,Spring grow,Spring regrowth,grammar; the trait is regrowth after winter
+3516,Spring grow,worst statement,Which option has started the latest since the spring began?,Which option has started growing the latest since the spring began?,grammar
+4538,Soil Ca-AL,description,What is the Ca-Mg (soil supply of calcium) at the sowing area?,What is the Ca-AL (soil supply of calcium) at the sowing area?,"the measure is Ca-AL, as the question name says"
 4949,Commercial yield,best statement,Which variety produced more commercial yield per plant?,Which option produced more commercial yield per plant?,"options are blind, say option"
 4949,Commercial yield,worst statement,Which variety produced less commercial yield per plant?,Which option produced less commercial yield per plant?,"options are blind, say option"
 4950,Root skin color,best statement,Which variety shows the best skin color?,Which option shows the best skin colour?,"options are blind, say option"
@@ -64,6 +70,8 @@ question_id,question_name,field,current,proposed,reason
 4952,Millipede resistance,worst statement,Which genotype is least resistant to milliped damage?,Which option is least resistant to millipede damage?,"options are blind, say option; typo"
 4982,Virus symptoms,best statement,Which variety shows fewer virus symptoms?,Which option shows fewer virus symptoms?,"options are blind, say option"
 4982,Virus symptoms,worst statement,Which variety shows more virus symptoms?,Which option shows more virus symptoms?,"options are blind, say option"
+5025,Biomass,best statement,Which variety gave more biomass?,Which option gave the most biomass?,"options are blind, say option"
+5025,Biomass,worst statement,Which variety gave less biomass?,Which option gave the least biomass?,"options are blind, say option"
 5484,Appearance,best statement,Which variety has the nicest appearance?,Which sample has the nicest appearance?,consumers rank samples
 5484,Appearance,worst statement,Which variety has the worst appearance?,Which sample has the worst appearance?,consumers rank samples
 5494,Leaf color (tricot),best statement,Which plot has the healthiest leaf color?,Which option has the healthiest stem and leaf colour?,"options are compared, not plots"
