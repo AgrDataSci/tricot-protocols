@@ -28,5 +28,7 @@
 - Temperature. Compared with a normal season, how was the temperature?
 - Soil quality. How good is the soil of the trial plot?
 - Soil texture. What is the soil texture of the trial plot?
+- Cooking quality. Which option had the best cooking quality?; Which option had the worst cooking quality?
+- Mealiness. Which option was the mealiest after boiling?; Which option was the least mealy after boiling?
 - Household assets. Which of these assets does your household own?
 - Land owned. How much land does your household own, in hectares?

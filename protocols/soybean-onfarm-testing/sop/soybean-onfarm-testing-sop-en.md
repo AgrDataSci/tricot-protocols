@@ -115,7 +115,7 @@ Table 4. Harvest questions
 | 5 | Yield | Which option has the higher yield?; Which option has the lower yield? | ranked trait |  | 1558 |
 | 6 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
 | 7 | Grain size | Which option has the best grain/seed size for the target market?; Which option has the worst grain/seed size for the target market? | ranked trait |  | 1559 |
-| 8 | Shattering resistance | Which option has the best shattering?; Which option has the worst shattering? | ranked trait |  | 2581 |
+| 8 | Shattering resistance | Which option shattered the least?; Which option shattered the most? | ranked trait |  | new |
 | 9 | Seeds per pod | Which option has the higher number of seeds per pod?; Which option has the lower number of seeds per pod? | ranked trait |  | 2527 |
 | 10 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
 | 11 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |

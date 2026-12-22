@@ -143,9 +143,9 @@ Table 6. Post-harvest questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
-| 1 | Cooking quality | Which option has the best best cooked clone?; Which option has the worst best cooked clone? | ranked trait |  | 3142 |
+| 1 | Cooking quality | Which option had the best cooking quality?; Which option had the worst cooking quality? | ranked trait |  | new |
 | 2 | Storability | Which option stays the best after storage?; Which option spoils the most after storage? | ranked trait |  | 1791 |
-| 3 | Mealiness | Which option has the best “in terms of mealiness of boiled roots, which clone has the best mealiness?”?; Which option has the worst “in terms of mealiness of boiled roots, which clone has the best mealiness?”? | ranked trait |  | 2886 |
+| 3 | Mealiness | Which option was the mealiest after boiling?; Which option was the least mealy after boiling? | ranked trait |  | new |
 | 4 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
 | 5 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
 | 6 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |

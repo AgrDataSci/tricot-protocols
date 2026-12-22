@@ -66,6 +66,12 @@ target_template = function(protocol_id) {
          "(", paste(names(new_types), collapse = ", "), "): ",
          paste(unique(q$question_name[bad]), collapse = ", "), call. = FALSE)
   }
+  noopt = is.na(q$question_id) & q$question_type %in% c("select one", "select multiple") &
+    (is.na(q$options) | !nzchar(q$options))
+  if (any(noopt)) {
+    stop(protocol_id, ": these new select questions need their options in the build: ",
+         paste(unique(q$question_name[noopt]), collapse = ", "), call. = FALSE)
+  }
   q$position = seq_len(nrow(q))
   q[, c("form", "form_type", "ass_days", "ass_final", "group", "position", "question_id",
         "question_name", "question_type", "question_desc", "options", "dtype",
@@ -159,7 +165,8 @@ same_name = function(a, b) tolower(trimws(a)) == tolower(trimws(b))
 #   questions  one row per question: keep, move, add, create, remove, or kept
 #              because ClimMob requires it
 # automatic  question ids ClimMob adds to forms by itself (package, participant)
-# library    optional, the account's library ids, to flag ids it does not hold
+# library    optional, the ids of the owner's library questions. The owner is the
+#            only provider of questions to the protocols, so any other id is flagged
 plan_sync = function(target, live, automatic = character(0), library = NULL) {
   tf = unique(target[, c("form", "form_type", "ass_days", "ass_final")])
   lf = live$forms
@@ -227,8 +234,8 @@ plan_sync = function(target, live, automatic = character(0), library = NULL) {
         if (live_q$section_name[hit[1]] == tq$group[k]) "keep" else "move"
       note = ""
       if (!is.na(id) && !is.null(library) && !id %in% library) {
-        action = "id not in library"
-        note = "the account's library has no question with this id"
+        action = "not an owner question"
+        note = "not a question of the template owner's library: rebuild it as a new question"
       }
       questions[[length(questions) + 1]] = data.frame(
         form = f, group = tq$group[k], position = tq$position[k], question_id = id,
@@ -277,7 +284,7 @@ plan_counts = function(plan) {
     questions_created = sum(a == "create"),
     questions_moved = sum(a == "move"),
     questions_removed = sum(a %in% c("remove", "removed with its moment")),
-    questions_blocked = sum(a == "id not in library"))
+    questions_blocked = sum(a == "not an owner question"))
 }
 
 # one table for review: a row per moment, group and question
@@ -353,7 +360,10 @@ resolve_new_questions = function(cm, targets, owner, server, category = "tricot 
   todo = rows[is.na(ids), ]
   if (nrow(todo) == 0) return(ids)
 
+  # only the owner's questions are reused: the owner is the only provider of
+  # questions to the protocols
   lib = read_library(cm)
+  lib = lib[lib$user_name %in% owner, ]
   qs = lapply(seq_len(nrow(todo)), function(i) target_question(todo[i, ]))
   m = match_questions(cm, qs, lib, owner)
   exact = grepl("^matched", m$status) & !grepl("several", m$status)

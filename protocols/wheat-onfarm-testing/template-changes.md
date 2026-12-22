@@ -24,6 +24,7 @@
 
 ## Questions to add to the ClimMob library
 
+- Tillering. Which option had the most tillers?; Which option had the fewest tillers?
 - Rainfall distribution. How was the rainfall during the season?
 - Temperature. Compared with a normal season, how was the temperature?
 - Soil quality. How good is the soil of the trial plot?

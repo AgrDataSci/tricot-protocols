@@ -23,7 +23,7 @@ Every script reads the API key from the `CLIMMOB_API_KEY` environment variable, 
 
 ### 1. Pull
 
-`script/01-get-surveys.R` lists the projects of the 1000farms server and their questions into `data/sops-1000farms.csv` and `data/surveys-sops-1000farms.csv`. The build reads these as the question library, so a question created in ClimMob is found by every protocol that asks it. The sync itself reads each template live from ClimMob, so it needs no export first.
+`script/01-get-surveys.R` lists the projects of the 1000farms server and their questions into `data/sops-1000farms.csv` and `data/surveys-sops-1000farms.csv`. The build reads these as the question library, so a question created in ClimMob is found by every protocol that asks it. It also writes `data/library-1000farms.csv`, the ids of the account's library. The `bioversity` account on 1000farms is the only provider of questions to the protocols. A question whose id belongs to another account, or comes from a trial on another ClimMob server, is written as a new question, and the sync creates it under `bioversity`. The sync also reuses only `bioversity` questions when it matches new ones against the library. The sync itself reads each template live from ClimMob, so it needs no export first.
 
 ### 2. Build
 
@@ -53,7 +53,7 @@ Each row of `plan.csv` is a moment, a group or a question, with its action.
 | `remove` | In the template but not in the protocol |
 | `removed with its moment` | In a moment the protocol does not have |
 | `keep, required by ClimMob` | Not in the protocol, but ClimMob requires it (the package code, for instance); it stays first in its group |
-| `id not in library` | The protocol names a ClimMob id the account's library does not hold; the template is skipped until the build is fixed |
+| `not an owner question` | The protocol names a ClimMob id that is not a question of the template owner (`bioversity`); the template is skipped until the build is fixed |
 
 ClimMob's days after registration set the order of the moments, not their timing. The timing is in the SOP, in words, because a number of days gets followed blindly. The sync gives the socio-economic moment 0 and the other moments 1, 2, 3 in the order of the protocol, and sets them again on moments the template already has (`set order` in the plan). The final moment, on which ClimMob runs its analysis, is the last one that ranks the options and is neither optional, technician nor socio-economic. ClimMob cannot change the final flag of an existing moment, so a mismatch is listed under "To set in ClimMob" in `changes.md`.
 

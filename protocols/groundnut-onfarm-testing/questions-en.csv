@@ -36,7 +36,7 @@ Harvest,6,1561,Marketability,ranked trait,Which option is easier to sell?; Which
 Harvest,7,1559,Grain size,ranked trait,Which option has the best grain/seed size for the target market?; Which option has the worst grain/seed size for the target market?,
 Harvest,8,1560,Grain colour,ranked trait,Which option has the best grain/seed colour for the target market?; Which option has the worst grain/seed colour for the target market?,
 Harvest,9,1568,Threshability,ranked trait,Which option is easier to thresh?; Which option is more difficult to thresh?,
-Harvest,10,3179,Pods per plant,ranked trait,Which option has the best number of pods per plant?; Which option has the worst number of pods per plant?,
+Harvest,10,new,Pods per plant,ranked trait,Which option had the most pods per plant?; Which option had the fewest pods per plant?,
 Harvest,11,204,Overall preference,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?",
 Harvest,12,205,Overall vs Local,ranked trait,"Overall, is A, B, C better or worse than the one that you currently grow?",
 Harvest,13,1739,Grow again,ranked trait,Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season?,

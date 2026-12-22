@@ -114,7 +114,7 @@ Table 4. Harvest questions
 | 6 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
 | 7 | Grain size | Which option has the best grain/seed size for the target market?; Which option has the worst grain/seed size for the target market? | ranked trait |  | 1559 |
 | 8 | Grain colour | Which option has the best grain/seed colour for the target market?; Which option has the worst grain/seed colour for the target market? | ranked trait |  | 1560 |
-| 9 | Pods per plant | Which option has the best number of pods per plant?; Which option has the worst number of pods per plant? | ranked trait |  | 3179 |
+| 9 | Pods per plant | Which option had the most pods per plant?; Which option had the fewest pods per plant? | ranked trait |  | new |
 | 10 | Seeds per pod | Which option has the higher number of seeds per pod?; Which option has the lower number of seeds per pod? | ranked trait |  | 2527 |
 | 11 | Threshability | Which option is easier to thresh?; Which option is more difficult to thresh? | ranked trait |  | 1568 |
 | 12 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |

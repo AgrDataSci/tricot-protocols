@@ -35,6 +35,7 @@
 ## Questions to add to the ClimMob library
 
 - Plant architecture. Which option has the best plant architecture?; Which option has the worst plant architecture?
+- Mealiness. Which option was the mealiest after boiling?; Which option was the least mealy after boiling?
 - Taste of boiled roots. Which option has the best taste of boiled roots?; Which option has the worst taste of boiled roots?
 - Rainfall distribution. How was the rainfall during the season?
 - Temperature. Compared with a normal season, how was the temperature?

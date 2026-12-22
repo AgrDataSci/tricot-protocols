@@ -223,6 +223,16 @@ check(identical(r$posstm[r$question_name == "Yield"][1], "Which option had the h
         grepl("^Which", r$posstm[r$question_name == "Yield"][1]),
       "a ranked trait splits into best and worst statements")
 
+# a question of another account is blocked: bioversity is the only provider
+s0 = fake_server("riceoft")
+s0$lib$user_name[s0$lib$question_id == "199"] = "someone-else"
+cm0 = fake_client(s0, "riceoft")
+lib0 = read_library(cm0)
+p0 = plan_sync(target_template("rice-onfarm-testing"), read_live(cm0, "riceoft", "bioversity"),
+               automatic = "162", library = lib0$question_id[lib0$user_name == "bioversity"])
+check(any(p0$questions$action == "not an owner question" & p0$questions$question_id == "199"),
+      "a question of another account is flagged")
+
 check(identical(read_projects(fake_client(fake_server("riceoft"), "riceoft"))$owner, "bioversity"),
       "the owner is read from ClimMob's nested owner record")
 

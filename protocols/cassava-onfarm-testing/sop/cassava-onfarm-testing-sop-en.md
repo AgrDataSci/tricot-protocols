@@ -141,7 +141,7 @@ Table 6. Post-harvest - Boiled roots questions
 |---|---|---|---|---|---|
 | 1 | Ease of peeling | Which option is the easiest to peel?; Which option is the hardest to peel? | ranked trait |  | 2335 |
 | 2 | Cooking time | Which option cooks the fastest?; Which option takes the longest to cook? | ranked trait |  | 1563 |
-| 3 | Mealiness | Which option has the best “in terms of mealiness of boiled roots, which clone has the best mealiness?”?; Which option has the worst “in terms of mealiness of boiled roots, which clone has the best mealiness?”? | ranked trait |  | 2886 |
+| 3 | Mealiness | Which option was the mealiest after boiling?; Which option was the least mealy after boiling? | ranked trait |  | new |
 | 4 | Taste of boiled roots | Which option has the best taste of boiled roots?; Which option has the worst taste of boiled roots? | ranked trait |  | new |
 
 ### Post-harvest - Gari and eba

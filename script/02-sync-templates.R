@@ -105,7 +105,7 @@ for (i in seq_len(nrow(registry))) {
 
   target = targets[[p]]
   live = read_live(cm, code, sync$owner)
-  plan = plan_sync(target, live, automatic, lib$question_id)
+  plan = plan_sync(target, live, automatic, lib$question_id[lib$user_name %in% sync$owner])
   if (!sync$remove) {
     plan$forms = plan$forms[plan$forms$action != "remove", ]
     plan$groups$action[plan$groups$action == "remove"] = "keep, not in the protocol"
@@ -120,8 +120,8 @@ for (i in seq_len(nrow(registry))) {
                  "questions_moved", "questions_removed")])
 
   if (n[["questions_blocked"]] > 0) {
-    status(paste(n[["questions_blocked"]], "question ids are not in the library: fix the",
-                 "protocol, see plan.csv"))
+    status(paste0(n[["questions_blocked"]], " questions are not ", sync$owner,
+                  " library questions: rebuild them as new questions, see plan.csv"))
     next
   }
   if (todo == 0 && !any(plan$groups$action %in% c("create", "remove"))) {
