@@ -1,5 +1,20 @@
 project_code,project_name,country,created,owner,protocol_id,action,ranked_to_add,ranked_to_remove,note
-sweetpotat,Sweetpotato OFVT Breeding,KE,2026-01-23,bioversity,sweetpotato-onfarm-testing,linked: update the template to the protocol,Cooking time; Flesh Colour; Grow again; Maturity; Overall preference,Commercial yield; Drought tolerance; Establishment speed; Millipede resistance; Overall preference; Pests and Diseases; Root size; Root skin color; Texture after cooking; Vigor; Weevil resistance,the published sweetpotato-breeding SOP; its next version is this protocol
+bananacon,Banana consumer,FR,2026-12-22,bioversity,banana-consumer-testing,linked: update the template to the protocol,Intention to buy; Overall acceptability; Taste; Texture,,
+bananaoft,Banana on farm,FR,2026-12-22,bioversity,banana-onfarm-testing,linked: update the template to the protocol,Ease of peeling; Grow again; Marketability; Maturity; Overall preference; Pest resistance; Plant height (tricot); Texture after cooking; 9 new to create,,
+pmilletoft,Pearl millet on farm,FR,2026-12-22,bioversity,pearlmillet-onfarm-testing,linked: update the template to the protocol,Grain colour; Grow again; Marketability; Overall preference; Taste; Yield,,
+barleyoft,Barley on farm,FR,2026-12-22,bioversity,barley-onfarm-testing,linked: update the template to the protocol,Crop lodging; Diseases resistance; Drought tolerance; Grain size; Grow again; Haulm yield (biomass); Marketability; Overall preference; Pest resistance; Yield,,
+wheatoft,Wheat on farm,FR,2026-12-22,bioversity,wheat-onfarm-testing,linked: update the template to the protocol,Drought tolerance; Germination; Grain colour; Grow again; Haulm yield (biomass); Marketability; Maturity; Overall preference; Tillering (id 3495 from tricot-data; not in the 1000farms library); Yield,,
+riceoft,Rice on farm,FR,2026-12-22,bioversity,rice-onfarm-testing,linked: update the template to the protocol,Crop lodging; Germination; Grow again; Marketability; Maturity; Overall preference; Pest resistance; Texture after cooking; Vigor; Yield; 1 new to create,,
+pmilletcon,Pearl millet consumer,FR,2026-12-22,bioversity,pearlmillet-consumer-testing,linked: update the template to the protocol,Intention to buy; Overall acceptability; Taste; Texture,,
+barleycon,Barley consumer,FR,2026-12-22,bioversity,barley-consumer-testing,linked: update the template to the protocol,Intention to buy; Overall acceptability; Taste; Texture,,
+wheatcon,Wheat consumer,FR,2026-12-22,bioversity,wheat-consumer-testing,linked: update the template to the protocol,Intention to buy; Overall acceptability; Taste; Texture,,
+ricecon,Rice consumer,FR,2026-12-22,bioversity,rice-consumer-testing,linked: update the template to the protocol,Intention to buy; Overall acceptability; Taste; Texture,,
+leafvegcon,Leafy vegetables consumer,FR,2026-12-22,bioversity,leafy-vegetables-consumer-testing,linked: update the template to the protocol,Bitterness; Intention to buy; Overall acceptability; Taste; Texture,,
+jackfrucon,Jackfruit consumer,FR,2026-12-22,bioversity,jackfruit-consumer-testing,linked: update the template to the protocol,Intention to buy; Overall acceptability; Sweetness; Taste; Texture,,
+turkbercon,Turkey berry consumer,FR,2026-12-22,bioversity,turkeyberry-consumer-testing,linked: update the template to the protocol,Bitterness; Intention to buy; Overall acceptability; Taste; Texture; 2 new to create,,
+turkberoft,Turkey berry on farm,FR,2026-12-22,bioversity,turkeyberry-onfarm-testing,linked: update the template to the protocol,Diseases resistance; Fruit color (id 1616 from tricot-data; not in the 1000farms library); Fruit size; Germination; Grow again; Marketability; Overall preference; Pest resistance; Taste; Yield,,
+bamgnutcon,Bambara groundnut consumer,FR,2026-12-22,bioversity,bambaragroundnut-consumer-testing,linked: update the template to the protocol,Intention to buy; Overall acceptability; Taste; Texture,,
+bamgnutoft,Bambara groundnut on farm,FR,2026-12-22,bioversity,bambaragroundnut-onfarm-testing,linked: update the template to the protocol,Cooking time; Diseases resistance; Grain size; Grow again; Marketability; Overall preference; Pest resistance; Seeds per pod; Yield,,
 jmdishtemp,Jute mallow consumer SOP,BJ,2026-12-09,bioversity,jutemallow-consumer-testing,linked: update the template to the protocol,,Appearance; Aroma (smell); Bitterness; Colour,
 jmofttemp,Jute mallow OFT SOP,BJ,2026-12-09,bioversity,jutemallow-onfarm-testing,linked: update the template to the protocol,Grow again,Branching; Flowering; Germination; Leaf quality consumption; Pests and Diseases; Plant stand; Sliminess; Tolerance to abiotic stress; Transport; Vigor,
 pumpugdish,Pumpkin consumer SOP Uganda,UG,2026-12-09,bioversity,pumpkin-consumer-testing,linked: update the template to the protocol,,Aroma (smell); Colour,drop Uganda from the name
@@ -27,13 +42,13 @@ hgramtemp,Horsegram OFT SOP,IN,2026-12-05,bioversity,horsegram-onfarm-testing,li
 yamconstem,Greater yam consumer SOP,IN,2026-12-05,bioversity,,protocol to create: yam-consumer-testing,,,greater yam
 yamtemp,Greater yam OFT SOP,IN,2026-12-04,bioversity,yam-onfarm-testing,linked: update the template to the protocol,Cooking quality (id 3142 from tricot-data; not in the 1000farms library); Mealiness (id 2886 from tricot-data; not in the 1000farms library); Root shape; Storability; Virus symptoms,Aroma (smell); Branching; Colour; Cooking time; Diseases resistance; Drought tolerance; Flesh Colour; Itchiness; Overall satisfaction; Plant height (tricot); Seed tuber production; Taste; Texture after cooking; Tuber number; Tuber shape; Tuber size,greater yam
 chickpea,Chickpea Trial Template,FR,2026-11-24,bioversity,,"training project, leave",,,
-PDFFCHPRA,PDFF-Tricot COL San Jose,CO,2026-11-11,osana,,"trial project, not a template; leave",,,
 ppconstemp,Peach palm consumer tasting SOP,CO,2026-11-09,bioversity,peachpalm-consumer-testing,linked: update the template to the protocol,1 new to create,Bitterness; Colour; Intention to buy; Raw appearance; Sample juiciness; Taste; Texture,keep only the agreed traits
 chayconstemp,Chayote consumer tasting SOP,CO,2026-11-09,bioversity,,protocol to create: chayote-consumer-testing,,,
 ppalmtemp,Peach palm pest management OFT SOP,CO,2026-11-09,bioversity,peachpalm-onfarm-testing,linked: update the template to the protocol,Overall preference,Bunch number; Diseases resistance; Ease of application; Labor demand; Overall preference; Pest resistance; Vigor,revise to the agreed traits: drop the pest-management questions and the repeated control visits
 chayotemp,Chayote OFT SOP,CO,2026-11-09,bioversity,chayote-onfarm-testing,linked: update the template to the protocol,Diseases resistance; Fruit color (id 1616 from tricot-data; not in the 1000farms library); Grow again; Pest resistance; Taste; Yield,Appearance; Earliness; Ease of peeling; Fruit quality; Fruits per plant; Overall preference; Pests and Diseases; Tolerance to abiotic stress; Vigor; Vine vigor,
 amarantemp,Amaranth OFT SOP,TZ,2026-05-21,bioversity,amaranth-onfarm-testing,linked: update the template to the protocol,Colour; Drought tolerance; Grow again,Germination; Leaf quality consumption; Pests and Diseases; Plant stand; Tolerance to abiotic stress; Transport; Vigor,
 foragenort,Forages OFT SOP,NO,2026-03-06,bioversity,forages-onfarm-testing-nordic,linked: update the template to the protocol,Establishment speed; Frost tolerance; Grow again; Overall preference; Suitability to soil,Grass cover; Legume cover; Overall preference; Plant height (tricot); Winter survival,
+sweetpotat,Sweetpotato OFVT Breeding,KE,2026-01-23,bioversity,sweetpotato-onfarm-testing,linked: update the template to the protocol,Cooking time; Flesh Colour; Grow again; Maturity; Overall preference,Commercial yield; Drought tolerance; Establishment speed; Millipede resistance; Overall preference; Pests and Diseases; Root size; Root skin color; Texture after cooking; Vigor; Weevil resistance,the published sweetpotato-breeding SOP; its next version is this protocol
 CoreTemp,CoreSOP,FR,2026-01-10,bioversity,core,linked: update the template to the protocol,,Cooking time; Flavor; Germination; Overall satisfaction; Pests and Diseases; Plant height (tricot); Plant population (tricot); Plant survival; Storability; Storage problems; Taste; Texture after cooking; Texture before cooking; Tolerance to abiotic stress; Vigor,
 riceshort,Rice OFT Seed Systems,FR,2025-09-18,bioversity,rice-onfarm-testing,remove: retired seed-systems survey,,,
 potatshort,Potato OFT Seed Systems,FR,2025-09-17,bioversity,potato-onfarm-testing,remove: retired seed-systems survey,,,
@@ -51,18 +66,11 @@ sorghum,Sorghum OFT SOP,TZ,2022-03-18,bioversity,sorghum-onfarm-testing,linked: 
 groundnut,Groundnut OFT SOP,TZ,2022-03-18,bioversity,groundnut-onfarm-testing,linked: update the template to the protocol,Grow again; Pods per plant (id 3179 from tricot-data; not in the 1000farms library); Threshability; 2 new to create,Diseases resistance; Drought tolerance; Flowering; Germination; Harvest labour; Haulm yield (biomass); Maturity; Oil content; Pod yield; Shelling; Vigor,
 beantempl,Common bean SOP,TZ,2022-02-05,bioversity,bean-onfarm-testing,linked: update the template to the protocol,Diseases resistance; Pods per plant (id 3179 from tricot-data; not in the 1000farms library),Cooking time; Drought tolerance; Flowering; Germination; Overall satisfaction; Pests and Diseases; Plant survival; Vigor,
 maizetempl,Maize OFT SOP,KE,2022-02-02,bioversity,maize-onfarm-testing,linked: update the template to the protocol,Cob size (id 1789 from tricot-data; not in the 1000farms library); Grain quality; 1 new to create,Fall armyworm resistance; Germination; Grain size; Maturity; Overall satisfaction; Pests and Diseases; Storability; Storage problems,
-riceoft,,,,,rice-onfarm-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
-wheatoft,,,,,wheat-onfarm-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
-barleyoft,,,,,barley-onfarm-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
-pmilletoft,,,,,pearlmillet-onfarm-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
 ,,,,,chickpea-onfarm-testing,template to create in ClimMob,,,
 ,,,,,fababean-onfarm-testing,template to create in ClimMob,,,
 ,,,,,lentil-onfarm-testing,template to create in ClimMob,,,
 ,,,,,soybean-onfarm-testing,template to create in ClimMob,,,
-bananaoft,,,,,banana-onfarm-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
-,,,,,bambaragroundnut-onfarm-testing,template to create in ClimMob,,,PDFF/BOLD crop
 ,,,,,jackfruit-onfarm-testing,template to create in ClimMob,,,PDFF/BOLD crop
-turkberoft,,,,,turkeyberry-onfarm-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
 ,,,,,cereals-onfarm-testing,template to create in ClimMob,,,crop group fallback
 ,,,,,small-grains-onfarm-testing,template to create in ClimMob,,,crop group fallback
 ,,,,,legumes-onfarm-testing,template to create in ClimMob,,,crop group fallback
@@ -73,13 +81,4 @@ turkberoft,,,,,turkeyberry-onfarm-testing,linked: template created; refresh data
 ,,,,,oilseeds-spices-onfarm-testing,template to create in ClimMob,,,crop group fallback
 ,,,,,tree-crops-onfarm-testing,template to create in ClimMob,,,crop group fallback
 ,,,,,consumer-testing,template to create in ClimMob,,,crop group fallback
-turkbercon,,,,,turkeyberry-consumer-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
-,,,,,bambaragroundnut-consumer-testing,template to create in ClimMob,,,PDFF/BOLD crop
-jackfrucon,,,,,jackfruit-consumer-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
-leafvegcon,,,,,leafy-vegetables-consumer-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
-ricecon,,,,,rice-consumer-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
-wheatcon,,,,,wheat-consumer-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
-barleycon,,,,,barley-consumer-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
-pmilletcon,,,,,pearlmillet-consumer-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
-bananacon,,,,,banana-consumer-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
 ,,,,,sorghum-consumer-testing,template to create in ClimMob,,,PDFF/BOLD crop

@@ -22,7 +22,7 @@ forages-onfarm-testing-tropics,Forages on-farm variety testing for the tropics,f
 forages-onfarm-testing-nordic,Forages on-farm testing for Nordic conditions,forages,forages,onfarm-testing,nordic,draft,v2026-12-16,crop group,major,1000farms,foragenort,Forages OFT SOP,bc409d22e396,06/03/2026,,en,"Built with the INNOFORAGE team for Norway: data collection follows the seasons, the participant gives only age and gender, and an advisor (such as NLR) gives the soil data. The winter, spring, summer and autumn moments repeat in each production year"
 amaranth-onfarm-testing,Leafy amaranth on-farm variety testing,amaranth,leafy-vegetables,onfarm-testing,global,draft,v2026-12-16,crop,bold-pdff,1000farms,amarantemp,Amaranth OFT SOP,52b5796bcd87,21/05/2026,,en,
 jutemallow-onfarm-testing,Jute mallow on-farm variety testing,jutemallow,leafy-vegetables,onfarm-testing,global,draft,v2026-12-16,crop group,bold-pdff,1000farms,jmofttemp,,,,,en,
-bambaragroundnut-onfarm-testing,Bambara groundnut on-farm variety testing,bambaragroundnut,legumes,onfarm-testing,global,draft,v2026-12-16,crop group,bold-pdff,,,,,,,en,
+bambaragroundnut-onfarm-testing,Bambara groundnut on-farm variety testing,bambaragroundnut,legumes,onfarm-testing,global,draft,v2026-12-16,crop group,bold-pdff,1000farms,bamgnutoft,,,,,en,
 chayote-onfarm-testing,Chayote on-farm variety testing,chayote,fruit-vegetables,onfarm-testing,global,draft,v2026-12-16,crop group,bold-pdff,1000farms,chayotemp,,,,,en,
 fingermillet-onfarm-testing,Finger millet on-farm variety testing,fingermillet,small-grains,onfarm-testing,global,draft,v2026-12-16,crop,bold-pdff,1000farms,fmilltemp,,,,,en,
 fonio-onfarm-testing,Fonio on-farm variety testing,fonio,small-grains,onfarm-testing,global,draft,v2026-12-16,crop group,bold-pdff,1000farms,foniotemp,,,,,en,
@@ -51,7 +51,7 @@ pigeonpea-consumer-testing,Pigeonpea consumer testing,pigeonpea,legumes,consumer
 pumpkin-consumer-testing,Pumpkin consumer testing,pumpkin,fruit-vegetables,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,1000farms,pumpugdish,,,,,en,
 jutemallow-consumer-testing,Jute mallow consumer testing,jutemallow,leafy-vegetables,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,1000farms,jmdishtemp,,,,,en,
 turkeyberry-consumer-testing,Turkey berry consumer testing,turkeyberry,fruit-vegetables,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,1000farms,turkbercon,,,,,en,
-bambaragroundnut-consumer-testing,Bambara groundnut consumer testing,bambaragroundnut,legumes,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,,,,,,,en,
+bambaragroundnut-consumer-testing,Bambara groundnut consumer testing,bambaragroundnut,legumes,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,1000farms,bamgnutcon,,,,,en,
 jackfruit-consumer-testing,Jackfruit consumer testing,jackfruit,tree-crops,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,1000farms,jackfrucon,,,,,en,"Raw ripe fruit; an option can be a mother tree, recorded with its GPS and harvest date"
 leafy-vegetables-consumer-testing,Leafy vegetables consumer testing,leafy-vegetables,leafy-vegetables,consumer-testing,global,draft,v2026-12-16,consumer tests,group,1000farms,leafvegcon,,,,,en,"Standard test of cooked leaves, for leafy vegetables without a consumer protocol of their own, such as sweet potato leaves"
 rice-consumer-testing,Rice consumer testing,rice,cereals,consumer-testing,global,draft,v2026-12-16,consumer tests,major,1000farms,ricecon,,,,,en,
