@@ -1,6 +1,6 @@
 # Keep a ClimMob template in step with its protocol
 #
-# Used by script/03-sync-templates.R. Five parts
+# Used by script/02-sync-templates.R. Five parts
 #   1. the target: a protocol's questions-en.csv as ClimMob forms
 #   2. the live template: its forms, groups and questions as ClimMob holds them
 #   3. the plan: what to create, add, move and remove so that the template
@@ -594,7 +594,7 @@ changelog_entry = function(protocol_id, project_cod, server, plan, applied = FAL
   c(paste0("## ClimMob template ", date, if (!applied) " (plan, not applied)" else ""),
     "",
     paste0("Template `", project_cod, "` on server `", server, "`, synced with this protocol by ",
-           "`script/03-sync-templates.R`."),
+           "`script/02-sync-templates.R`."),
     "",
     paste0("- Moments created: ", n[["moments_created"]], ". Reordered: ",
            n[["moments_reordered"]], ". Removed: ", n[["moments_removed"]], "."),

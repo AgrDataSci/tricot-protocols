@@ -12,18 +12,18 @@ A template is a ClimMob project that is never used for a trial. Trial implemente
 
 | Step | Who | Script | Writes to ClimMob |
 |---|---|---|---|
-| 1. Pull what ClimMob holds | Maintainer | `script/01-get-surveys.R`, `script/02-export-templates.R` | No |
+| 1. Pull the question library | Maintainer | `script/01-get-surveys.R` | No |
 | 2. Build the protocols | Maintainer | the build in the private evidence repository | No |
-| 3. Plan the sync | Maintainer | `script/03-sync-templates.R`, `dry_run = TRUE` | No |
+| 3. Plan the sync | Maintainer | `script/02-sync-templates.R`, `dry_run = TRUE` | No |
 | 4. Review the plans | Maintainer, crop team | `sync/<protocol_id>/plan.csv`, `changes.md` | No |
-| 5. Apply the sync | Maintainer | `script/03-sync-templates.R`, `dry_run = FALSE` | Yes |
-| 6. Pull and render | Maintainer | `script/02-export-templates.R`, `script/04-render-protocols.R`, `script/05-render-pdf.R` | No |
+| 5. Apply the sync | Maintainer | `script/02-sync-templates.R`, `dry_run = FALSE` | Yes |
+| 6. Record and render | Maintainer | `script/03-export-templates.R`, `script/04-render-protocols.R`, `script/05-render-pdf.R` | No |
 
 Every script reads the API key from the `CLIMMOB_API_KEY` environment variable, for example in `.Renviron`. Never write the key into a script or a commit.
 
 ### 1. Pull
 
-`script/01-get-surveys.R` lists the projects of the 1000farms server and their questions into `data/sops-1000farms.csv` and `data/surveys-sops-1000farms.csv`. The build reads these as the question library, so a question created in ClimMob is found by every protocol that asks it. `script/02-export-templates.R` writes each template as it is to `protocols/<protocol_id>/template.csv`.
+`script/01-get-surveys.R` lists the projects of the 1000farms server and their questions into `data/sops-1000farms.csv` and `data/surveys-sops-1000farms.csv`. The build reads these as the question library, so a question created in ClimMob is found by every protocol that asks it. The sync itself reads each template live from ClimMob, so it needs no export first.
 
 ### 2. Build
 
@@ -31,7 +31,7 @@ The build turns the trait evidence into each protocol's `questions-en.csv`, `tra
 
 ### 3. Plan
 
-Set `ids` in `script/03-sync-templates.R` to the protocols to sync, or leave it `NULL` for every protocol linked to a template in `protocols.csv`. With `dry_run = TRUE` the script only reads ClimMob. For each template it
+Set `ids` in `script/02-sync-templates.R` to the protocols to sync, or leave it `NULL` for every protocol linked to a template in `protocols.csv`. With `dry_run = TRUE` the script only reads ClimMob. For each template it
 
 1. reads the registration form and every data collection moment, with their groups and questions;
 2. turns `questions-en.csv` into the target, one group per `section`, named by its number;
@@ -75,9 +75,9 @@ Then set `dry_run = FALSE`. Start with one protocol in `ids`. The script
 
 A refused call is logged and does not stop the rest. Commit `data/climmob-new-questions.csv` and the changelogs.
 
-### 6. Pull and render
+### 6. Record and render
 
-Run `script/02-export-templates.R` to record what the templates now hold, then `script/04-render-protocols.R` and `script/05-render-pdf.R`. A second sync of a template in step plans nothing.
+Run `script/03-export-templates.R` to record what the templates now hold in `protocols/<protocol_id>/template.csv`, then `script/04-render-protocols.R` and `script/05-render-pdf.R`. A second sync of a template in step plans nothing.
 
 ## What stays in the platform
 

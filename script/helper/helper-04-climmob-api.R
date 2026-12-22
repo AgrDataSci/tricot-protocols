@@ -1,6 +1,6 @@
 # Helpers to talk to the ClimMob API and to build ClimMob forms
 #
-# Used by script/02-export-templates.R, script/03-sync-templates.R
+# Used by script/03-export-templates.R, script/02-sync-templates.R
 # and script/07-probe-form-editing.R. Three parts
 #   1. a small API client (GET retries, POST never retries, key never printed)
 #   2. helpers for question texts

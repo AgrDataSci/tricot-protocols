@@ -16,7 +16,7 @@ Changes between releases of the collection. Each protocol keeps its own changes 
 
 ### ClimMob
 
-- The protocols are the source of truth for their ClimMob templates. `script/03-sync-templates.R` plans and applies the changes through the ClimMob API, creates new library questions once, checks the result and writes a changelog entry per template. The workflow is in `docs/climmob-sync.md`.
+- The protocols are the source of truth for their ClimMob templates. `script/02-sync-templates.R` plans and applies the changes through the ClimMob API, creates new library questions once, checks the result and writes a changelog entry per template. The workflow is in `docs/climmob-sync.md`.
 - The scripts in `script/` are numbered in the order of the work, from pulling the templates to rendering the SOPs.
 - `tests/test-sync.R` tests the sync against a fake ClimMob server, with no API key.
 - `protocols.csv` keeps the template links set by hand and takes each template's name, id and date from the ClimMob project list.

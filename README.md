@@ -75,7 +75,7 @@ protocols/<protocol_id>/
   README.md                    protocol card with status, ClimMob template, DOI and languages
   traits.csv                   every trait considered, its decision (obligatory, core, required, optional, folded, drop) and why
   template-changes.md          the ranked traits and questions that change against the ClimMob template
-  template.csv                 the ClimMob template as it is, from script/02-export-templates.R
+  template.csv                 the ClimMob template as it is, from script/03-export-templates.R
   xlsform/                     ODK forms made from template.csv by script/06-template-to-xlsform.R
   drafts/                      project drafts that fed the protocol, when there are any
   protocol-metadata.xlsx       metadata, crop, authors, funders and plot size
@@ -93,7 +93,7 @@ data/surveys-sops-1000farms.csv  their questions, which the build reads as the q
 data/protocol-authors.csv      crop-team authors of each protocol, listed before the curators
 data/subproject-profiles.csv   guide to the traits each PDFF sub-project switches on, to add by hand after cloning the template
 data/question-wording-fixes.csv  wording fixes for existing ClimMob library questions, to apply once in the library
-data/climmob-new-questions.csv library ids of the questions the sync created, written by script/03-sync-templates.R
+data/climmob-new-questions.csv library ids of the questions the sync created, written by script/02-sync-templates.R
 tests/test-sync.R              tests of the sync against a fake ClimMob server, no API key needed
 data/                          text and figures shared by every SOP
   crops.csv                    crops, aliases, scientific names, crop group and own protocol
@@ -203,8 +203,8 @@ The scripts in `script/` are numbered in the order of the work. All read the Cli
 | Script | What it does | Writes to ClimMob |
 |---|---|---|
 | `01-get-surveys.R` | Lists the ClimMob projects and their questions into `data/sops-1000farms.csv` and `data/surveys-sops-1000farms.csv` | No |
-| `02-export-templates.R` | Writes `template.csv` for every protocol linked to a ClimMob template | No |
-| `03-sync-templates.R` | Syncs each ClimMob template with its protocol. Its dry run writes the plan and the changelog entry, its live run creates the new questions and applies the plan | Yes, after a dry run |
+| `02-sync-templates.R` | Syncs each ClimMob template with its protocol. Its dry run writes the plan and the changelog entry, its live run creates the new questions and applies the plan | Yes, after a dry run |
+| `03-export-templates.R` | Writes `template.csv` for every protocol linked to a ClimMob template, after a sync, to record what it holds | No |
 | `04-render-protocols.R` | Renders the question files and SOPs from ClimMob | No |
 | `05-render-pdf.R` | Converts the rendered SOPs to pdf | No |
 | `06-template-to-xlsform.R` | Turns a protocol's `template.csv` into ODK XLSForms, one per form, for teams that do not use ClimMob | No |
@@ -215,7 +215,7 @@ The scripts in `script/` are numbered in the order of the work. All read the Cli
 ## Adding a protocol
 
 1. Ask the maintainers to add the protocol. Draft protocols are generated from the trait evidence, which stays private until it is published, and the build writes the folder, `traits.csv`, `questions-en.csv` and the English SOP.
-2. Create the project in the ClimMob platform (the API cannot create projects), and add its code to `protocols.csv`. `script/03-sync-templates.R` then fills its forms from `questions-en.csv`, one ClimMob group per `section`, named by its number only, so each becomes one screen in ODK Collect in every language.
+2. Create the project in the ClimMob platform (the API cannot create projects), and add its code to `protocols.csv`. `script/02-sync-templates.R` then fills its forms from `questions-en.csv`, one ClimMob group per `section`, named by its number only, so each becomes one screen in ODK Collect in every language.
 3. Render from ClimMob with `script/04-render-protocols.R`.
 4. Follow the steps under Publishing on Zenodo.
 
@@ -223,18 +223,18 @@ The scripts in `script/` are numbered in the order of the work. All read the Cli
 
 Each protocol linked to a ClimMob template gets a `template.csv` that describes that template in one file, one row per question in form order. The columns give the form (registration or a data collection moment, with its days after registration), the group, the ClimMob library question (id and code), its type, texts, ranking or comparison statements, flags and options. Options read `code=label | code=label`, with ` [other]` or ` [na]` after a label to mark it. The full column list is in `script/helper/helper-05-template-csv.R`.
 
-- `script/02-export-templates.R` writes `protocols/<protocol_id>/template.csv` for every protocol from its ClimMob template. It only reads from ClimMob. Never edit these files by hand.
+- `script/03-export-templates.R` writes `protocols/<protocol_id>/template.csv` for every protocol from its ClimMob template. It only reads from ClimMob. Never edit these files by hand.
 - `script/06-template-to-xlsform.R` turns a protocol's `template.csv` into ODK XLSForms, one per form, in `protocols/<protocol_id>/xlsform/`. Each ClimMob group becomes one screen, and each ranking a best and a worst choice among options A, B and C. They load in ODK Collect, KoboToolbox or FormShare.
 
 ## Syncing with ClimMob
 
 The protocols are the source of truth and the ClimMob templates follow them. [docs/climmob-sync.md](docs/climmob-sync.md) describes the workflow in full.
 
-1. Pull what ClimMob holds with `script/01-get-surveys.R` and `script/02-export-templates.R`.
+1. Pull the question library with `script/01-get-surveys.R`.
 2. Rebuild the protocols (maintainers), so `questions-en.csv` reads the newest library.
-3. Run `script/03-sync-templates.R` with `dry_run = TRUE`. For each template it writes `sync/<protocol_id>/plan.csv` (what to create, add, move and remove) and `changes.md` (the changelog entry).
+3. Run `script/02-sync-templates.R` with `dry_run = TRUE`. For each template it writes `sync/<protocol_id>/plan.csv` (what to create, add, move and remove) and `changes.md` (the changelog entry).
 4. Review the plans, then run it with `dry_run = FALSE`. It creates the new questions once, records their ids in `data/climmob-new-questions.csv`, applies each plan, checks the template against the protocol in `verify.csv` and adds the entry to the protocol's `CHANGELOG.md`.
-5. Pull again with `script/02-export-templates.R` and render with `script/04-render-protocols.R`.
+5. Record what the templates now hold with `script/03-export-templates.R`, and render with `script/04-render-protocols.R`.
 
 ### What the ClimMob API does not do
 

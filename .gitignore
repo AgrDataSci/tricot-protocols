@@ -25,7 +25,7 @@
 # ClimMob API key
 token/api-key.txt
 
-# plans and logs of script/03-sync-templates.R (changelogs and templates are versioned)
+# plans and logs of script/02-sync-templates.R (changelogs and templates are versioned)
 sync/
 *.png
 *.zip
