@@ -1,78 +1,78 @@
 project_code,project_name,country,created,owner,protocol_id,action,ranked_to_add,ranked_to_remove,note
-sweetpotat,Sweetpotato OFVT Breeding,KE,2026-01-23,bioversity,sweetpotato-variety-testing,linked: update the template to the protocol,Cooking time; Flesh Colour; Grow again; Maturity; Overall preference,Commercial yield; Drought tolerance; Millipede resistance; Overall preference; Pests and Diseases; Plant establishment; Root size; Root skin color; Texture after cooking; Vigor; Weevil resistance,the published sweetpotato-breeding SOP; its next version is this protocol
+sweetpotat,Sweetpotato OFVT Breeding,KE,2026-01-23,bioversity,sweetpotato-onfarm-testing,linked: update the template to the protocol,Cooking time; Flesh Colour; Grow again; Maturity; Overall preference,Commercial yield; Drought tolerance; Millipede resistance; Overall preference; Pests and Diseases; Plant establishment; Root size; Root skin color; Texture after cooking; Vigor; Weevil resistance,the published sweetpotato-breeding SOP; its next version is this protocol
 jmdishtemp,Jute mallow consumer SOP,BJ,2026-12-09,bioversity,jutemallow-consumer-testing,linked: update the template to the protocol,,Appearance; Aroma (smell); Bitterness; Colour,
-jmofttemp,Jute mallow OFT SOP,BJ,2026-12-09,bioversity,jutemallow-variety-testing,linked: update the template to the protocol,Grow again,Branching; Flowering; Germination; Leaf quality consumption; Pests and Diseases; Plant stand; Sliminess; Tolerance to abiotic stress; Transport; Vigor,
+jmofttemp,Jute mallow OFT SOP,BJ,2026-12-09,bioversity,jutemallow-onfarm-testing,linked: update the template to the protocol,Grow again,Branching; Flowering; Germination; Leaf quality consumption; Pests and Diseases; Plant stand; Sliminess; Tolerance to abiotic stress; Transport; Vigor,
 pumpugdish,Pumpkin consumer SOP Uganda,UG,2026-12-09,bioversity,pumpkin-consumer-testing,linked: update the template to the protocol,,Aroma (smell); Colour,drop Uganda from the name
 amaugdish,Leafy amaranth consumer SOP Uganda,UG,2026-12-09,bioversity,amaranth-consumer-testing,remove: duplicate of amadishtp,,,Uganda trials are created from the amaranth consumer template
-pumpugtemp,Pumpkin OFT SOP Uganda,UG,2026-12-09,bioversity,pumpkin-variety-testing,linked: update the template to the protocol,Grow again,Earliness; Flowering; Fruit quality; Fruits per plant; Insects; Marketability after storage; Storability; Storage problems; Sweetness; Taste,drop Uganda from the name
-amaugtemp,Leafy amaranth OFT SOP Uganda,UG,2026-12-09,bioversity,amaranth-variety-testing,remove: duplicate of amarantemp,,,Uganda trials are created from the amaranth template
+pumpugtemp,Pumpkin OFT SOP Uganda,UG,2026-12-09,bioversity,pumpkin-onfarm-testing,linked: update the template to the protocol,Grow again,Earliness; Flowering; Fruit quality; Fruits per plant; Insects; Marketability after storage; Storability; Storage problems; Sweetness; Taste,drop Uganda from the name
+amaugtemp,Leafy amaranth OFT SOP Uganda,UG,2026-12-09,bioversity,amaranth-onfarm-testing,remove: duplicate of amarantemp,,,Uganda trials are created from the amaranth template
 cowdishtp,Cowpea consumer tasting,ZM,2026-12-08,bioversity,,protocol to create: cowpea-consumer-testing,,,
-cowzmtemp,Cowpea OFT SOP,ZM,2026-12-08,bioversity,cowpea-variety-testing,remove: duplicate of cowpea,,,
-sorzmtemp,Sorghum OFT SOP,ZM,2026-12-08,bioversity,sorghum-variety-testing,remove: duplicate of sorghum,,,
+cowzmtemp,Cowpea OFT SOP,ZM,2026-12-08,bioversity,cowpea-onfarm-testing,remove: duplicate of cowpea,,,
+sorzmtemp,Sorghum OFT SOP,ZM,2026-12-08,bioversity,sorghum-onfarm-testing,remove: duplicate of sorghum,,,
 amadishtp,Amaranth consumer tasting SOP,KE,2026-12-08,bioversity,amaranth-consumer-testing,linked: update the template to the protocol,,Appearance; Aroma (smell); Colour; Mixed dish bitterness; Mixed dish overall acceptability; Mixed dish taste,mixed-dish questions are a Kenya variant; keep them out of the template
 fmilldisht,Finger millet consumer tasting,KE,2026-12-08,bioversity,fingermillet-consumer-testing,linked: update the template to the protocol,,Appearance; Aroma (smell); Colour,
-fmilltemp,Finger millet OFT SOP,KE,2026-12-08,bioversity,fingermillet-variety-testing,linked: update the template to the protocol,Grow again,Bird damage; Diseases resistance; Germination; Grain hardness; Head shape; Maturity; Panicle length; Plant height (tricot); Plant survival; Stover yield; Striga resistance; Threshability; Tillers; Vigor; Weed cover,
+fmilltemp,Finger millet OFT SOP,KE,2026-12-08,bioversity,fingermillet-onfarm-testing,linked: update the template to the protocol,Grow again,Bird damage; Diseases resistance; Germination; Grain hardness; Head shape; Maturity; Panicle length; Plant height (tricot); Plant survival; Stover yield; Striga resistance; Threshability; Tillers; Vigor; Weed cover,
 pigdishtp,Pigeon pea consumer tasting,NG,2026-12-08,bioversity,pigeonpea-consumer-testing,linked: update the template to the protocol,,Aroma (smell); Colour,
 fondishtp,Fonio consumer tasting SOP,NG,2026-12-08,bioversity,fonio-consumer-testing,linked: update the template to the protocol,Appearance; Grain colour; Grain size,Aroma (smell); Colour,
 fongraintp,Fonio consumer grain purchase,NG,2026-12-08,bioversity,fonio-consumer-testing,remove: duplicate; its raw grain questions are the Raw grain module of fonio-consumer-testing,,,
-pigpeatemp,Pigeon pea OFT SOP,NG,2026-12-08,bioversity,pigeonpea-variety-testing,remove: duplicate of pigeonpea,,,
-foniotemp,Fonio OFT SOP,NG,2026-12-08,bioversity,fonio-variety-testing,linked: update the template to the protocol,Grow again; Haulm yield (biomass); 2 new to create,Crop lodging; Diseases resistance; Ease of dehulling; Germination; Grain colour; Grain hardness; Malting quality; Maturity; Overall preference; Panicle length; Plant survival; Stover yield; Threshability; Vigor; Weed cover,
+pigpeatemp,Pigeon pea OFT SOP,NG,2026-12-08,bioversity,pigeonpea-onfarm-testing,remove: duplicate of pigeonpea,,,
+foniotemp,Fonio OFT SOP,NG,2026-12-08,bioversity,fonio-onfarm-testing,linked: update the template to the protocol,Grow again; Haulm yield (biomass); 2 new to create,Crop lodging; Diseases resistance; Ease of dehulling; Germination; Grain colour; Grain hardness; Malting quality; Maturity; Overall preference; Panicle length; Plant survival; Stover yield; Threshability; Vigor; Weed cover,
 chocolate,Training Template Chocolate,FR,2026-12-07,bioversity,,"training project, leave",,,
 wbdishtemp,Winged bean consumer dish,IN,2026-12-06,bioversity,,protocol to create: wingedbean-consumer-testing (cooked dish),,,
 wbpodtemp,Winged bean consumer pod,IN,2026-12-06,bioversity,,protocol to create: wingedbean-consumer-testing (raw pods),,,
-wbeantemp,Winged bean OFT SOP,IN,2026-12-05,bioversity,wingedbean-variety-testing,linked: update the template to the protocol,Grain size; Harvest labour; Haulm yield (biomass); Seeds per pod; 1 new to create,Aroma (smell); Branching; Colour; Cooking time; Drought tolerance; Flowering; Grain colour; Maturity; Overall satisfaction; Plant height (tricot); Pod number; Pod size; Pod tenderness; Pod yield (3 pickings); Taste; Texture after cooking,
+wbeantemp,Winged bean OFT SOP,IN,2026-12-05,bioversity,wingedbean-onfarm-testing,linked: update the template to the protocol,Grain size; Harvest labour; Haulm yield (biomass); Seeds per pod; 1 new to create,Aroma (smell); Branching; Colour; Cooking time; Drought tolerance; Flowering; Grain colour; Maturity; Overall satisfaction; Plant height (tricot); Pod number; Pod size; Pod tenderness; Pod yield (3 pickings); Taste; Texture after cooking,
 hgrdishtp,Horsegram consumer dish tastin,IN,2026-12-05,bioversity,,protocol to create: horsegram-consumer-testing (cooked dish),,,
 hgrgraintp,Horsegram consumer grain purch,IN,2026-12-05,bioversity,,protocol to create: horsegram-consumer-testing (grain purchase),,,
-hgramtemp,Horsegram OFT SOP,IN,2026-12-05,bioversity,horsegram-variety-testing,linked: update the template to the protocol,Harvest labour; Haulm yield (biomass); Seeds per pod; 1 new to create,Aroma (smell); Branching; Colour; Cooking time; Drought tolerance; Flood tolerance; Grain colour; Maturity; Overall satisfaction; Plant height (tricot); Pod number; Swelling during cooking; Synchronous maturity; Taste; Texture after cooking,
+hgramtemp,Horsegram OFT SOP,IN,2026-12-05,bioversity,horsegram-onfarm-testing,linked: update the template to the protocol,Harvest labour; Haulm yield (biomass); Seeds per pod; 1 new to create,Aroma (smell); Branching; Colour; Cooking time; Drought tolerance; Flood tolerance; Grain colour; Maturity; Overall satisfaction; Plant height (tricot); Pod number; Swelling during cooking; Synchronous maturity; Taste; Texture after cooking,
 yamconstem,Greater yam consumer SOP,IN,2026-12-05,bioversity,,protocol to create: yam-consumer-testing,,,greater yam
-yamtemp,Greater yam OFT SOP,IN,2026-12-04,bioversity,yam-variety-testing,linked: update the template to the protocol,Cooking quality (id 3142 from tricot-data; not in the 1000farms library); Mealiness (id 2886 from tricot-data; not in the 1000farms library); Root shape; Storability; Virus symptoms,Aroma (smell); Branching; Colour; Cooking time; Diseases resistance; Drought tolerance; Flesh Colour; Itchiness; Overall satisfaction; Plant height (tricot); Seed tuber production; Taste; Texture after cooking; Tuber number; Tuber shape; Tuber size,greater yam
+yamtemp,Greater yam OFT SOP,IN,2026-12-04,bioversity,yam-onfarm-testing,linked: update the template to the protocol,Cooking quality (id 3142 from tricot-data; not in the 1000farms library); Mealiness (id 2886 from tricot-data; not in the 1000farms library); Root shape; Storability; Virus symptoms,Aroma (smell); Branching; Colour; Cooking time; Diseases resistance; Drought tolerance; Flesh Colour; Itchiness; Overall satisfaction; Plant height (tricot); Seed tuber production; Taste; Texture after cooking; Tuber number; Tuber shape; Tuber size,greater yam
 chickpea,Chickpea Trial Template,FR,2026-11-24,bioversity,,"training project, leave",,,
 PDFFCHPRA,PDFF-Tricot COL San Jose,CO,2026-11-11,osana,,"trial project, not a template; leave",,,
 ppconstemp,Peach palm consumer tasting SOP,CO,2026-11-09,bioversity,,protocol to create: peachpalm-consumer-testing,,,
 chayconstemp,Chayote consumer tasting SOP,CO,2026-11-09,bioversity,,protocol to create: chayote-consumer-testing,,,
 ppalmtemp,Peach palm pest management OFT SOP,CO,2026-11-09,bioversity,,"out of scope: pest management trial, not variety testing",,,a management protocol if wanted
-chayotemp,Chayote OFT SOP,CO,2026-11-09,bioversity,chayote-variety-testing,linked: update the template to the protocol,Diseases resistance; Fruit color (id 1616 from tricot-data; not in the 1000farms library); Grow again; Pest resistance; Taste; Yield,Appearance; Earliness; Ease of peeling; Fruit quality; Fruits per plant; Overall preference; Pests and Diseases; Tolerance to abiotic stress; Vigor; Vine vigor,
-amarantemp,Amaranth OFT SOP,TZ,2026-05-21,bioversity,amaranth-variety-testing,linked: update the template to the protocol,Colour; Drought tolerance; Grow again,Germination; Leaf quality consumption; Pests and Diseases; Plant stand; Tolerance to abiotic stress; Transport; Vigor,
-foragenort,Forages OFT SOP,NO,2026-03-06,bioversity,forages-variety-testing-nordic,linked: update the template to the protocol,Drought tolerance; Grow again; Haulm yield (biomass); Marketability; Overall preference; Regrowth; Suitability to soil; Yield,Biomass; Grass cover; Legume cover; Overall preference; Plant height (tricot); Spring grow; Weed cover; Winter survival,
+chayotemp,Chayote OFT SOP,CO,2026-11-09,bioversity,chayote-onfarm-testing,linked: update the template to the protocol,Diseases resistance; Fruit color (id 1616 from tricot-data; not in the 1000farms library); Grow again; Pest resistance; Taste; Yield,Appearance; Earliness; Ease of peeling; Fruit quality; Fruits per plant; Overall preference; Pests and Diseases; Tolerance to abiotic stress; Vigor; Vine vigor,
+amarantemp,Amaranth OFT SOP,TZ,2026-05-21,bioversity,amaranth-onfarm-testing,linked: update the template to the protocol,Colour; Drought tolerance; Grow again,Germination; Leaf quality consumption; Pests and Diseases; Plant stand; Tolerance to abiotic stress; Transport; Vigor,
+foragenort,Forages OFT SOP,NO,2026-03-06,bioversity,forages-onfarm-testing-nordic,linked: update the template to the protocol,Drought tolerance; Grow again; Haulm yield (biomass); Marketability; Overall preference; Regrowth; Suitability to soil; Yield,Biomass; Grass cover; Legume cover; Overall preference; Plant height (tricot); Spring grow; Weed cover; Winter survival,
 CoreTemp,CoreSOP,FR,2026-01-10,bioversity,core,linked: update the template to the protocol,,Cooking time; Flavor; Germination; Overall satisfaction; Pests and Diseases; Plant height (tricot); Plant population (tricot); Plant survival; Storability; Storage problems; Taste; Texture after cooking; Texture before cooking; Tolerance to abiotic stress; Vigor,
-riceshort,Rice OFT Seed Systems,FR,2025-09-18,bioversity,rice-variety-testing,remove: retired seed-systems survey,,,
-potatshort,Potato OFT Seed Systems,FR,2025-09-17,bioversity,potato-variety-testing,remove: retired seed-systems survey,,,
-maizeshort,Maize OFT Seed Systems,FR,2025-09-17,bioversity,maize-variety-testing,remove: retired seed-systems survey,,,
-beanshort,Common bean OFT Seed Systems,FR,2025-09-17,bioversity,bean-variety-testing,remove: retired seed-systems survey,,,
-potato,Potato OFT SOP,RW,2024-05-07,bioversity,potato-variety-testing,linked: update the template to the protocol,Diseases resistance; Flesh Colour; Marketability; Maturity; Root shape; Taste; Texture after cooking,Bacterial wilt; Dormancy; Drought tolerance; Germination; Marketability at harvest; Overall satisfaction; Pests and Diseases; Storability; Tuber appearance; Tuber maturity; Tuber size; Tuber taste,
-foragetemp,Forages Tropics OFT SOP,ET,2024-05-04,bioversity,forages-variety-testing-tropics,linked: update the template to the protocol,Grow again; Haulm yield (biomass); Marketability; Suitability to soil,Frost tolerance; GENERAL appreciation; Leaf Stem ratio; Livestock feeding; Pests and Diseases; Plant density; Shade tolerance; Soil cover,
-pigeonpea,Pigeonpea OFT,TZ,2023-11-21,bioversity,pigeonpea-variety-testing,linked: update the template to the protocol,Diseases resistance; Grow again; Pods per plant (id 3179 from tricot-data; not in the 1000farms library); Threshability,Aphid tolerance; Branching; Bruchid tolerance; Maturity; Pod borer damage; Pod fly damage; Pod size; Shelling; Taste; Vigor,
-casstempWA,Cassava West Africa SOP,NG,2023-11-06,bioversity,cassava-variety-testing,"remove: retired, replaced by the cassava post-harvest modules",,,
+riceshort,Rice OFT Seed Systems,FR,2025-09-18,bioversity,rice-onfarm-testing,remove: retired seed-systems survey,,,
+potatshort,Potato OFT Seed Systems,FR,2025-09-17,bioversity,potato-onfarm-testing,remove: retired seed-systems survey,,,
+maizeshort,Maize OFT Seed Systems,FR,2025-09-17,bioversity,maize-onfarm-testing,remove: retired seed-systems survey,,,
+beanshort,Common bean OFT Seed Systems,FR,2025-09-17,bioversity,bean-onfarm-testing,remove: retired seed-systems survey,,,
+potato,Potato OFT SOP,RW,2024-05-07,bioversity,potato-onfarm-testing,linked: update the template to the protocol,Diseases resistance; Flesh Colour; Marketability; Maturity; Root shape; Taste; Texture after cooking,Bacterial wilt; Dormancy; Drought tolerance; Germination; Marketability at harvest; Overall satisfaction; Pests and Diseases; Storability; Tuber appearance; Tuber maturity; Tuber size; Tuber taste,
+foragetemp,Forages Tropics OFT SOP,ET,2024-05-04,bioversity,forages-onfarm-testing-tropics,linked: update the template to the protocol,Grow again; Haulm yield (biomass); Marketability; Suitability to soil,Frost tolerance; GENERAL appreciation; Leaf Stem ratio; Livestock feeding; Pests and Diseases; Plant density; Shade tolerance; Soil cover,
+pigeonpea,Pigeonpea OFT,TZ,2023-11-21,bioversity,pigeonpea-onfarm-testing,linked: update the template to the protocol,Diseases resistance; Grow again; Pods per plant (id 3179 from tricot-data; not in the 1000farms library); Threshability,Aphid tolerance; Branching; Bruchid tolerance; Maturity; Pod borer damage; Pod fly damage; Pod size; Shelling; Taste; Vigor,
+casstempWA,Cassava West Africa SOP,NG,2023-11-06,bioversity,cassava-onfarm-testing,"remove: retired, replaced by the cassava post-harvest modules",,,
 training,Training SOP,FR,2023-08-29,bioversity,,"training project, leave",,,
-cassavtemp,Cassava OFT SOP,NG,2023-04-25,bioversity,cassava-variety-testing,linked: update the template to the protocol,Cooking time; Diseases resistance; Ease of peeling; Gari yield; Germination; Grow again; Marketability; Mealiness (id 2886 from tricot-data; not in the 1000farms library); Overall preference; Plant height (tricot); Root shape; Smoothness; Stretchability; Swelling of pulp (toasting); Taste; Water release during pressing; Yield; 2 new to create,,add the post-harvest modules
-millet,Millet OFT SOP,TZ,2022-03-18,bioversity,fingermillet-variety-testing,"remove: retired, replaced by finger millet and pearl millet",,,
-cowpea,Cowpea OFT SOP,NG,2022-03-18,bioversity,cowpea-variety-testing,linked: update the template to the protocol,Cooking time; Grow again; Harvest labour; Shattering resistance (id 2581 from tricot-data; not in the 1000farms library); Taste,Diseases resistance; Drought tolerance; Maturity; Pest resistance; Plant survival; Replanting (supply); Striga resistance; Vigor,
-sorghum,Sorghum OFT SOP,TZ,2022-03-18,bioversity,sorghum-variety-testing,linked: update the template to the protocol,Grow again,Antracnosis resistance; Diseases resistance; Drought tolerance; Germination; Grain hardness; Malting quality; Panicle length; Plant survival; Stover yield,
-groundnut,Groundnut OFT SOP,TZ,2022-03-18,bioversity,groundnut-variety-testing,linked: update the template to the protocol,Grow again; Pods per plant (id 3179 from tricot-data; not in the 1000farms library); Threshability; 2 new to create,Diseases resistance; Drought tolerance; Flowering; Germination; Harvest labour; Haulm yield (biomass); Maturity; Oil content; Pod yield; Shelling; Vigor,
-beantempl,Common bean SOP,TZ,2022-02-05,bioversity,bean-variety-testing,linked: update the template to the protocol,Diseases resistance; Pods per plant (id 3179 from tricot-data; not in the 1000farms library),Cooking time; Drought tolerance; Flowering; Germination; Overall satisfaction; Pests and Diseases; Plant survival; Vigor,
-maizetempl,Maize OFT SOP,KE,2022-02-02,bioversity,maize-variety-testing,linked: update the template to the protocol,Cob size (id 1789 from tricot-data; not in the 1000farms library); Grain quality; 1 new to create,Fall armyworm resistance; Germination; Grain size; Maturity; Overall satisfaction; Pests and Diseases; Storability; Storage problems,
-,,,,,rice-variety-testing,template to create in ClimMob,,,
-,,,,,wheat-variety-testing,template to create in ClimMob,,,
-,,,,,barley-variety-testing,template to create in ClimMob,,,
-,,,,,pearlmillet-variety-testing,template to create in ClimMob,,,
-,,,,,chickpea-variety-testing,template to create in ClimMob,,,
-,,,,,fababean-variety-testing,template to create in ClimMob,,,
-,,,,,lentil-variety-testing,template to create in ClimMob,,,
-,,,,,soybean-variety-testing,template to create in ClimMob,,,
-,,,,,banana-variety-testing,template to create in ClimMob,,,
-,,,,,bambaragroundnut-variety-testing,template to create in ClimMob,,,PDFF/BOLD crop
-,,,,,jackfruit-variety-testing,template to create in ClimMob,,,PDFF/BOLD crop
-,,,,,peachpalm-variety-testing,template to create in ClimMob,,,PDFF/BOLD crop
-,,,,,turkeyberry-variety-testing,template to create in ClimMob,,,PDFF/BOLD crop
-,,,,,cereals-variety-testing,template to create in ClimMob,,,crop group fallback
-,,,,,small-grains-variety-testing,template to create in ClimMob,,,crop group fallback
-,,,,,legumes-variety-testing,template to create in ClimMob,,,crop group fallback
-,,,,,rtb-variety-testing,template to create in ClimMob,,,crop group fallback
-,,,,,leafy-vegetables-variety-testing,template to create in ClimMob,,,crop group fallback
-,,,,,fruit-vegetables-variety-testing,template to create in ClimMob,,,crop group fallback
-,,,,,root-bulb-vegetables-variety-testing,template to create in ClimMob,,,crop group fallback
-,,,,,oilseeds-spices-variety-testing,template to create in ClimMob,,,crop group fallback
-,,,,,tree-crops-variety-testing,template to create in ClimMob,,,crop group fallback
+cassavtemp,Cassava OFT SOP,NG,2023-04-25,bioversity,cassava-onfarm-testing,linked: update the template to the protocol,Cooking time; Diseases resistance; Ease of peeling; Gari yield; Germination; Grow again; Marketability; Mealiness (id 2886 from tricot-data; not in the 1000farms library); Overall preference; Plant height (tricot); Root shape; Smoothness; Stretchability; Swelling of pulp (toasting); Taste; Water release during pressing; Yield; 2 new to create,,add the post-harvest modules
+millet,Millet OFT SOP,TZ,2022-03-18,bioversity,fingermillet-onfarm-testing,"remove: retired, replaced by finger millet and pearl millet",,,
+cowpea,Cowpea OFT SOP,NG,2022-03-18,bioversity,cowpea-onfarm-testing,linked: update the template to the protocol,Cooking time; Grow again; Harvest labour; Shattering resistance (id 2581 from tricot-data; not in the 1000farms library); Taste,Diseases resistance; Drought tolerance; Maturity; Pest resistance; Plant survival; Replanting (supply); Striga resistance; Vigor,
+sorghum,Sorghum OFT SOP,TZ,2022-03-18,bioversity,sorghum-onfarm-testing,linked: update the template to the protocol,Grow again,Antracnosis resistance; Diseases resistance; Drought tolerance; Germination; Grain hardness; Malting quality; Panicle length; Plant survival; Stover yield,
+groundnut,Groundnut OFT SOP,TZ,2022-03-18,bioversity,groundnut-onfarm-testing,linked: update the template to the protocol,Grow again; Pods per plant (id 3179 from tricot-data; not in the 1000farms library); Threshability; 2 new to create,Diseases resistance; Drought tolerance; Flowering; Germination; Harvest labour; Haulm yield (biomass); Maturity; Oil content; Pod yield; Shelling; Vigor,
+beantempl,Common bean SOP,TZ,2022-02-05,bioversity,bean-onfarm-testing,linked: update the template to the protocol,Diseases resistance; Pods per plant (id 3179 from tricot-data; not in the 1000farms library),Cooking time; Drought tolerance; Flowering; Germination; Overall satisfaction; Pests and Diseases; Plant survival; Vigor,
+maizetempl,Maize OFT SOP,KE,2022-02-02,bioversity,maize-onfarm-testing,linked: update the template to the protocol,Cob size (id 1789 from tricot-data; not in the 1000farms library); Grain quality; 1 new to create,Fall armyworm resistance; Germination; Grain size; Maturity; Overall satisfaction; Pests and Diseases; Storability; Storage problems,
+,,,,,rice-onfarm-testing,template to create in ClimMob,,,
+,,,,,wheat-onfarm-testing,template to create in ClimMob,,,
+,,,,,barley-onfarm-testing,template to create in ClimMob,,,
+,,,,,pearlmillet-onfarm-testing,template to create in ClimMob,,,
+,,,,,chickpea-onfarm-testing,template to create in ClimMob,,,
+,,,,,fababean-onfarm-testing,template to create in ClimMob,,,
+,,,,,lentil-onfarm-testing,template to create in ClimMob,,,
+,,,,,soybean-onfarm-testing,template to create in ClimMob,,,
+,,,,,banana-onfarm-testing,template to create in ClimMob,,,
+,,,,,bambaragroundnut-onfarm-testing,template to create in ClimMob,,,PDFF/BOLD crop
+,,,,,jackfruit-onfarm-testing,template to create in ClimMob,,,PDFF/BOLD crop
+,,,,,peachpalm-onfarm-testing,template to create in ClimMob,,,PDFF/BOLD crop
+,,,,,turkeyberry-onfarm-testing,template to create in ClimMob,,,PDFF/BOLD crop
+,,,,,cereals-onfarm-testing,template to create in ClimMob,,,crop group fallback
+,,,,,small-grains-onfarm-testing,template to create in ClimMob,,,crop group fallback
+,,,,,legumes-onfarm-testing,template to create in ClimMob,,,crop group fallback
+,,,,,rtb-onfarm-testing,template to create in ClimMob,,,crop group fallback
+,,,,,leafy-vegetables-onfarm-testing,template to create in ClimMob,,,crop group fallback
+,,,,,fruit-vegetables-onfarm-testing,template to create in ClimMob,,,crop group fallback
+,,,,,root-bulb-vegetables-onfarm-testing,template to create in ClimMob,,,crop group fallback
+,,,,,oilseeds-spices-onfarm-testing,template to create in ClimMob,,,crop group fallback
+,,,,,tree-crops-onfarm-testing,template to create in ClimMob,,,crop group fallback
 ,,,,,consumer-testing,template to create in ClimMob,,,crop group fallback
 ,,,,,turkeyberry-consumer-testing,template to create in ClimMob,,,PDFF/BOLD crop
 ,,,,,bambaragroundnut-consumer-testing,template to create in ClimMob,,,PDFF/BOLD crop

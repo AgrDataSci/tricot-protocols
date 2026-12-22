@@ -34,7 +34,7 @@ Protocols change as templates are revised. Read the files you need from `https:/
 | `protocols/<protocol_id>/review.md` | A reviewer's proposed changes to the protocol, where one exists |
 | `data/climmob-alignment.csv` | Each ClimMob project on the 1000farms server with its protocol and action (linked, sub-project form, duplicate, remove, protocol to create, training), and the ranked traits to add or remove to bring it in line |
 | `data/protocol-authors.csv` | Crop-team authors of a protocol, listed before the curators in its SOP and metadata |
-| `data/subproject-profiles.csv` | Traits each PDFF sub-project's mini project names, by protocol, with whether the protocol asks them; forms in `protocols/<id>/profiles/` |
+| `data/subproject-profiles.csv` | Guide to the traits each PDFF sub-project's mini project names, by protocol: whether the protocol asks them, and the moment, question id and wording to add by hand after cloning the template |
 | `data/retired-protocols.csv` | Retired protocols, each with the protocol that replaces it, the reason and any published DOI |
 | `data/crop-ontology-requests.csv` | Traits asked in the protocols that have no Crop Ontology term yet, to propose to the curators |
 | `data/question-wording-fixes.csv` | Wording fixes for existing ClimMob library questions |
@@ -75,10 +75,10 @@ Resolve the crop in this order and stop at the first level that answers.
 
 Then check `protocols.csv` for every protocol of that crop or group, and pick by context.
 
-- `variety-testing` is the full SOP for on-farm variety testing and the default.
+- `onfarm-testing` is the full SOP for testing options on farm and the default.
 - `consumer-testing` is for centralized tasting or market tests with consumers.
 - Each crop has one on-farm protocol. The earlier seed-systems surveys, the sweet potato breeding SOP, the West African cassava protocol and the millet protocol are retired and removed; `data/retired-protocols.csv` names each replacement. Forages keep two protocols, tropical and Nordic, as they are different species.
-- A PDFF sub-project uses its profile: `protocols/<id>/profiles/<sub-project>-questions-en.csv` asks the crop protocol plus the traits its mini project names (consumer tests: the mini project's traits only). See `data/subproject-profiles.csv`.
+- A PDFF sub-project clones the protocol's ClimMob template and adds by hand the questions its profile in `data/subproject-profiles.csv` switches on. There is no separate form or template per sub-project. See `data/subproject-profiles.csv`.
 - What differs by goal is an optional moment. `Harvest - Technician (optional)` holds the measured data that breeding and seed system goals need (plant population, row layout, weighed yield; root and tuber crops add plants harvested and marketable roots; sweet potato adds foliage yield). Rice has `Nursery (optional)` for transplanted rice.
 - Crops eaten as different products have one post-harvest module per product, and the project uses the module of its product. Banana has dessert and cooking banana and plantain modules; cassava has boiled roots, gari and eba, and fufu. Their traits carry Crop Ontology ids (`co_id`).
 

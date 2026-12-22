@@ -10,7 +10,7 @@
 #                                            run metadata and session info
 #
 # Requires the ClimMob API key in the CLIMMOB_API_KEY environment variable.
-# Set `ids` to render only some protocols, e.g. ids = "sorghum-variety-testing".
+# Set `ids` to render only some protocols, e.g. ids = "sorghum-onfarm-testing".
 
 library("ClimMobTools")
 library("tidyverse")

@@ -86,7 +86,7 @@ data/climmob-alignment.csv     each ClimMob project on the 1000farms server: its
 data/sops-1000farms.csv        ClimMob projects on the 1000farms server, from script/helper/01-get-surveys-from-sops.R
 data/surveys-sops-1000farms.csv  their questions, which the build reads as the question library
 data/protocol-authors.csv      crop-team authors of each protocol, listed before the curators
-data/subproject-profiles.csv   traits each PDFF sub-project names, and its form in protocols/<id>/profiles/
+data/subproject-profiles.csv   guide to the traits each PDFF sub-project switches on, to add by hand after cloning the template
 data/question-wording-fixes.csv  wording fixes for existing ClimMob library questions, to apply once in the library
 data/                          text and figures shared by every SOP
   crops.csv                    crops, aliases, scientific names, crop group and own protocol
@@ -98,7 +98,7 @@ docs/                          design rules, review guide, paper describing the 
 
 Each crop has one on-farm protocol, used by breeding, seed system and variety release projects alike. What differs by goal is an optional moment, such as the technician measurements for breeding and seed system goals, and crops eaten as different products (banana, cassava) have one post-harvest module per product. Protocol IDs follow `<crop>-<use case>[-<region>]`. The use cases are
 
-- `variety-testing`, the full SOP for on-farm variety testing
+- `onfarm-testing`, the full SOP for testing options on farm
 - `consumer-testing`, centralized tasting or market tests with consumers
 - `core`, on-farm trials without a defined crop
 
@@ -106,48 +106,48 @@ Each crop has one on-farm protocol, used by breeding, seed system and variety re
 
 | Protocol | Crop group | Use case | Status | Evidence | DOI |
 |---|---|---|---|---|---|
-| [maize-variety-testing](protocols/maize-variety-testing) | Cereals | variety-testing | draft | crop |  |
-| [rice-variety-testing](protocols/rice-variety-testing) | Cereals | variety-testing | draft | crop |  |
-| [wheat-variety-testing](protocols/wheat-variety-testing) | Cereals | variety-testing | draft | crop |  |
-| [barley-variety-testing](protocols/barley-variety-testing) | Cereals | variety-testing | draft | crop |  |
-| [sorghum-variety-testing](protocols/sorghum-variety-testing) | Small grains | variety-testing | draft | crop |  |
-| [pearlmillet-variety-testing](protocols/pearlmillet-variety-testing) | Small grains | variety-testing | draft | crop |  |
-| [bean-variety-testing](protocols/bean-variety-testing) | Grain legumes | variety-testing | draft | crop |  |
-| [groundnut-variety-testing](protocols/groundnut-variety-testing) | Grain legumes | variety-testing | draft | crop |  |
-| [chickpea-variety-testing](protocols/chickpea-variety-testing) | Grain legumes | variety-testing | draft | crop |  |
-| [fababean-variety-testing](protocols/fababean-variety-testing) | Grain legumes | variety-testing | draft | crop |  |
-| [lentil-variety-testing](protocols/lentil-variety-testing) | Grain legumes | variety-testing | draft | crop group |  |
-| [soybean-variety-testing](protocols/soybean-variety-testing) | Grain legumes | variety-testing | draft | crop group |  |
-| [cowpea-variety-testing](protocols/cowpea-variety-testing) | Grain legumes | variety-testing | draft | crop |  |
-| [pigeonpea-variety-testing](protocols/pigeonpea-variety-testing) | Grain legumes | variety-testing | draft | crop group |  |
-| [cassava-variety-testing](protocols/cassava-variety-testing) | Roots, tubers and bananas | variety-testing | draft | crop |  |
-| [sweetpotato-variety-testing](protocols/sweetpotato-variety-testing) | Roots, tubers and bananas | variety-testing | draft | crop |  |
-| [potato-variety-testing](protocols/potato-variety-testing) | Roots, tubers and bananas | variety-testing | draft | crop |  |
-| [yam-variety-testing](protocols/yam-variety-testing) | Roots, tubers and bananas | variety-testing | draft | crop group |  |
-| [banana-variety-testing](protocols/banana-variety-testing) | Roots, tubers and bananas | variety-testing | draft | crop group |  |
-| [forages-variety-testing-tropics](protocols/forages-variety-testing-tropics) | Forages | variety-testing | draft | crop group |  |
-| [forages-variety-testing-nordic](protocols/forages-variety-testing-nordic) | Forages | variety-testing | draft | crop group |  |
-| [amaranth-variety-testing](protocols/amaranth-variety-testing) | Leafy vegetables | variety-testing | draft | crop |  |
-| [jutemallow-variety-testing](protocols/jutemallow-variety-testing) | Leafy vegetables | variety-testing | draft | crop group |  |
-| [bambaragroundnut-variety-testing](protocols/bambaragroundnut-variety-testing) | Grain legumes | variety-testing | draft | crop group |  |
-| [chayote-variety-testing](protocols/chayote-variety-testing) | Fruit vegetables | variety-testing | draft | crop group |  |
-| [fingermillet-variety-testing](protocols/fingermillet-variety-testing) | Small grains | variety-testing | draft | crop |  |
-| [fonio-variety-testing](protocols/fonio-variety-testing) | Small grains | variety-testing | draft | crop group |  |
-| [horsegram-variety-testing](protocols/horsegram-variety-testing) | Grain legumes | variety-testing | draft | crop group |  |
-| [jackfruit-variety-testing](protocols/jackfruit-variety-testing) | Tree crops | variety-testing | draft | none |  |
-| [peachpalm-variety-testing](protocols/peachpalm-variety-testing) | Tree crops | variety-testing | draft | none |  |
-| [pumpkin-variety-testing](protocols/pumpkin-variety-testing) | Fruit vegetables | variety-testing | draft | crop group |  |
-| [turkeyberry-variety-testing](protocols/turkeyberry-variety-testing) | Fruit vegetables | variety-testing | draft | crop group |  |
-| [wingedbean-variety-testing](protocols/wingedbean-variety-testing) | Grain legumes | variety-testing | draft | crop group |  |
-| [cereals-variety-testing](protocols/cereals-variety-testing) | Cereals | variety-testing | draft | crop group |  |
-| [small-grains-variety-testing](protocols/small-grains-variety-testing) | Small grains | variety-testing | draft | crop group |  |
-| [legumes-variety-testing](protocols/legumes-variety-testing) | Grain legumes | variety-testing | draft | crop group |  |
-| [rtb-variety-testing](protocols/rtb-variety-testing) | Roots, tubers and bananas | variety-testing | draft | crop group |  |
-| [leafy-vegetables-variety-testing](protocols/leafy-vegetables-variety-testing) | Leafy vegetables | variety-testing | draft | crop group |  |
-| [fruit-vegetables-variety-testing](protocols/fruit-vegetables-variety-testing) | Fruit vegetables | variety-testing | draft | crop group |  |
-| [root-bulb-vegetables-variety-testing](protocols/root-bulb-vegetables-variety-testing) | Root and bulb vegetables | variety-testing | draft | crop group |  |
-| [oilseeds-spices-variety-testing](protocols/oilseeds-spices-variety-testing) | Oilseeds and spices | variety-testing | draft | crop group |  |
-| [tree-crops-variety-testing](protocols/tree-crops-variety-testing) | Tree crops | variety-testing | draft | none |  |
+| [maize-onfarm-testing](protocols/maize-onfarm-testing) | Cereals | onfarm-testing | draft | crop |  |
+| [rice-onfarm-testing](protocols/rice-onfarm-testing) | Cereals | onfarm-testing | draft | crop |  |
+| [wheat-onfarm-testing](protocols/wheat-onfarm-testing) | Cereals | onfarm-testing | draft | crop |  |
+| [barley-onfarm-testing](protocols/barley-onfarm-testing) | Cereals | onfarm-testing | draft | crop |  |
+| [sorghum-onfarm-testing](protocols/sorghum-onfarm-testing) | Small grains | onfarm-testing | draft | crop |  |
+| [pearlmillet-onfarm-testing](protocols/pearlmillet-onfarm-testing) | Small grains | onfarm-testing | draft | crop |  |
+| [bean-onfarm-testing](protocols/bean-onfarm-testing) | Grain legumes | onfarm-testing | draft | crop |  |
+| [groundnut-onfarm-testing](protocols/groundnut-onfarm-testing) | Grain legumes | onfarm-testing | draft | crop |  |
+| [chickpea-onfarm-testing](protocols/chickpea-onfarm-testing) | Grain legumes | onfarm-testing | draft | crop |  |
+| [fababean-onfarm-testing](protocols/fababean-onfarm-testing) | Grain legumes | onfarm-testing | draft | crop |  |
+| [lentil-onfarm-testing](protocols/lentil-onfarm-testing) | Grain legumes | onfarm-testing | draft | crop group |  |
+| [soybean-onfarm-testing](protocols/soybean-onfarm-testing) | Grain legumes | onfarm-testing | draft | crop group |  |
+| [cowpea-onfarm-testing](protocols/cowpea-onfarm-testing) | Grain legumes | onfarm-testing | draft | crop |  |
+| [pigeonpea-onfarm-testing](protocols/pigeonpea-onfarm-testing) | Grain legumes | onfarm-testing | draft | crop group |  |
+| [cassava-onfarm-testing](protocols/cassava-onfarm-testing) | Roots, tubers and bananas | onfarm-testing | draft | crop |  |
+| [sweetpotato-onfarm-testing](protocols/sweetpotato-onfarm-testing) | Roots, tubers and bananas | onfarm-testing | draft | crop |  |
+| [potato-onfarm-testing](protocols/potato-onfarm-testing) | Roots, tubers and bananas | onfarm-testing | draft | crop |  |
+| [yam-onfarm-testing](protocols/yam-onfarm-testing) | Roots, tubers and bananas | onfarm-testing | draft | crop group |  |
+| [banana-onfarm-testing](protocols/banana-onfarm-testing) | Roots, tubers and bananas | onfarm-testing | draft | crop group |  |
+| [forages-onfarm-testing-tropics](protocols/forages-onfarm-testing-tropics) | Forages | onfarm-testing | draft | crop group |  |
+| [forages-onfarm-testing-nordic](protocols/forages-onfarm-testing-nordic) | Forages | onfarm-testing | draft | crop group |  |
+| [amaranth-onfarm-testing](protocols/amaranth-onfarm-testing) | Leafy vegetables | onfarm-testing | draft | crop |  |
+| [jutemallow-onfarm-testing](protocols/jutemallow-onfarm-testing) | Leafy vegetables | onfarm-testing | draft | crop group |  |
+| [bambaragroundnut-onfarm-testing](protocols/bambaragroundnut-onfarm-testing) | Grain legumes | onfarm-testing | draft | crop group |  |
+| [chayote-onfarm-testing](protocols/chayote-onfarm-testing) | Fruit vegetables | onfarm-testing | draft | crop group |  |
+| [fingermillet-onfarm-testing](protocols/fingermillet-onfarm-testing) | Small grains | onfarm-testing | draft | crop |  |
+| [fonio-onfarm-testing](protocols/fonio-onfarm-testing) | Small grains | onfarm-testing | draft | crop group |  |
+| [horsegram-onfarm-testing](protocols/horsegram-onfarm-testing) | Grain legumes | onfarm-testing | draft | crop group |  |
+| [jackfruit-onfarm-testing](protocols/jackfruit-onfarm-testing) | Tree crops | onfarm-testing | draft | none |  |
+| [peachpalm-onfarm-testing](protocols/peachpalm-onfarm-testing) | Tree crops | onfarm-testing | draft | none |  |
+| [pumpkin-onfarm-testing](protocols/pumpkin-onfarm-testing) | Fruit vegetables | onfarm-testing | draft | crop group |  |
+| [turkeyberry-onfarm-testing](protocols/turkeyberry-onfarm-testing) | Fruit vegetables | onfarm-testing | draft | crop group |  |
+| [wingedbean-onfarm-testing](protocols/wingedbean-onfarm-testing) | Grain legumes | onfarm-testing | draft | crop group |  |
+| [cereals-onfarm-testing](protocols/cereals-onfarm-testing) | Cereals | onfarm-testing | draft | crop group |  |
+| [small-grains-onfarm-testing](protocols/small-grains-onfarm-testing) | Small grains | onfarm-testing | draft | crop group |  |
+| [legumes-onfarm-testing](protocols/legumes-onfarm-testing) | Grain legumes | onfarm-testing | draft | crop group |  |
+| [rtb-onfarm-testing](protocols/rtb-onfarm-testing) | Roots, tubers and bananas | onfarm-testing | draft | crop group |  |
+| [leafy-vegetables-onfarm-testing](protocols/leafy-vegetables-onfarm-testing) | Leafy vegetables | onfarm-testing | draft | crop group |  |
+| [fruit-vegetables-onfarm-testing](protocols/fruit-vegetables-onfarm-testing) | Fruit vegetables | onfarm-testing | draft | crop group |  |
+| [root-bulb-vegetables-onfarm-testing](protocols/root-bulb-vegetables-onfarm-testing) | Root and bulb vegetables | onfarm-testing | draft | crop group |  |
+| [oilseeds-spices-onfarm-testing](protocols/oilseeds-spices-onfarm-testing) | Oilseeds and spices | onfarm-testing | draft | crop group |  |
+| [tree-crops-onfarm-testing](protocols/tree-crops-onfarm-testing) | Tree crops | onfarm-testing | draft | none |  |
 | [core](protocols/core) | all | core | draft | none, crop agnostic |  |
 | [consumer-testing](protocols/consumer-testing) | all | consumer-testing | draft | consumer tests |  |
 | [amaranth-consumer-testing](protocols/amaranth-consumer-testing) | Leafy vegetables | consumer-testing | draft | consumer tests |  |
