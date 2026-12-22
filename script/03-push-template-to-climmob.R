@@ -10,7 +10,7 @@
 #
 # Start from a protocol's protocols/<protocol_id>/template.csv, or from
 # deployments/<deployment>/template.csv made by
-# script/04-convert-xlsform-to-template.R. Everything is in English.
+# script/06-convert-xlsform-to-template.R. Everything is in English.
 # Translations, question order and the final curation are done in the platform.
 #
 # Run with dry_run = TRUE first. It reads the library and writes the match plan

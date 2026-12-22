@@ -1,6 +1,22 @@
 # Template changes for peachpalm-onfarm-testing (v2026-12-16)
 
-No ClimMob template yet. Create one from `questions-en.csv`, using the ClimMob library questions by their ID.
+Apply these changes to the ClimMob template `ppalmtemp` on server `1000farms`, then re-render with `script/04-render-protocols.R`.
+
+## Ranked traits to add
+
+
+## Ranked traits to remove
+
+
+## Ranked traits kept
+
+- Bunch weight
+- Flowering
+- Fruit health
+- Fruit size
+- Length of the harvest period
+- Overall preference
+- Stem and leaf colour
 
 ## Questions to add to the ClimMob library
 

@@ -1,6 +1,36 @@
 # Template changes for cassava-onfarm-testing (v2026-12-16)
 
-No ClimMob template yet. Create one from `questions-en.csv`, using the ClimMob library questions by their ID.
+Apply these changes to the ClimMob template `cassavtemp` on server `1000farms`, then re-render with `script/04-render-protocols.R`.
+
+## Ranked traits to add
+
+
+## Ranked traits to remove
+
+
+## Ranked traits kept
+
+- Cooking time
+- Diseases resistance
+- Ease of peeling
+- Eba stretchability
+- Fufu smoothness
+- Fufu stretchability
+- Fufu taste
+- Gari swelling
+- Gari yield
+- Germination
+- Grow again
+- Marketability
+- Mealiness
+- Overall preference
+- Overall vs Local
+- Plant architecture
+- Plant height
+- Root shape
+- Taste of boiled roots
+- Water release when pressing
+- Yield
 
 ## Questions to add to the ClimMob library
 

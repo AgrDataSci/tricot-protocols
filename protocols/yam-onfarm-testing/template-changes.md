@@ -1,6 +1,26 @@
 # Template changes for yam-onfarm-testing (v2026-12-16)
 
-No ClimMob template yet. Create one from `questions-en.csv`, using the ClimMob library questions by their ID.
+Apply these changes to the ClimMob template `yamtemp` on server `1000farms`, then re-render with `script/04-render-protocols.R`.
+
+## Ranked traits to add
+
+
+## Ranked traits to remove
+
+
+## Ranked traits kept
+
+- Cooking quality
+- Grow again
+- Marketability
+- Maturity
+- Mealiness
+- Overall preference
+- Overall vs Local
+- Root shape
+- Storability
+- Virus resistance
+- Yield
 
 ## Questions to add to the ClimMob library
 

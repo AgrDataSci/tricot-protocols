@@ -1,6 +1,27 @@
 # Template changes for rice-onfarm-testing (v2026-12-16)
 
-No ClimMob template yet. Create one from `questions-en.csv`, using the ClimMob library questions by their ID.
+Apply these changes to the ClimMob template `riceoft` on server `1000farms`, then re-render with `script/04-render-protocols.R`.
+
+## Ranked traits to add
+
+
+## Ranked traits to remove
+
+
+## Ranked traits kept
+
+- Germination
+- Grain shape
+- Grow again
+- Lodging tolerance
+- Marketability
+- Maturity
+- Overall preference
+- Overall vs Local
+- Pest resistance
+- Texture after cooking
+- Vigor
+- Yield
 
 ## Questions to add to the ClimMob library
 

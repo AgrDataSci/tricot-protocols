@@ -1,6 +1,26 @@
 # Template changes for groundnut-onfarm-testing (v2026-12-16)
 
-No ClimMob template yet. Create one from `questions-en.csv`, using the ClimMob library questions by their ID.
+Apply these changes to the ClimMob template `groundnut` on server `1000farms`, then re-render with `script/04-render-protocols.R`.
+
+## Ranked traits to add
+
+
+## Ranked traits to remove
+
+
+## Ranked traits kept
+
+- Grain colour
+- Grain size
+- Grow again
+- Marketability
+- Overall preference
+- Overall vs Local
+- Plant architecture
+- Pods per plant
+- Stay green
+- Threshability
+- Yield
 
 ## Questions to add to the ClimMob library
 

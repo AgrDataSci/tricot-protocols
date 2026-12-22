@@ -1,6 +1,26 @@
 # Template changes for pumpkin-onfarm-testing (v2026-12-16)
 
-No ClimMob template yet. Create one from `questions-en.csv`, using the ClimMob library questions by their ID.
+Apply these changes to the ClimMob template `pumpugtemp` on server `1000farms`, then re-render with `script/04-render-protocols.R`.
+
+## Ranked traits to add
+
+
+## Ranked traits to remove
+
+
+## Ranked traits kept
+
+- Diseases resistance
+- Drought tolerance
+- Flesh color
+- Fruit size
+- Germination
+- Grow again
+- Marketability
+- Overall preference
+- Overall vs Local
+- Vigor
+- Yield
 
 ## Questions to add to the ClimMob library
 

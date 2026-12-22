@@ -1,7 +1,7 @@
 # Helpers to talk to the ClimMob API and to build ClimMob forms
 #
-# Used by script/00-export-templates.R, script/03-push-template-to-climmob.R
-# and script/04-convert-xlsform-to-template.R. Three parts
+# Used by script/02-export-templates.R, script/03-push-template-to-climmob.R
+# and script/06-convert-xlsform-to-template.R. Three parts
 #   1. a small API client (GET retries, POST never retries, key never printed)
 #   2. an XLSForm parser that collapses ODK rows into ClimMob library questions
 #   3. matching against the account's question library

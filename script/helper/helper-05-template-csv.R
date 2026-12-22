@@ -27,8 +27,8 @@
 #   options               select questions, "code=label | code=label", with
 #                         " [other]" or " [na]" after a label to mark it
 #
-# Used by script/00-export-templates.R, script/03-push-template-to-climmob.R
-# and script/04-convert-xlsform-to-template.R
+# Used by script/02-export-templates.R, script/03-push-template-to-climmob.R
+# and script/06-convert-xlsform-to-template.R
 
 template_columns = c("form", "form_type", "ass_days", "ass_final", "group",
                      "question_id", "question_code", "question_name", "question_type",

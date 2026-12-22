@@ -1,6 +1,22 @@
 # Template changes for pearlmillet-onfarm-testing (v2026-12-16)
 
-No ClimMob template yet. Create one from `questions-en.csv`, using the ClimMob library questions by their ID.
+Apply these changes to the ClimMob template `pmilletoft` on server `1000farms`, then re-render with `script/04-render-protocols.R`.
+
+## Ranked traits to add
+
+
+## Ranked traits to remove
+
+
+## Ranked traits kept
+
+- Grain colour
+- Grow again
+- Marketability
+- Overall preference
+- Overall vs Local
+- Taste
+- Yield
 
 ## Questions to add to the ClimMob library
 
