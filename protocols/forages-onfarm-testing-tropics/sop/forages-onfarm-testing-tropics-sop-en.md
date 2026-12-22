@@ -91,12 +91,9 @@ Table 3. Harvest 1 questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
-| 1 | Harvesting date | On which day did you harvest the plot? | question |  | 1542 |
-| 2 | Plant damage | Did any plant suffer damage during the trial? | question |  | 1593 |
-| 2 | Plant damage how | If any damage, do you know what was the cause for damage in | question |  | 1591 |
-| 3 | Yield | Which option has the higher yield?; Which option has the lower yield? | ranked trait |  | 1558 |
-| 4 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
-| 5 | Biomass yield | Which option has the higher haulm yield (biomass)?; Which option has the lower haulm yield (biomass)? | ranked trait |  | 1583 |
+| 1 | Assessment date | On which date did you do the assessment of your tricot trial? | question |  | 2301 |
+| 2 | Forage harvesting | Was the plot mowed or grazed? | question |  | 3517 |
+| 3 | Biomass | Which option gave the most biomass?; Which option gave the least biomass? | ranked trait |  | 5025 |
 
 ### Harvest 2
 
@@ -104,13 +101,10 @@ Table 4. Harvest 2 questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
-| 1 | Harvesting date | On which day did you harvest the plot? | question |  | 1542 |
-| 2 | Plant damage | Did any plant suffer damage during the trial? | question |  | 1593 |
-| 2 | Plant damage how | If any damage, do you know what was the cause for damage in | question |  | 1591 |
-| 3 | Yield | Which option has the higher yield?; Which option has the lower yield? | ranked trait |  | 1558 |
-| 4 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
-| 5 | Biomass yield | Which option has the higher haulm yield (biomass)?; Which option has the lower haulm yield (biomass)? | ranked trait |  | 1583 |
-| 6 | Regrowth | Which option regrows faster after cutting?; Which option regrows slower after cutting? | ranked trait |  | 2638 |
+| 1 | Assessment date | On which date did you do the assessment of your tricot trial? | question |  | 2301 |
+| 2 | Forage harvesting | Was the plot mowed or grazed? | question |  | 3517 |
+| 3 | Biomass | Which option gave the most biomass?; Which option gave the least biomass? | ranked trait |  | 5025 |
+| 4 | Regrowth | Which option regrows faster after cutting?; Which option regrows slower after cutting? | ranked trait |  | 2638 |
 
 ### End of season
 
@@ -118,22 +112,24 @@ Table 5. End of season questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
-| 1 | Plot loss | Did you lose any of your trial plots? If yes, which one? | question |  | 1606 |
-| 1 | Plot loss reason | What was the reason for you losing your plot(s)? | question |  | 2398 |
-| 2 | Irrigation | Did you use an irrigation system on your tricot trial? | question |  | 1740 |
-| 2 | Fertilizer | Did you use fertilizers on your tricot trial? | question |  | 1741 |
-| 2 | Pesticide | Did you use pesticides on your tricot trial? | question |  | 1743 |
-| 3 | Rainfall distribution | How was the rainfall during the season? | select one | steady; intermittent; erratic; no rain | new |
-| 3 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | new |
-| 4 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | new |
-| 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | new |
-| 5 | Drought tolerance | Which option is more tolerant to drought?; Which option is more susceptible to drought? | ranked trait |  | 1555 |
-| 6 | Adaptation to soil and environment | Which option is most suitable to the soil?; Which option is least suitable to the soil? | ranked trait |  | 2303 |
-| 7 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
-| 8 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
-| 9 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
-| 10 | Best why | Why did you choose this option as the best? | question |  | 1596 |
-| 10 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
+| 1 | Number of mowings | Number of mowings in the season (zero if none) | question |  | 4886 |
+| 2 | Number of grazings | Number of grazings | question |  | 4887 |
+| 3 | Plot loss | Did you lose any of your trial plots? If yes, which one? | question |  | 1606 |
+| 3 | Plot loss reason | What was the reason for you losing your plot(s)? | question |  | 2398 |
+| 4 | Irrigation | Did you use an irrigation system on your tricot trial? | question |  | 1740 |
+| 4 | Fertilizer | Did you use fertilizers on your tricot trial? | question |  | 1741 |
+| 4 | Pesticide | Did you use pesticides on your tricot trial? | question |  | 1743 |
+| 5 | Rainfall distribution | How was the rainfall during the season? | select one | steady; intermittent; erratic; no rain | new |
+| 5 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | new |
+| 6 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | new |
+| 6 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | new |
+| 7 | Drought tolerance | Which option is more tolerant to drought?; Which option is more susceptible to drought? | ranked trait |  | 1555 |
+| 8 | Adaptation to soil and environment | Which option is most suitable to the soil?; Which option is least suitable to the soil? | ranked trait |  | 2303 |
+| 9 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
+| 10 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
+| 11 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
+| 12 | Best why | Why did you choose this option as the best? | question |  | 1596 |
+| 12 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
 
 ### Harvest - Technician (optional)
 
@@ -172,9 +168,9 @@ Every trait considered for this protocol, with the decision and the reason. TPP 
 | Overall preference | Obligatory |  | obligatory in every tricot protocol |
 | Overall vs Local | Obligatory |  | obligatory in every tricot protocol |
 | Grow again | Obligatory |  | obligatory in every tricot protocol |
-| Yield | Core | 60% | core trait; drove overall performance in tricot trials of the crop |
-| Marketability | Core |  | core trait; too few tricot trials of this crop or its group to test it, kept by rule |
-| Biomass yield | Required | 80% | essential in 80% of GloMIP TPPs; no tricot data yet |
+| Yield | Folded | 60% | folded into biomass, the yield of a forage |
+| Marketability | Optional |  | forage is mostly fed on the farm; asked where the project sells it |
+| Biomass | Required | 80% | essential in 80% of GloMIP TPPs; no tricot data yet |
 | Drought tolerance | Required | 80% | essential in 80% of GloMIP TPPs; drove overall performance in tricot trials |
 | Adaptation to soil and environment | Required | 80% | essential in 80% of GloMIP TPPs; no tricot data yet |
 | Soil cover | Optional |  | drove overall performance in tricot trials |
