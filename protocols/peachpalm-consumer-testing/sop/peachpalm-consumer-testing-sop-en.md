@@ -62,7 +62,7 @@ Table 1. Registration questions
 | 5 | Flouriness | Which sample is the most floury?; Which sample is the least floury? | ranked trait |  | 5538 |
 | 6 | Oiliness | Which sample is the oiliest?; Which sample is the least oily? | ranked trait |  | 5537 |
 | 7 | Fibre | Which sample is the least fibrous?; Which sample is the most fibrous? | ranked trait |  | 5539 |
-| 8 | Skin colour | Which sample has the most attractive skin colour?; Which sample has the least attractive skin colour? | ranked trait |  | new |
+| 8 | Skin colour | Which sample has the most attractive skin colour?; Which sample has the least attractive skin colour? | ranked trait |  | 5891 |
 | 9 | Sweetness | Which sample is the sweetest?; Which sample is the least sweet? | ranked trait |  | 5536 |
 | 10 | Overall acceptability | Overall, which sample did you like most?; Overall, which sample did you like least? | ranked trait |  | 5525 |
 | 11 | Best why | Why did you choose this option as the best? | question |  | 1596 |

@@ -17,8 +17,3 @@
 - Shelf life
 - Taste
 - Texture
-
-## Questions to add to the ClimMob library
-
-- Fruit size. Which sample has the best fruit size?; Which sample has the worst fruit size?
-- Shelf life. Which sample stays fresh the longest?; Which sample spoils the soonest?

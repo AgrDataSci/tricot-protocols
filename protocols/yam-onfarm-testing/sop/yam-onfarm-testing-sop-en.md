@@ -107,10 +107,10 @@ Table 4. Harvest questions
 | 2 | Irrigation | Did you use an irrigation system on your tricot trial? | question |  | 1740 |
 | 2 | Fertilizer | Did you use fertilizers on your tricot trial? | question |  | 1741 |
 | 2 | Pesticide | Did you use pesticides on your tricot trial? | question |  | 1743 |
-| 3 | Rainfall distribution | How was the rainfall during the season? | select one | steady; intermittent; erratic; no rain | new |
-| 3 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | new |
-| 4 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | new |
-| 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | new |
+| 3 | Rainfall distribution | How was the rainfall during the season? | select one | steady; intermittent; erratic; no rain | 5866 |
+| 3 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | 5867 |
+| 4 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | 5868 |
+| 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | 5869 |
 | 5 | Yield | Which option has the higher yield?; Which option has the lower yield? | ranked trait |  | 1558 |
 | 6 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
 | 7 | Maturity | Which option matured earliest?; Which option matured latest? | ranked trait |  | 1557 |
@@ -143,9 +143,9 @@ Table 6. Post-harvest questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
-| 1 | Cooking quality | Which option had the best cooking quality?; Which option had the worst cooking quality? | ranked trait |  | new |
+| 1 | Cooking quality | Which option had the best cooking quality?; Which option had the worst cooking quality? | ranked trait |  | 5879 |
 | 2 | Storability | Which option stays the best after storage?; Which option spoils the most after storage? | ranked trait |  | 1791 |
-| 3 | Mealiness | Which option was the mealiest after boiling?; Which option was the least mealy after boiling? | ranked trait |  | new |
+| 3 | Mealiness | Which option was the mealiest after boiling?; Which option was the least mealy after boiling? | ranked trait |  | 4835 |
 | 4 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
 | 5 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
 | 6 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
@@ -162,8 +162,8 @@ Table 7. Socio-economic questions
 | 1 | Varieties source | What is the source of {your tricot crop} seed? | question |  | 1756 |
 | 2 | Education | Please select your highest degree obtained | question |  | 1549 |
 | 2 | Civil status | Please indicate your civil status | question |  | 1550 |
-| 3 | Household assets | Which of these assets does your household own? | select multiple | table and chairs; mobile phone; bed; mattress; mat; bicycle; motorbike; car; solar energy system; generator; TV set; fridge; gas or electric stove; piped water; bank account; none | new |
-| 3 | Land owned | How much land does your household own, in hectares? | decimal |  | new |
+| 3 | Household assets | Which of these assets does your household own? | select multiple | table and chairs; mobile phone; bed; mattress; mat; bicycle; motorbike; car; solar energy system; generator; TV set; fridge; gas or electric stove; piped water; bank account; none | 5871 |
+| 3 | Land owned | How much land does your household own, in hectares? | decimal |  | 5829 |
 
 ## Traits and evidence
 

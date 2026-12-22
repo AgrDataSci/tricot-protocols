@@ -99,7 +99,7 @@ Table 3. Vegetative questions
 | 1 | Plant damage how | If any damage, do you know what was the cause for damage in | question |  | 1591 |
 | 2 | Plant height | Which option has the tallest plants?; Which option has the shortest plants? | ranked trait |  | 1730 |
 | 3 | Diseases resistance | Which option is more resistant to diseases?; Which option is more susceptible to diseases? | ranked trait |  | 1553 |
-| 4 | Plant architecture | Which option has the best plant architecture?; Which option has the worst plant architecture? | ranked trait |  | new |
+| 4 | Plant architecture | Which option has the best plant architecture?; Which option has the worst plant architecture? | ranked trait |  | 5875 |
 
 ### Harvest
 
@@ -141,8 +141,8 @@ Table 6. Post-harvest - Boiled roots questions
 |---|---|---|---|---|---|
 | 1 | Ease of peeling | Which option is the easiest to peel?; Which option is the hardest to peel? | ranked trait |  | 2335 |
 | 2 | Cooking time | Which option cooks the fastest?; Which option takes the longest to cook? | ranked trait |  | 1563 |
-| 3 | Mealiness | Which option was the mealiest after boiling?; Which option was the least mealy after boiling? | ranked trait |  | new |
-| 4 | Taste of boiled roots | Which option has the best taste of boiled roots?; Which option has the worst taste of boiled roots? | ranked trait |  | new |
+| 3 | Mealiness | Which option was the mealiest after boiling?; Which option was the least mealy after boiling? | ranked trait |  | 4835 |
+| 4 | Taste of boiled roots | Which option has the best taste of boiled roots?; Which option has the worst taste of boiled roots? | ranked trait |  | 5878 |
 
 ### Post-harvest - Gari and eba
 
@@ -176,10 +176,10 @@ Table 9. End of season questions
 | 2 | Irrigation | Did you use an irrigation system on your tricot trial? | question |  | 1740 |
 | 2 | Fertilizer | Did you use fertilizers on your tricot trial? | question |  | 1741 |
 | 2 | Pesticide | Did you use pesticides on your tricot trial? | question |  | 1743 |
-| 3 | Rainfall distribution | How was the rainfall during the season? | select one | steady; intermittent; erratic; no rain | new |
-| 3 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | new |
-| 4 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | new |
-| 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | new |
+| 3 | Rainfall distribution | How was the rainfall during the season? | select one | steady; intermittent; erratic; no rain | 5866 |
+| 3 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | 5867 |
+| 4 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | 5868 |
+| 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | 5869 |
 | 5 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
 | 6 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
 | 7 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
@@ -196,8 +196,8 @@ Table 10. Socio-economic questions
 | 1 | Varieties source | What is the source of {your tricot crop} seed? | question |  | 1756 |
 | 2 | Education | Please select your highest degree obtained | question |  | 1549 |
 | 2 | Civil status | Please indicate your civil status | question |  | 1550 |
-| 3 | Household assets | Which of these assets does your household own? | select multiple | table and chairs; mobile phone; bed; mattress; mat; bicycle; motorbike; car; solar energy system; generator; TV set; fridge; gas or electric stove; piped water; bank account; none | new |
-| 3 | Land owned | How much land does your household own, in hectares? | decimal |  | new |
+| 3 | Household assets | Which of these assets does your household own? | select multiple | table and chairs; mobile phone; bed; mattress; mat; bicycle; motorbike; car; solar energy system; generator; TV set; fridge; gas or electric stove; piped water; bank account; none | 5871 |
+| 3 | Land owned | How much land does your household own, in hectares? | decimal |  | 5829 |
 
 ## Traits and evidence
 
