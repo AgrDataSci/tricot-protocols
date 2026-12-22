@@ -106,7 +106,8 @@ for (i in seq_len(nrow(registry))) {
 
   target = targets[[p]]
   live = read_live(cm, code, sync$owner)
-  plan = plan_sync(target, live, automatic, lib$question_id[lib$user_name %in% sync$owner])
+  plan = plan_sync(target, live, automatic, lib$question_id[lib$user_name %in% sync$owner],
+                   dtypes = setNames(lib$question_dtype, lib$question_id))
   if (!sync$remove) {
     plan$forms = plan$forms[plan$forms$action != "remove", ]
     plan$groups$action[plan$groups$action == "remove"] = "keep, not in the protocol"
@@ -149,7 +150,9 @@ for (i in seq_len(nrow(registry))) {
                   " to move, ", n[["questions_removed"]], " to remove, ",
                   n[["moments_created"]], " moments to create, ", n[["moments_reordered"]],
                   " to reorder, ", n[["moments_removed"]], " to remove, ", n_profile,
-                  " profile fields to set"))
+                  " profile fields to set",
+                  if (n[["questions_by_hand"]] > 0) paste0(", ", n[["questions_by_hand"]],
+                                                           " to add in the platform") else ""))
     next
   }
 
@@ -168,6 +171,8 @@ for (i in seq_len(nrow(registry))) {
   append_changelog(p, changelog_entry(p, code, sync$server, plan, applied = TRUE, log = log))
   refused = sum(grepl("^refused", log$result))
   status(paste0(if (all(check$order_match & check$questions_match & check$groups_match)) "in step" else
+    if (n[["questions_by_hand"]] > 0) paste(n[["questions_by_hand"]],
+      "questions to add in the platform, see the changelog") else
     "applied, but differs from the protocol: see verify.csv",
     if (refused) paste0(", ", refused, " calls refused: see log.csv") else ""))
 }

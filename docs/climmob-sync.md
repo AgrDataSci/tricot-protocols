@@ -52,6 +52,7 @@ Each row of `plan.csv` is a moment, a group or a question, with its action.
 | `create` | A question the library does not have yet; created once, then added |
 | `remove` | In the template but not in the protocol |
 | `removed with its moment` | In a moment the protocol does not have |
+| `add in the platform` | A ranking or comparison in the registration form, as consumer tests ask. The API never adds these to the registration form, so the changelog lists them to add by hand in the platform |
 | `keep, required by ClimMob` | Not in the protocol, but ClimMob requires it (the package code, for instance); it stays first in its group |
 | `not an owner question` | The protocol names a ClimMob id that is not a question of the template owner (`bioversity`); the template is skipped until the build is fixed |
 

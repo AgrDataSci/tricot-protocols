@@ -179,9 +179,12 @@ same_name = function(a, b) tolower(trimws(a)) == tolower(trimws(b))
 #   questions  one row per question: keep, move, add, create, remove, or kept
 #              because ClimMob requires it
 # automatic  question ids ClimMob adds to forms by itself (package, participant)
+# dtypes     optional, named vector question_id -> ClimMob data type, to find the
+#            rankings and comparisons of the registration (see below)
 # library    optional, the ids of the owner's library questions. The owner is the
 #            only provider of questions to the protocols, so any other id is flagged
-plan_sync = function(target, live, automatic = character(0), library = NULL) {
+plan_sync = function(target, live, automatic = character(0), library = NULL,
+                     dtypes = NULL) {
   tf = unique(target[, c("form", "form_type", "ass_days", "ass_final")])
   lf = live$forms
   lq = live$questions
@@ -247,6 +250,16 @@ plan_sync = function(target, live, automatic = character(0), library = NULL) {
       action = if (is.na(id)) "create" else if (length(hit) == 0) "add" else
         if (live_q$section_name[hit[1]] == tq$group[k]) "keep" else "move"
       note = ""
+      # ClimMob's API never adds a ranking (9) or a comparison (10) to the
+      # registration form (canUseTheQuestion in its source); the platform
+      # does, in consumer projects. These are listed for the platform
+      dt = if (!is.na(tq$dtype[k])) as.character(tq$dtype[k]) else
+        if (!is.null(dtypes) && !is.na(id)) unname(dtypes[id]) else NA
+      if (forms$form_type[i] == "registration" && action %in% c("add", "create") &&
+          isTRUE(dt %in% c("9", "10"))) {
+        action = "add in the platform"
+        note = "the API cannot add a ranking or comparison to the registration form"
+      }
       if (!is.na(id) && !is.null(library) && !id %in% library) {
         action = "not an owner question"
         note = "not a question of the template owner's library: rebuild it as a new question"
@@ -298,7 +311,8 @@ plan_counts = function(plan) {
     questions_created = sum(a == "create"),
     questions_moved = sum(a == "move"),
     questions_removed = sum(a %in% c("remove", "removed with its moment")),
-    questions_blocked = sum(a == "not an owner question"))
+    questions_blocked = sum(a == "not an owner question"),
+    questions_by_hand = sum(a == "add in the platform"))
 }
 
 # one table for review: a row per moment, group and question
@@ -696,6 +710,10 @@ changelog_entry = function(protocol_id, project_cod, server, plan, applied = FAL
       q$action %in% c("remove", "removed with its moment")])),
     if (any(f$action == "create")) c("- New moments", list_of(f$form[f$action == "create"])),
     if (any(f$action == "remove")) c("- Removed moments", list_of(f$form[f$action == "remove"])),
+    if (any(q$action == "add in the platform")) c(
+      "- To add in the platform (the API cannot add rankings or comparisons to the registration form)",
+      list_of(unique(paste0(q$question_name, " (", q$form, ", group ", q$group, ")")[
+        q$action == "add in the platform"]))),
     if (!is.null(log) && any(log$step == "updateProject" & grepl("^done", log$result)))
       paste0("- Profile fields set: ", log$target[log$step == "updateProject"][1], "."),
     if (refused > 0) paste0("- Calls refused or not sent: ", refused, ". They are not listed ",

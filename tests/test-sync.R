@@ -303,13 +303,22 @@ for (p in c("maize-onfarm-testing", "peachpalm-onfarm-testing", "rice-onfarm-tes
   entry = changelog_entry(p, code, "fake", plan, applied = TRUE, log = log)
   check(grepl("^## ClimMob template", entry[1]) && !any(grepl("refused", entry)),
         paste(p, "changelog entry"))
-  # a refused add is not listed as added
+  # a refused call is counted and not listed as done
   log2 = log
-  first = which(log2$step == "add")[1]
+  first = which(log2$result == "done")[1]
   log2$result[first] = "refused: test"
   e2 = changelog_entry(p, code, "fake", plan, applied = TRUE, log = log2)
   check(any(grepl("Calls refused or not sent: 1", e2)), paste(p, "changelog counts a refused call"))
 }
+
+# rankings and comparisons of a consumer registration are left for the platform
+tc = target_template("rice-consumer-testing")
+s1 = fake_server("ricecon")
+pc = plan_sync(tc, read_live(fake_client(s1, "ricecon"), "ricecon", "bioversity"),
+               automatic = "162", dtypes = c("5525" = "9", "5809" = "10", "1548" = "3"))
+check(all(c("5525", "5809") %in% pc$questions$question_id[pc$questions$action == "add in the platform"]) &&
+        !"1548" %in% pc$questions$question_id[pc$questions$action == "add in the platform"],
+      "registration rankings and comparisons are listed to add in the platform")
 
 # ---------------------------------------------------------------------------
 # The project profile
