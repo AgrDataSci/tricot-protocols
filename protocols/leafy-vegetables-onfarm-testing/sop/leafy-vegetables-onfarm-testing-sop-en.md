@@ -47,9 +47,9 @@ Sub-plot size follows the product management team of the crop and is recorded in
 | Establishment | Two to four weeks after planting |
 | Harvest 1 | At the first harvest |
 | Harvest 2 | At the second harvest, with regrowth. Further harvests, where planned, repeat this moment (copy it in ClimMob) |
+| Harvest - Technician (optional) | Optional. For breeding and seed system goals that need measured data: plant population, row layout and weighed yield, by a technician at harvest |
 | Post-harvest | After the household has stored, cooked or sold the produce of each option |
 | End of season | Once, after the last harvest |
-| Harvest - Technician (optional) | Optional. For breeding and seed system goals that need measured data: plant population, row layout and weighed yield, by a technician at harvest |
 | Socio-economic | At or after registration, before the final analysis |
 
 ## Survey components
@@ -113,9 +113,24 @@ Table 4. Harvest 2 questions
 | 5 | Leaf size | Which option has the largest leaves?; Which option has the smallest leaves? | ranked trait |  | 1608 |
 | 6 | Regrowth | Which option regrows faster after cutting?; Which option regrows slower after cutting? | ranked trait |  | 2638 |
 
+### Harvest - Technician (optional)
+
+Table 5. Harvest - Technician (optional) questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Plant population | What is the number of plants in | question |  | 1762 |
+| 2 | Number of rows | How many rows did you plant for each variety? | question |  | 2783 |
+| 3 | Row length | What is the distance between the two most extreme plants in each row? | question |  | 2806 |
+| 4 | Row length unit | Please select the unit of measure (If Applicable) | question |  | 2807 |
+| 5 | Row distance | How much space did you leave between rows? (If Applicable) | question |  | 2395 |
+| 6 | Row distance unit | Please select the unit of measure (If Applicable) | question |  | 2396 |
+| 7 | Yield (quantitative) | The yield of | question |  | 1589 |
+| 8 | Yield quantitative unit | What was the unit of measure for yield? | question |  | 2399 |
+
 ### Post-harvest
 
-Table 5. Post-harvest questions
+Table 6. Post-harvest questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
@@ -123,7 +138,7 @@ Table 5. Post-harvest questions
 
 ### End of season
 
-Table 6. End of season questions
+Table 7. End of season questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
@@ -141,21 +156,6 @@ Table 6. End of season questions
 | 7 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
 | 8 | Best why | Why did you choose this option as the best? | question |  | 1596 |
 | 8 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
-
-### Harvest - Technician (optional)
-
-Table 7. Harvest - Technician (optional) questions
-
-| Section | Question | Description | Type | Options | ClimMob ID |
-|---|---|---|---|---|---|
-| 1 | Plant population | What is the number of plants in | question |  | 1762 |
-| 2 | Number of rows | How many rows did you plant for each variety? | question |  | 2783 |
-| 3 | Row length | What is the distance between the two most extreme plants in each row? | question |  | 2806 |
-| 4 | Row length unit | Please select the unit of measure (If Applicable) | question |  | 2807 |
-| 5 | Row distance | How much space did you leave between rows? (If Applicable) | question |  | 2395 |
-| 6 | Row distance unit | Please select the unit of measure (If Applicable) | question |  | 2396 |
-| 7 | Yield (quantitative) | The yield of | question |  | 1589 |
-| 8 | Yield quantitative unit | What was the unit of measure for yield? | question |  | 2399 |
 
 ### Socio-economic
 
