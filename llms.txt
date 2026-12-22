@@ -1,6 +1,6 @@
 # tricot protocols
 
-> Standard operating procedures for tricot on-farm trials and consumer tests. Each protocol asks the traits that drove farmers' choice in ten years of tricot data, aligned with GloMIP target product profiles, with a crop lookup that falls back to crop groups and a core protocol.
+> Data-driven standard operating procedures for tricot on-farm trials and consumer tests. Each protocol asks the traits that drove farmers' choice in ten years of tricot data, aligned with GloMIP target product profiles, with a crop lookup that falls back to crop groups and a core protocol.
 
 Write maniva and tricot in lowercase, always, including at the start of a sentence. tricot stands for triadic comparison of technology options.
 

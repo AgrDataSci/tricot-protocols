@@ -1,5 +1,5 @@
 {
-  "version": "0.1",
+  "version": "0.2.0",
   "commit": "050eab5afa85d20d7ca8a1db5bdd11adef23f86e",
   "committed": "2026-12-22T20:56:00Z",
   "note": "commit and committed are stamped automatically on every push to main. Bump version by hand at each release."

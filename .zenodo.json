@@ -1,0 +1,60 @@
+{
+  "title": "tricot protocols. Data-driven standard operating procedures for on-farm and consumer testing",
+  "version": "v0.2.0",
+  "publication_date": "2026-12-22",
+  "upload_type": "software",
+  "description": "tricot protocols holds the standard operating procedures for tricot (triadic comparison of technology options) trials, on farm and with consumers. Version 0.2.0 makes every protocol data-driven. The traits each protocol asks come from an analysis of ten years of tricot trials (733 trials, 131,281 farms, 59 crops), which tested which traits drove farmers' overall choice and which farmer and plot characteristics split their rankings, and from the target product profiles of GloMIP. The collection holds 61 protocols, 42 for on-farm testing, 18 for consumer testing and one core protocol for any crop. Major CGIAR crops and the crops of the BOLD and Power of Diversity projects have their own protocol, and every other crop falls back to its crop group. Each protocol gives its questions by data collection moment, the decision and reason for every trait considered, and an SOP. The protocols are the source of truth for their ClimMob templates, which the repository's scripts keep in step through the ClimMob API, and they export to ODK forms. tricot protocols is the protocols layer of maniva, an open commons for agricultural research, and is written to be read by people and by AI assistants.",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["tricot", "citizen science", "participatory research", "on-farm trials", "consumer testing", "variety testing", "standard operating procedures", "ClimMob", "target product profiles", "FAIR principles", "crop evaluation", "maniva"],
+  "creators": [
+    {
+      "name": "Cremaschi, Almendra",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0001-8932-5626"
+    },
+    {
+      "name": "Laporte, Marie-Angélique",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0002-8461-9745"
+    },
+    {
+      "name": "Manners, Rhys",
+      "affiliation": "International Institute of Tropical Agriculture",
+      "orcid": "0000-0003-0213-5462"
+    },
+    {
+      "name": "Nyirahabimana, Hyacinthe",
+      "affiliation": "International Institute of Tropical Agriculture"
+    },
+    {
+      "name": "de Sousa, Kauê",
+      "affiliation": "Bioversity International; University of Inland Norway",
+      "orcid": "0000-0002-7571-7845"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24011051",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/AgrDataSci/tricot-protocols",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1007/s13593-023-00937-1",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "cropontologycop"
+    }
+  ],
+  "notes": "This work was supported by the Gates Foundation (1000FARMS, INV-031561) and by the Kingdom of Norway through the Global Crop Diversity Trust under BOLD project (CONT-1522)."
+}
