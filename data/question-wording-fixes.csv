@@ -66,6 +66,15 @@ question_id,question_name,field,current,proposed,reason
 4982,Virus symptoms,worst statement,Which variety shows more virus symptoms?,Which option shows more virus symptoms?,"options are blind, say option"
 5484,Appearance,best statement,Which variety has the nicest appearance?,Which sample has the nicest appearance?,consumers rank samples
 5484,Appearance,worst statement,Which variety has the worst appearance?,Which sample has the worst appearance?,consumers rank samples
+5494,Leaf color (tricot),best statement,Which plot has the healthiest leaf color?,Which option has the healthiest stem and leaf colour?,"options are compared, not plots"
+5494,Leaf color (tricot),name,Leaf color (tricot),Stem and leaf colour,the trait agreed for peach palm; no '(tricot)' in names
+5494,Leaf color (tricot),worst statement,Which plot has the worst leaf color?,Which option has the least healthy stem and leaf colour?,"options are compared, not plots"
+5495,Fruit health,best statement,"Which plot has the healthiest fruit (no rot, cracks, or damage)?","Which option has the healthiest fruit (no rot, cracks, or damage)?","options are compared, not plots"
+5495,Fruit health,worst statement,Which plot has the least healthy fruit?,Which option has the least healthy fruit?,"options are compared, not plots"
+5497,Bunch weight,best statement,Which plot has the heaviest bunches?,Which option has the heaviest bunches?,"options are compared, not plots"
+5497,Bunch weight,worst statement,Which plot has the lightest bunches?,Which option has the lightest bunches?,"options are compared, not plots"
+5498,Harvest length,best statement,Which plot gave the longest harvest period?,Which option gave the longest harvest period?,"options are compared, not plots"
+5498,Harvest length,worst statement,Which plot gave the shortest harvest period?,Which option gave the shortest harvest period?,"options are compared, not plots"
 5517,Eats crop,name,Eats crop,Consumption frequency,the same name in every protocol; no 'Sample' prefix
 5519,Raw intention to buy,name,Raw intention to buy,Intention to buy,the same name in every protocol; no 'Sample' prefix
 5520,Sample color,name,Sample color,Colour,the same name in every protocol; no 'Sample' prefix

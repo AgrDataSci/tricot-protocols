@@ -28,9 +28,9 @@ yamconstem,Greater yam consumer SOP,IN,2026-12-05,bioversity,,protocol to create
 yamtemp,Greater yam OFT SOP,IN,2026-12-04,bioversity,yam-onfarm-testing,linked: update the template to the protocol,Cooking quality (id 3142 from tricot-data; not in the 1000farms library); Mealiness (id 2886 from tricot-data; not in the 1000farms library); Root shape; Storability; Virus symptoms,Aroma (smell); Branching; Colour; Cooking time; Diseases resistance; Drought tolerance; Flesh Colour; Itchiness; Overall satisfaction; Plant height (tricot); Seed tuber production; Taste; Texture after cooking; Tuber number; Tuber shape; Tuber size,greater yam
 chickpea,Chickpea Trial Template,FR,2026-11-24,bioversity,,"training project, leave",,,
 PDFFCHPRA,PDFF-Tricot COL San Jose,CO,2026-11-11,osana,,"trial project, not a template; leave",,,
-ppconstemp,Peach palm consumer tasting SOP,CO,2026-11-09,bioversity,,protocol to create: peachpalm-consumer-testing,,,
+ppconstemp,Peach palm consumer tasting SOP,CO,2026-11-09,bioversity,peachpalm-consumer-testing,linked: update the template to the protocol,1 new to create,Bitterness; Colour; Intention to buy; Raw appearance; Sample juiciness; Taste; Texture,keep only the agreed traits
 chayconstemp,Chayote consumer tasting SOP,CO,2026-11-09,bioversity,,protocol to create: chayote-consumer-testing,,,
-ppalmtemp,Peach palm pest management OFT SOP,CO,2026-11-09,bioversity,,"out of scope: pest management trial, not variety testing",,,a management protocol if wanted
+ppalmtemp,Peach palm pest management OFT SOP,CO,2026-11-09,bioversity,peachpalm-onfarm-testing,linked: update the template to the protocol,Overall preference,Bunch number; Diseases resistance; Ease of application; Labor demand; Overall preference; Pest resistance; Vigor,revise to the agreed traits: drop the pest-management questions and the repeated control visits
 chayotemp,Chayote OFT SOP,CO,2026-11-09,bioversity,chayote-onfarm-testing,linked: update the template to the protocol,Diseases resistance; Fruit color (id 1616 from tricot-data; not in the 1000farms library); Grow again; Pest resistance; Taste; Yield,Appearance; Earliness; Ease of peeling; Fruit quality; Fruits per plant; Overall preference; Pests and Diseases; Tolerance to abiotic stress; Vigor; Vine vigor,
 amarantemp,Amaranth OFT SOP,TZ,2026-05-21,bioversity,amaranth-onfarm-testing,linked: update the template to the protocol,Colour; Drought tolerance; Grow again,Germination; Leaf quality consumption; Pests and Diseases; Plant stand; Tolerance to abiotic stress; Transport; Vigor,
 foragenort,Forages OFT SOP,NO,2026-03-06,bioversity,forages-onfarm-testing-nordic,linked: update the template to the protocol,Drought tolerance; Grow again; Haulm yield (biomass); Marketability; Overall preference; Regrowth; Suitability to soil; Yield,Biomass; Grass cover; Legume cover; Overall preference; Plant height (tricot); Spring grow; Weed cover; Winter survival,
@@ -62,7 +62,6 @@ maizetempl,Maize OFT SOP,KE,2022-02-02,bioversity,maize-onfarm-testing,linked: u
 ,,,,,banana-onfarm-testing,template to create in ClimMob,,,
 ,,,,,bambaragroundnut-onfarm-testing,template to create in ClimMob,,,PDFF/BOLD crop
 ,,,,,jackfruit-onfarm-testing,template to create in ClimMob,,,PDFF/BOLD crop
-,,,,,peachpalm-onfarm-testing,template to create in ClimMob,,,PDFF/BOLD crop
 ,,,,,turkeyberry-onfarm-testing,template to create in ClimMob,,,PDFF/BOLD crop
 ,,,,,cereals-onfarm-testing,template to create in ClimMob,,,crop group fallback
 ,,,,,small-grains-onfarm-testing,template to create in ClimMob,,,crop group fallback

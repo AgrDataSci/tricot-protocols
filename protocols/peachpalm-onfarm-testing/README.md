@@ -1,4 +1,4 @@
-# Peach palm on-farm variety testing
+# Peach palm on-farm management testing
 
 | Field | Value |
 |---|---|
@@ -8,7 +8,7 @@
 | Crop group | Tree crops |
 | Use case | onfarm-testing |
 | Region | global |
-| ClimMob template | to create |
+| ClimMob template | `ppalmtemp` on server `1000farms`, to update |
 | Version | v2026-12-16, data-driven |
 | Evidence level | none |
 | Languages | en |
@@ -19,15 +19,19 @@
 
 On-farm testing of peach palm with the tricot approach. The survey asks only what drives farmers' choice, aligned with the target product profiles of the crop.
 
+The options are management practices applied to palms already on the farm. Traits agreed with the crop team at the Colombia workshop (2026). The harvest is assessed at the local peak: July to November in San José del Palmar, January to May in Putumayo, Cauca and Guaviare. Record the morphotype of the farm's palms (fruit size, mesocarp or macrocarp type, colour) at the baseline.
+
 ## Traits asked
 
 | Trait | Decision | Reason |
 |---|---|---|
 | Overall preference | Obligatory | obligatory in every tricot protocol |
-| Overall vs Local | Obligatory | obligatory in every tricot protocol |
-| Grow again | Obligatory | obligatory in every tricot protocol |
-| Yield | Core | core trait; too few tricot trials of this crop or its group to test it, kept by rule |
-| Marketability | Core | core trait; too few tricot trials of this crop or its group to test it, kept by rule |
+| Flowering | Required | agreed with the crop team at the Colombia workshop |
+| Stem and leaf colour | Required | agreed with the crop team at the Colombia workshop |
+| Fruit health | Required | agreed with the crop team at the Colombia workshop |
+| Bunch weight | Required | agreed with the crop team at the Colombia workshop |
+| Fruit size | Required | agreed with the crop team at the Colombia workshop |
+| Length of the harvest period | Required | agreed with the crop team at the Colombia workshop |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.
 

@@ -136,6 +136,7 @@ Each crop has one on-farm protocol, used by breeding, seed system and variety re
 | [horsegram-onfarm-testing](protocols/horsegram-onfarm-testing) | Grain legumes | onfarm-testing | draft | crop group |  |
 | [jackfruit-onfarm-testing](protocols/jackfruit-onfarm-testing) | Tree crops | onfarm-testing | draft | none |  |
 | [peachpalm-onfarm-testing](protocols/peachpalm-onfarm-testing) | Tree crops | onfarm-testing | draft | none |  |
+| [peachpalm-consumer-testing](protocols/peachpalm-consumer-testing) | Tree crops | consumer-testing | draft | consumer tests |  |
 | [pumpkin-onfarm-testing](protocols/pumpkin-onfarm-testing) | Fruit vegetables | onfarm-testing | draft | crop group |  |
 | [turkeyberry-onfarm-testing](protocols/turkeyberry-onfarm-testing) | Fruit vegetables | onfarm-testing | draft | crop group |  |
 | [wingedbean-onfarm-testing](protocols/wingedbean-onfarm-testing) | Grain legumes | onfarm-testing | draft | crop group |  |

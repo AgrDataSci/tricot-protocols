@@ -1,4 +1,4 @@
-# Peach palm on-farm variety testing
+# Peach palm on-farm management testing
 
 Version: v2026-12-16 (data-driven draft)  
 Crop: peach palm  
@@ -43,11 +43,12 @@ Sub-plot size follows the product management team of the crop and is recorded in
 
 | Moment | When |
 |---|---|
-| Registration | At package distribution, before planting |
-| Establishment | Two to four weeks after planting |
-| Vegetative | Mid-season, at flowering or when stress and damage are visible |
-| Harvest | At harvest of each sub-plot |
-| Harvest - Technician (optional) | Optional. For breeding and seed system goals that need measured data: plant population, row layout and weighed yield, by a technician at harvest |
+| Registration | At the start of the trial, when the practices are explained and the plots marked |
+| Baseline (optional) | Before the first application: palm age, soil sample and pest traps |
+| Flowering | At flowering, after the practices have been applied |
+| Harvest | At the peak of the harvest: July to November in San José del Palmar, January to May in Putumayo, Cauca and Guaviare |
+| Harvest - Technician (optional) | At the peak of the harvest, weighed by a technician |
+| End of harvest period | Once, when the harvest period ends |
 | Socio-economic | At or after registration, before the final analysis |
 
 ## Survey components
@@ -69,29 +70,26 @@ Table 1. Registration questions
 | 5 | ADM3 | Name of administrative region level 3 (community, village etc) | question |  | 2298 |
 | 6 | Point of delivery | Please register the GPS location where the package was delivered | question |  | 206 |
 
-### Establishment
+### Baseline (optional)
 
-Table 2. Establishment questions
+Table 2. Baseline (optional) questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
-| 1 | On time | Was your trial package delivered on time? | question |  | 1736 |
-| 1 | Planting date | Date of trial establishment | question |  | 1530 |
-| 2 | Trial GPS | The GPS location of the on-farm trial | question |  | 1531 |
-| 3 | Previous land use | What was the previous land use of the on-farm plot site? | question |  | 1536 |
-| 3 | Slope | What is the slope of the area where you established your tricot trial? | question |  | 1745 |
-| 3 | Plot size | What was the plot size? | question |  | 1776 |
-| 3 | Plot size unit | What is the unit used to measure the plot size? | question |  | 1768 |
-| 4 | Local variety | What is the name of the local variety planted in the trial as check? | question |  | 1532 |
+| 1 | Palm age | How old are the palms in the trial? | question |  | 5500 |
+| 2 | Soil analysis | Was a soil sample taken? | question |  | 5506 |
+| 3 | Trap count | How many weevils were caught per trap in the last month? | question |  | 5505 |
 
-### Vegetative
+### Flowering
 
-Table 3. Vegetative questions
+Table 3. Flowering questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
 | 1 | Plant damage | Did any plant suffer damage during the trial? | question |  | 1593 |
 | 1 | Plant damage how | If any damage, do you know what was the cause for damage in | question |  | 1591 |
+| 2 | Flowering | Which option flowered first?; Which option flowered last? | ranked trait |  | 1567 |
+| 3 | Stem and leaf colour | Which option has the healthiest stem and leaf colour?; Which option has the least healthy stem and leaf colour? | ranked trait |  | 5494 |
 
 ### Harvest
 
@@ -100,6 +98,25 @@ Table 4. Harvest questions
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
 | 1 | Harvesting date | On which day did you harvest the plot? | question |  | 1542 |
+| 2 | Fruit health | Which option has the healthiest fruit (no rot, cracks, or damage)?; Which option has the least healthy fruit? | ranked trait |  | 5495 |
+| 3 | Bunch weight | Which option has the heaviest bunches?; Which option has the lightest bunches? | ranked trait |  | 5497 |
+| 4 | Fruit size | Which option has the biggest fruits?; Which option has the smallest  fruits? | ranked trait |  | 1618 |
+
+### Harvest - Technician (optional)
+
+Table 5. Harvest - Technician (optional) questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Harvesting date | On which day did you harvest the plot? | question |  | 1542 |
+| 2 | Weight of 10 fruits | Weigh 10 fruits of each option, in grams | question |  | new |
+
+### End of harvest period
+
+Table 6. End of harvest period questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
 | 1 | Plot loss | Did you lose any of your trial plots? If yes, which one? | question |  | 1606 |
 | 1 | Plot loss reason | What was the reason for you losing your plot(s)? | question |  | 2398 |
 | 2 | Irrigation | Did you use an irrigation system on your tricot trial? | question |  | 1740 |
@@ -109,32 +126,18 @@ Table 4. Harvest questions
 | 3 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | new |
 | 4 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | new |
 | 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | new |
-| 5 | Yield | Which option has the higher yield?; Which option has the lower yield? | ranked trait |  | 1558 |
-| 6 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
-| 7 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
-| 8 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
-| 9 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
-| 10 | Best why | Why did you choose this option as the best? | question |  | 1596 |
-| 10 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
-
-### Harvest - Technician (optional)
-
-Table 5. Harvest - Technician (optional) questions
-
-| Section | Question | Description | Type | Options | ClimMob ID |
-|---|---|---|---|---|---|
-| 1 | Plant population | What is the number of plants in | question |  | 1762 |
-| 2 | Number of rows | How many rows did you plant for each variety? | question |  | 2783 |
-| 3 | Row length | What is the distance between the two most extreme plants in each row? | question |  | 2806 |
-| 4 | Row length unit | Please select the unit of measure (If Applicable) | question |  | 2807 |
-| 5 | Row distance | How much space did you leave between rows? (If Applicable) | question |  | 2395 |
-| 6 | Row distance unit | Please select the unit of measure (If Applicable) | question |  | 2396 |
-| 7 | Yield (quantitative) | The yield of | question |  | 1589 |
-| 8 | Yield quantitative unit | What was the unit of measure for yield? | question |  | 2399 |
+| 5 | Length of the harvest period | Which option gave the longest harvest period?; Which option gave the shortest harvest period? | ranked trait |  | 5498 |
+| 6 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
+| 7 | Best why | Why did you choose this option as the best? | question |  | 1596 |
+| 7 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
+| 8 | Comparison with usual practice | Is the practice better or worse than your usual management? | question |  | 5513 |
+| 9 | Use again | Which practice(s) would you use again on your palms? | question |  | 5512 |
+| 10 | Applications as planned | Did you apply each practice as planned? | question |  | 5508 |
+| 11 | Deviation reason | If not, what changed and why? Include any synthetic pesticide applied to the trial plots. | question |  | 5509 |
 
 ### Socio-economic
 
-Table 6. Socio-economic questions
+Table 7. Socio-economic questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
@@ -152,20 +155,12 @@ Every trait considered for this protocol, with the decision and the reason. TPP 
 | Trait | Decision | TPP | Reason |
 |---|---|---|---|
 | Overall preference | Obligatory |  | obligatory in every tricot protocol |
-| Overall vs Local | Obligatory |  | obligatory in every tricot protocol |
-| Grow again | Obligatory |  | obligatory in every tricot protocol |
-| Yield | Core |  | core trait; too few tricot trials of this crop or its group to test it, kept by rule |
-| Marketability | Core |  | core trait; too few tricot trials of this crop or its group to test it, kept by rule |
-| Diseases resistance | Optional |  | candidate for the crop team to confirm; no tricot data for this crop or its group |
-| Drought tolerance | Optional |  | candidate for the crop team to confirm; no tricot data for this crop or its group |
-| Fruit color | Optional |  | candidate for the crop team to confirm; no tricot data for this crop or its group |
-| Fruit size | Optional |  | candidate for the crop team to confirm; no tricot data for this crop or its group |
-| Maturity | Optional |  | candidate for the crop team to confirm; no tricot data for this crop or its group |
-| Pest resistance | Optional |  | candidate for the crop team to confirm; no tricot data for this crop or its group |
-| Plant survival | Optional |  | candidate for the crop team to confirm; no tricot data for this crop or its group |
-| Storability | Optional |  | candidate for the crop team to confirm; no tricot data for this crop or its group |
-| Taste | Optional |  | candidate for the crop team to confirm; no tricot data for this crop or its group |
-| Vigor | Optional |  | candidate for the crop team to confirm; no tricot data for this crop or its group |
+| Flowering | Required |  | agreed with the crop team at the Colombia workshop |
+| Stem and leaf colour | Required |  | agreed with the crop team at the Colombia workshop |
+| Fruit health | Required |  | agreed with the crop team at the Colombia workshop |
+| Bunch weight | Required |  | agreed with the crop team at the Colombia workshop |
+| Fruit size | Required |  | agreed with the crop team at the Colombia workshop |
+| Length of the harvest period | Required |  | agreed with the crop team at the Colombia workshop |
 
 ## Data management and analysis
 
