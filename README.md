@@ -193,7 +193,7 @@ The scripts in `script/` are numbered in the order of the work. All read the Cli
 | `03-push-template-to-climmob.R` | Creates missing questions and builds a template's forms from a template CSV; its dry run writes the plan | Yes, after a dry run |
 | `04-render-protocols.R` | Renders the question files and SOPs from ClimMob | No |
 | `05-render-pdf.R` | Converts the rendered SOPs to pdf | No |
-| `06-convert-xlsform-to-template.R` | Turns ODK XLSForms into a template CSV | No |
+| `06-template-to-xlsform.R` | Turns a protocol's `template.csv` into ODK XLSForms, one per form, for teams that do not use ClimMob | No |
 | `07-probe-form-editing.R` | Tests removing and reordering questions in one project, then restores it | Yes, after a dry run |
 
 `script/helper/` holds the functions they share.
@@ -211,12 +211,12 @@ Each protocol linked to a ClimMob template gets a `template.csv` that describes 
 
 - `script/02-export-templates.R` writes `protocols/<protocol_id>/template.csv` for every protocol from its ClimMob template. It only reads from ClimMob. Never edit these files by hand.
 - `script/03-push-template-to-climmob.R` builds a ClimMob project from a template CSV. It reuses library questions by `question_id`, then by code and type, then by text, type and options, creates the missing questions, and adds the groups, data collection moments and questions to the project.
-- `script/06-convert-xlsform-to-template.R` turns ODK XLSForms into a template CSV, for deployments that start from ODK forms.
+- `script/06-template-to-xlsform.R` turns a protocol's `template.csv` into ODK XLSForms, one per form, in `protocols/<protocol_id>/xlsform/`. Each ClimMob group becomes one screen, and each ranking a best and a worst choice among options A, B and C. They load in ODK Collect, KoboToolbox or FormShare.
 
 ### Building a ClimMob project
 
-1. Copy a protocol's `template.csv` to `deployments/<deployment>/template.csv`, or convert the deployment's XLSForms with `script/06-convert-xlsform-to-template.R`. Keep the source forms in `deployments/<deployment>/forms/`.
-2. Edit the CSV. Set `question_id` to reuse a library question as it is.
+1. Start from a protocol's `template.csv`. The push script reads it in place and writes its plan and log to `push/<protocol_id>/`, which git ignores.
+2. To change the project, copy the CSV to `push/<protocol_id>/`, edit the copy and point `template` in the push script to it. Set `question_id` to reuse a library question as it is.
 3. Create the project in ClimMob with the code set in the push script. The API cannot create projects (see below).
 4. Set the `CLIMMOB_API_KEY` environment variable, for example in `.Renviron`.
 5. Run the push script with `dry_run = TRUE` and review `plan.csv`, which lists each question as matched or new and flags personal data questions.

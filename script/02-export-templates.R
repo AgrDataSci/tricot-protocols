@@ -11,8 +11,7 @@
 # Only reads from ClimMob. Requires the ClimMob API key in the CLIMMOB_API_KEY
 # environment variable, for example in .Renviron. Never write the key here.
 #
-# Set `ids` to export only some protocols, and `deployments` to also export
-# projects that are not in protocols.csv.
+# Set `ids` to export only some protocols.
 
 source("script/helper/helper-04-climmob-api.R")
 source("script/helper/helper-05-template-csv.R")
@@ -29,17 +28,11 @@ if (is.null(ids)) {
   registry = registry[registry$protocol_id %in% ids & !is.na(registry$climmob_project_code), ]
 }
 
-# projects outside protocols.csv: server, project code and output file
-deployments = list(
-  list(server = "1000farms", project_cod = "chickpea",
-       file = "deployments/chickpea/template.csv")
-)
-
 jobs = c(lapply(seq_len(nrow(registry)), function(k) {
   list(server = registry$climmob_server[k],
        project_cod = registry$climmob_project_code[k],
        file = file.path("protocols", registry$protocol_id[k], "template.csv"))
-}), deployments)
+}))
 
 key = Sys.getenv("CLIMMOB_API_KEY")
 clients = list()

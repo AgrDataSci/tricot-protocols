@@ -8,9 +8,8 @@
 #   3. builds the forms of the project: registration groups and data collection
 #      moments, with the groups and questions of each form
 #
-# Start from a protocol's protocols/<protocol_id>/template.csv, or from
-# deployments/<deployment>/template.csv made by
-# script/06-convert-xlsform-to-template.R. Everything is in English.
+# Start from a protocol's protocols/<protocol_id>/template.csv. Everything is
+# in English.
 # Translations, question order and the final curation are done in the platform.
 #
 # Run with dry_run = TRUE first. It reads the library and writes the match plan
@@ -38,17 +37,17 @@ deployment = list(
   server = "1000farms",          # testing, climmob3 or 1000farms
   owner = "bioversity",          # account that owns the API key
   dry_run = TRUE,
-  template = "deployments/chickpea/template.csv",
-  output = "deployments/chickpea",
+  template = "protocols/rice-onfarm-testing/template.csv",
+  output = "push/rice-onfarm-testing",  # plan and log, ignored by git
   category = "tricot protocols", # library category for new questions
   lang = "en",                   # language of the new questions
   # FALSE to use a project already created in the platform with project_cod
   create_project = FALSE,
   project = list(
-    project_cod = "chickpea",    # 10 characters at most
-    project_name = "Chickpea Template",
-    project_abstract = "Template to deploy on-farm trials with chickpea",
-    project_tags = "chickpea;tricot;India",
+    project_cod = "riceoft",     # the template created in the platform, 10 characters at most
+    project_name = "Rice on farm",
+    project_abstract = "Template for on-farm testing of rice with the tricot approach",
+    project_tags = "rice;tricot",
     project_pi = "Kauê de Sousa",
     project_piemail = "k.desousa@cgiar.org",
     project_numobs = "100000",

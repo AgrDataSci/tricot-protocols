@@ -1,9 +1,9 @@
 # Helpers to talk to the ClimMob API and to build ClimMob forms
 #
 # Used by script/02-export-templates.R, script/03-push-template-to-climmob.R
-# and script/06-convert-xlsform-to-template.R. Three parts
+# and script/07-probe-form-editing.R. Three parts
 #   1. a small API client (GET retries, POST never retries, key never printed)
-#   2. an XLSForm parser that collapses ODK rows into ClimMob library questions
+#   2. helpers for question texts
 #   3. matching against the account's question library
 #
 # Endpoints and fields follow the ClimMob Postman collection
@@ -11,7 +11,6 @@
 
 library("httr")
 library("jsonlite")
-library("readxl")
 
 # ---------------------------------------------------------------------------
 # 1. API client
@@ -93,25 +92,12 @@ cm_find_ids = function(x) {
 }
 
 # ---------------------------------------------------------------------------
-# 2. XLSForm parser
+# 2. Question text helpers
 # ---------------------------------------------------------------------------
-
-xls_skip_types = c("start", "end", "today", "phonenumber", "start-geopoint",
-                   "calculate", "username", "deviceid", "note", "end_group",
-                   "end group", "end_repeat", "end repeat")
-
-xls_dtype = c(text = 1, decimal = 2, integer = 3, geopoint = 4,
-              select_one = 5, select_multiple = 6, date = 13, time = 14,
-              datetime = 15, image = 16, audio = 17, video = 18, barcode = 19)
 
 norm_text = function(x) {
   x = tolower(ifelse(is.na(x), "", x))
   trimws(gsub("[^a-z0-9]+", " ", x))
-}
-
-# "Number of rows in Option A", "Yield - Option B", "crop in  - Option C"
-strip_option = function(x) {
-  trimws(gsub("\\s*(\\bin\\s*)?(-\\s*)?Option [ABC]\\b", "", x, perl = TRUE))
 }
 
 # "FarmSize" or "date_sowing" to "Farm size" and "Date sowing"
@@ -119,134 +105,6 @@ humanise = function(x) {
   x = gsub("([a-z])([A-Z])", "\\1 \\2", x)
   x = tolower(gsub("[_.]+", " ", x))
   paste0(toupper(substr(x, 1, 1)), substr(x, 2, nchar(x)))
-}
-
-label_column = function(df) {
-  cols = names(df)
-  hit = grep("^label::english", cols, ignore.case = TRUE, value = TRUE)
-  if (length(hit) == 0) hit = grep("^label$", cols, value = TRUE)
-  if (length(hit) == 0) stop("No English label column in the XLSForm")
-  hit[1]
-}
-
-# One element per ClimMob library question, in form order.
-# skip   XLSForm names to leave out
-# use_id named vector, question code -> library question_id
-parse_xlsform = function(file, skip = character(0), use_id = integer(0)) {
-  survey = read_excel(file, sheet = "survey", col_types = "text")
-  choices = read_excel(file, sheet = "choices", col_types = "text")
-  lab_s = label_column(survey)
-  lab_c = label_column(choices)
-  survey = survey[!is.na(survey$type), ]
-
-  out = list()
-  group = NA_character_
-  first_group = NA_character_
-
-  for (i in seq_len(nrow(survey))) {
-    type = trimws(survey$type[i])
-    name = survey$name[i]
-    label = survey[[lab_s]][i]
-    required = "required" %in% names(survey) &&
-      isTRUE(tolower(survey$required[i]) %in% c("yes", "true"))
-
-    if (grepl("^begin[_ ]group", type)) {
-      group = label
-      if (is.na(first_group)) first_group = label
-      next
-    }
-    if (type %in% xls_skip_types || name %in% skip) next
-
-    base = sub(" .*$", "", type)
-    list_name = if (grepl(" ", type)) sub("^\\S+\\s+", "", type) else NA_character_
-    if (!base %in% names(xls_dtype)) {
-      warning("Skipped ", name, ", unsupported type ", type, call. = FALSE)
-      next
-    }
-
-    raw = sub("^g\\d+_", "", name)
-    code = sub("^(qst_|char_|perf_)", "", raw, ignore.case = TRUE)
-
-    opts = choices[!is.na(choices$list_name) & choices$list_name == list_name, ]
-    opts = data.frame(value_code = opts$name, value_desc = opts[[lab_c]],
-                      stringsAsFactors = FALSE)
-    is_option_list = nrow(opts) > 0 && any(grepl("^Option [ABC]$", opts$value_desc))
-
-    q = list(code = code, group = group, required = required,
-             dtype = unname(xls_dtype[base]), text = label, posstm = NA,
-             negstm = NA, perfstmt = NA, quantitative = FALSE,
-             notobserved = FALSE, options = NULL, use_id = NA_integer_,
-             code_raw = raw)
-
-    # ranking pair, e.g. char_maturity_pos and char_maturity_neg
-    if (base == "select_one" && is_option_list && grepl("_(pos|neg)$", code)) {
-      key = sub("_(pos|neg)$", "", code)
-      if (is.null(out[[key]])) {
-        q$code = key
-        q$code_raw = sub("_(pos|neg)$", "", raw)
-        q$dtype = 9
-        q$text = "-"
-        q$notobserved = any(norm_text(opts$value_desc) == "not observed")
-        out[[key]] = q
-      }
-      slot = if (grepl("_pos$", code)) "posstm" else "negstm"
-      out[[key]][[slot]] = label
-      next
-    }
-
-    # comparison with the farmer's variety, e.g. perf_overallper_1 .. _3
-    if (base == "select_one" && grepl("_\\d$", code) && !is_option_list &&
-        grepl("Option [ABC]", label)) {
-      key = sub("_\\d$", "", code)
-      if (is.null(out[[key]])) {
-        q$code = key
-        q$code_raw = sub("_\\d$", "", raw)
-        q$dtype = 10
-        q$text = "-"
-        q$perfstmt = gsub("Option [ABC]", "this option", label)
-        out[[key]] = q
-      }
-      next
-    }
-
-    # one question asked for each option, e.g. qst_yield05_a .. _c
-    if (grepl("_[abc]$", code) && !base %in% c("select_one", "select_multiple")) {
-      key = sub("_[abc]$", "", code)
-      if (is.null(out[[key]])) {
-        q$code = key
-        q$code_raw = sub("_[abc]$", "", raw)
-        q$quantitative = TRUE
-        q$text = strip_option(label)
-        out[[key]] = q
-      }
-      next
-    }
-
-    # free text behind an "Other" option becomes ClimMob's value_isother
-    if (base == "text" && grepl("_oth$", code)) {
-      parent = sub("_oth$", "", code)
-      if (!is.null(out[[parent]]$options)) {
-        o = out[[parent]]$options
-        o$value_isother[norm_text(o$value_desc) == "other"] = 1
-        out[[parent]]$options = o
-      }
-      next
-    }
-
-    if (base %in% c("select_one", "select_multiple")) {
-      opts$value_isother = rep(0, nrow(opts))
-      q$options = opts
-    }
-    if (grepl("^QST\\d+$", code, ignore.case = TRUE)) {
-      q$use_id = as.integer(sub("^QST", "", code, ignore.case = TRUE))
-    }
-    if (code %in% names(use_id)) q$use_id = as.integer(use_id[[code]])
-    out[[code]] = q
-  }
-
-  # questions before the first group go into the first group
-  for (k in names(out)) if (is.na(out[[k]]$group)) out[[k]]$group = first_group
-  unname(out)
 }
 
 # the text that identifies a question, by type
@@ -284,7 +142,7 @@ read_library = function(cm) {
 }
 
 # the library codes a form question can carry. ClimMob exports use the library
-# code as the XLSForm name, with char_ for rankings and perf_ for comparisons
+# code as the question name, with char_ for rankings and perf_ for comparisons
 code_candidates = function(q) {
   raw = q$code_raw
   unique(tolower(c(raw, sub("^(char_|perf_)", "", raw), q$code, paste0("qst_", q$code))))

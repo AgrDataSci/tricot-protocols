@@ -28,7 +28,7 @@
 #                         " [other]" or " [na]" after a label to mark it
 #
 # Used by script/02-export-templates.R, script/03-push-template-to-climmob.R
-# and script/06-convert-xlsform-to-template.R
+# and script/06-template-to-xlsform.R
 
 template_columns = c("form", "form_type", "ass_days", "ass_final", "group",
                      "question_id", "question_code", "question_name", "question_type",
@@ -88,7 +88,7 @@ string_to_options = function(s) {
 # Question objects and template rows
 # ---------------------------------------------------------------------------
 
-# one template row from a question object (as made by parse_xlsform or read_template)
+# one template row from a question object (as made by read_template)
 question_to_row = function(q, form, form_type, ass_days = NA, ass_final = NA) {
   data.frame(
     form = form, form_type = form_type,
