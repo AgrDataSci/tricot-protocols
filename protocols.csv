@@ -1,10 +1,10 @@
 protocol_id,title,crop,crop_group,use_case,region,status,version,evidence_level,source,climmob_server,climmob_project_code,climmob_project_name,climmob_project_id,climmob_created,concept_doi,languages,notes
 maize-onfarm-testing,Maize on-farm variety testing,maize,cereals,onfarm-testing,global,draft,v2026-12-16,crop,major,1000farms,maizetempl,Maize OFT SOP,74981965f02a,02/02/2022,,en,
-rice-onfarm-testing,Rice on-farm variety testing,rice,cereals,onfarm-testing,global,draft,v2026-12-16,crop,major,,,,,,,en,
-wheat-onfarm-testing,Wheat on-farm variety testing,breadwheat;durumwheat,cereals,onfarm-testing,global,draft,v2026-12-16,crop,major,,,,,,,en,Bread and durum wheat
-barley-onfarm-testing,Barley on-farm variety testing,barley,cereals,onfarm-testing,global,draft,v2026-12-16,crop,major,,,,,,,en,
+rice-onfarm-testing,Rice on-farm variety testing,rice,cereals,onfarm-testing,global,draft,v2026-12-16,crop,major,1000farms,riceoft,,,,,en,
+wheat-onfarm-testing,Wheat on-farm variety testing,breadwheat;durumwheat,cereals,onfarm-testing,global,draft,v2026-12-16,crop,major,1000farms,wheatoft,,,,,en,Bread and durum wheat
+barley-onfarm-testing,Barley on-farm variety testing,barley,cereals,onfarm-testing,global,draft,v2026-12-16,crop,major,1000farms,barleyoft,,,,,en,
 sorghum-onfarm-testing,Sorghum on-farm variety testing,sorghum,small-grains,onfarm-testing,global,draft,v2026-12-16,crop,major,1000farms,sorghum,Sorghum OFT SOP,04e61b990d60,18/03/2022,,en,
-pearlmillet-onfarm-testing,Pearl millet on-farm variety testing,pearlmillet,small-grains,onfarm-testing,global,draft,v2026-12-16,crop,major,,,,,,,en,
+pearlmillet-onfarm-testing,Pearl millet on-farm variety testing,pearlmillet,small-grains,onfarm-testing,global,draft,v2026-12-16,crop,major,1000farms,pmilletoft,,,,,en,
 bean-onfarm-testing,Common bean on-farm variety testing,commonbean,legumes,onfarm-testing,global,draft,v2026-12-16,crop,major,1000farms,beantempl,Common bean SOP,46691f3f5c41,05/02/2022,,en,
 groundnut-onfarm-testing,Groundnut on-farm variety testing,groundnut,legumes,onfarm-testing,global,draft,v2026-12-16,crop,major,1000farms,groundnut,Groundnut OFT SOP,2e3d2143ca57,18/03/2022,,en,
 chickpea-onfarm-testing,Chickpea on-farm variety testing,chickpea,legumes,onfarm-testing,global,draft,v2026-12-16,crop,major,,,,,,,en,
@@ -17,7 +17,7 @@ cassava-onfarm-testing,Cassava on-farm variety testing,cassava,rtb,onfarm-testin
 sweetpotato-onfarm-testing,Sweet potato on-farm variety testing,sweetpotato,rtb,onfarm-testing,global,draft,v2026-12-16,crop,major,1000farms,sweetpotat,,,,,en,Replaces the published sweetpotato-breeding SOP
 potato-onfarm-testing,Potato on-farm variety testing,potato,rtb,onfarm-testing,global,draft,v2026-12-16,crop,major,1000farms,potato,Potato OFT SOP,85ef57a52098,07/05/2024,,en,
 yam-onfarm-testing,Yam on-farm variety testing,yam,rtb,onfarm-testing,global,draft,v2026-12-16,crop group,major;bold-pdff,1000farms,yamtemp,,,,,en,
-banana-onfarm-testing,Banana and plantain on-farm variety testing,banana;plantain,rtb,onfarm-testing,global,draft,v2026-12-16,crop group,major,,,,,,,en,
+banana-onfarm-testing,Banana and plantain on-farm variety testing,banana;plantain,rtb,onfarm-testing,global,draft,v2026-12-16,crop group,major,1000farms,bananaoft,,,,,en,
 forages-onfarm-testing-tropics,Forages on-farm variety testing for the tropics,forages,forages,onfarm-testing,tropics,draft,v2026-12-16,crop group,major,1000farms,foragetemp,Forages Tropics OFT SOP,637d58764f64,04/05/2024,,en,
 forages-onfarm-testing-nordic,Forages on-farm testing for Nordic conditions,forages,forages,onfarm-testing,nordic,draft,v2026-12-16,crop group,major,1000farms,foragenort,Forages OFT SOP,bc409d22e396,06/03/2026,,en,"Built with the INNOFORAGE team for Norway: data collection follows the seasons, the participant gives only age and gender, and an advisor (such as NLR) gives the soil data. The winter, spring, summer and autumn moments repeat in each production year"
 amaranth-onfarm-testing,Leafy amaranth on-farm variety testing,amaranth,leafy-vegetables,onfarm-testing,global,draft,v2026-12-16,crop,bold-pdff,1000farms,amarantemp,Amaranth OFT SOP,52b5796bcd87,21/05/2026,,en,
@@ -31,7 +31,7 @@ jackfruit-onfarm-testing,Jackfruit on-farm variety testing,jackfruit,tree-crops,
 peachpalm-onfarm-testing,Peach palm on-farm management testing,peachpalm,tree-crops,onfarm-testing,global,draft,v2026-12-16,none,bold-pdff,1000farms,ppalmtemp,,,,,en,"The options are management practices applied to palms already on the farm. Traits agreed with the crop team at the Colombia workshop (2026). The harvest is assessed at the local peak: July to November in San José del Palmar, January to May in Putumayo, Cauca and Guaviare. Record the morphotype of the farm's palms (fruit size, mesocarp or macrocarp type, colour) at the baseline"
 peachpalm-consumer-testing,Peach palm consumer testing,peachpalm,tree-crops,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,1000farms,ppconstemp,,,,,en,Traits agreed with the crop team at the Colombia workshop (2026); samples are cooked fruit
 pumpkin-onfarm-testing,Pumpkin on-farm variety testing,pumpkin,fruit-vegetables,onfarm-testing,global,draft,v2026-12-16,crop group,bold-pdff,1000farms,pumpugtemp,,,,,en,
-turkeyberry-onfarm-testing,Turkey berry on-farm variety testing,turkeyberry,fruit-vegetables,onfarm-testing,global,draft,v2026-12-16,crop group,bold-pdff,,,,,,,en,
+turkeyberry-onfarm-testing,Turkey berry on-farm variety testing,turkeyberry,fruit-vegetables,onfarm-testing,global,draft,v2026-12-16,crop group,bold-pdff,1000farms,turkberoft,,,,,en,
 wingedbean-onfarm-testing,Winged bean on-farm variety testing,wingedbean,legumes,onfarm-testing,global,draft,v2026-12-16,crop group,bold-pdff,1000farms,wbeantemp,,,,,en,
 cereals-onfarm-testing,Cereals on-farm variety testing,cereals,cereals,onfarm-testing,global,draft,v2026-12-16,crop group,group,,,,,,,en,
 small-grains-onfarm-testing,Small grains on-farm variety testing,small-grains,small-grains,onfarm-testing,global,draft,v2026-12-16,crop group,group,,,,,,,en,
@@ -50,8 +50,13 @@ fonio-consumer-testing,Fonio consumer testing,fonio,small-grains,consumer-testin
 pigeonpea-consumer-testing,Pigeonpea consumer testing,pigeonpea,legumes,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,1000farms,pigdishtp,,,,,en,
 pumpkin-consumer-testing,Pumpkin consumer testing,pumpkin,fruit-vegetables,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,1000farms,pumpugdish,,,,,en,
 jutemallow-consumer-testing,Jute mallow consumer testing,jutemallow,leafy-vegetables,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,1000farms,jmdishtemp,,,,,en,
-turkeyberry-consumer-testing,Turkey berry consumer testing,turkeyberry,fruit-vegetables,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,,,,,,,en,
+turkeyberry-consumer-testing,Turkey berry consumer testing,turkeyberry,fruit-vegetables,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,1000farms,turkbercon,,,,,en,
 bambaragroundnut-consumer-testing,Bambara groundnut consumer testing,bambaragroundnut,legumes,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,,,,,,,en,
-jackfruit-consumer-testing,Jackfruit consumer testing,jackfruit,tree-crops,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,,,,,,,en,"Raw ripe fruit; an option can be a mother tree, recorded with its GPS and harvest date"
-leafy-vegetables-consumer-testing,Leafy vegetables consumer testing,leafy-vegetables,leafy-vegetables,consumer-testing,global,draft,v2026-12-16,consumer tests,group,,,,,,,en,"Standard test of cooked leaves, for leafy vegetables without a consumer protocol of their own, such as sweet potato leaves"
+jackfruit-consumer-testing,Jackfruit consumer testing,jackfruit,tree-crops,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,1000farms,jackfrucon,,,,,en,"Raw ripe fruit; an option can be a mother tree, recorded with its GPS and harvest date"
+leafy-vegetables-consumer-testing,Leafy vegetables consumer testing,leafy-vegetables,leafy-vegetables,consumer-testing,global,draft,v2026-12-16,consumer tests,group,1000farms,leafvegcon,,,,,en,"Standard test of cooked leaves, for leafy vegetables without a consumer protocol of their own, such as sweet potato leaves"
+rice-consumer-testing,Rice consumer testing,rice,cereals,consumer-testing,global,draft,v2026-12-16,consumer tests,major,1000farms,ricecon,,,,,en,
+wheat-consumer-testing,Wheat consumer testing,breadwheat;durumwheat,cereals,consumer-testing,global,draft,v2026-12-16,consumer tests,major,1000farms,wheatcon,,,,,en,
+barley-consumer-testing,Barley consumer testing,barley,cereals,consumer-testing,global,draft,v2026-12-16,consumer tests,major,1000farms,barleycon,,,,,en,
+pearlmillet-consumer-testing,Pearl millet consumer testing,pearlmillet,small-grains,consumer-testing,global,draft,v2026-12-16,consumer tests,major,1000farms,pmilletcon,,,,,en,
+banana-consumer-testing,Banana and plantain consumer testing,banana;plantain,rtb,consumer-testing,global,draft,v2026-12-16,consumer tests,major,1000farms,bananacon,,,,,en,
 sorghum-consumer-testing,Sorghum consumer testing,sorghum,small-grains,consumer-testing,global,draft,v2026-12-16,consumer tests,bold-pdff,,,,,,,en,

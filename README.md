@@ -161,6 +161,11 @@ Each crop has one on-farm protocol, used by breeding, seed system and variety re
 | [bambaragroundnut-consumer-testing](protocols/bambaragroundnut-consumer-testing) | Grain legumes | consumer-testing | draft | consumer tests |  |
 | [jackfruit-consumer-testing](protocols/jackfruit-consumer-testing) | Tree crops | consumer-testing | draft | consumer tests |  |
 | [leafy-vegetables-consumer-testing](protocols/leafy-vegetables-consumer-testing) | Leafy vegetables | consumer-testing | draft | consumer tests |  |
+| [rice-consumer-testing](protocols/rice-consumer-testing) | Cereals | consumer-testing | draft | consumer tests |  |
+| [wheat-consumer-testing](protocols/wheat-consumer-testing) | Cereals | consumer-testing | draft | consumer tests |  |
+| [barley-consumer-testing](protocols/barley-consumer-testing) | Cereals | consumer-testing | draft | consumer tests |  |
+| [pearlmillet-consumer-testing](protocols/pearlmillet-consumer-testing) | Small grains | consumer-testing | draft | consumer tests |  |
+| [banana-consumer-testing](protocols/banana-consumer-testing) | Roots, tubers and bananas | consumer-testing | draft | consumer tests |  |
 | [sorghum-consumer-testing](protocols/sorghum-consumer-testing) | Small grains | consumer-testing | draft | consumer tests |  |
 
 Status moves from `draft` (questions built from the evidence, ClimMob template to create or update) to `rendered` (SOPs rendered from the updated ClimMob template and under review) to `published` (standalone Zenodo record with a DOI). Earlier protocols merged into one protocol per crop (the seed-systems surveys, sweet potato breeding, West African cassava, millet) are retired: [data/retired-protocols.csv](data/retired-protocols.csv) names the protocol that replaces each one, and the published sweet potato breeding SOP stays citable at its DOI.

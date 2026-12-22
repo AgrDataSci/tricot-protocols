@@ -8,7 +8,7 @@
 | Crop group | Fruit vegetables |
 | Use case | onfarm-testing |
 | Region | global |
-| ClimMob template | to create |
+| ClimMob template | `turkberoft` on server `1000farms`, to update |
 | Version | v2026-12-16, data-driven |
 | Evidence level | crop group |
 | Languages | en |

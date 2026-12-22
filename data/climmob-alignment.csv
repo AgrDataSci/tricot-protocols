@@ -51,18 +51,18 @@ sorghum,Sorghum OFT SOP,TZ,2022-03-18,bioversity,sorghum-onfarm-testing,linked: 
 groundnut,Groundnut OFT SOP,TZ,2022-03-18,bioversity,groundnut-onfarm-testing,linked: update the template to the protocol,Grow again; Pods per plant (id 3179 from tricot-data; not in the 1000farms library); Threshability; 2 new to create,Diseases resistance; Drought tolerance; Flowering; Germination; Harvest labour; Haulm yield (biomass); Maturity; Oil content; Pod yield; Shelling; Vigor,
 beantempl,Common bean SOP,TZ,2022-02-05,bioversity,bean-onfarm-testing,linked: update the template to the protocol,Diseases resistance; Pods per plant (id 3179 from tricot-data; not in the 1000farms library),Cooking time; Drought tolerance; Flowering; Germination; Overall satisfaction; Pests and Diseases; Plant survival; Vigor,
 maizetempl,Maize OFT SOP,KE,2022-02-02,bioversity,maize-onfarm-testing,linked: update the template to the protocol,Cob size (id 1789 from tricot-data; not in the 1000farms library); Grain quality; 1 new to create,Fall armyworm resistance; Germination; Grain size; Maturity; Overall satisfaction; Pests and Diseases; Storability; Storage problems,
-,,,,,rice-onfarm-testing,template to create in ClimMob,,,
-,,,,,wheat-onfarm-testing,template to create in ClimMob,,,
-,,,,,barley-onfarm-testing,template to create in ClimMob,,,
-,,,,,pearlmillet-onfarm-testing,template to create in ClimMob,,,
+riceoft,,,,,rice-onfarm-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
+wheatoft,,,,,wheat-onfarm-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
+barleyoft,,,,,barley-onfarm-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
+pmilletoft,,,,,pearlmillet-onfarm-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
 ,,,,,chickpea-onfarm-testing,template to create in ClimMob,,,
 ,,,,,fababean-onfarm-testing,template to create in ClimMob,,,
 ,,,,,lentil-onfarm-testing,template to create in ClimMob,,,
 ,,,,,soybean-onfarm-testing,template to create in ClimMob,,,
-,,,,,banana-onfarm-testing,template to create in ClimMob,,,
+bananaoft,,,,,banana-onfarm-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
 ,,,,,bambaragroundnut-onfarm-testing,template to create in ClimMob,,,PDFF/BOLD crop
 ,,,,,jackfruit-onfarm-testing,template to create in ClimMob,,,PDFF/BOLD crop
-,,,,,turkeyberry-onfarm-testing,template to create in ClimMob,,,PDFF/BOLD crop
+turkberoft,,,,,turkeyberry-onfarm-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
 ,,,,,cereals-onfarm-testing,template to create in ClimMob,,,crop group fallback
 ,,,,,small-grains-onfarm-testing,template to create in ClimMob,,,crop group fallback
 ,,,,,legumes-onfarm-testing,template to create in ClimMob,,,crop group fallback
@@ -73,8 +73,13 @@ maizetempl,Maize OFT SOP,KE,2022-02-02,bioversity,maize-onfarm-testing,linked: u
 ,,,,,oilseeds-spices-onfarm-testing,template to create in ClimMob,,,crop group fallback
 ,,,,,tree-crops-onfarm-testing,template to create in ClimMob,,,crop group fallback
 ,,,,,consumer-testing,template to create in ClimMob,,,crop group fallback
-,,,,,turkeyberry-consumer-testing,template to create in ClimMob,,,PDFF/BOLD crop
+turkbercon,,,,,turkeyberry-consumer-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
 ,,,,,bambaragroundnut-consumer-testing,template to create in ClimMob,,,PDFF/BOLD crop
-,,,,,jackfruit-consumer-testing,template to create in ClimMob,,,PDFF/BOLD crop
-,,,,,leafy-vegetables-consumer-testing,template to create in ClimMob,,,crop group fallback
+jackfrucon,,,,,jackfruit-consumer-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
+leafvegcon,,,,,leafy-vegetables-consumer-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
+ricecon,,,,,rice-consumer-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
+wheatcon,,,,,wheat-consumer-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
+barleycon,,,,,barley-consumer-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
+pmilletcon,,,,,pearlmillet-consumer-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
+bananacon,,,,,banana-consumer-testing,linked: template created; refresh data/sops-1000farms.csv to compare,,,
 ,,,,,sorghum-consumer-testing,template to create in ClimMob,,,PDFF/BOLD crop

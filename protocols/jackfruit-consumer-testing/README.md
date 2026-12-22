@@ -8,7 +8,7 @@
 | Crop group | Tree crops |
 | Use case | consumer-testing |
 | Region | global |
-| ClimMob template | to create |
+| ClimMob template | `jackfrucon` on server `1000farms`, to update |
 | Version | v2026-12-16, data-driven |
 | Evidence level | consumer tests |
 | Languages | en |

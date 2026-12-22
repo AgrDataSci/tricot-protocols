@@ -8,7 +8,7 @@
 | Crop group | Roots, tubers and bananas |
 | Use case | onfarm-testing |
 | Region | global |
-| ClimMob template | to create |
+| ClimMob template | `bananaoft` on server `1000farms`, to update |
 | Version | v2026-12-16, data-driven |
 | Evidence level | crop group |
 | Languages | en |
