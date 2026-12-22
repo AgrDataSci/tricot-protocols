@@ -185,9 +185,37 @@ Always cite the concept DOI, never a version DOI.
 ## Adding a protocol
 
 1. Ask the maintainers to add the protocol. Draft protocols are generated from the trait evidence, which stays private until it is published, and the build writes the folder, `traits.csv`, `questions-en.csv` and the English SOP.
-2. Create the project template on ClimMob from `questions-en.csv`, one ClimMob section per `section`, named by its number only, so each becomes one screen in ODK Collect in every language.
+2. Create the project in the ClimMob platform (the API cannot create projects), then fill its forms from `questions-en.csv` by hand or with `script/03-push-template-to-climmob.R`, one ClimMob section per `section`, named by its number only, so each becomes one screen in ODK Collect in every language.
 3. Add the template code to `protocols.csv`, then render from ClimMob with `script/01-render-protocols.R`.
 4. Follow the steps under Publishing on Zenodo.
+
+## Template CSV
+
+Each protocol linked to a ClimMob template gets a `template.csv` that describes that template in one file, one row per question in form order. The columns give the form (registration or a data collection moment, with its days after registration), the group, the ClimMob library question (id and code), its type, texts, ranking or comparison statements, flags and options. Options read `code=label | code=label`, with ` [other]` or ` [na]` after a label to mark it. The full column list is in `script/helper/helper-05-template-csv.R`.
+
+- `script/00-export-templates.R` writes `protocols/<protocol_id>/template.csv` for every protocol from its ClimMob template. It only reads from ClimMob. Never edit these files by hand.
+- `script/03-push-template-to-climmob.R` builds a ClimMob project from a template CSV. It reuses library questions by `question_id`, then by code and type, then by text, type and options, creates the missing questions, and adds the groups, data collection moments and questions to the project.
+- `script/04-convert-xlsform-to-template.R` turns ODK XLSForms into a template CSV, for deployments that start from ODK forms.
+
+### Building a ClimMob project
+
+1. Copy a protocol's `template.csv` to `deployments/<deployment>/template.csv`, or convert the deployment's XLSForms with `script/04-convert-xlsform-to-template.R`. Keep the source forms in `deployments/<deployment>/forms/`.
+2. Edit the CSV. Set `question_id` to reuse a library question as it is.
+3. Create the project in ClimMob with the code set in the push script. The API cannot create projects (see below).
+4. Set the `CLIMMOB_API_KEY` environment variable, for example in `.Renviron`.
+5. Run the push script with `dry_run = TRUE` and review `plan.csv`, which lists each question as matched or new and flags personal data questions.
+6. Run it with `dry_run = FALSE`, then curate the project in ClimMob. Question order, translations, confidential flags (PII) and wording are done in the platform.
+
+### What the ClimMob API does not do
+
+Tested on 1000farms in November 2026, against the [API documentation](https://documenter.getpostman.com/view/13253300/TVYGcxau).
+
+- `createQuestion` requires `question_lang`, which the documentation leaves out.
+- `createProject` rejects every documented field set, so projects are created in the platform.
+- `question_sensitive` and `question_anonymity` cannot be set through the API.
+- Question texts longer than about 120 characters are rejected.
+- Translations cannot be added through the API.
+- Removing questions from a form (`deleteQuestionFromGroupRegistry`, `deleteQuestionFromGroupAssessment`) and ordering them (`orderRegistryQuestions`, `orderAssessmentQuestions`) exist in the ClimMob source but are still untested. `script/05-probe-form-editing.R` tests them on one project with no registrations and restores the form.
 
 ## Review
 

@@ -40,6 +40,7 @@ Protocols change as templates are revised. Read the files you need from `https:/
 | `data/question-wording-fixes.csv` | Wording fixes for existing ClimMob library questions |
 | `data/socioeconomic-questions.csv` | Socio-economic questions asked in every protocol, and why |
 | `data/tpp/glomip-tpp-traits.csv` | GloMIP target product profile traits mapped to traits farmers can rank |
+| `protocols/<protocol_id>/template.csv` | The full ClimMob template in English, one row per question with its form, group, type, statements and options, for users who want to build their own project from it |
 | `protocols/<protocol_id>/README.md` | Protocol card with status, languages, DOI and purpose |
 | `protocols/<protocol_id>/protocol-metadata.xlsx` | Plot size, planting material, authors and funders |
 | `protocols/<protocol_id>/sop/` | The SOP documents, `<protocol_id>-sop-<lang>.md` (read and review this one) and the same text as `.docx` |
