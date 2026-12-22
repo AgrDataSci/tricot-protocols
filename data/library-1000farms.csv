@@ -514,3 +514,30 @@ question_id,question_code,question_name,question_dtype,question_desc,question_po
 5853,qst_qst_dehuskease,Ease of dehusking,9,-,Which option is easier to dehusk?,Which option is more difficult to dehusk?,bioversity
 5854,qst_qst_dehuskmethod,Dehusking method,5,Which method did you use to dehusk the grain?,NA,NA,bioversity
 5856,qst_yield03,Yield03,2,Yield of 3 plants in kg,NA,NA,bioversity
+5866,rainfalldistribution,Rainfall distribution,5,How was the rainfall during the season?,NA,NA,bioversity
+5867,temperature,Temperature,5,"Compared with a normal season, how was the temperature?",NA,NA,bioversity
+5868,soilquality,Soil quality,5,How good is the soil of the trial plot?,NA,NA,bioversity
+5869,soiltexture,Soil texture,5,What is the soil texture of the trial plot?,NA,NA,bioversity
+5870,flourbakingquality,Flour baking quality,9,Flour baking quality,Which option has the best flour baking quality?,Which option has the worst flour baking quality?,bioversity
+5871,householdassets,Household assets,6,Which of these assets does your household own?,NA,NA,bioversity
+5872,grainshape,Grain shape,9,Grain shape,Which option has the best grain shape?,Which option has the worst grain shape?,bioversity
+5873,tillering,Tillering,9,Tillering,Which option had the most tillers?,Which option had the fewest tillers?,bioversity
+5874,podsperplant,Pods per plant,9,Pods per plant,Which option had the most pods per plant?,Which option had the fewest pods per plant?,bioversity
+5875,plantarchitecture,Plant architecture,9,Plant architecture,Which option has the best plant architecture?,Which option has the worst plant architecture?,bioversity
+5876,staygreen,Stay green,9,Stay green,Which option stays green the longest?,Which option dries the earliest?,bioversity
+5877,shatteringresistance,Shattering resistance,9,Shattering resistance,Which option shattered the least?,Which option shattered the most?,bioversity
+5878,tasteofboiledroots,Taste of boiled roots,9,Taste of boiled roots,Which option has the best taste of boiled roots?,Which option has the worst taste of boiled roots?,bioversity
+5879,cookingquality,Cooking quality,9,Cooking quality,Which option had the best cooking quality?,Which option had the worst cooking quality?,bioversity
+5880,suckers,Suckers,9,Suckers,Which option has the number of suckers that suits you best?,Which option has the number of suckers that suits you least?,bioversity
+5881,fingersize,Finger size,9,Finger size,Which option had the biggest fingers?,Which option had the smallest fingers?,bioversity
+5882,bunchshape,Bunch shape,9,Bunch shape,Which option had the best bunch shape and appearance?,Which option had the worst bunch shape and appearance?,bioversity
+5883,tastewhenripe,Taste when ripe,9,Taste when ripe,Which option tastes the best when ripe?,Which option tastes the worst when ripe?,bioversity
+5884,pulptexturewhenripe,Pulp texture when ripe,9,Pulp texture when ripe,Which option has the best pulp texture when ripe?,Which option has the worst pulp texture when ripe?,bioversity
+5885,pulpcolour,Pulp colour,9,Pulp colour,Which option has the best pulp colour?,Which option has the worst pulp colour?,bioversity
+5886,tasteaftercooking,Taste after cooking,9,Taste after cooking,Which option tastes the best after cooking?,Which option tastes the worst after cooking?,bioversity
+5887,pulpcolouraftercooking,Pulp colour after cooking,9,Pulp colour after cooking,Which option has the best pulp colour after cooking?,Which option has the worst pulp colour after cooking?,bioversity
+5888,spikelength2,Spike length,9,Spike length,Which option has the best spike length?,Which option has the worst spike length?,bioversity
+5889,nutritionalquality,Nutritional quality,9,Nutritional quality,Which option has the best nutritional quality?,Which option has the worst nutritional quality?,bioversity
+5890,weightof10fruits,Weight of 10 fruits,2,"Weigh 10 fruits of each option, in grams",NA,NA,bioversity
+5891,skincolour,Skin colour,9,Skin colour,Which sample has the most attractive skin colour?,Which sample has the least attractive skin colour?,bioversity
+5892,shelflife,Shelf life,9,Shelf life,Which sample stays fresh the longest?,Which sample spoils the soonest?,bioversity

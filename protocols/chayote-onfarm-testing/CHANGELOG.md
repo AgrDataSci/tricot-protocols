@@ -1,5 +1,124 @@
 # Changelog
 
+## ClimMob template 2026-12-22 23:15
+
+Template `chayotemp` on server `1000farms`, synced with this protocol by `script/02-sync-templates.R`.
+
+- Moments created: 6. Reordered: 1. Removed: 4.
+- Questions added: 46 (0 new in the library). Moved: 16. Removed: 51.
+- Added
+  - On time (Establishment)
+  - Plot size (Establishment)
+  - Plot size unit (Establishment)
+  - Harvesting date (Harvest 1)
+  - Plant damage (Harvest 1)
+  - Plant damage how (Harvest 1)
+  - Yield (Harvest 1)
+  - Marketability (Harvest 1)
+  - Fruit color (Harvest 1)
+  - Fruit size (Harvest 1)
+  - Harvesting date (Harvest 2)
+  - Plant damage (Harvest 2)
+  - Plant damage how (Harvest 2)
+  - Yield (Harvest 2)
+  - Marketability (Harvest 2)
+  - Plant population (Harvest - Technician (optional))
+  - Number of rows (Harvest - Technician (optional))
+  - Row length (Harvest - Technician (optional))
+  - Row length unit (Harvest - Technician (optional))
+  - Row distance (Harvest - Technician (optional))
+  - Row distance unit (Harvest - Technician (optional))
+  - Yield (quantitative) (Harvest - Technician (optional))
+  - Yield quantitative unit (Harvest - Technician (optional))
+  - Taste (Post-harvest)
+  - Plot loss (End of season)
+  - Plot loss reason (End of season)
+  - Irrigation (End of season)
+  - Fertilizer (End of season)
+  - Pesticide (End of season)
+  - Rainfall distribution (End of season)
+  - Temperature (End of season)
+  - Soil quality (End of season)
+  - Soil texture (End of season)
+  - Diseases resistance (End of season)
+  - Pest resistance (End of season)
+  - Overall preference (End of season)
+  - Overall vs Local (End of season)
+  - Grow again (End of season)
+  - Best why (End of season)
+  - Worst why (End of season)
+  - Sell share (Socio-economic)
+  - Varieties source (Socio-economic)
+  - Education (Socio-economic)
+  - Civil status (Socio-economic)
+  - Household assets (Socio-economic)
+  - Land owned (Socio-economic)
+- Removed
+  - Telephone secondary  (Registration)
+  - Experience with the crop (Registration)
+  - Experience with tricot (Registration)
+  - Assessment date (Establishment)
+  - Support system (Establishment)
+  - Shade (Establishment)
+  - Plant distance (Establishment)
+  - Plant distance unit (Establishment)
+  - Vigor (Establishment)
+  - Select the participant (Characterization questions)
+  - Household size (Characterization questions)
+  - Education years (Characterization questions)
+  - Who controls production (Characterization questions)
+  - Member of an organization (Characterization questions)
+  - Assessment date (Characterization questions)
+  - Photo of package (Characterization questions)
+  - Known type (Characterization questions)
+  - Fruit shape (Characterization questions)
+  - Skin color (Characterization questions)
+  - Spines (Characterization questions)
+  - Market sale (Characterization questions)
+  - Fruit size (Characterization questions)
+  - Ease of peeling  (Characterization questions)
+  - Marketability (Characterization questions)
+  - Appearance (Characterization questions)
+  - Overall preference (Characterization questions)
+  - Best why (Characterization questions)
+  - Worst why (Characterization questions)
+  - Select the participant (Crop follow-up)
+  - Plot loss reason (Crop follow-up)
+  - Plot loss (Crop follow-up)
+  - Seed sharing (Crop follow-up)
+  - Seed sharing recipients (Crop follow-up)
+  - Vine vigor (Crop follow-up)
+  - Pests and Diseases (Crop follow-up)
+  - Tolerance to abiotic stress (Crop follow-up)
+  - Overall preference (Crop follow-up)
+  - Select the participant (Harvest)
+  - Harvesting date (Harvest)
+  - Earliness (Harvest)
+  - Yield (quantitative) (Harvest)
+  - Yield unit (Harvest)
+  - Fruit type produced (Harvest)
+  - Best why (Harvest)
+  - Worst why (Harvest)
+  - Overall vs Local (Harvest)
+  - Grow again (Harvest)
+  - Fruits per plant (Harvest)
+  - Fruit quality (Harvest)
+  - Overall preference (Harvest)
+  - Select the participant (Home cooking)
+- New moments
+  - Harvest 1
+  - Harvest 2
+  - Harvest - Technician (optional)
+  - Post-harvest
+  - End of season
+  - Socio-economic
+- Removed moments
+  - Characterization questions
+  - Crop follow-up
+  - Harvest
+  - Home cooking
+- Calls refused or not sent: 6. They are not listed above; see `sync/chayote-onfarm-testing/log.csv` and run the sync again.
+
 ## v2026-12-16
 
 - Data-driven version. Traits chosen from the trait drivers of tricot-data (data and quarantine), the GloMIP target product profiles and the just enough rule. See `traits.csv`.

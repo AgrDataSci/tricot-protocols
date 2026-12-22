@@ -1,5 +1,126 @@
 # Changelog
 
+## ClimMob template 2026-12-22 23:17
+
+Template `pumpugtemp` on server `1000farms`, synced with this protocol by `script/02-sync-templates.R`.
+
+- Moments created: 3. Reordered: 1. Removed: 3.
+- Questions added: 34 (0 new in the library). Moved: 18. Removed: 67.
+- Added
+  - On time (Establishment)
+  - Planting date (Establishment)
+  - Trial GPS (Establishment)
+  - Previous land use (Establishment)
+  - Slope (Establishment)
+  - Plot size (Establishment)
+  - Plot size unit (Establishment)
+  - Local variety (Establishment)
+  - Vigor (Establishment)
+  - Germination (Establishment)
+  - Plant damage (Vegetative)
+  - Plant damage how (Vegetative)
+  - Diseases resistance (Vegetative)
+  - Drought tolerance (Vegetative)
+  - Harvesting date (Harvest)
+  - Rainfall distribution (Harvest)
+  - Temperature (Harvest)
+  - Soil quality (Harvest)
+  - Soil texture (Harvest)
+  - Flesh color (Harvest)
+  - Grow again (Harvest)
+  - Best why (Harvest)
+  - Worst why (Harvest)
+  - Plant population (Harvest - Technician (optional))
+  - Number of rows (Harvest - Technician (optional))
+  - Row length (Harvest - Technician (optional))
+  - Row length unit (Harvest - Technician (optional))
+  - Row distance (Harvest - Technician (optional))
+  - Row distance unit (Harvest - Technician (optional))
+  - Yield (quantitative) (Harvest - Technician (optional))
+  - Yield quantitative unit (Harvest - Technician (optional))
+  - Education (Socio-economic)
+  - Civil status (Socio-economic)
+  - Household assets (Socio-economic)
+- Removed
+  - Experience with the crop (Registration)
+  - Experience with tricot (Registration)
+  - Fertilizer frequency (Harvest)
+  - Pesticide frequency (Harvest)
+  - Harvesting date first (Harvest)
+  - Management (Harvest)
+  - Management prioritized (Harvest)
+  - Management why (Harvest)
+  - Yield (quantitative) (Harvest)
+  - Yield quantitative unit (Harvest)
+  - Earliness (Harvest)
+  - Fruits per plant (Harvest)
+  - Fruit quality (Harvest)
+  - Education years (Socio-economic)
+  - Reading (Socio-economic)
+  - Household size (Socio-economic)
+  - Occupation (Socio-economic)
+  - Land access (Socio-economic)
+  - Main crop (Socio-economic)
+  - Production last 12 months (Socio-economic)
+  - Reason no production (Socio-economic)
+  - Who controls production (Socio-economic)
+  - Who controls selling (Socio-economic)
+  - Who controls seed exchange (Socio-economic)
+  - Land acreage (Socio-economic)
+  - Production practices (Socio-economic)
+  - Ways of selling (Socio-economic)
+  - Distance to market (Socio-economic)
+  - Number of varieties (Socio-economic)
+  - Variety name (Socio-economic)
+  - Public extension service (Socio-economic)
+  - Member of an organization (Socio-economic)
+  - Select the participant (Emergence and establishment)
+  - On time (Emergence and establishment)
+  - Protocol (Emergence and establishment)
+  - Planting date (Emergence and establishment)
+  - Trial GPS (Emergence and establishment)
+  - Trial site (Emergence and establishment)
+  - Previous land use (Emergence and establishment)
+  - Mode of land preparation (Emergence and establishment)
+  - Slope (Emergence and establishment)
+  - Plot size (Emergence and establishment)
+  - Plot size unit (Emergence and establishment)
+  - Local variety (Emergence and establishment)
+  - Germination (Emergence and establishment)
+  - Vigor (Emergence and establishment)
+  - Select the participant (Flowering)
+  - Assessment date (Flowering)
+  - Plant damage (Flowering)
+  - Plant damage how (Flowering)
+  - Diseases any (Flowering)
+  - Diseases where (Flowering)
+  - Diseases resistance (Flowering)
+  - Insects (Flowering)
+  - Drought tolerance (Flowering)
+  - Flowering (Flowering)
+  - Select the participant (Post-harvest and storage)
+  - Storage duration (Post-harvest and storage)
+  - Storability (Post-harvest and storage)
+  - Storage problems (Post-harvest and storage)
+  - Marketability after storage (Post-harvest and storage)
+  - Taste (Post-harvest and storage)
+  - Flesh Colour (Post-harvest and storage)
+  - Sweetness (Post-harvest and storage)
+  - Best why (Post-harvest and storage)
+  - Worst why (Post-harvest and storage)
+  - Grow again (Post-harvest and storage)
+- New moments
+  - Establishment
+  - Vegetative
+  - Harvest - Technician (optional)
+- Removed moments
+  - Emergence and establishment
+  - Flowering
+  - Post-harvest and storage
+- Calls refused or not sent: 3. They are not listed above; see `sync/pumpkin-onfarm-testing/log.csv` and run the sync again.
+- To set in ClimMob
+  - Harvest, final flag is 0 in ClimMob, 1 in the protocol: set it in ClimMob
+
 ## v2026-12-16
 
 - Data-driven version. Traits chosen from the trait drivers of tricot-data (data and quarantine), the GloMIP target product profiles and the just enough rule. See `traits.csv`.

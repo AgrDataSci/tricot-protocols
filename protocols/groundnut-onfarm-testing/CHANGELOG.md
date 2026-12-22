@@ -1,5 +1,19 @@
 # Changelog
 
+## ClimMob template 2026-12-22 23:10
+
+Template `groundnut` on server `1000farms`, synced with this protocol by `script/02-sync-templates.R`.
+
+- Moments created: 0. Reordered: 0. Removed: 0.
+- Questions added: 0 (0 new in the library). Moved: 10. Removed: 2.
+- Added
+  - none
+- Removed
+  - Experience with the crop (Registration)
+  - Experience with tricot (Registration)
+- To set in ClimMob
+  - Harvest, final flag is 0 in ClimMob, 1 in the protocol: set it in ClimMob
+
 ## v2026-12-16
 
 - Data-driven version. Traits chosen from the trait drivers of tricot-data (data and quarantine), the GloMIP target product profiles and the just enough rule. See `traits.csv`.

@@ -1,5 +1,23 @@
 # Changelog
 
+## ClimMob template 2026-12-22 23:12
+
+Template `bananaoft` on server `1000farms`, synced with this protocol by `script/02-sync-templates.R`.
+
+- Moments created: 0. Reordered: 0. Removed: 0.
+- Questions added: 8 (0 new in the library). Moved: 2. Removed: 0.
+- Added
+  - Consent (Registration)
+  - Telephone (Registration)
+  - Gender (Registration)
+  - Age (Registration)
+  - ADM1 (Registration)
+  - ADM2 (Registration)
+  - ADM3 (Registration)
+  - Point of delivery (Registration)
+- Removed
+  - none
+
 ## v2026-12-16
 
 - Data-driven version. Traits chosen from the trait drivers of tricot-data (data and quarantine), the GloMIP target product profiles and the just enough rule. See `traits.csv`.

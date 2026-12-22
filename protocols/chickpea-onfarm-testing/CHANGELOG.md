@@ -1,5 +1,31 @@
 # Changelog
 
+## ClimMob template 2026-12-22 23:10
+
+Template `chickpea` on server `1000farms`, synced with this protocol by `script/02-sync-templates.R`.
+
+- Moments created: 0. Reordered: 0. Removed: 0.
+- Questions added: 5 (0 new in the library). Moved: 5. Removed: 12.
+- Added
+  - Consent (Registration)
+  - Telephone (Registration)
+  - ADM1 (Registration)
+  - ADM2 (Registration)
+  - Point of delivery (Registration)
+- Removed
+  - Father name (Registration)
+  - Tricot crop grow (Registration)
+  - Variety name (Registration)
+  - Seed source (Registration)
+  - Farm size (Registration)
+  - Crops grown on farm (Registration)
+  - Fertilize (Registration)
+  - Irrigate (Registration)
+  - Tillage (Registration)
+  - W conserve (Registration)
+  - S conserve (Registration)
+  - Qr card (Registration)
+
 ## v2026-12-16
 
 - Data-driven version. Traits chosen from the trait drivers of tricot-data (data and quarantine), the GloMIP target product profiles and the just enough rule. See `traits.csv`.

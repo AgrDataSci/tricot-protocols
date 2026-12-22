@@ -1,0 +1,57 @@
+"form","form_type","ass_days","ass_final","group","question_id","question_code","question_name","question_type","question_desc","question_posstm","question_negstm","question_perfstmt","question_unit","question_notes","question_required","question_quantitative","question_tied","question_notobserved","question_sensitive","options"
+"Registration","registration",,,"1","2290","qst_participantconsent","Consent","select_one","Are you willingly to accept hosting a tricot trial and provide required information from the trial?",,,,"-",,1,0,0,0,0,"1=Yes | 2=No"
+"Registration","registration",,,"2","162","QST162","Package code","package","Package code",,,,,"Give a package to the farmer",1,0,0,0,0,
+"Registration","registration",,,"3","199","farmername","Participant name","text","Participant name",,,,,"The name of the participant",1,0,0,0,1,
+"Registration","registration",,,"3","1547","telephone","Telephone","text","Please indicate your telephone number ",,,,,,0,0,0,0,1,
+"Registration","registration",,,"4","1548","age","Age","integer","Please indicate your age",,,,"years",,1,0,0,0,1,
+"Registration","registration",,,"4","2635","qst_gender","Gender","select_one","Please select your gender",,,,"-",,1,0,0,0,1,"1=Woman | 2=Man"
+"Registration","registration",,,"5","3460","qst_email","e-mail","text","Participant email address",,,,,,0,0,0,0,0,
+"Registration","registration",,,"6","1531","geotrial","Trial GPS","geopoint","The GPS location of the on-farm trial",,,,"-",,1,0,0,0,1,
+"Registration","registration",,,"7","1530","plantingdate","Planting date","date","Date of trial establishment",,,,"-",,1,0,0,0,0,
+"Registration","registration",,,"8","1536","previouslanduse","Previous land use","text","What was the previous land use of the on-farm plot site?",,,,,,1,0,0,0,0,
+"Registration","registration",,,"9","3511","qst_fallow","Fallow","select_one","Did you fallow the area before sowing?",,,,"-",,1,0,0,0,0,"1=Yes | 2=No"
+"Registration","registration",,,"10","3378","qst_trialsketch","Trial sketch","image","Submit a image with the sketch of tricot plots",,,,"-",,0,0,0,0,0,
+"Advisor input","assessment","1","0","Farmer selection","163","QST163","Select the participant","participant","Select the participant",,,,"Select a participant","To select a previously registered participant.",1,0,0,0,1,
+"Advisor input","assessment","1","0","1","3380","qst_soiltype","Soil type","select_one","What type of soil at the sowing area?",,,,"-",,0,0,0,0,0,"1=Coarse sand | 2=Medium sand | 3=Fine sand | 4=Silty medium sand | 5=Silty coarse sand | 6=Silty fine sand | 7=Sandy silt | 8=Silt | 9=Light clay | 10=Silty light clay | 11=Medium clay | 12=Stiff clay | 13=Mineral-mixed loam | 14=Organic soil"
+"Advisor input","assessment","1","0","2","3379","qst_soilph","Soil pH","decimal","What is the pH of the soil at sowing area?",,,,,,0,0,0,0,0,
+"Advisor input","assessment","1","0","3","4742","qst_soilorganic","Soil organic matter","decimal","What is the soil organic matter content of the experimental plots?",,,,"%",,0,0,0,0,0,
+"Advisor input","assessment","1","0","4","4743","qst_soilorganicclass","Soil organic class","select_one","Is the soil organic matter assessment stated as loss on ignition, mold content or mold class?",,,,"-",,0,0,0,0,0,"1=Loss on ignition | 2=Mold content | 3=Mold class"
+"Advisor input","assessment","1","0","5","4535","qst_soilphosphate","Soil P-AL","decimal","What is the P-AL (soil supply of phosphate) at sowing area?",,,,"kg P/ha",,0,0,0,0,0,
+"Advisor input","assessment","1","0","6","4536","qst_soilpotassium","Soil K-AL","decimal","What is the K-AL (soil supply of potassium) at sowing area?",,,,,,0,0,0,0,0,
+"Advisor input","assessment","1","0","7","4537","qst_soilmagnesium","Soil Mg-AL","decimal","What is the Mg-AL (soil supply of magnesium) at sowing area?",,,,,,0,0,0,0,0,
+"Advisor input","assessment","1","0","8","4538","qst_soilcalcium","Soil Ca-AL","decimal","What is the Ca-Mg (soil supply of calcium) at the sowing area?",,,,,,0,0,0,0,0,
+"Establishment year - summer","assessment","2","0","Farmer selection","163","QST163","Select the participant","participant","Select the participant",,,,"Select a participant","To select a previously registered participant.",1,0,0,0,1,
+"Establishment year - summer","assessment","2","0","1","2301","qst_assessmentdate","Assessment date ","date","On which date did you do the assessment of your tricot trial?",,,,"-",,1,0,0,0,0,
+"Establishment year - summer","assessment","2","0","2","3459","qst_plantestablishment","Plant establishment","ranking","-","Which option had the first establishment?","Which option had the last establishment?",,"-",,1,0,0,0,0,
+"Establishment year - summer","assessment","2","0","3","2303","qst_suitabilitytosoilande","Suitability to soil","ranking","-","Which variety is most suitable to the soil? ","Which variety is least suitable to the soil?",,"-",,1,0,0,0,0,
+"Establishment year - autumn","assessment","3","0","Farmer selection","163","QST163","Select the participant","participant","Select the participant",,,,"Select a participant","To select a previously registered participant.",1,0,0,0,1,
+"Establishment year - autumn","assessment","3","0","1","2301","qst_assessmentdate","Assessment date ","date","On which date did you do the assessment of your tricot trial?",,,,"-",,1,0,0,0,0,
+"Establishment year - autumn","assessment","3","0","2","4886","qst_numberofmowing","Number of mowing ","integer","Number of mowings in the season (zero if none)",,,,,,1,0,0,0,0,
+"Establishment year - autumn","assessment","3","0","3","4887","qst_numberofgrazings","Number of grazings","integer","Number of grazings in the season (zero if none)",,,,,,1,0,0,0,0,
+"Establishment year - autumn","assessment","3","0","4","2798","qst_herbicideuse","Herbicide use ","select_one","Did you use herbicides on your plots?",,,,"-",,1,0,0,0,0,"1=Yes | 2=No"
+"Establishment year - autumn","assessment","3","0","5","3513","qst_herbicidename","Herbicide name","text","The name of the herbicide used",,,,,,0,0,0,0,0,
+"Establishment year - autumn","assessment","3","0","6","5025","qst_biomass","Biomass","ranking","-","Which variety gave more biomass?","Which variety gave less biomass?",,"-",,1,0,1,0,0,
+"Establishment year - autumn","assessment","3","0","7","3457","qst_weedcover","Weed cover","ranking","-","Which option has less weed cover?","Which option has more weed cover?",,"-",,1,0,1,1,0,
+"Winter","assessment","4","0","1","163","QST163","Select the participant","participant","Select the participant",,,,"Select a participant","To select a previously registered participant.",1,0,0,0,1,
+"Winter","assessment","4","0","1","3679","qst_icecoverage","Ice coverage","select_one","Has ice covered the plots?",,,,"-",,1,0,0,0,0,"1=Yes | 2=No"
+"Winter","assessment","4","0","2","4885","qst_icemonths","Ice months","select_multiple","If ice coverage, in which months?",,,,"-",,0,0,0,0,0,"1=Oct | 2=Nov | 3=Dec | 4=Jan | 5=Feb | 6=Mar | 7=Apr"
+"Spring","assessment","5","0","1","163","QST163","Select the participant","participant","Select the participant",,,,"Select a participant","To select a previously registered participant.",1,0,0,0,1,
+"Spring","assessment","5","0","1","2301","qst_assessmentdate","Assessment date ","date","On which date did you do the assessment of your tricot trial?",,,,"-",,1,0,0,0,0,
+"Spring","assessment","5","0","2","1606","whichlost","Plot loss","select_multiple","Did you lose any of your trial plots? If yes, which one?",,,,"-",,1,0,0,0,0,"1=A | 2=B | 3=C | 4=None"
+"Spring","assessment","5","0","2","2398","qst_plotlossreason","Plot loss reason","text","What was the reason for you losing your plot(s)? ",,,,,,0,0,0,0,0,
+"Spring","assessment","5","0","3","2629","qst_frosttolerance","Frost tolerance","ranking","-","Which option is most tolerant to frost or cold temperatures?","Which option is least tolerant to frost or cold temperatures?",,"-",,1,0,0,1,0,
+"Spring","assessment","5","0","4","3516","qst_springgrow","Spring grow","ranking","-","Which option has started growing the fastest since the spring began?","Which option has started the latest since the spring began?",,"-",,1,0,1,0,0,
+"Summer","assessment","6","0","Farmer selection","163","QST163","Select the participant","participant","Select the participant",,,,"Select a participant","To select a previously registered participant.",1,0,0,0,1,
+"Summer","assessment","6","0","1","2301","qst_assessmentdate","Assessment date ","date","On which date did you do the assessment of your tricot trial?",,,,"-",,1,0,0,0,0,
+"Summer","assessment","6","0","2","2798","qst_herbicideuse","Herbicide use ","select_one","Did you use herbicides on your plots?",,,,"-",,1,0,0,0,0,"1=Yes | 2=No"
+"Summer","assessment","6","0","3","3513","qst_herbicidename","Herbicide name","text","The name of the herbicide used",,,,,,0,0,0,0,0,
+"Summer","assessment","6","0","4","3457","qst_weedcover","Weed cover","ranking","-","Which option has less weed cover?","Which option has more weed cover?",,"-",,1,0,1,1,0,
+"Autumn","assessment","7","0","1","163","QST163","Select the participant","participant","Select the participant",,,,"Select a participant","To select a previously registered participant.",1,0,0,0,1,
+"Autumn","assessment","7","0","1","2301","qst_assessmentdate","Assessment date ","date","On which date did you do the assessment of your tricot trial?",,,,"-",,1,0,0,0,0,
+"Autumn","assessment","7","0","2","4886","qst_numberofmowing","Number of mowing ","integer","Number of mowings in the season (zero if none)",,,,,,1,0,0,0,0,
+"Autumn","assessment","7","0","3","4887","qst_numberofgrazings","Number of grazings","integer","Number of grazings in the season (zero if none)",,,,,,1,0,0,0,0,
+"Autumn","assessment","7","0","4","5025","qst_biomass","Biomass","ranking","-","Which variety gave more biomass?","Which variety gave less biomass?",,"-",,1,0,1,0,0,
+"Autumn","assessment","7","0","5","204","overallchar","Overall preference","ranking","-","Overall, which option was the best?","Overall, which option was the worst?",,,"This is the overall characteristic",1,0,0,1,0,
+"Autumn","assessment","7","0","6","1739","growagain","Grow again","ranking","-","Which option would you like to grow again in the next season?","Which option would you not like to grow again in the next season?",,"-",,1,0,1,1,0,
+"Autumn","assessment","7","0","7","1596","bestwhy","Best why","text","Why do you indicate this option as the best?",,,,,,0,0,0,0,0,
+"Autumn","assessment","7","0","7","1704","worstwhy","Worst why","text","Why you indicated this option as the worst?",,,,,,0,0,0,0,0,

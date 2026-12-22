@@ -1,5 +1,115 @@
 # Changelog
 
+## ClimMob template 2026-12-22 23:16
+
+Template `hgramtemp` on server `1000farms`, synced with this protocol by `script/02-sync-templates.R`.
+
+- Moments created: 4. Reordered: 1. Removed: 2.
+- Questions added: 42 (0 new in the library). Moved: 15. Removed: 48.
+- Added
+  - Point of delivery (Registration)
+  - On time (Establishment)
+  - Planting date (Establishment)
+  - Trial GPS (Establishment)
+  - Previous land use (Establishment)
+  - Slope (Establishment)
+  - Plot size (Establishment)
+  - Plot size unit (Establishment)
+  - Local variety (Establishment)
+  - Plant damage (Vegetative)
+  - Plant damage how (Vegetative)
+  - Plant architecture (Vegetative)
+  - Diseases resistance (Vegetative)
+  - Plot loss (Harvest)
+  - Plot loss reason (Harvest)
+  - Irrigation (Harvest)
+  - Fertilizer (Harvest)
+  - Pesticide (Harvest)
+  - Rainfall distribution (Harvest)
+  - Temperature (Harvest)
+  - Soil quality (Harvest)
+  - Soil texture (Harvest)
+  - Marketability (Harvest)
+  - Seeds per pod (Harvest)
+  - Grain size (Harvest)
+  - Biomass yield (Harvest)
+  - Harvest labour (Harvest)
+  - Grow again (Harvest)
+  - Plant population (Harvest - Technician (optional))
+  - Number of rows (Harvest - Technician (optional))
+  - Row length (Harvest - Technician (optional))
+  - Row length unit (Harvest - Technician (optional))
+  - Row distance (Harvest - Technician (optional))
+  - Row distance unit (Harvest - Technician (optional))
+  - Yield (quantitative) (Harvest - Technician (optional))
+  - Yield quantitative unit (Harvest - Technician (optional))
+  - Sell share (Socio-economic)
+  - Varieties source (Socio-economic)
+  - Education (Socio-economic)
+  - Civil status (Socio-economic)
+  - Household assets (Socio-economic)
+  - Land owned (Socio-economic)
+- Removed
+  - Father name (Registration)
+  - Farm size (Registration)
+  - Crops grown on farm (Registration)
+  - Tricot crop grow (Registration)
+  - Seed source (Registration)
+  - Fertilize (Registration)
+  - Irrigate (Registration)
+  - Tillage (Registration)
+  - W conserve (Registration)
+  - S conserve (Registration)
+  - Qr card visit (Registration)
+  - Number of plants harvested (Harvest)
+  - Yield05 (Harvest)
+  - Maturity (Harvest)
+  - Pod number (Harvest)
+  - Synchronous maturity (Harvest)
+  - Drought tolerance (Harvest)
+  - Flood tolerance (Harvest)
+  - Plant damage (Harvest)
+  - Plant damage how (Harvest)
+  - Qr card visit (Harvest)
+  - Select the participant (After reproduction)
+  - Planting date (After reproduction)
+  - Trial GPS (After reproduction)
+  - Local variety (After reproduction)
+  - Number of rows (After reproduction)
+  - Rowlength (After reproduction)
+  - Intercropping (After reproduction)
+  - Intercropped with (After reproduction)
+  - Plant height (tricot) (After reproduction)
+  - Branching (After reproduction)
+  - Growth habit (After reproduction)
+  - Diseases resistance (After reproduction)
+  - Fieldpic (After reproduction)
+  - Qr card visit (After reproduction)
+  - Select the participant (Post-harvest sensory evaluation)
+  - Taste (Post-harvest sensory evaluation)
+  - Texture after cooking  (Post-harvest sensory evaluation)
+  - Aroma (smell) (Post-harvest sensory evaluation)
+  - Cooking time (Post-harvest sensory evaluation)
+  - Swelling during cooking (Post-harvest sensory evaluation)
+  - Colour  (Post-harvest sensory evaluation)
+  - Grain size (Post-harvest sensory evaluation)
+  - Grain colour (Post-harvest sensory evaluation)
+  - Overall satisfaction  (Post-harvest sensory evaluation)
+  - Marketability (Post-harvest sensory evaluation)
+  - Grow again (Post-harvest sensory evaluation)
+  - Qr card visit (Post-harvest sensory evaluation)
+- New moments
+  - Establishment
+  - Vegetative
+  - Harvest - Technician (optional)
+  - Socio-economic
+- Removed moments
+  - After reproduction
+  - Post-harvest sensory evaluation
+- Calls refused or not sent: 4. They are not listed above; see `sync/horsegram-onfarm-testing/log.csv` and run the sync again.
+- To set in ClimMob
+  - Harvest, final flag is 0 in ClimMob, 1 in the protocol: set it in ClimMob
+
 ## v2026-12-16
 
 - Data-driven version. Traits chosen from the trait drivers of tricot-data (data and quarantine), the GloMIP target product profiles and the just enough rule. See `traits.csv`.

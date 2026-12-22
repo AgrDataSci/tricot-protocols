@@ -1,5 +1,26 @@
 # Changelog
 
+## ClimMob template 2026-12-22 23:12
+
+Template `yamtemp` on server `1000farms`, synced with this protocol by `script/02-sync-templates.R`.
+
+- Moments created: 0. Reordered: 0. Removed: 0.
+- Questions added: 1 (0 new in the library). Moved: 9. Removed: 11.
+- Added
+  - Point of delivery (Registration)
+- Removed
+  - Father name (Registration)
+  - Farm size (Registration)
+  - Crops grown on farm (Registration)
+  - Tricot crop grow (Registration)
+  - Seed source (Registration)
+  - Fertilize (Registration)
+  - Irrigate (Registration)
+  - Tillage (Registration)
+  - W conserve (Registration)
+  - S conserve (Registration)
+  - Qr card visit (Registration)
+
 ## v2026-12-16
 
 - Data-driven version. Traits chosen from the trait drivers of tricot-data (data and quarantine), the GloMIP target product profiles and the just enough rule. See `traits.csv`.

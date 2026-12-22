@@ -1,5 +1,17 @@
 # Changelog
 
+## ClimMob template 2026-12-22 23:10
+
+Template `sorghum` on server `1000farms`, synced with this protocol by `script/02-sync-templates.R`.
+
+- Moments created: 0. Reordered: 0. Removed: 0.
+- Questions added: 1 (0 new in the library). Moved: 4. Removed: 2.
+- Added
+  - Telephone (Registration)
+- Removed
+  - Experience with the crop (Registration)
+  - Experience with tricot (Registration)
+
 ## v2026-12-16
 
 - Data-driven version. Traits chosen from the trait drivers of tricot-data (data and quarantine), the GloMIP target product profiles and the just enough rule. See `traits.csv`.

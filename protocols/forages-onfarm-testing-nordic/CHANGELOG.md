@@ -1,5 +1,119 @@
 # Changelog
 
+## ClimMob template 2026-12-22 23:12
+
+Template `foragenort` on server `1000farms`, synced with this protocol by `script/02-sync-templates.R`.
+
+- Moments created: 4. Reordered: 3. Removed: 4.
+- Questions added: 32 (0 new in the library). Moved: 8. Removed: 60.
+- Added
+  - Gender (Registration)
+  - Soil type (Advisor input)
+  - Soil pH (Advisor input)
+  - Soil organic matter (Advisor input)
+  - Soil organic class (Advisor input)
+  - Soil P-AL (Advisor input)
+  - Soil K-AL (Advisor input)
+  - Soil Mg-AL (Advisor input)
+  - Soil Ca-AL (Advisor input)
+  - Assessment date (Establishment year - summer)
+  - Establishment speed (Establishment year - summer)
+  - Adaptation to soil (Establishment year - summer)
+  - Assessment date (Establishment year - autumn)
+  - Number of mowings (Establishment year - autumn)
+  - Number of grazings (Establishment year - autumn)
+  - Herbicide use (Establishment year - autumn)
+  - Herbicide name (Establishment year - autumn)
+  - Biomass (Establishment year - autumn)
+  - Weed tolerance (Establishment year - autumn)
+  - Assessment date (Spring)
+  - Frost tolerance (Spring)
+  - Assessment date (Summer)
+  - Herbicide use (Summer)
+  - Herbicide name (Summer)
+  - Weed tolerance (Summer)
+  - Assessment date (Autumn)
+  - Number of grazings (Autumn)
+  - Biomass (Autumn)
+  - Overall preference (Autumn)
+  - Grow again (Autumn)
+  - Best why (Autumn)
+  - Worst why (Autumn)
+- Removed
+  - Enumerator Name (Registration)
+  - Participant gender (Registration)
+  - Livestock production type (Registration)
+  - Experiment edges  (Registration)
+  - Winter survival (Spring)
+  - Herbicide use  (Autumn)
+  - Herbicide date (Autumn)
+  - Herbicide name (Autumn)
+  - Grass cover (Autumn)
+  - Legume cover (Autumn)
+  - Weed cover (Autumn)
+  - Plant height (tricot) (Autumn)
+  - Select the participant (Soil and fertiliser - Establishment year)
+  - Enumerator Name (Soil and fertiliser - Establishment year)
+  - Soil type (Soil and fertiliser - Establishment year)
+  - Soil pH (Soil and fertiliser - Establishment year)
+  - Soil P-AL (Soil and fertiliser - Establishment year)
+  - Soil K-AL (Soil and fertiliser - Establishment year)
+  - Soil Ca-AL (Soil and fertiliser - Establishment year)
+  - Soil Mg-AL (Soil and fertiliser - Establishment year)
+  - Soil organic matter (Soil and fertiliser - Establishment year)
+  - Soil organic class (Soil and fertiliser - Establishment year)
+  - Manure (Soil and fertiliser - Establishment year)
+  - Manure type (Soil and fertiliser - Establishment year)
+  - Manure quantity  (Soil and fertiliser - Establishment year)
+  - Manure date (Soil and fertiliser - Establishment year)
+  - Mineral fertiliser (Soil and fertiliser - Establishment year)
+  - Mineral fertiliser type (Soil and fertiliser - Establishment year)
+  - Mineral fertiliser quantity (Soil and fertiliser - Establishment year)
+  - Mineral fertiliser date (Soil and fertiliser - Establishment year)
+  - Select the participant (Fertiliser - Production Year)
+  - Enumerator Name (Fertiliser - Production Year)
+  - Manure (Fertiliser - Production Year)
+  - Manure type (Fertiliser - Production Year)
+  - Manure quantity  (Fertiliser - Production Year)
+  - Manure date (Fertiliser - Production Year)
+  - Mineral fertiliser (Fertiliser - Production Year)
+  - Mineral fertiliser type (Fertiliser - Production Year)
+  - Mineral fertiliser quantity (Fertiliser - Production Year)
+  - Mineral fertiliser date (Fertiliser - Production Year)
+  - Select the participant (Autumn - Establishment year)
+  - Herbicide use  (Autumn - Establishment year)
+  - Herbicide date (Autumn - Establishment year)
+  - Herbicide name (Autumn - Establishment year)
+  - Grass cover (Autumn - Establishment year)
+  - Legume cover (Autumn - Establishment year)
+  - Weed cover (Autumn - Establishment year)
+  - Plant height (tricot) (Autumn - Establishment year)
+  - Harvested at establishment (Autumn - Establishment year)
+  - Harvesting date (Autumn - Establishment year)
+  - Select the participant (Harvest)
+  - Forage harvesting (Harvest)
+  - Weed cover (Harvest)
+  - Legume cover (Harvest)
+  - Biomass (Harvest)
+  - Overall preference (Harvest)
+  - Best why (Harvest)
+  - Worst why (Harvest)
+  - Overall vs Local (Harvest)
+  - Grow again (Harvest)
+- New moments
+  - Advisor input
+  - Establishment year - summer
+  - Establishment year - autumn
+  - Summer
+- Removed moments
+  - Soil and fertiliser - Establishment year
+  - Fertiliser - Production Year
+  - Autumn - Establishment year
+  - Harvest
+- Calls refused or not sent: 4. They are not listed above; see `sync/forages-onfarm-testing-nordic/log.csv` and run the sync again.
+- To set in ClimMob
+  - Autumn, final flag is 0 in ClimMob, 1 in the protocol: set it in ClimMob
+
 ## v2026-12-16
 
 - Data-driven version. Traits chosen from the trait drivers of tricot-data (data and quarantine), the GloMIP target product profiles and the just enough rule. See `traits.csv`.
