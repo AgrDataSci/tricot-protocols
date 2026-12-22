@@ -55,6 +55,9 @@ fake_server = function(project_cod) {
                                       question_order = seq_along(q)))
   }
   s$calls = character(0)
+  s$profile = list(project_name = "Old name", project_abstract = "Old", project_tags = "AVISA,BMGF",
+                   project_cnty = "FR", project_numobs = "100000", project_label_a = "A",
+                   project_label_b = "B", project_label_c = "C")
   s
 }
 
@@ -90,10 +93,15 @@ fake_client = function(s, project_cod) {
     a = list(...)
     switch(endpoint,
            readQuestions = records(s$lib),
-           readProjects = list(list(project_cod = project_cod,
-                                    owner = list(project_id = "p1", user_name = "bioversity",
-                                                 access_type = 1),
-                                    project_regstatus = 0)),
+           readProjects = list(c(list(project_cod = project_cod,
+                                      owner = list(project_id = "p1", user_name = "bioversity",
+                                                   access_type = 1),
+                                      project_regstatus = 0), s$profile)),
+           readListOfExperimentSide = list(list(plocation_id = 1, plocation_name = "Farm"),
+                                           list(plocation_id = 2, plocation_name = "Market")),
+           readListOfUnitOfAnalysis = list(list(puoa_id = 4, puoa_name = "Genotype")),
+           readListOfObjectives = list(list(pobjective_id = 7,
+                                            pobjective_name = "On-farm verification")),
            readProjectAssessments = {
              f = s$forms[!is.na(s$forms$ass_cod), ]
              lapply(seq_len(nrow(f)), function(i) list(ass_cod = f$ass_cod[i], ass_desc = f$form[i],
@@ -109,7 +117,7 @@ fake_client = function(s, project_cod) {
            stop("fake server has no GET ", endpoint))
   }
   refuse = function(msg) stop("ClimMob returned HTTP 401: ", msg, call. = FALSE)
-  post = function(endpoint, body) {
+  post = function(endpoint, body, as_json = FALSE) {
     s$calls = c(s$calls, endpoint)
     ass = if (is.null(body$ass_cod)) NA else body$ass_cod
     switch(endpoint,
@@ -125,6 +133,19 @@ fake_client = function(s, project_cod) {
         list(question_id = id, question_code = body$question_code)
       },
       addQuestionValues = , updateQuestionCharacteristics = , createCategoryOfQuestions = NULL,
+      updateProject = {
+        if (!is.null(body$project_location) &&
+            (is.null(body$project_unit_of_analysis) || is.null(body$project_objectives))) {
+          refuse("To modify project_location, the parameters are required")
+        }
+        if (!is.null(body$project_objectives) && !isTRUE(as_json)) {
+          refuse("project_objectives should be in list format.")
+        }
+        for (k in setdiff(names(body), c("project_cod", "user_owner", "project_objectives"))) {
+          s$profile[[k]] = as.character(body[[k]])
+        }
+        NULL
+      },
       createAssessment = {
         id = paste0("a", s$next_id); s$next_id = s$next_id + 1
         s$forms = rbind(s$forms, data.frame(ass_cod = id, form = body$ass_desc,
@@ -289,6 +310,29 @@ for (p in c("maize-onfarm-testing", "peachpalm-onfarm-testing", "rice-onfarm-tes
   e2 = changelog_entry(p, code, "fake", plan, applied = TRUE, log = log2)
   check(any(grepl("Calls refused or not sent: 1", e2)), paste(p, "changelog counts a refused call"))
 }
+
+# ---------------------------------------------------------------------------
+# The project profile
+# ---------------------------------------------------------------------------
+
+s = fake_server("cowpea")
+cm = fake_client(s, "cowpea")
+reg = linked[linked$protocol_id == "cowpea-onfarm-testing", ]
+prof = target_profile(reg, reg$version)
+ids = profile_ids(cm, prof)
+check(identical(unlist(ids), c(project_location = "1", project_unit_of_analysis = "4",
+                               project_objectives = "7")),
+      "profile ids are found by name")
+rows = plan_profile(prof, read_projects(cm)[1, ], ids)
+check(all(c("project_abstract", "project_tags", "project_location") %in% rows$field[rows$action == "set"]),
+      "profile plans the fields to set")
+check(grepl("AVISA", rows$target[rows$field == "project_tags"]) &&
+        grepl("cowpea", rows$target[rows$field == "project_tags"]),
+      "keywords set by hand are kept and the protocol's added")
+check(apply_profile(cm, "cowpea", "bioversity", rows) == "done", "profile is applied")
+rows2 = plan_profile(prof, read_projects(cm)[1, ], ids)
+check(all(rows2$action[rows2$field != "project_objectives"] == "keep"),
+      "a second plan of the profile has nothing to set")
 
 if (fails > 0) stop(fails, " tests failed")
 message("All tests passed")

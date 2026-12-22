@@ -86,6 +86,7 @@ message(sum(!grepl("^new:", new_ids)), " new questions have a library id, ",
 # ---------------------------------------------------------------------------
 
 summary = list()
+profile_cache = list()
 for (i in seq_len(nrow(registry))) {
   p = registry$protocol_id[i]
   code = registry$climmob_project_code[i]
@@ -112,7 +113,22 @@ for (i in seq_len(nrow(registry))) {
     plan$questions$action[plan$questions$action == "remove"] = "keep, not in the protocol"
     plan$questions = plan$questions[plan$questions$action != "removed with its moment", ]
   }
-  write.csv(plan_table(plan), file.path(out, "plan.csv"), row.names = FALSE, na = "")
+  # the profile: description, keywords, country, participants, option labels,
+  # experiment site, unit of analysis and objective
+  reg = registry[i, ]
+  prof = target_profile(reg, reg$version)
+  key = reg$use_case
+  if (is.null(profile_cache[[key]])) profile_cache[[key]] = list(ids = profile_ids(cm, prof))
+  prof_rows = plan_profile(prof, pr[1, ], profile_cache[[key]]$ids)
+  table = plan_table(plan)
+  table = rbind(table, data.frame(level = "profile", form = NA, group = NA, position = NA,
+                                  question_id = NA, name = prof_rows$field,
+                                  action = prof_rows$action,
+                                  note = ifelse(prof_rows$action == "set",
+                                                paste0(prof_rows$now, " -> ", prof_rows$target), ""),
+                                  stringsAsFactors = FALSE))
+  write.csv(table, file.path(out, "plan.csv"), row.names = FALSE, na = "")
+  n_profile = sum(prof_rows$action == "set")
   writeLines(changelog_entry(p, code, sync$server, plan, applied = FALSE),
              file.path(out, "changes.md"), useBytes = TRUE)
   n = plan_counts(plan)
@@ -124,7 +140,7 @@ for (i in seq_len(nrow(registry))) {
                   " library questions: rebuild them as new questions, see plan.csv"))
     next
   }
-  if (todo == 0 && !any(plan$groups$action %in% c("create", "remove"))) {
+  if (todo == 0 && n_profile == 0 && !any(plan$groups$action %in% c("create", "remove"))) {
     status("already in step with the protocol")
     next
   }
@@ -132,11 +148,19 @@ for (i in seq_len(nrow(registry))) {
     status(paste0("planned: ", n[["questions_added"]], " to add, ", n[["questions_moved"]],
                   " to move, ", n[["questions_removed"]], " to remove, ",
                   n[["moments_created"]], " moments to create, ", n[["moments_reordered"]],
-                  " to reorder, ", n[["moments_removed"]], " to remove"))
+                  " to reorder, ", n[["moments_removed"]], " to remove, ", n_profile,
+                  " profile fields to set"))
     next
   }
 
   log = apply_plan(cm, code, sync$owner, target, plan, new_ids, user_names)
+  if (n_profile > 0) {
+    log = rbind(log, data.frame(time = format(Sys.time()), step = "updateProject",
+                                target = paste(prof_rows$field[prof_rows$action == "set"],
+                                               collapse = ", "),
+                                result = apply_profile(cm, code, sync$owner, prof_rows),
+                                stringsAsFactors = FALSE))
+  }
   write.csv(log, file.path(out, "log.csv"), row.names = FALSE)
   after = read_live(cm, code, sync$owner)
   check = verify_sync(after, target, new_ids, automatic)

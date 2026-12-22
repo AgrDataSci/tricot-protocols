@@ -91,6 +91,7 @@ data/climmob-alignment.csv     each ClimMob project on the 1000farms server: its
 data/sops-1000farms.csv        ClimMob projects on the 1000farms server, from script/01-get-surveys.R
 data/surveys-sops-1000farms.csv  their questions, which the build reads as the question library
 data/library-1000farms.csv     ids and names of the account's library questions, from script/01-get-surveys.R
+data/climmob-profile.csv       template profile fields by use case, which the sync sets in ClimMob
 data/protocol-authors.csv      crop-team authors of each protocol, listed before the curators
 data/subproject-profiles.csv   guide to the traits each PDFF sub-project switches on, to add by hand after cloning the template
 data/question-wording-fixes.csv  wording fixes for existing ClimMob library questions, to apply once in the library
