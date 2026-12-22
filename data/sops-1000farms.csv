@@ -1,0 +1,68 @@
+project_id,project_code,project_name,coordinator,user_owner,email,keywords,npackages,country,creation_date,registration_status,assessment_status,server
+8afafcdc41c0,bananacon,Banana consumer,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,banana,1000000,FR,2026-12-22,0,0,1000farms
+88e6c0a404ec,bananaoft,Banana on farm,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,banana,10000,FR,2026-12-22,0,0,1000farms
+edd8407f8b52,pmilletoft,Pearl millet on farm,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,pearl millet,10000,FR,2026-12-22,0,0,1000farms
+20c5cf450ef1,barleyoft,Barley on farm,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,barley,10000,FR,2026-12-22,0,0,1000farms
+032bf9cd1ee5,wheatoft,Wheat on farm,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,wheat,10000,FR,2026-12-22,0,0,1000farms
+617069887e13,riceoft,Rice on farm,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,rice,10000,FR,2026-12-22,0,0,1000farms
+0e164db3980f,pmilletcon,Pearl millet consumer,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,pearl millet,1000000,FR,2026-12-22,0,0,1000farms
+fcdf9f338011,barleycon,Barley consumer,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,barley,1000000,FR,2026-12-22,0,0,1000farms
+293ccdc4ddce,wheatcon,Wheat consumer,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,wheat,1000000,FR,2026-12-22,0,0,1000farms
+5b689ae29038,ricecon,Rice consumer,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,rice,1000000,FR,2026-12-22,0,0,1000farms
+564c22f6c547,leafvegcon,Leafy vegetables consumer,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"leafy vegetables,sweetpotato leaves",1000000,FR,2026-12-22,0,0,1000farms
+6303ea8f41be,jackfrucon,Jackfruit consumer,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,jackfruit,1000000,FR,2026-12-22,0,0,1000farms
+d61cfaab4f00,turkbercon,Turkey berry consumer,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,turkey berry,1000000,FR,2026-12-22,0,0,1000farms
+b1a51e9f2618,turkberoft,Turkey berry on farm,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,turkey berry,10000,FR,2026-12-22,0,0,1000farms
+ed839553cfad,bamgnutcon,Bambara groundnut consumer,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,bambara,1000000,FR,2026-12-22,0,0,1000farms
+20b953779deb,bamgnutoft,Bambara groundnut on farm,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,bambara,10000,FR,2026-12-22,0,0,1000farms
+3558922ca35c,jmdishtemp,Jute mallow consumer SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,,400,BJ,2026-12-09,0,0,1000farms
+e24ffdb32337,jmofttemp,Jute mallow OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,,250,BJ,2026-12-09,0,0,1000farms
+92a46d4c5e3a,pumpugdish,Pumpkin consumer SOP Uganda,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,,150,UG,2026-12-09,0,0,1000farms
+e22503b8e113,amaugdish,Leafy amaranth consumer SOP Uganda,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,,150,UG,2026-12-09,0,0,1000farms
+4d8e30ffc277,pumpugtemp,Pumpkin OFT SOP Uganda,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,,250,UG,2026-12-09,0,0,1000farms
+be382a3f9fbb,amaugtemp,Leafy amaranth OFT SOP Uganda,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,,250,UG,2026-12-09,0,0,1000farms
+256d30c6978c,cowdishtp,Cowpea consumer tasting,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"cowpea, Vigna unguiculata, consumer evaluation, tasting, cooking time",50,ZM,2026-12-08,0,0,1000farms
+315a6714860c,cowzmtemp,Cowpea OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"cowpea, Vigna unguiculata, on-farm, variety testing",50,ZM,2026-12-08,0,0,1000farms
+94541770c3fc,sorzmtemp,Sorghum OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"sorghum, Sorghum bicolor, on-farm, variety testing",50,ZM,2026-12-08,0,0,1000farms
+ab1c2bea24ea,amadishtp,Amaranth consumer tasting SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"amaranth, African leafy vegetables, consumer evaluation, tasting",10,KE,2026-12-08,0,0,1000farms
+f8c248bb82da,fmilldisht,Finger millet consumer tasting,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"finger millet, Eleusine coracana, consumer evaluation, tasting, uji",50,KE,2026-12-08,0,0,1000farms
+9fb9b7d23dbe,fmilltemp,Finger millet OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"finger millet, Eleusine coracana, on-farm, variety testing",50,KE,2026-12-08,0,0,1000farms
+53f3cd30fe73,pigdishtp,Pigeon pea consumer tasting ,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"pigeon pea, consumer preference, sensory evaluation, cooking time",40,NG,2026-12-08,0,0,1000farms
+34f69ea2e6ec,fondishtp,Fonio consumer tasting SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"fonio, consumer preference, sensory evaluation, dish tasting",50,NG,2026-12-08,0,0,1000farms
+52b329811163,fongraintp,Fonio consumer grain purchase ,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"fonio, consumer preference, grain purchase, market test",50,NG,2026-12-08,0,0,1000farms
+a14da4392967,pigpeatemp,Pigeon pea OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"pigeon pea, Cajanus cajan, on-farm trial, participatory variety selection",22,NG,2026-12-08,0,0,1000farms
+8b6e7da78622,foniotemp,Fonio OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"fonio, Digitaria exilis, Digitaria iburua, on-farm trial, participatory variety selection",50,NG,2026-12-08,0,0,1000farms
+406e2a64c1e6,chocolate,Training Template Chocolate,Kauê de Sousa,bioversity,k.desousa@cgiar.org,"training,template,workshop",500,FR,2026-12-07,0,0,1000farms
+045647e0faa9,wbdishtemp,Winged bean consumer dish ,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"winged bean, Psophocarpus tetragonolobus, consumer, sensory evaluation, dish tasting",30,IN,2026-12-06,0,0,1000farms
+748402b602a4,wbpodtemp,Winged bean consumer pod ,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"winged bean, Psophocarpus tetragonolobus, consumer, green pods",30,IN,2026-12-06,0,0,1000farms
+fda11c3d29a3,wbeantemp,Winged bean OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"winged bean, Psophocarpus tetragonolobus, tricot, on-farm trial, variety evaluation",50,IN,2026-12-05,0,0,1000farms
+c06736b6e88d,hgrdishtp,Horsegram consumer dish tastin,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"horsegram, Macrotyloma uniflorum, consumer, sensory evaluation, dish tasting",50,IN,2026-12-05,0,0,1000farms
+3bf0e0a3ab5e,hgrgraintp,Horsegram consumer grain purch,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"horsegram, Macrotyloma uniflorum, consumer, grain purchase, market",50,IN,2026-12-05,0,0,1000farms
+2f8a1d134bd0,hgramtemp,Horsegram OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"horsegram, Macrotyloma uniflorum, tricot, on-farm trial, variety evaluation",50,IN,2026-12-05,0,0,1000farms
+95fd13082831,yamconstem,Greater yam consumer SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"greater yam, Dioscorea alata, consumer, sensory evaluation, tasting",50,IN,2026-12-05,0,0,1000farms
+b078a4af962f,yamtemp,Greater yam OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"greater yam, Dioscorea alata, purple yam, tricot, on-farm trial, variety evaluation",50,IN,2026-12-04,0,0,1000farms
+f34dbb8b2831,chickpea,Chickpea Trial Template,Kauê de Sousa,bioversity,k.desousa@cgiar.org,"chickpea,tricot",100000,FR,2026-11-24,0,0,1000farms
+98f2af236efd,ppconstemp,Peach palm consumer tasting SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"peach palm,chontaduro,consumer,tasting,tricot,PDFF",50,CO,2026-11-09,0,0,1000farms
+726892c3b446,chayconstemp,Chayote consumer tasting SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"chayote,cidra papa,consumer,tasting,tricot,PDFF",50,CO,2026-11-09,0,0,1000farms
+32fd2f8def83,ppalmtemp,Peach palm pest management OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"peach palm,chontaduro,tricot,on-farm,pest management,PDFF",15,CO,2026-11-09,0,0,1000farms
+da3e62f2ed24,chayotemp,Chayote OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"chayote,tricot,on-farm,PDFF,template",50,CO,2026-11-09,0,0,1000farms
+52b5796bcd87,amarantemp,Amaranth OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"amaranth, template",1000000,TZ,2026-05-21,0,0,1000farms
+bc409d22e396,foragenort,Forages OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"forage, protocol",100000,NO,2026-03-06,0,0,1000farms
+a66cabc88baa,sweetpotat,Sweetpotato OFVT Breeding,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"sweetpotato,OFVT,CIP",1000000,KE,2026-01-23,0,0,1000farms
+f5844149f175,CoreTemp,CoreSOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"core, saple, template",10,FR,2026-01-10,0,0,1000farms
+69a6adae7d43,riceshort,Rice OFT Seed Systems,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"rice,arroz,CGIAR,BOLD",10000,FR,2025-09-18,0,0,1000farms
+410e0fbd70ae,potatshort,Potato OFT Seed Systems,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"potato,BOLD,CGIAR,papas,papa,irishpotato",1000,FR,2025-09-17,0,0,1000farms
+dcc3e2ed0bf3,maizeshort,Maize OFT Seed Systems,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"BOLD,maiz,maize,CGIAR",1000,FR,2025-09-17,0,0,1000farms
+d19a62377aff,beanshort,Common bean OFT Seed Systems,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"bean,commonbean,BOLD,CGIAR,frijol",1000,FR,2025-09-17,0,0,1000farms
+85ef57a52098,potato,Potato OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"potato,CIP,CGIAR,template",20000,RW,2024-05-07,0,0,1000farms
+637d58764f64,foragetemp,Forages Tropics OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"template,forages,grass,CGIAR,EthiopiaGrass,LaosForage",20000,ET,2024-05-04,0,0,1000farms
+a78584c167d3,pigeonpea,Pigeonpea OFT,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"pigeonpea,dryland,east-africa",5000,TZ,2023-11-21,0,0,1000farms
+ad976fd8cf24,casstempWA,Cassava West Africa SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"westafrica,template,cassava,CGIAR",3000,NG,2023-11-06,0,0,1000farms
+a2ac0849d992,training,Training SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"exercise,training,template,1000FARMS-course",500,FR,2023-08-29,0,0,1000farms
+9b73106290e7,cassavtemp,Cassava OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"cassava,template,1000FARMS",2000,NG,2023-04-25,0,0,1000farms
+6e2b2e996b89,millet,Millet OFT SOP,Kauê de Sousa,bioversity,k.desousa@cgiar.org,"AVISA,1000FARMS,BMGF,millet",20000,TZ,2022-03-18,0,0,1000farms
+55771dd30996,cowpea,Cowpea OFT SOP,Kauê de Sousa,bioversity,k.desousa@cgiar.org,"AVISA,1000FARMS,cowpea,BMGF,template,CGIAR",20000,NG,2022-03-18,0,0,1000farms
+04e61b990d60,sorghum,Sorghum OFT SOP,Kauê de Sousa,bioversity,k.desousa@cgiar.org,"sorghum,AVISA,BMGF,1000FARMS",20000,TZ,2022-03-18,0,0,1000farms
+2e3d2143ca57,groundnut,Groundnut OFT SOP,Kauê de Sousa,bioversity,k.desousa@cgiar.org,"template,1000FARMS,AVISA,BMGF,groundnut",20000,TZ,2022-03-18,0,0,1000farms
+46691f3f5c41,beantempl,Common bean SOP,Kauê de Sousa,bioversity,k.desousa@cgiar.org,"AVISA,Africa,bean,1000FARMS,BMGF",200000,TZ,2022-02-05,0,0,1000farms
+74981965f02a,maizetempl,Maize OFT SOP,Kauê de Sousa,bioversity,k.desousa@cgiar.org,"AVISA,1000FARMS,maize,BMGF",20000,KE,2022-02-02,0,0,1000farms

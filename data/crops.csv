@@ -1,29 +1,65 @@
 crop,aliases,scientific_name,crop_group,protocol_id
-maize,corn,Zea mays,cereals,maize-variety-testing
-rice,,Oryza sativa,cereals,rice-seed-systems
-wheat,,Triticum aestivum,cereals,
-barley,,Hordeum vulgare,cereals,
-sorghum,,Sorghum bicolor,small-grains,sorghum-variety-testing
-finger millet,millet,Eleusine coracana,small-grains,millet-variety-testing
-pearl millet,millet,Cenchrus americanus,small-grains,millet-variety-testing
-fonio,,Digitaria exilis,small-grains,
-teff,tef,Eragrostis tef,small-grains,
-common bean,bean,Phaseolus vulgaris,legumes,bean-variety-testing
-tepary bean,,Phaseolus acutifolius,legumes,
-cowpea,,Vigna unguiculata,legumes,cowpea-variety-testing
-groundnut,peanut,Arachis hypogaea,legumes,groundnut-variety-testing
-pigeonpea,pigeon pea,Cajanus cajan,legumes,pigeonpea-variety-testing
-bambara groundnut,,Vigna subterranea,legumes,
-chickpea,,Cicer arietinum,legumes,
-soybean,soya,Glycine max,legumes,
-cassava,,Manihot esculenta,rtb,cassava-variety-testing
-potato,,Solanum tuberosum,rtb,potato-variety-testing
-sweet potato,sweetpotato,Ipomoea batatas,rtb,sweetpotato-breeding
-yam,,Dioscorea spp.,rtb,
-banana,plantain,Musa spp.,rtb,
+African eggplant,africaneggplant,Solanum aethiopicum,fruit-vegetables,
+African nightshade,africannightshade,Solanum scabrum,leafy-vegetables,
+leafy amaranth,amaranth,Amaranthus spp.,leafy-vegetables,amaranth-onfarm-testing
+Bambara groundnut,bambaragroundnut,Vigna subterranea,legumes,bambaragroundnut-onfarm-testing
+banana,plantain,Musa spp.,rtb,banana-onfarm-testing
+barley,,Hordeum vulgare,cereals,barley-onfarm-testing
+barnyard millet,barnyardmillet,Echinochloa frumentacea,small-grains,
+beetroot,,Beta vulgaris,root-bulb-vegetables,
+black cumin,blackcumin,Nigella sativa,oilseeds-spices,
+black gram,blackgram,Vigna mungo,legumes,
+bread wheat,breadwheat,Triticum aestivum,cereals,wheat-onfarm-testing
+cabbage,,Brassica oleracea,leafy-vegetables,
+carrot,,Daucus carota,root-bulb-vegetables,
+cassava,,Manihot esculenta,rtb,cassava-onfarm-testing
+chayote,,Sechium edule,fruit-vegetables,chayote-onfarm-testing
+chickpea,,Cicer arietinum,legumes,chickpea-onfarm-testing
+chili pepper,chilipepper,Capsicum spp.,fruit-vegetables,
+common bean,bean; commonbean,Phaseolus vulgaris,legumes,bean-onfarm-testing
+cowpea,,Vigna unguiculata,legumes,cowpea-onfarm-testing
+durum wheat,durumwheat,Triticum turgidum subsp. durum,cereals,wheat-onfarm-testing
+faba bean,fababean,Vicia faba,legumes,fababean-onfarm-testing
+field pea,fieldpea,Pisum sativum,legumes,
+finger millet,millet; fingermillet,Eleusine coracana,small-grains,fingermillet-onfarm-testing
+fonio,,Digitaria exilis,small-grains,fonio-onfarm-testing
+forages,forage grasses; forage legumes,,forages,
+foxtail millet,foxtailmillet,Setaria italica,small-grains,
+groundnut,peanut,Arachis hypogaea,legumes,groundnut-onfarm-testing
+horse gram,horsegram,Macrotyloma uniflorum,legumes,horsegram-onfarm-testing
+jackfruit,,Artocarpus heterophyllus,tree-crops,jackfruit-onfarm-testing
+jute mallow,jutemallow,Corchorus olitorius,leafy-vegetables,jutemallow-onfarm-testing
+kodo millet,kodomillet,Paspalum scrobiculatum,small-grains,
+lablab,,Lablab purpureus,legumes,
+lentil,,Lens culinaris,legumes,lentil-onfarm-testing
+little millet,littlemillet,Panicum sumatrense,small-grains,
+maize,corn,Zea mays,cereals,maize-onfarm-testing
+moth bean,mothbean,Vigna aconitifolia,legumes,
+mung bean,mungbean,Vigna radiata,legumes,
+mustard,,Brassica juncea,oilseeds-spices,
+noug,,Guizotia abyssinica,oilseeds-spices,
+oat,,Avena sativa,cereals,
+okra,,Abelmoschus esculentus,fruit-vegetables,
+onion,,Allium cepa,root-bulb-vegetables,
+peach palm,peachpalm,Bactris gasipaes,tree-crops,peachpalm-onfarm-testing
+pearl millet,millet; pearlmillet,Cenchrus americanus,small-grains,pearlmillet-onfarm-testing
+pigeonpea,pigeon pea,Cajanus cajan,legumes,pigeonpea-onfarm-testing
+plantain,,Musa spp.,rtb,banana-onfarm-testing
+potato,,Solanum tuberosum,rtb,potato-onfarm-testing
+pumpkin,,Cucurbita spp.,fruit-vegetables,pumpkin-onfarm-testing
+rice,,Oryza sativa,cereals,rice-onfarm-testing
+rice bean,ricebean,Vigna umbellata,legumes,
+sesame,,Sesamum indicum,oilseeds-spices,
+sorghum,,Sorghum bicolor,small-grains,sorghum-onfarm-testing
+soybean,soya,Glycine max,legumes,soybean-onfarm-testing
+spider plant,spiderplant,Gynandropsis gynandra,leafy-vegetables,
+sweet pepper,sweetpepper,Capsicum annuum,fruit-vegetables,
+sweet potato,sweetpotato,Ipomoea batatas,rtb,sweetpotato-onfarm-testing
 taro,cocoyam,Colocasia esculenta,rtb,
-leafy amaranth,amaranth,Amaranthus spp.,leafy-vegetables,amaranth-variety-testing
-jute mallow,,Corchorus olitorius,leafy-vegetables,
-african nightshade,,Solanum spp.,leafy-vegetables,
-spider plant,,Gynandropsis gynandra,leafy-vegetables,
-forages,"forage grasses, forage legumes",,forages,forages-variety-testing-tropics
+teff,tef,Eragrostis tef,small-grains,
+tepary bean,teparybean,Phaseolus acutifolius,legumes,
+tomato,,Solanum lycopersicum,fruit-vegetables,
+turkey berry,turkeyberry,Solanum torvum,fruit-vegetables,turkeyberry-onfarm-testing
+velvet bean,velvetbean,Mucuna pruriens,legumes,
+winged bean,wingedbean,Psophocarpus tetragonolobus,legumes,wingedbean-onfarm-testing
+yam,,Dioscorea spp.,rtb,yam-onfarm-testing

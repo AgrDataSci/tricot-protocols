@@ -1,0 +1,10 @@
+trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft,co_id
+overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop,,,False,
+flowering,Flowering,phenology,required,agreed with the crop team at the Colombia workshop,crop team,,,True,
+stem_color,Stem and leaf colour,architecture,required,agreed with the crop team at the Colombia workshop,crop team,,,True,
+fruit_health,Fruit health,other,required,agreed with the crop team at the Colombia workshop,crop team,,,True,
+yield_rank,Bunch weight,yield,required,agreed with the crop team at the Colombia workshop,crop team,,,True,
+fruit_size,Fruit size,appearance,required,agreed with the crop team at the Colombia workshop,crop team,,,True,
+harvest_period,Length of the harvest period,other,required,agreed with the crop team at the Colombia workshop,crop team,,,True,
+overall_performance_vs_local,Overall vs Local,overall,drop,"the palms are already on the farm; the trial tests practices, so use again and the comparison with the usual practice take their place",crop team,,,False,
+grow_again,Grow again,grow_again,drop,"the palms are already on the farm; the trial tests practices, so use again and the comparison with the usual practice take their place",crop team,,,False,

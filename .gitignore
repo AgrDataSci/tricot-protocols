@@ -24,9 +24,18 @@
 
 # ClimMob API key
 token/api-key.txt
+
+# run outputs of script/03-push-template-to-climmob.R (forms and templates are versioned)
+deployments/*/plan.csv
+deployments/*/log.csv
+deployments/*/log-dry-run.csv
 *.png
 *.zip
 
 
 # SOP figures used by script/render-sop.rmd
 !data/img/*.png
+
+# Figures of docs/
+!docs/figures/*.png
+probe/

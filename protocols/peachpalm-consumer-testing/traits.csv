@@ -1,0 +1,13 @@
+trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft,co_id
+overall_performance,Overall preference,overall,obligatory,"overall acceptability, obligatory in every tricot protocol",consumer tests,,,,
+taste,Taste,consumption,optional,not in the list agreed with the crop team,consumer tests,,,,
+intention_to_buy,Intention to buy,marketability,optional,not in the list agreed with the crop team,consumer tests,,,,
+texture,Texture,consumption,optional,not in the list agreed with the crop team,consumer tests,,,,
+appearance,Appearance,appearance,optional,colour drove acceptability weakly in tricot-data,consumer tests,,,,
+color_cooked,Color cooked,consumption,optional,colour drove acceptability weakly in tricot-data,consumer tests,,,,
+aroma,Aroma (smell),consumption,optional,asked in the project drafts; no consumer data yet,consumer tests,,,,
+flouriness,Flouriness,consumption,required,agreed with the crop team,crop team,,,1.000,
+oiliness,Oiliness,consumption,required,agreed with the crop team,crop team,,,1.000,
+fibrousness,Fibrousness,consumption,required,agreed with the crop team,crop team,,,1.000,
+skin_color,Skin color,consumption,required,agreed with the crop team,crop team,,,1.000,
+sweetness,Sweetness,consumption,required,agreed with the crop team,crop team,,,1.000,

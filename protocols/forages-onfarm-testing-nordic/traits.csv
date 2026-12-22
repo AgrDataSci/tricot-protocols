@@ -1,0 +1,10 @@
+trait,label,family,decision,reason,evidence_level,tpp_share,tpp_traits,in_draft,co_id
+overall_performance,Overall preference,overall,obligatory,obligatory in every tricot protocol,crop,,,False,
+grow_again,Grow again,grow_again,obligatory,obligatory in every tricot protocol,crop,,,False,
+establishment_speed,Establishment speed,establishment,required,agreed with the INNOFORAGE team for Nordic conditions,crop team,,,True,
+suitability_soil,Adaptation to soil,consumption,required,agreed with the INNOFORAGE team for Nordic conditions,crop team,,,True,
+biomass_yield,Biomass,biomass,required,agreed with the INNOFORAGE team for Nordic conditions,crop team,,,True,
+weed_tolerance,Weed tolerance,biotic,required,agreed with the INNOFORAGE team for Nordic conditions,crop team,,,True,
+frost_tolerance,Frost tolerance,abiotic,required,agreed with the INNOFORAGE team for Nordic conditions,crop team,,,True,
+regrowth,Spring regrowth,biomass,required,agreed with the INNOFORAGE team for Nordic conditions,crop team,,,True,
+overall_performance_vs_local,Overall vs Local,overall,drop,left out to keep the Nordic forms the simplest of all,crop team,,,False,
