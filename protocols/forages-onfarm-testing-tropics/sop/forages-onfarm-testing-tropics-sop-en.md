@@ -48,7 +48,7 @@ Sub-plot size follows the product management team of the crop and is recorded in
 | Harvest 1 | At the first harvest |
 | Harvest 2 | At the second harvest, with regrowth. Further harvests, where planned, repeat this moment (copy it in ClimMob) |
 | End of season | Once, after the last harvest |
-| Harvest - Technician (optional) | Optional. For breeding and seed system goals that need measured data: plant population, row layout and weighed yield, by a technician at harvest |
+| Harvest - Technician (optional) | Optional. A technician weighs the biomass of each option at harvest |
 | Socio-economic | At or after registration, before the final analysis |
 
 ## Survey components
@@ -137,14 +137,8 @@ Table 6. Harvest - Technician (optional) questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
-| 1 | Plant population | What is the number of plants in | question |  | 1762 |
-| 2 | Number of rows | How many rows did you plant for each variety? | question |  | 2783 |
-| 3 | Row length | What is the distance between the two most extreme plants in each row? | question |  | 2806 |
-| 4 | Row length unit | Please select the unit of measure (If Applicable) | question |  | 2807 |
-| 5 | Row distance | How much space did you leave between rows? (If Applicable) | question |  | 2395 |
-| 6 | Row distance unit | Please select the unit of measure (If Applicable) | question |  | 2396 |
-| 7 | Yield (quantitative) | The yield of | question |  | 1589 |
-| 8 | Yield quantitative unit | What was the unit of measure for yield? | question |  | 2399 |
+| 1 | Yield (quantitative) | The yield of | question |  | 1589 |
+| 2 | Yield quantitative unit | What was the unit of measure for yield? | question |  | 2399 |
 
 ### Socio-economic
 
