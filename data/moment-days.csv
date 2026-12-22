@@ -1,0 +1,27 @@
+protocol_id,moment,ass_days,note
+,Baseline,0,At registration
+,Nursery,7,Before transplanting
+,Establishment,21,Two to four weeks after planting
+,Vegetative,60,Mid-season
+,Flowering,60,At flowering
+,Shooting,240,Banana: when the bunch emerges
+,Harvest,120,At harvest
+,Harvest 1,60,First cut or picking
+,Harvest 2,90,Second cut or picking
+,Harvest - Technician,120,With the harvest
+,End of season,150,After the last harvest
+,End of harvest period,180,After the last harvest
+,End of cycle,150,At the end of the crop cycle
+,Post-harvest,150,After storing cooking or selling the produce
+,Socio-economic,30,At or after registration
+,Advisor input,0,With registration
+,Cooked dish,0,Same sitting as registration
+,Raw grain,0,Same sitting as registration
+,Raw fruit,0,Same sitting as registration
+,Closing,0,Same sitting as registration
+,Establishment year - summer,90,Nordic forages
+,Establishment year - autumn,150,Nordic forages
+,Winter,240,Nordic forages
+,Spring,300,Nordic forages
+,Summer,365,Nordic forages
+,Autumn,450,Nordic forages

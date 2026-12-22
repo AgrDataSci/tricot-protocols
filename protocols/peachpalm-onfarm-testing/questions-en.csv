@@ -21,7 +21,7 @@ Harvest,2,5495,Fruit health,ranked trait,"Which option has the healthiest fruit 
 Harvest,3,5497,Bunch weight,ranked trait,Which option has the heaviest bunches?; Which option has the lightest bunches?,
 Harvest,4,1618,Fruit size,ranked trait,Which option has the biggest fruits?; Which option has the smallest  fruits?,
 Harvest - Technician (optional),1,1542,Harvesting date,question,On which day did you harvest the plot?,
-Harvest - Technician (optional),2,new,Weight of 10 fruits,question,"Weigh 10 fruits of each option, in grams",
+Harvest - Technician (optional),2,new,Weight of 10 fruits,decimal per option,"Weigh 10 fruits of each option, in grams",
 End of harvest period,1,1606,Plot loss,question,"Did you lose any of your trial plots? If yes, which one?",
 End of harvest period,1,2398,Plot loss reason,question,What was the reason for you losing your plot(s)?,
 End of harvest period,2,1740,Irrigation,question,Did you use an irrigation system on your tricot trial?,

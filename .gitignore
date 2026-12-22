@@ -25,8 +25,8 @@
 # ClimMob API key
 token/api-key.txt
 
-# run outputs of script/03-push-template-to-climmob.R (forms and templates are versioned)
-push/
+# plans and logs of script/03-sync-templates.R (changelogs and templates are versioned)
+sync/
 *.png
 *.zip
 

@@ -1,6 +1,6 @@
 # Helpers to talk to the ClimMob API and to build ClimMob forms
 #
-# Used by script/02-export-templates.R, script/03-push-template-to-climmob.R
+# Used by script/02-export-templates.R, script/03-sync-templates.R
 # and script/07-probe-form-editing.R. Three parts
 #   1. a small API client (GET retries, POST never retries, key never printed)
 #   2. helpers for question texts
@@ -258,22 +258,6 @@ match_questions = function(cm, questions, lib, owner) {
     res
   })
   do.call(rbind, rows)
-}
-
-# Personal data the platform should mark as confidential (PII). ClimMob's API
-# cannot set question_sensitive or question_anonymity, so the plan flags them
-# for curation in the platform
-pii_pattern = paste0("\\b(names?|father|husband|mother|wife|spouse|phone|mobile|",
-                     "telephone|e ?mail|address|gps|geopoint|coordinates?|",
-                     "national id|id number|aadhaar|signature)\\b")
-
-pii_flag = function(plan, lib) {
-  txt = norm_text(paste(plan$code, plan$text))
-  looks = grepl(pii_pattern, txt, perl = TRUE) | plan$dtype == 4
-  marked = lib$question_sensitive[match(plan$question_id, lib$question_id)] %in% "1"
-  plan$pii = ifelse(marked, "marked in library",
-                    ifelse(looks, "mark as confidential in ClimMob", ""))
-  plan
 }
 
 # a question_code not taken in the library
