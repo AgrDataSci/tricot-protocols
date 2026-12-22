@@ -4,6 +4,7 @@
 
 Template `yamtemp` on server `1000farms`, synced with this protocol by `script/02-sync-templates.R`.
 
+- Correction: this run could not read the registration form, so the registration questions listed under Added were not added, and the old registration groups were not removed. The next sync records the registration.
 - Moments created: 5. Reordered: 1. Removed: 2.
 - Questions added: 60 (8 new in the library). Moved: 3. Removed: 42.
 - Added

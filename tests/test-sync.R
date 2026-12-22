@@ -100,7 +100,8 @@ fake_client = function(s, project_cod) {
                                                       ass_days = f$ass_days[i],
                                                       ass_final = f$ass_final[i]))
            },
-           readProjectRegistry = form_rows(NA),
+           # as ClimMob does, the registration comes wrapped
+           readProjectRegistry = list(data = form_rows(NA), finalCloseQst = TRUE),
            readProjectAssessmentStructure = form_rows(a$ass_cod),
            readQuestionValues = list(),
            readCategoriesOfQuestions = list(list(qstgroups_id = "1",
@@ -278,8 +279,15 @@ for (p in c("maize-onfarm-testing", "peachpalm-onfarm-testing", "rice-onfarm-tes
   n = plan_counts(again)
   check(sum(n) == 0 && !any(again$groups$action != "keep"), paste(p, "a second run plans nothing"))
 
-  entry = changelog_entry(p, code, "fake", plan, applied = TRUE)
-  check(grepl("^## ClimMob template", entry[1]), paste(p, "changelog entry"))
+  entry = changelog_entry(p, code, "fake", plan, applied = TRUE, log = log)
+  check(grepl("^## ClimMob template", entry[1]) && !any(grepl("refused", entry)),
+        paste(p, "changelog entry"))
+  # a refused add is not listed as added
+  log2 = log
+  first = which(log2$step == "add")[1]
+  log2$result[first] = "refused: test"
+  e2 = changelog_entry(p, code, "fake", plan, applied = TRUE, log = log2)
+  check(any(grepl("Calls refused or not sent: 1", e2)), paste(p, "changelog counts a refused call"))
 }
 
 if (fails > 0) stop(fails, " tests failed")

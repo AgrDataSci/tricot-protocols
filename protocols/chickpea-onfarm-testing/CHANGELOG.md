@@ -4,6 +4,7 @@
 
 Template `chickpea` on server `1000farms`, synced with this protocol by `script/02-sync-templates.R`.
 
+- Correction: this run could not read the registration form, so the registration questions listed under Added were not added, and the old registration groups were not removed. The next sync records the registration.
 - Moments created: 5. Reordered: 0. Removed: 2.
 - Questions added: 55 (6 new in the library). Moved: 0. Removed: 23.
 - Added

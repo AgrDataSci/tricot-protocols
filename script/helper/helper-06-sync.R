@@ -117,6 +117,9 @@ read_live_form = function(cm, project_cod, owner, ass_cod = NA) {
     cm$get("readProjectAssessmentStructure", project_cod = project_cod,
            user_owner = owner, ass_cod = ass_cod)
   }
+  # the registration comes wrapped as {"data": [...], "finalCloseQst": ...}
+  # (ReadProjectRegistryView in the ClimMob source); the moments come bare
+  if (is.list(res) && !is.null(res$data)) res = res$data
   x = cm_records(res, live_fields)
   x$question_id[!is.na(x$question_id) & !nzchar(x$question_id)] = NA
   req = if (is.na(ass_cod)) x$question_reqinreg else x$question_reqinasses
@@ -628,9 +631,39 @@ verify_sync = function(live, target, new_ids, automatic = character(0)) {
   do.call(rbind, out)
 }
 
-# a changelog entry in Markdown
+# The plan reduced to what the live run did, from its log: an action whose
+# call was refused or not sent becomes "not applied"
+applied_plan = function(plan, log) {
+  done = function(step) log$target[log$step %in% step & grepl("^done", log$result)]
+  q = plan$questions
+  f = plan$forms
+  qkey = paste(q$form, q$question_name)
+  ok = (q$action %in% c("add", "create") & qkey %in% done("add")) |
+    (q$action == "remove" & qkey %in% done("remove")) |
+    (q$action == "removed with its moment" & q$form %in% done("deleteProjectAssessment")) |
+    (q$action == "move" & q$form %in% done("order")) |
+    !q$action %in% c("add", "create", "remove", "removed with its moment", "move")
+  q$action[!ok] = "not applied"
+  fok = (f$action == "create" & f$form %in% done("createAssessment")) |
+    (f$action == "remove" & f$form %in% done("deleteProjectAssessment")) |
+    (f$action == "set order" & paste(f$form, "order", f$ass_days) %in%
+       done("updateProjectAssessment")) |
+    f$action == "keep"
+  f$action[!fok] = "not applied"
+  plan$questions = q
+  plan$forms = f
+  plan
+}
+
+# a changelog entry in Markdown. With the log of a live run, it records only
+# what ClimMob accepted
 changelog_entry = function(protocol_id, project_cod, server, plan, applied = FALSE,
-                           date = format(Sys.Date())) {
+                           date = format(Sys.time(), "%Y-%m-%d %H:%M"), log = NULL) {
+  refused = 0
+  if (!is.null(log)) {
+    refused = sum(!grepl("^done|^dry run", log$result))
+    plan = applied_plan(plan, log)
+  }
   q = plan$questions
   f = plan$forms
   list_of = function(x) if (length(x)) paste0("  - ", x) else "  - none"
@@ -652,13 +685,15 @@ changelog_entry = function(protocol_id, project_cod, server, plan, applied = FAL
       q$action %in% c("remove", "removed with its moment")])),
     if (any(f$action == "create")) c("- New moments", list_of(f$form[f$action == "create"])),
     if (any(f$action == "remove")) c("- Removed moments", list_of(f$form[f$action == "remove"])),
+    if (refused > 0) paste0("- Calls refused or not sent: ", refused, ". They are not listed ",
+                            "above; see `sync/", protocol_id, "/log.csv` and run the sync again."),
     if (any(nzchar(f$note) & f$action %in% c("keep", "set order"))) c("- To set in ClimMob",
       list_of(paste0(f$form, ", ", f$note)[nzchar(f$note) & f$action %in% c("keep", "set order")])),
     "")
 }
 
 # adds an entry under the title of protocols/<id>/CHANGELOG.md, replacing an
-# entry of the same day
+# entry with the same heading (same day and minute)
 append_changelog = function(protocol_id, entry) {
   file = file.path("protocols", protocol_id, "CHANGELOG.md")
   old = if (file.exists(file)) readLines(file, encoding = "UTF-8") else "# Changelog"

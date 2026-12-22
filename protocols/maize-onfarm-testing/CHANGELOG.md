@@ -4,6 +4,7 @@
 
 Template `maizetempl` on server `1000farms`, synced with this protocol by `script/02-sync-templates.R`.
 
+- Correction: this run could not read the registration form, so the registration questions listed under Added were not added, and the old registration groups were not removed. The next sync records the registration.
 - Moments created: 3. Reordered: 3. Removed: 4.
 - Questions added: 46 (7 new in the library). Moved: 9. Removed: 86.
 - Added

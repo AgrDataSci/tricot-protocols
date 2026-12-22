@@ -4,6 +4,7 @@
 
 Template `cowpea` on server `1000farms`, synced with this protocol by `script/02-sync-templates.R`.
 
+- Correction: this run could not read the registration form, so the registration questions listed under Added were not added, and the old registration groups were not removed. The next sync records the registration.
 - Moments created: 3. Reordered: 2. Removed: 3.
 - Questions added: 44 (7 new in the library). Moved: 13. Removed: 84.
 - Added
