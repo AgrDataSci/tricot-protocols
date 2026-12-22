@@ -71,10 +71,12 @@ protocols.csv                  registry, one row per protocol, the single source
 protocols/<protocol_id>/
   README.md                    protocol card with status, ClimMob template, DOI and languages
   traits.csv                   every trait considered, its decision (obligatory, core, required, optional, folded, drop) and why
-  template-changes.md          what to change in the ClimMob template
+  template-changes.md          the ranked traits and questions that change against the ClimMob template
+  template.csv                 the ClimMob template as it is, from script/02-export-templates.R
+  xlsform/                     ODK forms made from template.csv by script/06-template-to-xlsform.R
   drafts/                      project drafts that fed the protocol, when there are any
   protocol-metadata.xlsx       metadata, crop, authors, funders and plot size
-  CHANGELOG.md                 changes between Zenodo versions
+  CHANGELOG.md                 changes between Zenodo versions, and each sync of the ClimMob template
   questions-<lang>.csv         questions of the protocol by data collection moment and section (generated)
   sop/                         SOPs, <protocol_id>-sop-<lang>.md to read and review, and the same as .docx
   logs/<version>/              ClimMob survey, clean question list and session info of each render
@@ -83,11 +85,13 @@ data/tpp/                      GloMIP target product profile traits mapped to tr
 data/trait-questions.csv       ClimMob question for each harmonised trait name
 data/socioeconomic-questions.csv  socio-economic questions asked in every protocol, and why
 data/climmob-alignment.csv     each ClimMob project on the 1000farms server: its protocol, what to do with it, and the ranked traits to add or remove
-data/sops-1000farms.csv        ClimMob projects on the 1000farms server, from script/helper/01-get-surveys-from-sops.R
+data/sops-1000farms.csv        ClimMob projects on the 1000farms server, from script/01-get-surveys.R
 data/surveys-sops-1000farms.csv  their questions, which the build reads as the question library
 data/protocol-authors.csv      crop-team authors of each protocol, listed before the curators
 data/subproject-profiles.csv   guide to the traits each PDFF sub-project switches on, to add by hand after cloning the template
 data/question-wording-fixes.csv  wording fixes for existing ClimMob library questions, to apply once in the library
+data/climmob-new-questions.csv library ids of the questions the sync created, written by script/03-sync-templates.R
+tests/test-sync.R              tests of the sync against a fake ClimMob server, no API key needed
 data/                          text and figures shared by every SOP
   crops.csv                    crops, aliases, scientific names, crop group and own protocol
   crop-groups.csv              crop groups and their default protocol
@@ -174,7 +178,7 @@ Status moves from `draft` (questions built from the evidence, ClimMob template t
 
 Every protocol is a standalone Zenodo record with its own DOI, holding the SOP in all its languages. The repository itself is the collection record, [10.5281/zenodo.18428279](https://doi.org/10.5281/zenodo.18428279). The two are linked both ways.
 
-1. Fill `protocol-metadata.xlsx` and render the SOP with `script/01-render-protocols.R`. Review the docx files, then convert them to pdf with `script/02-render-pdf.R`, which needs [LibreOffice](https://www.libreoffice.org).
+1. Fill `protocol-metadata.xlsx` and render the SOP with `script/04-render-protocols.R`. Review the docx files, then convert them to pdf with `script/05-render-pdf.R`, which needs [LibreOffice](https://www.libreoffice.org).
 2. Run `script/helper/helper-03-parse-protocol-metadata-as-json.R` to write `zenodo-metadata.json`. It adds `IsPartOf` the collection.
 3. Upload the PDFs as a new record, or a new version of the existing record, using that metadata.
 4. Add the concept DOI (all versions) to `protocols.csv` and set the status to `published`.
@@ -182,29 +186,45 @@ Every protocol is a standalone Zenodo record with its own DOI, holding the SOP i
 
 Always cite the concept DOI, never a version DOI.
 
+## Scripts
+
+The scripts in `script/` are numbered in the order of the work. All read the ClimMob API key from the `CLIMMOB_API_KEY` environment variable.
+
+| Script | What it does | Writes to ClimMob |
+|---|---|---|
+| `01-get-surveys.R` | Lists the ClimMob projects and their questions into `data/sops-1000farms.csv` and `data/surveys-sops-1000farms.csv` | No |
+| `02-export-templates.R` | Writes `template.csv` for every protocol linked to a ClimMob template | No |
+| `03-sync-templates.R` | Syncs each ClimMob template with its protocol. Its dry run writes the plan and the changelog entry, its live run creates the new questions and applies the plan | Yes, after a dry run |
+| `04-render-protocols.R` | Renders the question files and SOPs from ClimMob | No |
+| `05-render-pdf.R` | Converts the rendered SOPs to pdf | No |
+| `06-template-to-xlsform.R` | Turns a protocol's `template.csv` into ODK XLSForms, one per form, for teams that do not use ClimMob | No |
+| `07-probe-form-editing.R` | Tests removing and reordering questions in one project, then restores it | Yes, after a dry run |
+
+`script/helper/` holds the functions they share.
+
 ## Adding a protocol
 
 1. Ask the maintainers to add the protocol. Draft protocols are generated from the trait evidence, which stays private until it is published, and the build writes the folder, `traits.csv`, `questions-en.csv` and the English SOP.
-2. Create the project in the ClimMob platform (the API cannot create projects), then fill its forms from `questions-en.csv` by hand or with `script/03-push-template-to-climmob.R`, one ClimMob section per `section`, named by its number only, so each becomes one screen in ODK Collect in every language.
-3. Add the template code to `protocols.csv`, then render from ClimMob with `script/01-render-protocols.R`.
+2. Create the project in the ClimMob platform (the API cannot create projects), and add its code to `protocols.csv`. `script/03-sync-templates.R` then fills its forms from `questions-en.csv`, one ClimMob group per `section`, named by its number only, so each becomes one screen in ODK Collect in every language.
+3. Render from ClimMob with `script/04-render-protocols.R`.
 4. Follow the steps under Publishing on Zenodo.
 
 ## Template CSV
 
 Each protocol linked to a ClimMob template gets a `template.csv` that describes that template in one file, one row per question in form order. The columns give the form (registration or a data collection moment, with its days after registration), the group, the ClimMob library question (id and code), its type, texts, ranking or comparison statements, flags and options. Options read `code=label | code=label`, with ` [other]` or ` [na]` after a label to mark it. The full column list is in `script/helper/helper-05-template-csv.R`.
 
-- `script/00-export-templates.R` writes `protocols/<protocol_id>/template.csv` for every protocol from its ClimMob template. It only reads from ClimMob. Never edit these files by hand.
-- `script/03-push-template-to-climmob.R` builds a ClimMob project from a template CSV. It reuses library questions by `question_id`, then by code and type, then by text, type and options, creates the missing questions, and adds the groups, data collection moments and questions to the project.
-- `script/04-convert-xlsform-to-template.R` turns ODK XLSForms into a template CSV, for deployments that start from ODK forms.
+- `script/02-export-templates.R` writes `protocols/<protocol_id>/template.csv` for every protocol from its ClimMob template. It only reads from ClimMob. Never edit these files by hand.
+- `script/06-template-to-xlsform.R` turns a protocol's `template.csv` into ODK XLSForms, one per form, in `protocols/<protocol_id>/xlsform/`. Each ClimMob group becomes one screen, and each ranking a best and a worst choice among options A, B and C. They load in ODK Collect, KoboToolbox or FormShare.
 
-### Building a ClimMob project
+## Syncing with ClimMob
 
-1. Copy a protocol's `template.csv` to `deployments/<deployment>/template.csv`, or convert the deployment's XLSForms with `script/04-convert-xlsform-to-template.R`. Keep the source forms in `deployments/<deployment>/forms/`.
-2. Edit the CSV. Set `question_id` to reuse a library question as it is.
-3. Create the project in ClimMob with the code set in the push script. The API cannot create projects (see below).
-4. Set the `CLIMMOB_API_KEY` environment variable, for example in `.Renviron`.
-5. Run the push script with `dry_run = TRUE` and review `plan.csv`, which lists each question as matched or new and flags personal data questions.
-6. Run it with `dry_run = FALSE`, then curate the project in ClimMob. Question order, translations, confidential flags (PII) and wording are done in the platform.
+The protocols are the source of truth and the ClimMob templates follow them. [docs/climmob-sync.md](docs/climmob-sync.md) describes the workflow in full.
+
+1. Pull what ClimMob holds with `script/01-get-surveys.R` and `script/02-export-templates.R`.
+2. Rebuild the protocols (maintainers), so `questions-en.csv` reads the newest library.
+3. Run `script/03-sync-templates.R` with `dry_run = TRUE`. For each template it writes `sync/<protocol_id>/plan.csv` (what to create, add, move and remove) and `changes.md` (the changelog entry).
+4. Review the plans, then run it with `dry_run = FALSE`. It creates the new questions once, records their ids in `data/climmob-new-questions.csv`, applies each plan, checks the template against the protocol in `verify.csv` and adds the entry to the protocol's `CHANGELOG.md`.
+5. Pull again with `script/02-export-templates.R` and render with `script/04-render-protocols.R`.
 
 ### What the ClimMob API does not do
 
@@ -215,7 +235,10 @@ Tested on 1000farms in November 2026, against the [API documentation](https://do
 - `question_sensitive` and `question_anonymity` cannot be set through the API.
 - Question texts longer than about 120 characters are rejected.
 - Translations cannot be added through the API.
-- Removing questions from a form (`deleteQuestionFromGroupRegistry`, `deleteQuestionFromGroupAssessment`) and ordering them (`orderRegistryQuestions`, `orderAssessmentQuestions`) exist in the ClimMob source but are still untested. `script/05-probe-form-editing.R` tests them on one project with no registrations and restores the form.
+- Removing questions from a form (`deleteQuestionFromGroupRegistry`, `deleteQuestionFromGroupAssessment`) and ordering them (`orderRegistryQuestions`, `orderAssessmentQuestions`) exist in the ClimMob source but are still untested from R. `script/07-probe-form-editing.R` tests them on one project with no registrations and restores the form. Run it before the first live sync.
+- The ClimMob source shows that an order call rewrites the whole form, so it also moves questions between groups, and that it must list every group and every question of the form.
+- The final flag of a data collection moment cannot be changed after it is created (`updateProjectAssessment` takes only the name and the days).
+- Every change to a form is refused once its registration or data collection has started.
 
 ## Review
 

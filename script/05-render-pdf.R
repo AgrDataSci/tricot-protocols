@@ -4,7 +4,7 @@
 # The pdf is the format published on Zenodo. Conversion runs through
 # LibreOffice, which keeps the template's header, logos and styles.
 #
-# Run script/01-render-protocols.R first. This script converts every
+# Run script/04-render-protocols.R first. This script converts every
 # protocols/<protocol_id>/sop/<protocol_id>-sop-<lang>.docx into a pdf in the
 # same folder. Set `ids` to convert only some protocols, and `languages` to
 # convert only some languages, e.g. languages = c("en", "fr").

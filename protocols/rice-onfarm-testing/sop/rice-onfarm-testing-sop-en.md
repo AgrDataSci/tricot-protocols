@@ -48,8 +48,8 @@ Sub-plot size follows the product management team of the crop and is recorded in
 | Establishment | Two to four weeks after planting |
 | Vegetative | Mid-season, at flowering or when stress and damage are visible |
 | Harvest | At harvest of each sub-plot |
-| Post-harvest | After the household has stored, cooked or sold the produce of each option |
 | Harvest - Technician (optional) | Optional. For breeding and seed system goals that need measured data: plant population, row layout and weighed yield, by a technician at harvest |
+| Post-harvest | After the household has stored, cooked or sold the produce of each option |
 | Socio-economic | At or after registration, before the final analysis |
 
 ## Survey components
@@ -129,22 +129,9 @@ Table 5. Harvest questions
 | 7 | Maturity | Which option matured earliest?; Which option matured latest? | ranked trait |  | 1557 |
 | 8 | Grain shape | Which option has the best grain shape?; Which option has the worst grain shape? | ranked trait |  | new |
 
-### Post-harvest
-
-Table 6. Post-harvest questions
-
-| Section | Question | Description | Type | Options | ClimMob ID |
-|---|---|---|---|---|---|
-| 1 | Texture after cooking | Which option is the softest after cooking?; Which option is the toughest after cooking? | ranked trait |  | 2803 |
-| 2 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
-| 3 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
-| 4 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
-| 5 | Best why | Why did you choose this option as the best? | question |  | 1596 |
-| 5 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
-
 ### Harvest - Technician (optional)
 
-Table 7. Harvest - Technician (optional) questions
+Table 6. Harvest - Technician (optional) questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
@@ -156,6 +143,19 @@ Table 7. Harvest - Technician (optional) questions
 | 6 | Row distance unit | Please select the unit of measure (If Applicable) | question |  | 2396 |
 | 7 | Yield (quantitative) | The yield of | question |  | 1589 |
 | 8 | Yield quantitative unit | What was the unit of measure for yield? | question |  | 2399 |
+
+### Post-harvest
+
+Table 7. Post-harvest questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Texture after cooking | Which option is the softest after cooking?; Which option is the toughest after cooking? | ranked trait |  | 2803 |
+| 2 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
+| 3 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
+| 4 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
+| 5 | Best why | Why did you choose this option as the best? | question |  | 1596 |
+| 5 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
 
 ### Socio-economic
 

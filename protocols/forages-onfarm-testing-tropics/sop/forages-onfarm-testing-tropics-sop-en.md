@@ -47,8 +47,8 @@ Sub-plot size follows the product management team of the crop and is recorded in
 | Establishment | Two to four weeks after planting |
 | Harvest 1 | At the first harvest |
 | Harvest 2 | At the second harvest, with regrowth. Further harvests, where planned, repeat this moment (copy it in ClimMob) |
-| End of season | Once, after the last harvest |
 | Harvest - Technician (optional) | Optional. A technician weighs the biomass of each option at harvest |
+| End of season | Once, after the last harvest |
 | Socio-economic | At or after registration, before the final analysis |
 
 ## Survey components
@@ -106,9 +106,18 @@ Table 4. Harvest 2 questions
 | 3 | Biomass | Which option gave the most biomass?; Which option gave the least biomass? | ranked trait |  | 5025 |
 | 4 | Regrowth | Which option regrows faster after cutting?; Which option regrows slower after cutting? | ranked trait |  | 2638 |
 
+### Harvest - Technician (optional)
+
+Table 5. Harvest - Technician (optional) questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Yield (quantitative) | The yield of | question |  | 1589 |
+| 2 | Yield quantitative unit | What was the unit of measure for yield? | question |  | 2399 |
+
 ### End of season
 
-Table 5. End of season questions
+Table 6. End of season questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
@@ -130,15 +139,6 @@ Table 5. End of season questions
 | 11 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
 | 12 | Best why | Why did you choose this option as the best? | question |  | 1596 |
 | 12 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
-
-### Harvest - Technician (optional)
-
-Table 6. Harvest - Technician (optional) questions
-
-| Section | Question | Description | Type | Options | ClimMob ID |
-|---|---|---|---|---|---|
-| 1 | Yield (quantitative) | The yield of | question |  | 1589 |
-| 2 | Yield quantitative unit | What was the unit of measure for yield? | question |  | 2399 |
 
 ### Socio-economic
 

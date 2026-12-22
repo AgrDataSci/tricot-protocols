@@ -4,15 +4,13 @@
 # ClimMob template (registration, data collection moments, groups, questions,
 # statements and options) and writes
 #   protocols/<protocol_id>/template.csv
-# The format is described in script/helper/helper-05-template-csv.R. A
-# template CSV can be pushed back to ClimMob as a new project with
-# script/03-push-template-to-climmob.R.
+# The format is described in script/helper/helper-05-template-csv.R. Run it
+# after script/03-sync-templates.R to record what the templates now hold.
 #
 # Only reads from ClimMob. Requires the ClimMob API key in the CLIMMOB_API_KEY
 # environment variable, for example in .Renviron. Never write the key here.
 #
-# Set `ids` to export only some protocols, and `deployments` to also export
-# projects that are not in protocols.csv.
+# Set `ids` to export only some protocols.
 
 source("script/helper/helper-04-climmob-api.R")
 source("script/helper/helper-05-template-csv.R")
@@ -29,17 +27,11 @@ if (is.null(ids)) {
   registry = registry[registry$protocol_id %in% ids & !is.na(registry$climmob_project_code), ]
 }
 
-# projects outside protocols.csv: server, project code and output file
-deployments = list(
-  list(server = "1000farms", project_cod = "chickpea",
-       file = "deployments/chickpea/template.csv")
-)
-
 jobs = c(lapply(seq_len(nrow(registry)), function(k) {
   list(server = registry$climmob_server[k],
        project_cod = registry$climmob_project_code[k],
        file = file.path("protocols", registry$protocol_id[k], "template.csv"))
-}), deployments)
+}))
 
 key = Sys.getenv("CLIMMOB_API_KEY")
 clients = list()

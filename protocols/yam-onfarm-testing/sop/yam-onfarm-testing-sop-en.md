@@ -47,8 +47,8 @@ Sub-plot size follows the product management team of the crop and is recorded in
 | Establishment | Two to four weeks after planting |
 | Vegetative | Mid-season, at flowering or when stress and damage are visible |
 | Harvest | At harvest of each sub-plot |
-| Post-harvest | After the household has stored, cooked or sold the produce of each option |
 | Harvest - Technician (optional) | Optional. For breeding and seed system goals that need measured data: plant population, row layout and weighed yield, by a technician at harvest |
+| Post-harvest | After the household has stored, cooked or sold the produce of each option |
 | Socio-economic | At or after registration, before the final analysis |
 
 ## Survey components
@@ -116,24 +116,9 @@ Table 4. Harvest questions
 | 7 | Maturity | Which option matured earliest?; Which option matured latest? | ranked trait |  | 1557 |
 | 8 | Root shape | Which option has the best shaped roots?; Which option has the worst shaped roots? | ranked trait |  | 2322 |
 
-### Post-harvest
-
-Table 5. Post-harvest questions
-
-| Section | Question | Description | Type | Options | ClimMob ID |
-|---|---|---|---|---|---|
-| 1 | Cooking quality | Which option has the best best cooked clone?; Which option has the worst best cooked clone? | ranked trait |  | 3142 |
-| 2 | Storability | Which option stays the best after storage?; Which option spoils the most after storage? | ranked trait |  | 1791 |
-| 3 | Mealiness | Which option has the best “in terms of mealiness of boiled roots, which clone has the best mealiness?”?; Which option has the worst “in terms of mealiness of boiled roots, which clone has the best mealiness?”? | ranked trait |  | 2886 |
-| 4 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
-| 5 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
-| 6 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
-| 7 | Best why | Why did you choose this option as the best? | question |  | 1596 |
-| 7 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
-
 ### Harvest - Technician (optional)
 
-Table 6. Harvest - Technician (optional) questions
+Table 5. Harvest - Technician (optional) questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
@@ -151,6 +136,21 @@ Table 6. Harvest - Technician (optional) questions
 | 12 | Non-marketable root count | Total number of non-commercial roots/tubers harvested in the plot | question |  | 2314 |
 | 13 | Marketable yield | The total marketable yield in the plot | question |  | 2315 |
 | 14 | Non-marketable yield | The total non-marketable yield in the plot | question |  | 2316 |
+
+### Post-harvest
+
+Table 6. Post-harvest questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Cooking quality | Which option has the best best cooked clone?; Which option has the worst best cooked clone? | ranked trait |  | 3142 |
+| 2 | Storability | Which option stays the best after storage?; Which option spoils the most after storage? | ranked trait |  | 1791 |
+| 3 | Mealiness | Which option has the best “in terms of mealiness of boiled roots, which clone has the best mealiness?”?; Which option has the worst “in terms of mealiness of boiled roots, which clone has the best mealiness?”? | ranked trait |  | 2886 |
+| 4 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
+| 5 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
+| 6 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
+| 7 | Best why | Why did you choose this option as the best? | question |  | 1596 |
+| 7 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
 
 ### Socio-economic
 

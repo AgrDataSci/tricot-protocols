@@ -109,7 +109,7 @@ Table 5. Harvest - Technician (optional) questions
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
 | 1 | Harvesting date | On which day did you harvest the plot? | question |  | 1542 |
-| 2 | Weight of 10 fruits | Weigh 10 fruits of each option, in grams | question |  | new |
+| 2 | Weight of 10 fruits | Weigh 10 fruits of each option, in grams | decimal per option |  | new |
 
 ### End of harvest period
 
