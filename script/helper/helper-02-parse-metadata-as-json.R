@@ -80,8 +80,8 @@ datacite = list(
   publisher = get_meta("publisher"),
   publicationYear = substr(get_meta("publication_date"), 1, 4),
   resourceType = list(
-    resourceTypeGeneral = "Dataset",
-    resourceType = tools::toTitleCase(get_meta("resource_type"))
+    resourceTypeGeneral = tools::toTitleCase(get_meta("resource_type")),
+    resourceType = ""
   ),
   descriptions = list(list(description = get_meta("description"), descriptionType = "Abstract")),
   version = get_meta("version"),
@@ -102,7 +102,7 @@ datacite = list(
       givenName = row$given_name,
       familyName = row$family_name,
       affiliation = as.list(affils),
-      nameIdentifiers = list(list(
+      nameIdentifiers = if (is.na(row$orcid)) list() else list(list(
         nameIdentifier = paste0("https://orcid.org/", row$orcid),
         nameIdentifierScheme = "ORCID",
         schemeUri = "https://orcid.org"
@@ -119,13 +119,20 @@ if (!is.null(get_meta("resource_type_general"))) {
 # The collection lists every published protocol with HasPart, read from the registry
 registry = read.csv("protocols.csv", na.strings = "")
 parts = na.omit(registry$concept_doi)
-if (length(parts) > 0) {
-  datacite$relatedIdentifiers = lapply(parts, function(d) {
-    list(relatedIdentifier = d,
-         relatedIdentifierType = "DOI",
-         relationType = "HasPart")
-  })
+related = lapply(parts, function(d) list(relatedIdentifier = d, relatedIdentifierType = "DOI",
+                                        relationType = "HasPart"))
+# part of maniva, the record of the repository code, and the tricot review paper
+if (!is.null(get_meta("part_of"))) {
+  related = c(related, list(list(relatedIdentifier = get_meta("part_of"),
+                                 relatedIdentifierType = "DOI", relationType = "IsPartOf")))
 }
+related = c(related, list(list(relatedIdentifier = get_meta("github_repo"),
+                               relatedIdentifierType = "URL", relationType = "IsSupplementTo")))
+if (!is.null(get_meta("references"))) {
+  related = c(related, lapply(strsplit(get_meta("references"), ";\\s*")[[1]], function(d)
+    list(relatedIdentifier = d, relatedIdentifierType = "DOI", relationType = "References")))
+}
+datacite$relatedIdentifiers = related
 
 # Optional: Add dates
 if (!is.null(dates)) {
@@ -151,104 +158,45 @@ if (!is.null(funders)) {
 # Write to JSON
 write(toJSON(datacite, pretty = TRUE, auto_unbox = TRUE), "metadata/project-metadata.json")
 
+# ---------------------------------------------------------------------------
+# .zenodo.json, read by Zenodo when a GitHub release is published. It makes
+# the release a new version of the collection record (concept DOI in the
+# workbook) with this metadata, rather than with Zenodo's defaults
+# ---------------------------------------------------------------------------
 
-# # --- 2. Process metadata into named list ---
-# metadata_list = setNames(as.list(metadata$value), metadata$key)
-# 
-# # Optional: split semicolon-separated values (e.g., subjects)
-# split_fields = c("subjects")
-# for (field in split_fields) {
-#   if (!is.null(metadata_list[[field]])) {
-#     metadata_list[[field]] = strsplit(metadata_list[[field]], ";\\s*")[[1]]
-#   }
-# }
-# 
-# # --- 3. Process authors ---
-# process_author = function(i) {
-#   row = authors[i, ]
-#   # Extract affiliations
-#   affils = unname(na.omit(unlist(row[ , grepl("^affiliation_", names(row))])))
-#   affils_list = lapply(affils, function(a) list(name = a))
-#   
-#   list(
-#     person_or_org = list(
-#       given_name = row$given_name,
-#       family_name = row$family_name,
-#       name = paste(row$given_name, row$family_name),
-#       type = "personal",
-#       identifiers = list(
-#         list(
-#           identifier = row$orcid,
-#           scheme = "orcid"
-#         )
-#       )
-#     ),
-#     role = list(
-#       id = row$role,
-#       title = list(en = gsub("_", " ", tools::toTitleCase(row$role)))
-#     ),
-#     affiliations = affils_list
-#   )
-# }
-# metadata_list$creators = lapply(seq_len(nrow(authors)), process_author)
-# 
-# # --- 4. Process funders ---
-# if (nrow(funders) > 0) {
-#   metadata_list$funding = lapply(seq_len(nrow(funders)), function(i) {
-#     row = funders[i, ]
-#     list(
-#       funder = list(
-#         name = row$funder_name,
-#         identifiers = list(list(identifier = row$funder_identifier, scheme = "ror"))
-#       ),
-#       award = list(
-#         title = row$grant_title,
-#         number = row$grant_number
-#       )
-#     )
-#   })
-# }
-# 
-# # --- 5. Process communities ---
-# if (nrow(communities) > 0) {
-#   metadata_list$communities = lapply(communities$community_id, function(id) {
-#     list(id = id)
-#   })
-# }
-# 
-# # --- 6. Process dates ---
-# if (nrow(dates) > 0) {
-#   metadata_list$dates = lapply(seq_len(nrow(dates)), function(i) {
-#     row = dates[i, ]
-#     list(
-#       date = as.character(row$date),
-#       type = list(
-#         id = row$type,
-#         title = list(en = tools::toTitleCase(row$type))
-#       )
-#     )
-#   })
-# }
-# 
-# # --- 7. Final cleanup ---
-# metadata_list$publication_date = as.character(metadata_list$publication_date)
-# metadata_list$language = list(id = metadata_list$language, title = list(en = "English"))
-# metadata_list$resource_type = list(id = metadata_list$resource_type, title = list(en = "Dataset"))
-# metadata_list$rights = list(
-#   list(
-#     id = metadata_list$license,
-#     title = list(en = "Creative Commons Attribution 4.0 International"),
-#     description = list(en = "Allows redistribution and reuse with credit to the original author."),
-#     props = list(
-#       scheme = "spdx",
-#       url = "https://creativecommons.org/licenses/by/4.0/legalcode"
-#     )
-#   )
-# )
-# 
-# metadata_list$license = NULL  # already moved to rights
-# 
-# # --- 8. Convert to JSON and export ---
-# json_output = toJSON(metadata_list, pretty = TRUE, auto_unbox = TRUE)
-# writeLines(json_output, "metadata.json")
-# cat(json_output)
+relation = c(HasPart = "hasPart", IsPartOf = "isPartOf", IsSupplementTo = "isSupplementTo",
+             References = "references")
+# the acknowledgement as written in the workbook, else one built from the funders sheet
+funding = if (!is.null(get_meta("funding_note"))) get_meta("funding_note") else if (!is.null(funders) && nrow(funders) > 0) {
+  paste0("Funded by ", paste(paste0(funders$funder_name, " (", funders$grant_title, ", ",
+                                    funders$grant_number, ")"), collapse = " and "), ".")
+} else NULL
+
+zenodo = list(
+  title = get_meta("title"),
+  version = get_meta("version"),
+  publication_date = get_meta("publication_date"),
+  upload_type = get_meta("resource_type"),
+  description = get_meta("description"),
+  language = get_meta("language"),
+  license = license_id,
+  access_right = "open",
+  keywords = strsplit(get_meta("subjects"), ";\\s*")[[1]],
+  creators = lapply(seq_len(nrow(authors)), function(i) {
+    row = authors[i, ]
+    affils = unname(na.omit(unlist(row[, grepl("^affiliation_", names(row))])))
+    out = list(name = paste(row$family_name, row$given_name, sep = ", "),
+               affiliation = paste(affils, collapse = "; "))
+    if (!is.na(row$orcid)) out$orcid = row$orcid
+    out
+  }),
+  related_identifiers = lapply(related, function(r) {
+    list(identifier = r$relatedIdentifier, relation = unname(relation[r$relationType]),
+         scheme = tolower(r$relatedIdentifierType))
+  }),
+  communities = if (!is.null(communities) && nrow(communities) > 0)
+    lapply(communities$community_id, function(x) list(identifier = x)) else NULL,
+  notes = funding
+)
+zenodo = Filter(Negate(is.null), zenodo)
+write(toJSON(zenodo, pretty = TRUE, auto_unbox = TRUE), ".zenodo.json")

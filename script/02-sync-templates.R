@@ -17,7 +17,7 @@
 # synced, never running trials. Projects are created by hand in ClimMob: the
 # API cannot create them.
 #
-# Afterwards, run script/02-export-templates.R to refresh template.csv, and
+# Afterwards, run script/03-export-templates.R to refresh template.csv, and
 # script/04-render-protocols.R to render the SOPs from ClimMob.
 #
 # The API key is read from the CLIMMOB_API_KEY environment variable, for

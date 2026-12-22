@@ -1,7 +1,7 @@
 # Turn a protocol's ClimMob template into ODK XLSForms
 #
 # Reads protocols/<protocol_id>/template.csv (written from ClimMob by
-# script/02-export-templates.R; format in script/helper/helper-05-template-csv.R)
+# script/03-export-templates.R; format in script/helper/helper-05-template-csv.R)
 # and writes one XLSForm per form, registration and each data collection
 # moment, to protocols/<protocol_id>/xlsform/. The forms load in ODK Collect,
 # KoboToolbox, FormShare or any tool that reads XLSForms, for teams that do
@@ -29,7 +29,7 @@ protocol_id = "rice-onfarm-testing"   # a protocol with a template.csv
 
 infile = file.path("protocols", protocol_id, "template.csv")
 if (!file.exists(infile)) {
-  stop("No ", infile, ". Export it first with script/02-export-templates.R")
+  stop("No ", infile, ". Export it first with script/03-export-templates.R")
 }
 tpl = read.csv(infile, colClasses = "character", na.strings = "")
 outdir = file.path("protocols", protocol_id, "xlsform")

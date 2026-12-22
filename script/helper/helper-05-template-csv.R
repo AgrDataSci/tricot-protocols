@@ -27,7 +27,7 @@
 #   options               select questions, "code=label | code=label", with
 #                         " [other]" or " [na]" after a label to mark it
 #
-# Used by script/02-export-templates.R, script/03-sync-templates.R
+# Used by script/03-export-templates.R, script/02-sync-templates.R
 # and script/06-template-to-xlsform.R
 
 template_columns = c("form", "form_type", "ass_days", "ass_final", "group",

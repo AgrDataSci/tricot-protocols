@@ -7,22 +7,23 @@
 
 <a href="https://github.com/AgrDataSci/maniva"><img src="docs/maniva-logo.svg" alt="Part of maniva" height="64" align="right"></a>
 
-## Survey protocols for citizen science experiments using the tricot approach
-> Almendra Cremaschi, Marie-Angélique Laporte, Rhys	Manners, Hyacinthe	Nyirahabimana, Kauê de Sousa
-
 # tricot protocols
 
-This repository holds the **survey protocols** for running **tricot** (triadic comparison of technology options) trials with at the farm level and for consumer testing. This repository is the source of the the protocols implemented on [ClimMob](https://climmob.net), so the document a team reads and the survey participants answer always match. The protocols are multilingual and FAIR (Findable, Accessible, Interoperable, Reusable).
+**Data-driven standard operating procedures for on-farm and consumer testing**
+
+Almendra Cremaschi, Marie-Angélique Laporte, Rhys Manners, Hyacinthe Nyirahabimana, Kauê de Sousa
+
+This repository holds the protocols for **tricot** (triadic comparison of technology options) trials, on farm and with consumers. Each protocol says what to ask, when and why. It is also the source of its template in [ClimMob](https://climmob.net), so the document a team reads and the survey participants answer always match. The protocols are multilingual and FAIR (Findable, Accessible, Interoperable, Reusable).
 
 tricot-protocols is the protocols layer of the [maniva suite](https://github.com/AgrDataSci/maniva). Start there for the full picture. This repository also works on its own.
 
 ## What is tricot?
 
-tricot is a participatory research approach where citizen scientist test and compare three technologies on their own contexts (at farmer level or at a market). It supports decentralized experimentation and citizen science while generating valuable data for breeding programs and food system actors. More information in our [review paper](https://doi.org/10.1007/s13593-023-00937-1).
+tricot is a participatory research approach in which farmers or consumers, as citizen scientists, test and compare three technologies in their own context, on their farm or at a market. It supports decentralized experimentation while generating data for breeding programmes and food system actors. Read more in our [review paper](https://doi.org/10.1007/s13593-023-00937-1).
 
 ## Who uses it
 
-NARS breeding teams and CGIAR programmes running late-stage on-farm testing, Genebanks implementing participatory characterization of accessions, product development teams and seed companies, and anyone planning a tricot trial. The protocols answer one question. How do I set up, run and survey a tricot trial for this crop?
+NARS breeding teams and CGIAR programmes running late-stage on-farm testing, genebanks running participatory characterization of accessions, product development teams, seed companies, and anyone planning a tricot trial. The protocols answer one question. How do I set up, run and survey a tricot trial for this crop?
 
 ## Use it
 
@@ -67,12 +68,14 @@ Each protocol's `traits.csv` gives the decision for every trait considered and t
 ```
 SKILL.md, AGENTS.md, llms.txt  instructions for AI assistants
 version.json                   version and commit, stamped on every push to main
+CHANGELOG.md                   changes between releases of the collection
+CITATION.cff, .zenodo.json     citation metadata of the collection, written from metadata/project-metadata.xlsx
 protocols.csv                  registry, one row per protocol, the single source of truth
 protocols/<protocol_id>/
   README.md                    protocol card with status, ClimMob template, DOI and languages
   traits.csv                   every trait considered, its decision (obligatory, core, required, optional, folded, drop) and why
   template-changes.md          the ranked traits and questions that change against the ClimMob template
-  template.csv                 the ClimMob template as it is, from script/02-export-templates.R
+  template.csv                 the ClimMob template as it is, from script/03-export-templates.R
   xlsform/                     ODK forms made from template.csv by script/06-template-to-xlsform.R
   drafts/                      project drafts that fed the protocol, when there are any
   protocol-metadata.xlsx       metadata, crop, authors, funders and plot size
@@ -90,12 +93,12 @@ data/surveys-sops-1000farms.csv  their questions, which the build reads as the q
 data/protocol-authors.csv      crop-team authors of each protocol, listed before the curators
 data/subproject-profiles.csv   guide to the traits each PDFF sub-project switches on, to add by hand after cloning the template
 data/question-wording-fixes.csv  wording fixes for existing ClimMob library questions, to apply once in the library
-data/climmob-new-questions.csv library ids of the questions the sync created, written by script/03-sync-templates.R
+data/climmob-new-questions.csv library ids of the questions the sync created, written by script/02-sync-templates.R
 tests/test-sync.R              tests of the sync against a fake ClimMob server, no API key needed
 data/                          text and figures shared by every SOP
   crops.csv                    crops, aliases, scientific names, crop group and own protocol
   crop-groups.csv              crop groups and their default protocol
-metadata/                      metadata of the collection record
+metadata/                      metadata of the collection record, project-metadata.xlsx is the source
 script/                        rendering and metadata scripts
 docs/                          design rules, review guide, paper describing the repository; figures/ holds the two summary figures
 ```
@@ -186,6 +189,13 @@ Every protocol is a standalone Zenodo record with its own DOI, holding the SOP i
 
 Always cite the concept DOI, never a version DOI.
 
+### Releasing the collection
+
+1. Edit `metadata/project-metadata.xlsx`, the single source of the collection's title, version, date, description, authors and funding.
+2. Run `script/helper/helper-01-parse-metadata-as-cff.R` and `script/helper/helper-02-parse-metadata-as-json.R`. They write `CITATION.cff`, `metadata/project-metadata.json` and `.zenodo.json`.
+3. Set the version in `version.json` and add the release to `CHANGELOG.md`.
+4. Publish a GitHub release tagged with the version. Zenodo reads `.zenodo.json` and adds the release as a new version of the collection record.
+
 ## Scripts
 
 The scripts in `script/` are numbered in the order of the work. All read the ClimMob API key from the `CLIMMOB_API_KEY` environment variable.
@@ -193,8 +203,8 @@ The scripts in `script/` are numbered in the order of the work. All read the Cli
 | Script | What it does | Writes to ClimMob |
 |---|---|---|
 | `01-get-surveys.R` | Lists the ClimMob projects and their questions into `data/sops-1000farms.csv` and `data/surveys-sops-1000farms.csv` | No |
-| `02-export-templates.R` | Writes `template.csv` for every protocol linked to a ClimMob template | No |
-| `03-sync-templates.R` | Syncs each ClimMob template with its protocol. Its dry run writes the plan and the changelog entry, its live run creates the new questions and applies the plan | Yes, after a dry run |
+| `02-sync-templates.R` | Syncs each ClimMob template with its protocol. Its dry run writes the plan and the changelog entry, its live run creates the new questions and applies the plan | Yes, after a dry run |
+| `03-export-templates.R` | Writes `template.csv` for every protocol linked to a ClimMob template, after a sync, to record what it holds | No |
 | `04-render-protocols.R` | Renders the question files and SOPs from ClimMob | No |
 | `05-render-pdf.R` | Converts the rendered SOPs to pdf | No |
 | `06-template-to-xlsform.R` | Turns a protocol's `template.csv` into ODK XLSForms, one per form, for teams that do not use ClimMob | No |
@@ -205,7 +215,7 @@ The scripts in `script/` are numbered in the order of the work. All read the Cli
 ## Adding a protocol
 
 1. Ask the maintainers to add the protocol. Draft protocols are generated from the trait evidence, which stays private until it is published, and the build writes the folder, `traits.csv`, `questions-en.csv` and the English SOP.
-2. Create the project in the ClimMob platform (the API cannot create projects), and add its code to `protocols.csv`. `script/03-sync-templates.R` then fills its forms from `questions-en.csv`, one ClimMob group per `section`, named by its number only, so each becomes one screen in ODK Collect in every language.
+2. Create the project in the ClimMob platform (the API cannot create projects), and add its code to `protocols.csv`. `script/02-sync-templates.R` then fills its forms from `questions-en.csv`, one ClimMob group per `section`, named by its number only, so each becomes one screen in ODK Collect in every language.
 3. Render from ClimMob with `script/04-render-protocols.R`.
 4. Follow the steps under Publishing on Zenodo.
 
@@ -213,18 +223,18 @@ The scripts in `script/` are numbered in the order of the work. All read the Cli
 
 Each protocol linked to a ClimMob template gets a `template.csv` that describes that template in one file, one row per question in form order. The columns give the form (registration or a data collection moment, with its days after registration), the group, the ClimMob library question (id and code), its type, texts, ranking or comparison statements, flags and options. Options read `code=label | code=label`, with ` [other]` or ` [na]` after a label to mark it. The full column list is in `script/helper/helper-05-template-csv.R`.
 
-- `script/02-export-templates.R` writes `protocols/<protocol_id>/template.csv` for every protocol from its ClimMob template. It only reads from ClimMob. Never edit these files by hand.
+- `script/03-export-templates.R` writes `protocols/<protocol_id>/template.csv` for every protocol from its ClimMob template. It only reads from ClimMob. Never edit these files by hand.
 - `script/06-template-to-xlsform.R` turns a protocol's `template.csv` into ODK XLSForms, one per form, in `protocols/<protocol_id>/xlsform/`. Each ClimMob group becomes one screen, and each ranking a best and a worst choice among options A, B and C. They load in ODK Collect, KoboToolbox or FormShare.
 
 ## Syncing with ClimMob
 
 The protocols are the source of truth and the ClimMob templates follow them. [docs/climmob-sync.md](docs/climmob-sync.md) describes the workflow in full.
 
-1. Pull what ClimMob holds with `script/01-get-surveys.R` and `script/02-export-templates.R`.
+1. Pull the question library with `script/01-get-surveys.R`.
 2. Rebuild the protocols (maintainers), so `questions-en.csv` reads the newest library.
-3. Run `script/03-sync-templates.R` with `dry_run = TRUE`. For each template it writes `sync/<protocol_id>/plan.csv` (what to create, add, move and remove) and `changes.md` (the changelog entry).
+3. Run `script/02-sync-templates.R` with `dry_run = TRUE`. For each template it writes `sync/<protocol_id>/plan.csv` (what to create, add, move and remove) and `changes.md` (the changelog entry).
 4. Review the plans, then run it with `dry_run = FALSE`. It creates the new questions once, records their ids in `data/climmob-new-questions.csv`, applies each plan, checks the template against the protocol in `verify.csv` and adds the entry to the protocol's `CHANGELOG.md`.
-5. Pull again with `script/02-export-templates.R` and render with `script/04-render-protocols.R`.
+5. Record what the templates now hold with `script/03-export-templates.R`, and render with `script/04-render-protocols.R`.
 
 ### What the ClimMob API does not do
 
@@ -244,14 +254,29 @@ Tested on 1000farms in November 2026, against the [API documentation](https://do
 
 The protocols of version v2026-12-16 are drafts under review with the crop teams. To review one, follow [docs/review-guide.md](docs/review-guide.md): check its questions, traits and SOP, and write your proposals in `protocols/<protocol_id>/review.md` in a pull request. The maintainers apply them and rebuild.
 
+## What is new
+
+See [CHANGELOG.md](CHANGELOG.md).
+
 ## Contribute
 
 You can suggest edits via GitHub Issues, fork the repository for your own project, or contribute improvements via pull request.
 
 ## References
 
+- de Sousa K, van Etten J, Manners R, et al. (2024). The tricot approach: an agile framework for decentralized on-farm testing supported by citizen science. A retrospective. Agronomy for Sustainable Development 44, 8. https://doi.org/10.1007/s13593-023-00937-1
+- [ClimMob](https://climmob.net), the platform that runs the trials.
+- [GloMIP](https://glomip.cgiar.org), the CGIAR target product profiles.
 - [FAIR Principles](https://www.go-fair.org/fair-principles/)
 - [DataCite Metadata Schema](https://schema.datacite.org/)
+
+## Cite
+
+Cite the collection by its concept DOI, which always resolves to the latest version.
+
+> Cremaschi A, Laporte M-A, Manners R, Nyirahabimana H, de Sousa K (2026). tricot protocols. Data-driven standard operating procedures for on-farm and consumer testing. Version v0.2.0. Zenodo. https://doi.org/10.5281/zenodo.18428279
+
+Cite a single protocol by its own concept DOI in `protocols.csv` once it is published. tricot protocols is part of maniva, https://doi.org/10.5281/zenodo.24011051.
 
 ## License
 
