@@ -7,22 +7,22 @@
 
 <a href="https://github.com/AgrDataSci/maniva"><img src="docs/maniva-logo.svg" alt="Part of maniva" height="64" align="right"></a>
 
-## Standard operating procedures for citizen science experiments using the tricot approach
+## Survey protocols for citizen science experiments using the tricot approach
 > Almendra Cremaschi, Marie-Angélique Laporte, Rhys	Manners, Hyacinthe	Nyirahabimana, Kauê de Sousa
 
 # tricot protocols
 
-This repository holds the **standard operating procedures (SOPs)** for running **tricot** (triadic comparison of technology options) on-farm trials. Each SOP is generated from a project template on [ClimMob](https://climmob.net), so the document a team reads and the survey farmers answer always match. The SOPs are multilingual and FAIR (Findable, Accessible, Interoperable, Reusable).
+This repository holds the **survey protocols** for running **tricot** (triadic comparison of technology options) trials with at the farm level and for consumer testing. This repository is the source of the the protocols implemented on [ClimMob](https://climmob.net), so the document a team reads and the survey participants answer always match. The protocols are multilingual and FAIR (Findable, Accessible, Interoperable, Reusable).
 
 tricot-protocols is the protocols layer of the [maniva suite](https://github.com/AgrDataSci/maniva). Start there for the full picture. This repository also works on its own.
 
 ## What is tricot?
 
-tricot is a participatory research approach where farmers test and compare three crop varieties (or technologies) on their own farms. It supports decentralized experimentation and citizen science while generating valuable data for breeding programs and food system actors. More at [https://climmob.net](https://climmob.net)
+tricot is a participatory research approach where citizen scientist test and compare three technologies on their own contexts (at farmer level or at a market). It supports decentralized experimentation and citizen science while generating valuable data for breeding programs and food system actors. More information in our [review paper](https://doi.org/10.1007/s13593-023-00937-1).
 
 ## Who uses it
 
-NARS breeding teams and CGIAR programmes running late-stage on-farm testing, product development teams and seed companies, and anyone planning a tricot trial. The SOPs answer one question. How do I set up, run and survey a tricot trial for this crop?
+NARS breeding teams and CGIAR programmes running late-stage on-farm testing, Genebanks implementing participatory characterization of accessions, product development teams and seed companies, and anyone planning a tricot trial. The protocols answer one question. How do I set up, run and survey a tricot trial for this crop?
 
 ## Use it
 
@@ -47,9 +47,9 @@ The assistant finds the protocol for your crop, or the one for its crop group, a
 
 The protocols are data-driven, ask just enough, and align with target product profiles. The trait sets come from an analysis of ten years of tricot trials in tricot-data (733 trials, 131,281 farms, 59 crops), which asked which traits drove farmers' overall choice and which farmer and plot characteristics split their rankings.
 
-- **Obligatory.** Overall performance, overall versus the farmer's own variety and grow again are asked in every protocol.
+- **Obligatory.** Overall performance, overall versus the farmer's own variety and grow again (in on-farm) are asked in every protocol.
 - **Core.** Yield and marketability are asked in every on-farm protocol. Consumer tests ask intention to buy, the consumer counterpart of marketability.
-- **Crop or crop group.** Every other trait is crop or crop-group specific. It stays when the trials of that crop, or of its crop group, show that it drove overall choice, or when a GloMIP target product profile holds it essential. A trait that drives choice in one region of the crop but not in another is optional.
+- **Crop or crop group.** Every other trait is crop or crop-group specific. It stays when the trials of that crop, or of its crop group, show that it drove overall choice, or when a GloMIP (https://glomip.cgiar.org) target product profile holds it essential. A trait that drives choice in one region of the crop but not in another is optional.
 - **Crop agnostic.** Only the socio-economic and plot questions are the same for every crop. They are the ones that split farmers' rankings into distinct groups in more trials than chance would.
 
 ![Trait stability within crop groups](docs/figures/trait-stability-by-crop-group.png)
@@ -178,7 +178,7 @@ Status moves from `draft` (questions built from the evidence, ClimMob template t
 
 Every protocol is a standalone Zenodo record with its own DOI, holding the SOP in all its languages. The repository itself is the collection record, [10.5281/zenodo.18428279](https://doi.org/10.5281/zenodo.18428279). The two are linked both ways.
 
-1. Fill `protocol-metadata.xlsx` and render the SOP with `script/04-render-protocols.R`. Review the docx files, then convert them to pdf with `script/05-render-pdf.R`, which needs [LibreOffice](https://www.libreoffice.org).
+1. Fill `protocol-metadata.xlsx` and render the protocol with `script/04-render-protocols.R`. Review the docx files, then convert them to pdf with `script/05-render-pdf.R`, which needs [LibreOffice](https://www.libreoffice.org).
 2. Run `script/helper/helper-03-parse-protocol-metadata-as-json.R` to write `zenodo-metadata.json`. It adds `IsPartOf` the collection.
 3. Upload the PDFs as a new record, or a new version of the existing record, using that metadata.
 4. Add the concept DOI (all versions) to `protocols.csv` and set the status to `published`.
