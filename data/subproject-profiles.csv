@@ -62,4 +62,4 @@ UGA-PUM-TRI-01,Uganda,pumpkin-consumer-testing,color_cooked,Colour,"optional, sw
 UGA-PUM-TRI-01,Uganda,pumpkin-consumer-testing,texture,Texture,asked,Registration,5522,"Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture?"
 UGA-PUM-TRI-01,Uganda,pumpkin-onfarm-testing,maturity,Maturity,"optional, switched on",Harvest,1557,Which option matured earliest?; Which option matured latest?
 UGA-PUM-TRI-01,Uganda,pumpkin-onfarm-testing,storability,Storability,"optional, switched on",Post-harvest,1791,Which option stays the best after storage?; Which option spoils the most after storage?
-UGA-PUM-TRI-01,Uganda,pumpkin-onfarm-testing,sweetness,Sweetness,"optional, switched on",Post-harvest,2012,Which option is more sweet?; Which option is less sweet?
+UGA-PUM-TRI-01,Uganda,pumpkin-onfarm-testing,sweetness,Sweetness,"optional, switched on",Post-harvest,new,Which option is more sweet?; Which option is less sweet?

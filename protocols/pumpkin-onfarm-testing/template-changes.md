@@ -30,3 +30,9 @@
 - Soil texture. What is the soil texture of the trial plot?
 - Household assets. Which of these assets does your household own?
 - Land owned. How much land does your household own, in hectares?
+
+## Questions for sub-project UGA-PUM-TRI-01 to add to the ClimMob library
+
+The sub-project adds them by hand to its trial, after cloning this protocol's template.
+
+- Sweetness. Which option is more sweet?; Which option is less sweet?
