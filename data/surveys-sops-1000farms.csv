@@ -1,6 +1,44 @@
 question_id,project_code,form,question_lang,question_desc,question_notes,question_unit,question_posstm,question_negstm,question_perfstmt,question_name,project_name
-162,bananacon,Participant registration form,en,Package code,Give a package to the farmer,,NA,NA,NA,Package code,Banana consumer
-199,bananacon,Participant registration form,en,Participant name,The name of the participant,,NA,NA,NA,Participant name,Banana consumer
+2298,chickpea,Participant registration form,en,"Name of administrative region level 3 (community, village etc)",NA,,NA,NA,NA,ADM3,Chickpea Trial Template
+5736,chickpea,Participant registration form,en,Farmer father/ husband name,NA,,NA,NA,NA,Father name,Chickpea Trial Template
+162,chickpea,Participant registration form,en,Package code,Give a package to the farmer,,NA,NA,NA,Package code,Chickpea Trial Template
+5739,chickpea,Participant registration form,en,How much cultivable land do you have in hectares?,NA,,NA,NA,NA,Farm size,Chickpea Trial Template
+199,chickpea,Participant registration form,en,Participant name,The name of the participant,,NA,NA,NA,Participant name,Chickpea Trial Template
+1548,chickpea,Participant registration form,en,Please indicate your age,NA,years,NA,NA,NA,Age,Chickpea Trial Template
+5740,chickpea,Participant registration form,en,Which crops do you normally grow on farm?,NA,,NA,NA,NA,Crops grown on farm,Chickpea Trial Template
+2635,chickpea,Participant registration form,en,Please select your gender,NA,-,NA,NA,NA,Gender,Chickpea Trial Template
+5741,chickpea,Participant registration form,en,Which fertilizers do you apply in your farm?,NA,,NA,NA,NA,Fertilize,Chickpea Trial Template
+5737,chickpea,Participant registration form,en,Do you usually grow this crop in your farm?,NA,,NA,NA,NA,Tricot crop grow,Chickpea Trial Template
+5742,chickpea,Participant registration form,en,Which type of irrigation do you use in your farm?,NA,,NA,NA,NA,Irrigate,Chickpea Trial Template
+1755,chickpea,Participant registration form,en,What is the name of the variety(ies) that you commonly plant in your field?,NA,-,NA,NA,NA,Variety name,Chickpea Trial Template
+5743,chickpea,Participant registration form,en,Which kind of tillage do you practice?,NA,,NA,NA,NA,Tillage,Chickpea Trial Template
+5738,chickpea,Participant registration form,en,What is the source of your seeds?,NA,,NA,NA,NA,Seed source,Chickpea Trial Template
+5744,chickpea,Participant registration form,en,What kind of water conservation do you practice on farm?,NA,,NA,NA,NA,W conserve,Chickpea Trial Template
+5745,chickpea,Participant registration form,en,What kind of soil conservation do you practice on farm?,NA,,NA,NA,NA,S conserve,Chickpea Trial Template
+5746,chickpea,Participant registration form,en,Write the date for Form 1 data collection on the QR Card and take a photo,NA,,NA,NA,NA,Qr card,Chickpea Trial Template
+163,chickpea,After reproduction,en,Select the participant,To select a previously registered participant.,Select a participant,NA,NA,NA,Select the participant,Chickpea Trial Template
+1531,chickpea,After reproduction,en,The GPS location of the on-farm trial,NA,-,NA,NA,NA,Trial GPS,Chickpea Trial Template
+2298,chickpea,After reproduction,en,"Name of administrative region level 3 (community, village etc)",NA,,NA,NA,NA,ADM3,Chickpea Trial Template
+1536,chickpea,After reproduction,en,What was the previous land use of the on-farm plot site?,NA,,NA,NA,NA,Previous land use,Chickpea Trial Template
+5747,chickpea,After reproduction,en,What is the date of nursery sowing?,NA,,NA,NA,NA,Date sowing,Chickpea Trial Template
+5748,chickpea,After reproduction,en,What is the date of transplanting?,NA,,NA,NA,NA,Date transplant,Chickpea Trial Template
+2783,chickpea,After reproduction,en,How many rows did you plant for each variety?,NA,,NA,NA,NA,Number of rows,Chickpea Trial Template
+5749,chickpea,After reproduction,en,Length of the centre row in metres,NA,,NA,NA,NA,Rowlength,Chickpea Trial Template
+1730,chickpea,After reproduction,en,-,NA,-,Which option has the tallest plants?,Which options has the smallest plants?,NA,Plant height (tricot),Chickpea Trial Template
+2528,chickpea,After reproduction,en,-,NA,-,Which option has the larger pods?,Which option has the smaller pods?,NA,Pod size,Chickpea Trial Template
+2636,chickpea,After reproduction,en,-,NA,-,Which option is more resistant to pests and diseases? ,Which option is more susceptible to pests and diseases?,NA,Pests and Diseases,Chickpea Trial Template
+5750,chickpea,After reproduction,en,Take a clear photo of the field showing all 3 plots,NA,,NA,NA,NA,Fieldpic,Chickpea Trial Template
+5746,chickpea,After reproduction,en,Write the date for Form 1 data collection on the QR Card and take a photo,NA,,NA,NA,NA,Qr card,Chickpea Trial Template
+163,chickpea,Post harvest,en,Select the participant,To select a previously registered participant.,Select a participant,NA,NA,NA,Select the participant,Chickpea Trial Template
+1542,chickpea,Post harvest,en,On which day did you harvest the plot,NA,-,NA,NA,NA,Harvesting date,Chickpea Trial Template
+1557,chickpea,Post harvest,en,-,NA,-,Which option has the earlier maturity?,Which option has the later maturity?,NA,Maturity,Chickpea Trial Template
+1611,chickpea,Post harvest,en,Number of plants harvested,NA,,NA,NA,NA,Plant harvested,Chickpea Trial Template
+5751,chickpea,Post harvest,en,Yield of 5 plants in kg,NA,,NA,NA,NA,Yield05,Chickpea Trial Template
+204,chickpea,Post harvest,en,-,This is the overall characteristic,,"Overall, which option was the best?","Overall, which option was the worst?",NA,Overall preference,Chickpea Trial Template
+1596,chickpea,Post harvest,en,Why do you indicate this option as the best?,NA,,NA,NA,NA,Best why,Chickpea Trial Template
+1704,chickpea,Post harvest,en,Why you indicated this option as the worst?,NA,,NA,NA,NA,Worst why,Chickpea Trial Template
+205,chickpea,Post harvest,en,-,Overall performance against local,,NA,NA,"Overall, is {{option}} better or worse than the one that you currently grow?",Overall vs Local,Chickpea Trial Template
+5746,chickpea,Post harvest,en,Write the date for Form 1 data collection on the QR Card and take a photo,NA,,NA,NA,NA,Qr card,Chickpea Trial Template
 162,bananaoft,Participant registration form,en,Package code,Give a package to the farmer,,NA,NA,NA,Package code,Banana on farm
 199,bananaoft,Participant registration form,en,Participant name,The name of the participant,,NA,NA,NA,Participant name,Banana on farm
 162,pmilletoft,Participant registration form,en,Package code,Give a package to the farmer,,NA,NA,NA,Package code,Pearl millet on farm
@@ -11,6 +49,8 @@ question_id,project_code,form,question_lang,question_desc,question_notes,questio
 199,wheatoft,Participant registration form,en,Participant name,The name of the participant,,NA,NA,NA,Participant name,Wheat on farm
 162,riceoft,Participant registration form,en,Package code,Give a package to the farmer,,NA,NA,NA,Package code,Rice on farm
 199,riceoft,Participant registration form,en,Participant name,The name of the participant,,NA,NA,NA,Participant name,Rice on farm
+162,bananacon,Participant registration form,en,Package code,Give a package to the farmer,,NA,NA,NA,Package code,Banana consumer
+199,bananacon,Participant registration form,en,Participant name,The name of the participant,,NA,NA,NA,Participant name,Banana consumer
 162,pmilletcon,Participant registration form,en,Package code,Give a package to the farmer,,NA,NA,NA,Package code,Pearl millet consumer
 199,pmilletcon,Participant registration form,en,Participant name,The name of the participant,,NA,NA,NA,Participant name,Pearl millet consumer
 162,barleycon,Participant registration form,en,Package code,Give a package to the farmer,,NA,NA,NA,Package code,Barley consumer
@@ -1521,46 +1561,6 @@ question_id,project_code,form,question_lang,question_desc,question_notes,questio
 4959,yamtemp,Post-harvest sensory evaluation,en,What attributes make this variety worst for you? (Tick all that apply),NA,-,NA,NA,NA,Worst attributes,Greater yam OFT SOP
 5806,yamtemp,Post-harvest sensory evaluation,en,-,NA,-,Which option caused the least itching when peeling or eating?,Which option caused the most itching?,NA,Itchiness,Greater yam OFT SOP
 5848,yamtemp,Post-harvest sensory evaluation,en,Write the date of this visit on the QR card and take a photo,NA,-,NA,NA,NA,Qr card visit,Greater yam OFT SOP
-2298,chickpea,Participant registration form,en,"Name of administrative region level 3 (community, village etc)",NA,,NA,NA,NA,ADM3,Chickpea Trial Template
-5736,chickpea,Participant registration form,en,Farmer father/ husband name,NA,,NA,NA,NA,Father name,Chickpea Trial Template
-162,chickpea,Participant registration form,en,Package code,Give a package to the farmer,,NA,NA,NA,Package code,Chickpea Trial Template
-5739,chickpea,Participant registration form,en,How much cultivable land do you have in hectares?,NA,,NA,NA,NA,Farm size,Chickpea Trial Template
-199,chickpea,Participant registration form,en,Participant name,The name of the participant,,NA,NA,NA,Participant name,Chickpea Trial Template
-1548,chickpea,Participant registration form,en,Please indicate your age,NA,years,NA,NA,NA,Age,Chickpea Trial Template
-5740,chickpea,Participant registration form,en,Which crops do you normally grow on farm?,NA,,NA,NA,NA,Crops grown on farm,Chickpea Trial Template
-2635,chickpea,Participant registration form,en,Please select your gender,NA,-,NA,NA,NA,Gender,Chickpea Trial Template
-5741,chickpea,Participant registration form,en,Which fertilizers do you apply in your farm?,NA,,NA,NA,NA,Fertilize,Chickpea Trial Template
-5737,chickpea,Participant registration form,en,Do you usually grow this crop in your farm?,NA,,NA,NA,NA,Tricot crop grow,Chickpea Trial Template
-5742,chickpea,Participant registration form,en,Which type of irrigation do you use in your farm?,NA,,NA,NA,NA,Irrigate,Chickpea Trial Template
-1755,chickpea,Participant registration form,en,What is the name of the variety(ies) that you commonly plant in your field?,NA,-,NA,NA,NA,Variety name,Chickpea Trial Template
-5743,chickpea,Participant registration form,en,Which kind of tillage do you practice?,NA,,NA,NA,NA,Tillage,Chickpea Trial Template
-5738,chickpea,Participant registration form,en,What is the source of your seeds?,NA,,NA,NA,NA,Seed source,Chickpea Trial Template
-5744,chickpea,Participant registration form,en,What kind of water conservation do you practice on farm?,NA,,NA,NA,NA,W conserve,Chickpea Trial Template
-5745,chickpea,Participant registration form,en,What kind of soil conservation do you practice on farm?,NA,,NA,NA,NA,S conserve,Chickpea Trial Template
-5746,chickpea,Participant registration form,en,Write the date for Form 1 data collection on the QR Card and take a photo,NA,,NA,NA,NA,Qr card,Chickpea Trial Template
-163,chickpea,After reproduction,en,Select the participant,To select a previously registered participant.,Select a participant,NA,NA,NA,Select the participant,Chickpea Trial Template
-1531,chickpea,After reproduction,en,The GPS location of the on-farm trial,NA,-,NA,NA,NA,Trial GPS,Chickpea Trial Template
-2298,chickpea,After reproduction,en,"Name of administrative region level 3 (community, village etc)",NA,,NA,NA,NA,ADM3,Chickpea Trial Template
-1536,chickpea,After reproduction,en,What was the previous land use of the on-farm plot site?,NA,,NA,NA,NA,Previous land use,Chickpea Trial Template
-5747,chickpea,After reproduction,en,What is the date of nursery sowing?,NA,,NA,NA,NA,Date sowing,Chickpea Trial Template
-5748,chickpea,After reproduction,en,What is the date of transplanting?,NA,,NA,NA,NA,Date transplant,Chickpea Trial Template
-2783,chickpea,After reproduction,en,How many rows did you plant for each variety?,NA,,NA,NA,NA,Number of rows,Chickpea Trial Template
-5749,chickpea,After reproduction,en,Length of the centre row in metres,NA,,NA,NA,NA,Rowlength,Chickpea Trial Template
-1730,chickpea,After reproduction,en,-,NA,-,Which option has the tallest plants?,Which options has the smallest plants?,NA,Plant height (tricot),Chickpea Trial Template
-2528,chickpea,After reproduction,en,-,NA,-,Which option has the larger pods?,Which option has the smaller pods?,NA,Pod size,Chickpea Trial Template
-2636,chickpea,After reproduction,en,-,NA,-,Which option is more resistant to pests and diseases? ,Which option is more susceptible to pests and diseases?,NA,Pests and Diseases,Chickpea Trial Template
-5750,chickpea,After reproduction,en,Take a clear photo of the field showing all 3 plots,NA,,NA,NA,NA,Fieldpic,Chickpea Trial Template
-5746,chickpea,After reproduction,en,Write the date for Form 1 data collection on the QR Card and take a photo,NA,,NA,NA,NA,Qr card,Chickpea Trial Template
-163,chickpea,Post harvest,en,Select the participant,To select a previously registered participant.,Select a participant,NA,NA,NA,Select the participant,Chickpea Trial Template
-1542,chickpea,Post harvest,en,On which day did you harvest the plot,NA,-,NA,NA,NA,Harvesting date,Chickpea Trial Template
-1557,chickpea,Post harvest,en,-,NA,-,Which option has the earlier maturity?,Which option has the later maturity?,NA,Maturity,Chickpea Trial Template
-1611,chickpea,Post harvest,en,Number of plants harvested,NA,,NA,NA,NA,Plant harvested,Chickpea Trial Template
-5751,chickpea,Post harvest,en,Yield of 5 plants in kg,NA,,NA,NA,NA,Yield05,Chickpea Trial Template
-204,chickpea,Post harvest,en,-,This is the overall characteristic,,"Overall, which option was the best?","Overall, which option was the worst?",NA,Overall preference,Chickpea Trial Template
-1596,chickpea,Post harvest,en,Why do you indicate this option as the best?,NA,,NA,NA,NA,Best why,Chickpea Trial Template
-1704,chickpea,Post harvest,en,Why you indicated this option as the worst?,NA,,NA,NA,NA,Worst why,Chickpea Trial Template
-205,chickpea,Post harvest,en,-,Overall performance against local,,NA,NA,"Overall, is {{option}} better or worse than the one that you currently grow?",Overall vs Local,Chickpea Trial Template
-5746,chickpea,Post harvest,en,Write the date for Form 1 data collection on the QR Card and take a photo,NA,,NA,NA,NA,Qr card,Chickpea Trial Template
 5514,ppconstemp,Participant registration form,en,Do you agree to take part in this tasting and provide the information requested?,NA,-,NA,NA,NA,Tasting consent,Peach palm consumer tasting SOP
 5532,ppconstemp,Participant registration form,en,Are you allergic to peach palm?,NA,-,NA,NA,NA,Allergy peach palm,Peach palm consumer tasting SOP
 199,ppconstemp,Participant registration form,en,Participant name,The name of the participant,,NA,NA,NA,Participant name,Peach palm consumer tasting SOP

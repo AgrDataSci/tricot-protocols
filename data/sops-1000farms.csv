@@ -1,10 +1,11 @@
 project_id,project_code,project_name,coordinator,user_owner,email,keywords,npackages,country,creation_date,registration_status,assessment_status,server
-8afafcdc41c0,bananacon,Banana consumer,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,banana,1000000,FR,2026-12-22,0,0,1000farms
+f34dbb8b2831,chickpea,Chickpea Trial Template,Kauê de Sousa,bioversity,k.desousa@cgiar.org,"chickpea,tricot",100000,FR,2026-11-24,0,0,1000farms
 88e6c0a404ec,bananaoft,Banana on farm,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,banana,10000,FR,2026-12-22,0,0,1000farms
 edd8407f8b52,pmilletoft,Pearl millet on farm,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,pearl millet,10000,FR,2026-12-22,0,0,1000farms
 20c5cf450ef1,barleyoft,Barley on farm,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,barley,10000,FR,2026-12-22,0,0,1000farms
 032bf9cd1ee5,wheatoft,Wheat on farm,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,wheat,10000,FR,2026-12-22,0,0,1000farms
 617069887e13,riceoft,Rice on farm,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,rice,10000,FR,2026-12-22,0,0,1000farms
+8afafcdc41c0,bananacon,Banana consumer,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,banana,1000000,FR,2026-12-22,0,0,1000farms
 0e164db3980f,pmilletcon,Pearl millet consumer,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,pearl millet,1000000,FR,2026-12-22,0,0,1000farms
 fcdf9f338011,barleycon,Barley consumer,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,barley,1000000,FR,2026-12-22,0,0,1000farms
 293ccdc4ddce,wheatcon,Wheat consumer,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,wheat,1000000,FR,2026-12-22,0,0,1000farms
@@ -41,7 +42,6 @@ c06736b6e88d,hgrdishtp,Horsegram consumer dish tastin,1000Farms Admin,bioversity
 2f8a1d134bd0,hgramtemp,Horsegram OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"horsegram, Macrotyloma uniflorum, tricot, on-farm trial, variety evaluation",50,IN,2026-12-05,0,0,1000farms
 95fd13082831,yamconstem,Greater yam consumer SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"greater yam, Dioscorea alata, consumer, sensory evaluation, tasting",50,IN,2026-12-05,0,0,1000farms
 b078a4af962f,yamtemp,Greater yam OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"greater yam, Dioscorea alata, purple yam, tricot, on-farm trial, variety evaluation",50,IN,2026-12-04,0,0,1000farms
-f34dbb8b2831,chickpea,Chickpea Trial Template,Kauê de Sousa,bioversity,k.desousa@cgiar.org,"chickpea,tricot",100000,FR,2026-11-24,0,0,1000farms
 98f2af236efd,ppconstemp,Peach palm consumer tasting SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"peach palm,chontaduro,consumer,tasting,tricot,PDFF",50,CO,2026-11-09,0,0,1000farms
 726892c3b446,chayconstemp,Chayote consumer tasting SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"chayote,cidra papa,consumer,tasting,tricot,PDFF",50,CO,2026-11-09,0,0,1000farms
 32fd2f8def83,ppalmtemp,Peach palm pest management OFT SOP,1000Farms Admin,bioversity,bioversityclimmob@gmail.com,"peach palm,chontaduro,tricot,on-farm,pest management,PDFF",15,CO,2026-11-09,0,0,1000farms
