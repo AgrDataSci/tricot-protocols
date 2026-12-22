@@ -31,7 +31,6 @@ Establishment year - autumn,6,5025,Biomass,ranked trait,Which option gave the mo
 Establishment year - autumn,7,3457,Weed tolerance,ranked trait,Which option has less weed cover?; Which option has more weed cover?,
 Winter,1,3679,Ice coverage,question,Has ice covered the plots?,
 Winter,2,4885,Ice months,question,"If ice coverage, in which months?",
-Winter,3,new,Snow cover months,question,In which months were the plots covered by snow?,
 Spring,1,2301,Assessment date,question,On which date did you do the assessment of your tricot trial?,
 Spring,2,1606,Plot loss,question,"Did you lose any of your trial plots? If yes, which one?",
 Spring,2,2398,Plot loss reason,question,What was the reason for you losing your plot(s)?,

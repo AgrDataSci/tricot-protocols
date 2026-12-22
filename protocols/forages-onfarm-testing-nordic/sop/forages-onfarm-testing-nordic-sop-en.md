@@ -120,7 +120,6 @@ Table 5. Winter questions
 |---|---|---|---|---|---|
 | 1 | Ice coverage | Has ice covered the plots? | question |  | 3679 |
 | 2 | Ice months | If ice coverage, in which months? | question |  | 4885 |
-| 3 | Snow cover months | In which months were the plots covered by snow? | question |  | new |
 
 ### Spring
 
