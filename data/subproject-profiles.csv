@@ -1,9 +1,5 @@
 sub_project,country,protocol_id,trait,label,in_protocol
-BEN-FON-TRI-01,Benin,,,"stability of performance (analysis); processing suitability is asked as threshing, dehulling and grain recovery; the consumer test is a visual evaluation of raw grain at markets, without tasting",not ranked
-BEN-FON-TRI-01,Benin,fonio-consumer-testing,appearance,Appearance,"optional, switched on"
-BEN-FON-TRI-01,Benin,fonio-consumer-testing,grain_color,Grain colour,"new, switched on"
-BEN-FON-TRI-01,Benin,fonio-consumer-testing,grain_size,Grain size,"new, switched on"
-BEN-FON-TRI-01,Benin,fonio-consumer-testing,intention_to_buy,Intention to buy,asked
+BEN-FON-TRI-01,Benin,,,"stability of performance (analysis); processing suitability is asked as threshing, dehulling and grain recovery; the consumer test uses the Raw grain module of the fonio consumer protocol (raw grain at markets, without tasting)",not ranked
 BEN-FON-TRI-01,Benin,fonio-variety-testing,maturity,Maturity,"optional, switched on"
 BEN-FON-TRI-01,Benin,fonio-variety-testing,lodging_tolerance,Lodging tolerance,"optional, switched on"
 BEN-FON-TRI-01,Benin,fonio-variety-testing,threshability,Threshability,"optional, switched on"
@@ -24,12 +20,10 @@ GHA-AMA-TRI-01,Ghana,amaranth-consumer-testing,texture,Texture,asked
 GHA-AMA-TRI-01,Ghana,amaranth-variety-testing,heat_tolerance,Heat tolerance,"new, switched on"
 GHA-AMA-TRI-01,Ghana,amaranth-variety-testing,pest_resistance,Pest resistance,"optional, switched on"
 GHA-AMA-TRI-01,Ghana,amaranth-variety-testing,disease_resistance,Diseases resistance,"optional, switched on"
-GHA-TUR-TRI-01,Ghana,,,"uniqueness, utilization potential and conservation value (analysis and genebank records)",not ranked
+GHA-TUR-TRI-01,Ghana,,,"the consumer test uses both modules of the turkey berry consumer protocol (cooked dish and raw fruit); uniqueness, utilization potential and conservation value (analysis and genebank records)",not ranked
 GHA-TUR-TRI-01,Ghana,turkeyberry-consumer-testing,taste,Taste,asked
 GHA-TUR-TRI-01,Ghana,turkeyberry-consumer-testing,bitterness,Bitterness,asked
 GHA-TUR-TRI-01,Ghana,turkeyberry-consumer-testing,texture,Texture,asked
-GHA-TUR-TRI-01,Ghana,turkeyberry-consumer-testing,fruit_size_raw,Fruit size,"optional, switched on"
-GHA-TUR-TRI-01,Ghana,turkeyberry-consumer-testing,shelf_life,Shelf life,"optional, switched on"
 GHA-TUR-TRI-01,Ghana,turkeyberry-variety-testing,fruits_per_plant,Fruits per plant,"new, switched on"
 GHA-TUR-TRI-01,Ghana,turkeyberry-variety-testing,harvest_labour,Harvest labour,"new, switched on"
 GHA-TUR-TRI-01,Ghana,turkeyberry-variety-testing,vigor,Vigor,"optional, switched on"

@@ -3,19 +3,19 @@ sweetpotat,Sweetpotato OFVT Breeding,KE,2026-01-23,bioversity,sweetpotato-variet
 jmdishtemp,Jute mallow consumer SOP,BJ,2026-12-09,bioversity,jutemallow-consumer-testing,linked: update the template to the protocol,,Appearance; Aroma (smell); Bitterness; Colour,
 jmofttemp,Jute mallow OFT SOP,BJ,2026-12-09,bioversity,jutemallow-variety-testing,linked: update the template to the protocol,Grow again,Branching; Flowering; Germination; Leaf quality consumption; Pests and Diseases; Plant stand; Sliminess; Tolerance to abiotic stress; Transport; Vigor,
 pumpugdish,Pumpkin consumer SOP Uganda,UG,2026-12-09,bioversity,pumpkin-consumer-testing,linked: update the template to the protocol,,Aroma (smell); Colour,drop Uganda from the name
-amaugdish,Leafy amaranth consumer SOP Uganda,UG,2026-12-09,bioversity,amaranth-consumer-testing,sub-project form: UGA-AMA-TRI-01,,Appearance; Aroma (smell); Bitterness; Intention to buy,build from the template and the profile
-pumpugtemp,Pumpkin OFT SOP Uganda,UG,2026-12-09,bioversity,pumpkin-variety-testing,linked: update the template to the protocol,Grow again,Earliness; Flowering; Fruit quality; Fruits per plant; Insects; Marketability after storage; Storability; Storage problems; Sweetness; Taste,drop Uganda from the name; the Uganda form is the UGA-PUM-TRI-01 profile
-amaugtemp,Leafy amaranth OFT SOP Uganda,UG,2026-12-09,bioversity,amaranth-variety-testing,sub-project form: UGA-AMA-TRI-01,Colour; Grow again; Overall preference; 1 new to create,Germination; Leaf quality consumption; Overall satisfaction; Pests and Diseases; Tolerance to abiotic stress; Transport,build from the template and the profile
+amaugdish,Leafy amaranth consumer SOP Uganda,UG,2026-12-09,bioversity,amaranth-consumer-testing,remove: duplicate of amadishtp,,,Uganda trials are created from the amaranth consumer template
+pumpugtemp,Pumpkin OFT SOP Uganda,UG,2026-12-09,bioversity,pumpkin-variety-testing,linked: update the template to the protocol,Grow again,Earliness; Flowering; Fruit quality; Fruits per plant; Insects; Marketability after storage; Storability; Storage problems; Sweetness; Taste,drop Uganda from the name
+amaugtemp,Leafy amaranth OFT SOP Uganda,UG,2026-12-09,bioversity,amaranth-variety-testing,remove: duplicate of amarantemp,,,Uganda trials are created from the amaranth template
 cowdishtp,Cowpea consumer tasting,ZM,2026-12-08,bioversity,,protocol to create: cowpea-consumer-testing,,,
-cowzmtemp,Cowpea OFT SOP,ZM,2026-12-08,bioversity,cowpea-variety-testing,"duplicate: remove, or keep it and retire cowpea",,,closer to the protocol than cowpea
-sorzmtemp,Sorghum OFT SOP,ZM,2026-12-08,bioversity,sorghum-variety-testing,"duplicate: remove, or keep it and retire sorghum",,,
+cowzmtemp,Cowpea OFT SOP,ZM,2026-12-08,bioversity,cowpea-variety-testing,remove: duplicate of cowpea,,,
+sorzmtemp,Sorghum OFT SOP,ZM,2026-12-08,bioversity,sorghum-variety-testing,remove: duplicate of sorghum,,,
 amadishtp,Amaranth consumer tasting SOP,KE,2026-12-08,bioversity,amaranth-consumer-testing,linked: update the template to the protocol,,Appearance; Aroma (smell); Colour; Mixed dish bitterness; Mixed dish overall acceptability; Mixed dish taste,mixed-dish questions are a Kenya variant; keep them out of the template
 fmilldisht,Finger millet consumer tasting,KE,2026-12-08,bioversity,fingermillet-consumer-testing,linked: update the template to the protocol,,Appearance; Aroma (smell); Colour,
 fmilltemp,Finger millet OFT SOP,KE,2026-12-08,bioversity,fingermillet-variety-testing,linked: update the template to the protocol,Grow again,Bird damage; Diseases resistance; Germination; Grain hardness; Head shape; Maturity; Panicle length; Plant height (tricot); Plant survival; Stover yield; Striga resistance; Threshability; Tillers; Vigor; Weed cover,
 pigdishtp,Pigeon pea consumer tasting,NG,2026-12-08,bioversity,pigeonpea-consumer-testing,linked: update the template to the protocol,,Aroma (smell); Colour,
-fondishtp,Fonio consumer tasting SOP,NG,2026-12-08,bioversity,fonio-consumer-testing,linked: update the template to the protocol,,Aroma (smell); Colour,
-fongraintp,Fonio consumer grain purchase,NG,2026-12-08,bioversity,fonio-consumer-testing,sub-project form: BEN-FON-TRI-01 (raw grain at markets),Overall acceptability,Grain hardness; Grain uniformity,
-pigpeatemp,Pigeon pea OFT SOP,NG,2026-12-08,bioversity,pigeonpea-variety-testing,"duplicate: remove, or keep it and retire pigeonpea",,,
+fondishtp,Fonio consumer tasting SOP,NG,2026-12-08,bioversity,fonio-consumer-testing,linked: update the template to the protocol,Appearance; Grain colour; Grain size,Aroma (smell); Colour,
+fongraintp,Fonio consumer grain purchase,NG,2026-12-08,bioversity,fonio-consumer-testing,remove: duplicate; its raw grain questions are the Raw grain module of fonio-consumer-testing,,,
+pigpeatemp,Pigeon pea OFT SOP,NG,2026-12-08,bioversity,pigeonpea-variety-testing,remove: duplicate of pigeonpea,,,
 foniotemp,Fonio OFT SOP,NG,2026-12-08,bioversity,fonio-variety-testing,linked: update the template to the protocol,Grow again; Haulm yield (biomass); 2 new to create,Crop lodging; Diseases resistance; Ease of dehulling; Germination; Grain colour; Grain hardness; Malting quality; Maturity; Overall preference; Panicle length; Plant survival; Stover yield; Threshability; Vigor; Weed cover,
 chocolate,Training Template Chocolate,FR,2026-12-07,bioversity,,"training project, leave",,,
 wbdishtemp,Winged bean consumer dish,IN,2026-12-06,bioversity,,protocol to create: wingedbean-consumer-testing (cooked dish),,,

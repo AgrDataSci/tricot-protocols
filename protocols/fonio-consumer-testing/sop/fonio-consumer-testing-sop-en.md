@@ -44,7 +44,10 @@ Each entry is ranked at least 80 times, so the minimum number of participants is
 
 | Moment | When |
 |---|---|
-| Registration | One sitting at the tasting session: consent, tasting and ranking, then the participant's profile |
+| Registration | Start of the sitting: consent, package code and the participant |
+| Cooked dish | Same sitting, when the project tests the cooked product: tasting and ranking |
+| Raw grain | Same sitting, when the project tests the raw grain, as bought at the market, without tasting: looking and ranking |
+| Closing | End of the sitting, after the module or modules: reasons, comparison with the usual product and the participant's profile |
 
 ## Survey components
 
@@ -59,17 +62,43 @@ Table 1. Registration questions
 | 3 | Gender | Please select your gender | question |  | 2635 |
 | 3 | Age | Please indicate your age | question |  | 1548 |
 | 4 | Point of delivery | Please register the GPS location where the package was delivered | question |  | 206 |
-| 5 | Taste | Which sample has the best taste?; Which sample has the worst taste? | ranked trait |  | 5521 |
-| 6 | Intention to buy | If all three were sold at the same price, which option would you buy?; Which option would you not buy? | ranked trait |  | 5519 |
-| 7 | Texture | Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture? | ranked trait |  | 5522 |
-| 8 | Grittiness | Which sample is the least gritty (sand or hard particles)?; Which sample is the most gritty? | ranked trait |  | 5831 |
-| 9 | Overall acceptability | Overall, which sample did you like most?; Overall, which sample did you like least? | ranked trait |  | 5525 |
-| 10 | Best why | Why did you choose this option as the best? | question |  | 1596 |
-| 10 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
-| 11 | Overall vs Usual | - | question |  | 5809 |
-| 12 | Perceived difference | Did you notice a clear difference between the three samples? | question |  | 5817 |
-| 13 | Product source | Where do you usually get this product? | question |  | 5528 |
-| 13 | Consumption frequency | How often do you eat this crop? | question |  | 5517 |
+
+### Cooked dish
+
+Table 2. Cooked dish questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Taste | Which sample has the best taste?; Which sample has the worst taste? | ranked trait |  | 5521 |
+| 2 | Intention to buy | If all three were sold at the same price, which option would you buy?; Which option would you not buy? | ranked trait |  | 5519 |
+| 3 | Texture | Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture? | ranked trait |  | 5522 |
+| 4 | Grittiness | Which sample is the least gritty (sand or hard particles)?; Which sample is the most gritty? | ranked trait |  | 5831 |
+| 5 | Overall acceptability | Overall, which sample did you like most?; Overall, which sample did you like least? | ranked trait |  | 5525 |
+
+### Raw grain
+
+Table 3. Raw grain questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Appearance | Which sample has the nicest appearance?; Which sample has the worst appearance? | ranked trait |  | 5484 |
+| 2 | Grain colour | Which option has the best grain/seed colour for the target market?; Which option has the worst grain/seed colour for the target market? | ranked trait |  | 1560 |
+| 3 | Grain size | Which option has the best grain/seed size for the target market?; Which option has the worst grain/seed size for the target market? | ranked trait |  | 1559 |
+| 4 | Intention to buy | If all three were sold at the same price, which option would you buy?; Which option would you not buy? | ranked trait |  | 5519 |
+| 5 | Overall acceptability | Overall, which sample did you like most?; Overall, which sample did you like least? | ranked trait |  | 5525 |
+
+### Closing
+
+Table 4. Closing questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Best why | Why did you choose this option as the best? | question |  | 1596 |
+| 1 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
+| 2 | Overall vs Usual | - | question |  | 5809 |
+| 3 | Perceived difference | Did you notice a clear difference between the three samples? | question |  | 5817 |
+| 4 | Product source | Where do you usually get this product? | question |  | 5528 |
+| 4 | Consumption frequency | How often do you eat this crop? | question |  | 5517 |
 
 ## Traits and evidence
 
