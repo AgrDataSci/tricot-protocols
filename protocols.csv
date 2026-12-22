@@ -7,7 +7,7 @@ sorghum-onfarm-testing,Sorghum on-farm variety testing,sorghum,small-grains,onfa
 pearlmillet-onfarm-testing,Pearl millet on-farm variety testing,pearlmillet,small-grains,onfarm-testing,global,draft,v2026-12-16,crop,major,1000farms,pmilletoft,,,,,en,
 bean-onfarm-testing,Common bean on-farm variety testing,commonbean,legumes,onfarm-testing,global,draft,v2026-12-16,crop,major,1000farms,beantempl,Common bean SOP,46691f3f5c41,05/02/2022,,en,
 groundnut-onfarm-testing,Groundnut on-farm variety testing,groundnut,legumes,onfarm-testing,global,draft,v2026-12-16,crop,major,1000farms,groundnut,Groundnut OFT SOP,2e3d2143ca57,18/03/2022,,en,
-chickpea-onfarm-testing,Chickpea on-farm variety testing,chickpea,legumes,onfarm-testing,global,draft,v2026-12-16,crop,major,,,,,,,en,
+chickpea-onfarm-testing,Chickpea on-farm variety testing,chickpea,legumes,onfarm-testing,global,draft,v2026-12-16,crop,major,1000farms,chickpea,,,,,en,
 fababean-onfarm-testing,Faba bean on-farm variety testing,fababean,legumes,onfarm-testing,global,draft,v2026-12-16,crop,major,,,,,,,en,
 lentil-onfarm-testing,Lentil on-farm variety testing,lentil,legumes,onfarm-testing,global,draft,v2026-12-16,crop group,major,,,,,,,en,
 soybean-onfarm-testing,Soybean on-farm variety testing,soybean,legumes,onfarm-testing,global,draft,v2026-12-16,crop group,major,,,,,,,en,
