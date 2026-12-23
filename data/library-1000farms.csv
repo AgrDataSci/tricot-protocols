@@ -1,0 +1,543 @@
+question_id,question_code,question_name,question_dtype,question_desc,question_posstm,question_negstm,user_name
+162,QST162,Package code,7,Package code,NA,NA,bioversity
+163,QST163,Select the participant,8,Select the participant,NA,NA,bioversity
+199,farmername,Participant name,1,Participant name,NA,NA,bioversity
+204,overallchar,Overall preference,9,-,"Overall, which option was the best?","Overall, which option was the worst?",bioversity
+205,overallper,Overall vs Local,10,-,NA,NA,bioversity
+206,pointofdelivery,Point of delivery,4,Please register the GPS location where the seeds were delivered,NA,NA,bioversity
+1530,plantingdate,Planting date,13,Date of trial establishment,NA,NA,bioversity
+1531,geotrial,Trial GPS,4,The GPS location of the on-farm trial,NA,NA,bioversity
+1532,localvariety,Local variety,1,What is the name of the local variety planted in the trial as check?,NA,NA,bioversity
+1534,plantdensity,Plant density,1,Which plant density did you use?,NA,NA,bioversity
+1536,previouslanduse,Previous land use,1,What was the previous land use of the on-farm plot site?,NA,NA,bioversity
+1539,diseasesany,Diseases any,5,Did you find any disease in the trial?,NA,NA,bioversity
+1542,harvestingdate,Harvesting date,13,On which day did you harvest the plot,NA,NA,bioversity
+1543,floweringdate,Flowering date,13,The day that the plants reached 50% flowering in ,NA,NA,bioversity
+1547,telephone,Telephone,1,Please indicate your telephone number ,NA,NA,bioversity
+1548,age,Age,3,Please indicate your age,NA,NA,bioversity
+1549,education,Education,5,Please select your highest degree obtained,NA,NA,bioversity
+1550,civilstatus,Civil status,5,Please indicate your civil status,NA,NA,bioversity
+1551,germination,Germination,9,-,Which option germinated more plants?,Which option germinated less plants?,bioversity
+1552,vigor,Vigor,9,-,Which option showed the best vigor?,Which option showed the worst vigor?,bioversity
+1553,diseasesresistance,Diseases resistance,9,-,Which option is more resistant to diseases?,Which option is more susceptible to diseases?,bioversity
+1554,pestresistance,Pest resistance,9,-,Which option is more resistant to pests?,Which option is more susceptible to pests?,bioversity
+1555,droughttolerance,Drought tolerance,9,-,Which option is more tolerant to drought?,Which option is more susceptible to drought?,bioversity
+1556,plantsurvival,Plant survival,9,-,Which option has the higher plant survival rate?,Which option has the lower plant survival rate?,bioversity
+1557,maturity,Maturity,9,-,Which option has the earlier maturity?,Which option has the later maturity?,bioversity
+1558,yield,Yield,9,-,Which option has the higher yield?,Which option has the lower yield?,bioversity
+1559,grainsize,Grain size,9,-,Which option has the best grain/seed size for the target market?,Which option has the worst grain/seed size for the target market?,bioversity
+1560,graincolour,Grain colour,9,-,Which option has the best grain/seed colour for the target market?,Which option has the worst grain/seed colour for the target market?,bioversity
+1561,marketability,Marketability,9,-,Which option is easier to sell?,Which option is more difficult to sell?,bioversity
+1562,taste,Taste,9,-,Which option has the best taste?,Which option has the worst taste?,bioversity
+1563,cookingtime,Cooking time,9,-,Which option has the best cooking time?,Which option has the worst cooking time?,bioversity
+1564,strigaresistance,Striga resistance,9,-,Which option is more resistant to striga?,Which option is more susceptible to striga?,bioversity
+1565,paniclelength,Panicle length,9,-,Which option has the larger panicles?,Which option has the smaller panicles?,bioversity
+1566,downymildew,Downy mildew,9,-,Which option is more resistant to downy mildew?,Which option is more susceptible to downy mildew?,bioversity
+1567,flowering,Flowering,9,-,Which option flowered first?,Which option flowered last?,bioversity
+1568,threshabilty,Threshabilty,9,-,Which option is easier to thresh? ,Which option is more difficult to thresh?,bioversity
+1569,maltingquality,Malting quality,9,-,Which option has better malting quality?,Which option has the worse malting quality?,bioversity
+1570,stoveryield,Stover yield,9,-,Which option has the higher stover yield?,Which option has the lower stover yield?,bioversity
+1571,Antracnosisresistance,Antracnosis resistance,9,-,Which option is more resistant to antracnosis?,Which option is more susceptible to antracnosis?,bioversity
+1572,grainhardness,Grain hardness,9,-,Which option has the best hardness for the target use?,Which option has the worst hardness for the target use?,bioversity
+1573,foliardisease,Foliar disease,9,-,Which option is more resistant to foliar disease?,Which option is more susceptible to foliar disease?,bioversity
+1574,oilcontent,Oil content,9,-,Which option has the higher oil content?,Which option has the lower oil content?,bioversity
+1576,podyield,Pod yield,9,-,Which option has the higher pod yield?,Which option has the lower pod yield?,bioversity
+1577,emergence,Emergence,9,-,Which option has the fastest emergence?,Which option has the slowest emergence?,bioversity
+1579,replanting,Replanting (supply),9,-,Which option needed less supply?,Which option needed more supply?,bioversity
+1581,experiencecrop,Experience with the crop,3,Please indicate how many years you have growing the crop?,NA,NA,bioversity
+1582,harvestlabour,Harvest labour,9,-,Which option is easier to harvest?,Which option is the most difficult to harvest?,bioversity
+1583,haulmyield,Haulm yield (biomass),9,-,Which option has the higher haulm yield (biomass)?,Which option has the lower haulm yield (biomass)?,bioversity
+1587,shelling,Shelling,9,-,Which option is easier to shell?,Which option is more difficult to shell?,bioversity
+1588,floodtolerance,Flood tolerance,9,-,Which option is more tolerant to flooding?,Which option is more susceptible to flooding?,bioversity
+1589,yieldperse,Yield (quantitative),2,The yield of ,NA,NA,bioversity
+1590,plantheight,Plant height,2,What is plant height of ,NA,NA,bioversity
+1591,plantdamaghow,Plant damage how,1,"If any damage, do you know what was the cause for damage in ",NA,NA,bioversity
+1592,diseaseseverit,Disease severity,3,How was the percentage (%) of severity of the disease damage in ,NA,NA,bioversity
+1593,plantdamag,Plant damage,5,Did any plant suffer damage during the trial?,NA,NA,bioversity
+1594,diseasewhere,Diseases where,6,Which part of the plant was affected by the disease?,NA,NA,bioversity
+1595,spikelength,Spike length,2,Spike length of ,NA,NA,bioversity
+1596,bestwhy,Best why,1,Why do you indicate this option as the best?,NA,NA,bioversity
+1606,whichlost,Plot loss,6,"Did you lose any of your trial plots? If yes, which one?",NA,NA,bioversity
+1607,branching,Branching,9,-,Which option has the highest branching capacity?,Which option has the weakest branching capacity?,bioversity
+1608,leafsize,Leaf size,9,-,Which option has the largest leaves?,Which option has the smaller leaves?,bioversity
+1609,leafsizemetric,Leaf length,2,The size of leaves ,NA,NA,bioversity
+1610,flowering50,Flowering (days to 50%),3,Days to 50% flowering,NA,NA,bioversity
+1611,plantharvested,Plant harvested,3,Number of plants harvested,NA,NA,bioversity
+1612,leafwidth,Leaf width,3,Width of leaves,NA,NA,bioversity
+1614,transplantingdate,Transplanting date,13,The date of transplanting,NA,NA,bioversity
+1615,hairy,Hairy,9,-,Which option has more hair (spines)?,Which option has less hair (spines)?,bioversity
+1616,fruitcolor,Fruit color,9,-,Which option has the best fruit color for the target use?,Which option has the worst fruit color for the target use?,bioversity
+1617,slimy,Slimy,9,-,Which option is more slimy?,Which option is less slimy?,bioversity
+1618,fruitsize,Fruit size,9,-,Which option has the biggest fruits?,Which option has the smallest  fruits?,bioversity
+1619,fruitsperplant,Fruits per plant,9,-,Which option has more fruits per plant?,Which option has fewer fruits per plant?,bioversity
+1620,educationyears,Education years,3,For how many years did you attend school?,NA,NA,bioversity
+1621,reading,Reading,5,Is the respondent able to read in English?,NA,NA,bioversity
+1622,typeofhh,Type of household,5,What is the type of household?,NA,NA,bioversity
+1623,hhsize,Household size,3,Number of persons living together and sharing meals for more than 6 months a year,NA,NA,bioversity
+1624,occupation,Occupation,5,What is the main occupation of the respondent?,NA,NA,bioversity
+1625,landown,Land ownership,2,What is the total land area that your household owns for vegetable production?,NA,NA,bioversity
+1626,landrights,Land property rights,6,How did you get access to that land where you produce vegetables? ,NA,NA,bioversity
+1627,landavailable,Land availability,5,Do you have land available to extend vegetable production if you wish to do so?,NA,NA,bioversity
+1628,landirrigation,Irrigation,5,Do you have any irrigation systems in place for your vegetable production? ,NA,NA,bioversity
+1629,irrigationtype,Irrigation type,6,"If yes, what system do you have?",NA,NA,bioversity
+1630,irrigationshare,Irrigation share,3,"If yes, what is the share of your farm that is irrigated?",NA,NA,bioversity
+1631,vegetablecrops,Vegetable crops,5,What are the types of vegetables crops that you produce? ,NA,NA,bioversity
+1632,mainvegetable,Main vegetable,1,What is the most important  vegetable that you produce?,NA,NA,bioversity
+1633,tricotcropveg,Tricot vegetable,5,Please indicate (confirm) the tricot crop that you are testing,NA,NA,bioversity
+1635,whocontrolprod,Who controls production,5,Who in your household is mainly responsible for {your tricot crop} production?,NA,NA,bioversity
+1636,whocontrolsell,Who controls selling,5,Who in your household is mainly responsible for {your tricot crop} selling?,NA,NA,bioversity
+1637,whocontrolexchange,Who controls seed exchange,5,Who in your household is mainly responsible for {your tricot crop} seed saving or seed exchange?,NA,NA,bioversity
+1649,reading2,Reading Local Language,5,Is the respondent able to read in the local language?,NA,NA,bioversity
+1664,tricotcroprod12m,Production last 12 months,5,Did you produced {your tricot crop} during the past 12 months?,NA,NA,bioversity
+1665,noprodwhy,Reason no production,1,"If no production during the past 12 months, why? ",NA,NA,bioversity
+1704,worstwhy,Worst why,1,Why you indicated this option as the worst?,NA,NA,bioversity
+1730,plantheighttricot,Plant height (tricot),9,-,Which option has the tallest plants?,Which options has the smallest plants?,bioversity
+1735,overallchar2,Overall preference,9,-,"Overall, which option  was the best?","Overall, which option  was the worst?",bioversity
+1736,ontime,On time,5,Was your trial package delivered on time?,NA,NA,bioversity
+1738,protocol,Protocol,5,"Have you followed the trial protocol (plot size, density) when establishing your trial?",NA,NA,bioversity
+1739,growagain,Grow again,9,-,Which option would you like to grow again in the next season?,Which option would you not like to grow again in the next season?,bioversity
+1740,irrigation,Irrigation,5,Did you use an irrigation system on your tricot trial?,NA,NA,bioversity
+1741,fertilizer,Fertilizer,5,Did you use fertilizers on your tricot trial?,NA,NA,bioversity
+1742,fertilizerfreq,Fertilizer frequency,3,"If yes, how many times you applied the fertilizer? Zero if none.",NA,NA,bioversity
+1743,pesticide,Pesticide,5,Did you use pesticides on your tricot trial?,NA,NA,bioversity
+1744,pesticidefreq,Pesticide frequency,3,"If yes, how many times you applied the pesticide? Zero if none.",NA,NA,bioversity
+1745,slope,Slope,5,What is the slope of the area you established your tricot trial?,NA,NA,bioversity
+1746,othercrops,Other crops,1,What are the crops that you produce?,NA,NA,bioversity
+1747,maincrop,Main crop,1,What is the most important crop that you produce?,NA,NA,bioversity
+1748,prodfreq,Frequency of production,3,How many times per year you usually produce your {tricot crop}?,NA,NA,bioversity
+1749,prodpract,Production practices,6,Which of the following practices do you usually apply in {your tricot crop} production?,NA,NA,bioversity
+1750,sellshare,Sell share,3,What share of your {your tricot crop} harvest do you usually sell?,NA,NA,bioversity
+1751,incomecropshare,Income crop sell,3,What share of your total household income comes from selling {your tricot crop}? ,NA,NA,bioversity
+1752,sellwhere,Ways of selling,6,How do you usually sell {your tricot crop}?,NA,NA,bioversity
+1753,marketdistance,Distance to market,3,How far is the nearest market or place you sell your {your tricot crop} from your farm?,NA,NA,bioversity
+1754,varietyhowmany,Number of varieties,3,How many different varieties of {your tricot crop} does your household produce?,NA,NA,bioversity
+1755,varietyname,Variety name,1,What is the name of the variety(ies) that you commonly plant in your field?,NA,NA,bioversity
+1756,varietysource,Varieties source,6,What is the source of {your tricot crop} seed?,NA,NA,bioversity
+1757,varietybrand,Variety brand,1,"Does the seed that you buy have a brand and a label? If yes, please indicate the name.",NA,NA,bioversity
+1758,extensionservice,Public extension service,5,Are you in contact with government/public extension services in relation with {your tricot crop} production?,NA,NA,bioversity
+1759,extensionserviceprivate,Private extension service,5,Are you in contact with private extension services in relation with {your tricot crop} production?,NA,NA,bioversity
+1760,hhassets,Household assets,6,Do you/your household own any of the following assets or infrastructure?,NA,NA,bioversity
+1761,membershipwhere,Member of an organization,6,To what types of organization do you belong? ,NA,NA,bioversity
+1762,plantpopulation,Plant population,3,What is the number of plants in ,NA,NA,bioversity
+1768,plotsizeunit,Plot size unit,5,What is the unit used the measure the plot size,NA,NA,bioversity
+1769,management,Management,6,Is any of these management practices different between your trial plot and the main field? ,NA,NA,bioversity
+1770,managementpriorit,Management prioritized,5,"If different management, which one did you provide better management?",NA,NA,bioversity
+1771,managementwhy,Management why,1,"If different management strategies were used, why did you treat the main field and your trial plot differently? ",NA,NA,bioversity
+1772,landprep,Mode of land preparation,5,What equipment was used for land preparation?,NA,NA,bioversity
+1773,basalfertilizer,Basal fertilizer,6,Type of basal fertilizer used in the trial plot?,NA,NA,bioversity
+1774,basalfertilizerquant,Basal fertilizer quantity,2,"If any basal fertilizer, which quantity did you use in the trial plot? Zero if none",NA,NA,bioversity
+1775,topdressing,Top dressing,6,Type of top dressing used in the trial?,NA,NA,bioversity
+1776,trialplotsize,Plot size,2,What was the plot size?,NA,NA,bioversity
+1777,topdressingquant,Top dressing quantity,2,"If any top dressing, which quantity did you use in the trial?",NA,NA,bioversity
+1778,grownexttricot,Grow again,6,"If seeds were available for all three options, which option(s) would you like to grow in the next season?",NA,NA,bioversity
+1779,tricotexperience,Experience with tricot,3,"Have you contributed to a tricot trial before? If yes, how many times? Zero if first time.",NA,NA,bioversity
+1780,assessmentdate,Assessment date,13,On which day did you do the assessment of your trial plot?,NA,NA,bioversity
+1781,trialsite,Trial site,6,Is any of these options different between your trial plot and the main field?,NA,NA,bioversity
+1786,fallarmyworm,Fall armyworm resistance,9,-,Which option is more resistant to fall armyworm?,Which option is more susceptible to fall armyworm?,bioversity
+1787,earrot,Ear rot,9,-,Which option is more resistant to ear rot?,Which option is more susceptible to ear rot?,bioversity
+1788,croplodging,Crop lodging,9,-,Which option is more resistant to crop lodging?,Which option is more susceptible to crop lodging?,bioversity
+1789,cobsize,Cob size,9,-,Which option has the biggest cobs?,Which option has the smallest cobs?,bioversity
+1790,storageproblems,Storage problems,9,-,Which option is more tolerant to storage problems?,Which option is more susceptible to storage problems?,bioversity
+1791,storability,Storability,9,-,Which option stays the best after storage?,Which option spoils the most after storage?,bioversity
+1792,numberofcobs,Number of cobs,3,What is the number of cobs in ,NA,NA,bioversity
+1793,storageproblemexplain,Storage problems specification,6,Did you experience any of these storage problems?,NA,NA,bioversity
+1794,storagetype,Type of storage,1,What type of storage method do you use? ,NA,NA,bioversity
+1795,storageduration,Storage duration,3,Number of days at storage after harvest?,NA,NA,bioversity
+1797,qst_plantpopulationtricot,Plant population (tricot),9,-,Which option has more total plants?,Which option has less total plants?,bioversity
+1841,qst_yieldunit,Yield unit,1,Which unit did you use to measure the yield?,NA,NA,bioversity
+1842,qst_region,Region,1,Please indicate the name of your region,NA,NA,bioversity
+2290,qst_participantconsent,Consent,5,Are you willingly to accept hosting a tricot trial and provide required information from the trial?,NA,NA,bioversity
+2294,qst_ethnicity,Ethnicity,1,What is the ethnic group of participant?,NA,NA,bioversity
+2295,qst_householdfarmsize,Household farm size ,3,What is the total farm size in acres? ,NA,NA,bioversity
+2296,qst_ADM1,ADM1,1,"Name of administrative zone level 1 (state, province, region, etc)",NA,NA,bioversity
+2297,qst_ADM2,ADM2,1,"Name of administrative zone level 2 (city, county, town, local govern area, etc)",NA,NA,bioversity
+2298,qst_ADM3,ADM3,1,"Name of administrative region level 3 (community, village etc)",NA,NA,bioversity
+2299,qst_telephonesecondary,Telephone secondary ,1,The participant’s secondary telephone number,NA,NA,bioversity
+2300,qst_productprofileoffocus,Product profile of focus,6,What are the cassava product(s) you process?,NA,NA,bioversity
+2301,qst_assessmentdate,Assessment date ,13,On which date did you do the assessment of your tricot trial?,NA,NA,bioversity
+2302,qst_sprouting,Sprouting ,9,-,Which variety has the earliest germination? ,Which variety has the latest germination?,bioversity
+2303,qst_suitabilitytosoilande,Suitability to soil,9,-,Which variety is most suitable to the soil? ,Which variety is least suitable to the soil?,bioversity
+2304,qst_generalappreciation,GENERAL appreciation,9,-,Which variety do you like the most (in general)?,Which variety do you like the least (in general)?,bioversity
+2305,qst_Canopyformation,Canopy formation,9,-,Which variety has the best canopy cover? ,Which variety has the worst canopy cover?,bioversity
+2309,qst_plantingmaterial,Planting material,9,-,Which variety has the best quality stem to replant?,Which variety has the least quality stem to replant?,bioversity
+2310,qst_numberofstandsharvested,Number of stands harvested,3,How many stands were harvested for each variety?,NA,NA,bioversity
+2311,qst_tuberrootcount,Root count,3,Total number of roots harvest in variety ,NA,NA,bioversity
+2312,qst_rottenrootcount,Rotten root count ,3,How many rotten roots were harvested for each variety?,NA,NA,bioversity
+2313,qst_marketabletuberorroot,Marketable root count,3,Total number of commercial roots/tubers harvested in the plot,NA,NA,bioversity
+2314,qst_nonmarketabletuberorroot,Non-marketable root,3,Total number of non-commercial roots/tubers harvested in the plot,NA,NA,bioversity
+2315,qst_marketableyieldquantitati,Marketable yield quantitative,2,The total marketable yield in the plot,NA,NA,bioversity
+2316,qst_nonmarketableyieldquantit,Non-marketable yield quantitat,2,The total non-marketable yield in the plot,NA,NA,bioversity
+2317,qst_easeofharvesting,Ease of harvesting,9,-,Which variety is the easiest to harvest?	 ,Which variety is most difficult to harvest?,bioversity
+2320,qst_rootortubersize,Root size,9,-,Which variety has the biggest roots?,Which variety has the smallest roots?,bioversity
+2322,qst_roottubershape,Root shape,9,-,Which variety has the best shaped roots? ,Which variety has the worst shaped roots?,bioversity
+2323,qst_rootrot,Root rot ,9,-,Which variety has lesser or no root rots?	 ,Which variety has more root rots?,bioversity
+2324,qst_Visualratingdisease,Visual rating disease ,9,-,Which variety has low disease and pest attack and you like its appearance on the field?,Which variety has high disease and pest attack and you dislike its appearance on the field?,bioversity
+2325,qst_sexoftheprocessor,Sex of the processor,5,Sex of the processor,NA,NA,bioversity
+2326,qst_relationtotricotpartici,Relation to Tricot participant,5,Relation to Tricot participant ,NA,NA,bioversity
+2327,qst_Mainfinalproductoffoc,Main final product of focus ,5,What is your main food product?,NA,NA,bioversity
+2328,qst_allproductsprocessed,All products processed,6,What are the food products you process?,NA,NA,bioversity
+2330,qst_gariweightafterprocess,Gari weight after processing ,2,What is the Gari weight (Kg)?,NA,NA,bioversity
+2331,qst_cakepulpdiscoloration,Pulp discoloration,9,-,Which variety has the least in pulp discoloration?	 ,Which variety has the most pulp discoloration?,bioversity
+2332,qst_waterreleaseduringpressin,Water release during pressing ,9,-,Which variety releases water most easily during pressing?,Which variety releases water difficultly during pressing?,bioversity
+2333,qst_Swellingofpulpwhileto,Swelling of pulp (toasting),9,-,Which variety swells the best during toasting? ,Which variety swells the worst during  toasting?  ,bioversity
+2334,qst_gariyield,Gari yield ,9,-,Which variety has the best Gari yield?, Which variety has the worst Gari yield?,bioversity
+2335,qst_easeofpeeling,Ease of peeling ,9,-,Which variety is easier to peel?	 ,Which variety is hardest to peel?,bioversity
+2336,qst_discoloration,Discoloration,9,-,Which variety shows the least discoloration during processing?	 ,Which variety shows the most discoloration during processing?,bioversity
+2337,qst_rettability,Rettability ,9,-,Which variety takes the least time (days) to soften? ,Which variety takes the longest time (days) to soften?,bioversity
+2340,qst_drynessdrycrispygari,Dryness ,9,-,Which variety is driest after toasting? ,Which variety is least dry after toasting?,bioversity
+2341,qst_Colour,Colour ,9,-,Which variety has the best colour?	 ,Which variety has the worst colour?,bioversity
+2342,qst_smoothness,Smoothness ,9,-,Which variety is most smooth?	 ,Which variety is least smooth?,bioversity
+2344,qst_mouldability,Mouldability,9,-,Which variety is most mouldable?	 ,Which variety is least mouldable?,bioversity
+2345,qst_softnessfirmness,Softness (firmness),9,-,Which variety has the best combination of softness and firmness?	 ,Which variety has the worst combination of softness and firmness?	,bioversity
+2346,qst_stretchability,Stretchability ,9,-,Which variety has the best stretchability (draws)?	 ,Which variety has the worst stretchability (draws)?	 ,bioversity
+2347,qst_preservability,Preservability after 24 hours,9,-,Which Eba stores the best (24 hours)?  	,Which Eba stores the worst (24 hours)?  	,bioversity
+2348,qst_finalevaluation,FINAL evaluation ,9,-,Which variety is the best after having evaluated the varieties from planting to processing to food products? ,Which variety is the worst after having evaluated the varieties from planting to processing to food products?,bioversity
+2349,qst_totalcassavaincome,Total cassava income,3,What is the total income in percentage coming from cassava? ,NA,NA,bioversity
+2350,qst_totalcassavaconsumed,Total cassava consumed,3,What is the total percentage of cassava used for home consumption? ,NA,NA,bioversity
+2351,qst_totalcassavasold,Total cassava sold,3,What is the total percentage of cassava you normally sell in the market (as fresh roots and/or processed products)? ,NA,NA,bioversity
+2352,qst_cassavafarmsize,Cassava farm size,2,What is the area (in acres) of your farm that you use to grow cassava?,NA,NA,bioversity
+2353,qst_stickiness,Stickiness,9,-,Which variety is least sticky to the hand?	, Which variety is most sticky to the hand?,bioversity
+2354,qst_heaviness,Heaviness,9,-,Which variety is most heavy?	 ,Which variety is least heavy?,bioversity
+2357,qst_rootformation,Root formation,9,-,Which variety shows the sign of best root formation?,Which variety shows the sign of worst root formation?,bioversity
+2358,qst_finalagronomicevaluation,FINAL agronomic evaluation,9,-,After having experienced the 3 varieties from planting to harvest which one is the best variety for you? ,After having experienced the 3 varieties from planting to harvest which one is the worst variety for you?,bioversity
+2359,qst_replanting,Replanting,6,"Which varieties out of A, B and C are you going to replant?",NA,NA,bioversity
+2360,qst_leafretention,Leaf retention,9,-,Which variety retains the most leaves? ,Which variety retains the least leaves?,bioversity
+2362,qst_ingroundstorability,Inground storability,9,-,Which variety can stay longest in the soil? ,Which variety can stay the least long in the soil?,bioversity
+2374,qst_rootfoodcontent,Root food content,9,-,Which variety gives you the most food quantity?,Which variety gives you the least food quantity?,bioversity
+2375,qst_Rootsuitableforfufu,Root suitable for Fufu,9,-,Which variety is best for Fufu?,Which variety is worst for Fufu?,bioversity
+2376,qst_rootsuitableforgari,Root suitable for Gari,9,-,Which variety is best for Gari?,Which variety is worst for Gari?,bioversity
+2377,qst_rootsuitableforabacha,Root suitable for Abacha,9,-,Which variety is best for Abacha?,Which variety is worst for Abacha?,bioversity
+2378,qst_woodyfibre,Woody fibre,9,-,Which variety produces the least woody filaments (fibres)? 	 ,Which variety produces the most woody filaments (fibres)? ,bioversity
+2379,qst_swellingduringcooking,Swelling during cooking,9,-,Which variety swells the best during cooking?	 ,Which variety swells the worst during cooking?,bioversity
+2380,qst_swellingwhilepreparing,Swelling while preparing Eba,9,-,Which variety swells the best?,Which variety swells the least?,bioversity
+2381,qst_aroma,Aroma (smell),9,-,Which variety has the best aroma (smell)?,Which variety has the worst aroma (smell)?,bioversity
+2382,qst_preservabilityafter72h,Preservability after 72 hours,9,-,Which Fufu stores the best (72 hours)? ,Which Fufu stores the worst (72 hours)? ,bioversity
+2383,qst_totalcassavafarmsize,Total cassava farm size,3,What is the total cassava farm size (acres)? ,NA,NA,bioversity
+2385,qst_maritalstatus,Marital status,5,What is the marital status? ,NA,NA,bioversity
+2388,qst_previouslanduse,Previous land use ,5,What was the previous land use of the on-farm plot site?,NA,NA,bioversity
+2389,qst_shade,Shade,5,Is the area you have established your tricot trial affected by shade?,NA,NA,bioversity
+2390,qst_plantdensity,Plant density,5,Is the planting density of the trial plots the same as on your main plot?,NA,NA,bioversity
+2391,qst_plantingmethod,Planting method,5,How was the stem cuttings planted?,NA,NA,bioversity
+2392,qst_fieldpreparationmethod,Field preparation method,5,How was the land prepared for planting?,NA,NA,bioversity
+2393,qst_plantdistance,Plant distance,3,How much space did you leave between plants?,NA,NA,bioversity
+2394,qst_plantdistanceunit,Plant distance unit,5,Please select the unit of measure,NA,NA,bioversity
+2395,qst_rowdistance,Row distance ,3,How much space did you leave between rows? (If Applicable),NA,NA,bioversity
+2396,qst_rowdistanceunit,Row distance unit,5,Please select the unit of measure (If Applicable),NA,NA,bioversity
+2398,qst_plotlossreason,Plot loss reason,1,What was the reason for you losing your plot(s)? ,NA,NA,bioversity
+2399,qst_yieldquantitativeunit,Yield quantitative unit,5,What was the unit of measure for yield?,NA,NA,bioversity
+2400,qst_leafqualityconsumption,Leaf quality consumption,9,-,Which variety has better quality leaves for consumption?	, Which variety has worst quality leaves for consumption?,bioversity
+2403,qst_generalappreciationvsloca,GENERAL appreciation vs LOCAL,5,Is the provided variety better or worse than your local variety?,NA,NA,bioversity
+2404,qst_Finalremarks,Final remarks,1,"What are the reasons for replanting variety A, B, or C?",NA,NA,bioversity
+2432,qst_tubermaturity,Tuber maturity,9,-,Which variety is ready for harvesting the quickest?,Which variety is ready for harvesting the slowest?,bioversity
+2472,qst_dormancy,Dormancy,9,-,Which variety has the longest dormancy?,Which variety has the shortest dormancy?,bioversity
+2473,qst_tuberquality,Tuber quality,9,-,Which variety produces the best tubers?,Which variety produces the worst tubers?,bioversity
+2474,qst_bacterialwilt,Bacterial wilt,9,-,Which variety shows the least damage from bacterial wilt?,Which variety shows the most damage from bacterial wilt?,bioversity
+2475,qst_tubersize,Tuber size,9,-,Which variety produces the largest tubers?,Which variety produces the smallest tubers?,bioversity
+2476,qst_tuberappearance,Tuber appearance,9,-,Which variety has the best appearing tubers?,Which variety has the worst appearing tubers?,bioversity
+2477,qst_marketabilityatharvest,Marketability at harvest,9,-,Which variety is the easiest to sell at harvest?,Which variety is the most difficult to sell at harvest?,bioversity
+2478,qst_tubertaste,Tuber taste,9,-,Which variety tastes best after cooking?,Which variety tastes worst after cooking?,bioversity
+2479,qst_marketabilitystorage,Marketability after storage,9,-,Which variety is the easiest to sell after storage?,Which variety is the most difficult to sell after storage?,bioversity
+2480,qst_ncomercialtubers,Number comercial tubers,3,Number of comercial tubers/roots harvested in,NA,NA,bioversity
+2481,qst_ntuberstotal,Number of tubers,3,Number of tubers harvested in total (comercial and non comercial) for,NA,NA,bioversity
+2520,qst_numbranches,Number of branches,3,The average number of branches per plant in,NA,NA,bioversity
+2521,qst_aphidtolerance,Aphid tolerance,9,-,Which option is less affected by aphids?,Which option is more affected by aphids?,bioversity
+2522,qst_podsperplant,Pods per plant,3,The average number of pods per plant in,NA,NA,bioversity
+2523,qst_fusariumwilt,Fusarium wilt,3,Number of plants that died due to fusarium wilt in (0 if none),NA,NA,bioversity
+2524,qst_termitesdamage,Termites damage,3,Number of plants that died due to termite damage in (0 if none),NA,NA,bioversity
+2525,qst_podborer,Pod borer damage,9,-,Which option is less affected by pod borer?,Which option is more affected by pod borer?,bioversity
+2526,qst_podflydamage,Pod fly damage,9,-,Which option is less affected by pod fly?,Which option is more affected by pod fly?,bioversity
+2527,qst_seedsperpod,Seeds per pod,9,-,Which option has the higher number of seeds per pod?,Which option has the lower number of seeds per pod?,bioversity
+2528,qst_podsize,Pod size,9,-,Which option has the larger pods?,Which option has the smaller pods?,bioversity
+2529,qst_bruchidtolerance,Bruchid tolerance,9,-,Which option is less affected by bruchid?,Which option is more affected by bruchid?,bioversity
+2627,qst_manureuse,Manure,5,Did you apply manure on your tricot plots?,NA,NA,bioversity
+2629,qst_frosttolerance,Frost tolerance,9,-,Which option is most tolerant to frost or cold temperatures?,Which option is least tolerant to frost or cold temperatures?,bioversity
+2630,qst_rootcompetition,Root competition,9,-,Which option grows quite well even near the trees?,Which option grows poorly near the trees?,bioversity
+2631,qst_leafstemratio,Leaf Stem ratio,9,-,Which option has the most leaves? ,Which option has the least leaves?,bioversity
+2632,qst_livestockfeeding,Livestock feeding,9,-,Which option do the livestock prefer most?,Which option do the livestock prefer least?,bioversity
+2633,qst_shadeintheplot,Shade measurement,3,Shade measurement in the plot ,NA,NA,bioversity
+2635,qst_gender,Gender,5,Please select your gender,NA,NA,bioversity
+2636,qst_pestanddiseases,Pests and Diseases,9,-,Which option is more resistant to pests and diseases? ,Which option is more susceptible to pests and diseases?,bioversity
+2637,qst_plotplantdensity,Plant density,9,-,Which option has more plants?,Which option has less plants?,bioversity
+2638,qst_regrowth,Regrowth,9,-,Which option regrows faster after cutting?,Which option regrows slower after cutting?,bioversity
+2639,qst_soilcover,Soil cover,9,-,Which option best covers the soil?,Which option does not cover the soil well?,bioversity
+2640,qst_shadetoleranc,Shade tolerance,9,-,Which option grows best under tree shade?,Which option grows worst under tree shade?,bioversity
+2781,qst_Seedlingloss,Seedling loss,6,"Did you lose any of your variety seedlings? If yes, which one? ",NA,NA,bioversity
+2782,qst_Seedlinglossreason,Seedling loss reason,1,What was the reason for you losing variety/ies? ,NA,NA,bioversity
+2783,qst_Numberofrows,Number of rows,3,How many rows did you plant for each variety?,NA,NA,bioversity
+2784,qst_intercropping,Intercropping,5,Have you intercropped in your trial? ,NA,NA,bioversity
+2785,qst_intercroppedwith,Intercropped with,1,"If yes, with which crop did you intercrop? ",NA,NA,bioversity
+2786,qst_Plantingmethodcereal,Planting method (cereals),5,How were the plants planted? ,NA,NA,bioversity
+2788,qst_Harvestingperiod,Harvesting period,3,How long was the harvesting period?,NA,NA,bioversity
+2789,qst_Harvestingdatefirst,Harvesting date first,13,What was the earliest harvest date for each variety?,NA,NA,bioversity
+2790,qst_harvestingdatelast,Harvesting date last,13,What was the latest harvest date for each variety?,NA,NA,bioversity
+2791,qst_Sales,Sales,5,Do you plan to sell any products from the trial?,NA,NA,bioversity
+2792,qst_Cropdrying,Crop drying,5,How did you dry your crop?,NA,NA,bioversity
+2793,qst_Cropdryingduration,Crop drying duration,3,For how long you dried your crop (in days)?,NA,NA,bioversity
+2794,qst_Leavesused,Leaves used,6,Are the leaves of the crop used for anything?,NA,NA,bioversity
+2795,qst_Leafcolor,Leaf color,5,What color are the leaves?,NA,NA,bioversity
+2796,qst_Protocoldifferent,Protocol different,1,"If you didn't follow the protocol's recommendations, what did you do different?",NA,NA,bioversity
+2797,qst_abioticstress,Tolerance to abiotic stress,9,-,"Which variety is most tolerant to abiotic stress (drought, flooding, salty soil, etc.)? ","Which variety is least tolerant to abiotic stress (drought, flooding, salty soil)? ",bioversity
+2798,qst_herbicideuse,Herbicide use ,5,Did you use herbicides on your plots?,NA,NA,bioversity
+2799,qst_Herbicidefrequency,Herbicide frequency   ,3,"If yes, how many times did you apply herbicide?  Zero if none  ",NA,NA,bioversity
+2800,qst_SamplePreparation,Sample Preparation ,5,"Is the sample prepared differently from suggested?  If different from suggested, how? ",NA,NA,bioversity
+2801,qst_sampleprep,Sample preparation,5,"Is the sample prepared differently from suggested? If different from suggested, how? ",NA,NA,bioversity
+2802,qst_texturebeforecooking,Texture before cooking,9,-,Which variety did you find to be the softest before cooking?,Which variety did you find to be the roughest/ toughest before cooking?,bioversity
+2803,qst_Textureaftercooking,Texture after cooking ,9,-,Which variety did you find to be the softest after cooking? ,Which variety did you find to be the roughest/ toughest after cooking? ,bioversity
+2804,qst_Flavor,Flavor ,9,-,Which variety did you find to have the most pleasant flavor? ,Which variety did you find to have the least pleasant flavor? ,bioversity
+2805,qst_Overallsatisfaction,Overall satisfaction ,9,-,Which variety did you find to have the best overall quality?,Which variety did you find to have the worse overall quality? ,bioversity
+2806,qst_rowlength,Row length,3,What is the distance between the two most extreme plants in each row?,NA,NA,bioversity
+2807,qst_qst_rowlengthunit,Row length unit,5,Please select the unit of measure (If Applicable),NA,NA,bioversity
+2808,qst_Plotsize,Plot size,5,Did you use the recommended plot size for your trial? ,NA,NA,bioversity
+2809,qst_plantsperhole,Plants per hole,3,How many plants did you plant in each hole? (if applicable),NA,NA,bioversity
+2810,qst_harvestarea,Harvested area,3,"If you didn’t harvest the entire plot, which area did you harvest?",NA,NA,bioversity
+2811,qst_Harvestedareaunit,Harvested area unit ,5,Please select the unit of measure,NA,NA,bioversity
+2812,qst_HarvestedRowslength,Harvested Rows length,3,What is the distance between the two most extreme plants harvested in each row?,NA,NA,bioversity
+2813,qst_HarvestedRowlengthunit,Harvested Row length unit,5,Please select the unit of measure,NA,NA,bioversity
+2814,qst_Numberofharvestedrows,Number of harvested rows,3,How many rows did you harvest for each variety?,NA,NA,bioversity
+2835,qst_transport,Transport,9,-,Which variety has the best tolerance to transport? ,Which variety has the worst tolerance to transport?,bioversity
+3171,qst_numberofleaves,Number of leaves,3,Number of leaves in ,NA,NA,bioversity
+3378,qst_trialsketch,Trial sketch,16,Submit a image with the sketch of tricot plots,NA,NA,bioversity
+3379,qst_soilph,Soil pH,2,What is the pH of the soil at sowing area?,NA,NA,bioversity
+3380,qst_soiltype,Soil type,5,What type of soil at the sowing area?,NA,NA,bioversity
+3457,qst_weedcover,Weed cover,9,-,Which option has less weed cover?,Which option has more weed cover?,bioversity
+3458,qst_wintersurvival,Winter survival,9,-,Which option had best winter survival?,Which option had poorest winter survival?,bioversity
+3459,qst_plantestablishment,Plant establishment,9,-,Which option had the first establishment?,Which option had the last establishment?,bioversity
+3460,qst_email,e-mail,1,Participant email address,NA,NA,bioversity
+3511,qst_fallow,Fallow,5,Did you fallow the area before sowing?,NA,NA,bioversity
+3513,qst_herbicidename,Herbicide name,1,The name of the herbicide used,NA,NA,bioversity
+3514,qst_herbicidedate,Herbicide date,13,Date that the herbicide was applied,NA,NA,bioversity
+3515,qst_legumeclover,Legume cover,9,-,Which option has the most clover/legume growth?,Which option has the least clover/legume growth?,bioversity
+3516,qst_springgrow,Spring grow,9,-,Which option has started growing the fastest since the spring began?,Which option has started the latest since the spring began?,bioversity
+3517,qst_foragemowngrazed,Forage harvesting,5,Was the plot mowed or grazed?,NA,NA,bioversity
+3525,qst_fertilizername,Fertilizer name,1,The name of the fertilizer used,NA,NA,bioversity
+3526,qst_fertilizerdate,Fertilizer date,13,The date that the fertilizer was applied ,NA,NA,bioversity
+3671,qst_grazingdate,Grazing date,13,When the field was grazed/mown?,NA,NA,bioversity
+3672,qst_mineralfertilizer,Mineral fertiliser,5,Did you use mineral fertiliser on your tricot plots?,NA,NA,bioversity
+3673,qst_mineralfertilizerdate,Mineral fertiliser date,13,Date for fertilising,NA,NA,bioversity
+3674,qst_mineralfertilisertype,Mineral fertiliser type,1,Which type of fertiliser,NA,NA,bioversity
+3675,qst_mineralfertiliserquant,Mineral fertiliser quantity,2,How many kg of mineral fertiliser was applied?,NA,NA,bioversity
+3676,qst_manuredate,Manure date,13,Date for manuring,NA,NA,bioversity
+3677,qst_manuretype,Manure type,1,Which type of manure?,NA,NA,bioversity
+3678,qst_manurequantity,Manure quantity ,2,How much was applied?,NA,NA,bioversity
+3679,qst_icecoverage,Ice coverage,5,Has ice covered the plots?,NA,NA,bioversity
+3680,qst_icewhen,Ice when,1,"If ice coverage, in which months?",NA,NA,bioversity
+4311,qst_hhbelow18,Household below 18,3,How many children under the age of 18 live in your household?,NA,NA,bioversity
+4353,qst_adaptedenvironment,Adapted to the environment,9,-,"Which variety is best adapted to the local environment (e.g., climate and soil conditions)?","Which variety is least adapted to the local environment (e.g., climate and soil conditions)?",bioversity
+4354,qst_grainyield,Grain yield,9,-,Which variety gave you the most grain after removing it from the cob?,Which variety gave you the least grain after removing it from the cob?,bioversity
+4355,qst_drygrainyield,Dry grain yield,9,-,Which variety gave you the most dry grain?,Which variety gave you the least dry grain?,bioversity
+4356,qst_healthycobs,Healthy cobs,9,-,Which variety gave you the most healthy cobs (without damage or attacks)?,Which variety gave you the fewest healthy cobs (with more damage or attacks)?,bioversity
+4357,qst_tuberqualityfirst,Tuber quality 1st ,9,-,"Which variety produced the most first-quality tubers (best size, best shape, no damage)?","Which variety produced the fewest first-quality tubers (best size, best shape, no damage)?",bioversity
+4358,qst_tuberqualitysecond,Tuber quality 2nd,9,-,"Which variety produced the most second-quality tubers (small, misshaped, or damaged)?","Which variety produced the fewest second-quality tubers (small, misshaped, or damaged)?",bioversity
+4359,qst_insects,Insects,9,-,Which variety was least affected by insects?,Which variety was most affected by insects?,bioversity
+4360,qst_weeds,Weeds,9,-,Which variety competed best with weeds?,Which variety competed least with weeds?,bioversity
+4361,qst_tillers,Tillers,9,-,Which variety had the most tillers per plant?,Which variety had the fewest tillers per plant?,bioversity
+4362,qst_panicleperm2,Panicle per m2,9,-,Which variety had the most panicles per square meter?,Which variety had the fewest panicles per square meter?,bioversity
+4363,qst_grainquality,Grain quality,9,-,Which variety had the best grain quality?,Which variety had the poorest grain quality?,bioversity
+4535,qst_soilphosphate,Soil P-AL,2,What is the P-AL (soil supply of phosphate) at sowing area?,NA,NA,bioversity
+4536,qst_soilpotassium,Soil K-AL,2,What is the K-AL (soil supply of potassium) at sowing area?,NA,NA,bioversity
+4537,qst_soilmagnesium,Soil Mg-AL,2,What is the Mg-AL (soil supply of magnesium) at sowing area?,NA,NA,bioversity
+4538,qst_soilcalcium,Soil Ca-AL,2,What is the Ca-Mg (soil supply of calcium) at the sowing area?,NA,NA,bioversity
+4742,qst_soilorganic,Soil organic matter,2,What is the soil organic matter content of the experimental plots?,NA,NA,bioversity
+4743,qst_soilorganicclass,Soil organic class,5,"Is the soil organic matter assessment stated as loss on ignition, mold content or mold class?",NA,NA,bioversity
+4785,qst_waterrequiredcooking,Water required for cooking,9,-,Which variety required less water for cooking?,Which variety required more water for cooking?,bioversity
+4786,qst_cookinguniformity,Cooking uniformity,9,-,Which variety had the best cooking uniformity?,Which variety had the worst cooking uniformity?,bioversity
+4787,qst_yieldaftercooking,Yield after cooking,9,-,Which variety gave you more yield after cooking?,Which variety gave you less yield after cooking?,bioversity
+4835,qst_Mealiness,Mealiness,9,-,Which variety do you think has the mealiest texture?,Which variety do you think has the least mealy texture?,bioversity
+4836,qst_Sweetness,Sweetness,9,-,Which variety did you find sweetest?,Which variety did you find least sweet?,bioversity
+4853,qst_Earlyharvest,Early harvest,5,Did you harvest early for any reason? ,NA,NA,bioversity
+4854,qst_Earlyharvestwhy,Early harvest why ,1,"If you harvested early, why?",NA,NA,bioversity
+4855,qst_Fleshcolour,Flesh Colour,9,-,Which variety has the best flesh color?,Which variety has the worst flesh color? ,bioversity
+4871,qst_enumeratorname,Enumerator Name,1,The enumerator name,NA,NA,bioversity
+4881,qst_participantgender,Participant gender,5,What is your gender?,NA,NA,bioversity
+4882,qst_livestockproductiontype,Livestock production type,6,What type of livestock production do you have on your farm?,NA,NA,bioversity
+4883,qst_experimentedges,Experiment edges ,1,What is sown on the rest of the meadow/area (around the experiment),NA,NA,bioversity
+4884,qst_harvestedatestablishmen,Harvested at establishment,5,Were the plots trimmed or harvested on the establishment year?,NA,NA,bioversity
+4885,qst_icemonths,Ice months,6,"If ice coverage, in which months?",NA,NA,bioversity
+4886,qst_numberofmowing,Number of mowing ,3,Number of mowings in the season (zero if none),NA,NA,bioversity
+4887,qst_numberofgrazings,Number of grazings,3,Number of grazings in the season (zero if none),NA,NA,bioversity
+4889,qst_grasscover,Grass cover,9,-,Which option has more grass cover?,Which option has less grass cover?,bioversity
+4949,qst_commercialyield,Commercial yield,9,-,Which variety produced more commercial yield per plant?,Which variety produced less commercial yield per plant?,bioversity
+4950,qst_rootskincolor,Root skin color,9,-,Which variety shows the best skin color?,Which variety shows the worst skin color?,bioversity
+4951,qst_weevilresistance,Weevil resistance,9,-,Which variety is most resistant to weevil damage?,Which variety is least resistant to weevil damage?,bioversity
+4952,qst_millipederesistance,Millipede resistance,9,-,Which variety is most resistant to milliped damage?,Which genotype is least resistant to milliped damage?,bioversity
+4953,qst_totalfoliageyield,Total foliage yield,2,Total foliage yield (kg) of,NA,NA,bioversity
+4955,qst_nplantroot,Number of plants with roots,3,Number of plants with roots in the plot,NA,NA,bioversity
+4956,qst_nplantharvested,Number of plants harvested,3,Total number of plants harvested in the plot,NA,NA,bioversity
+4957,qst_cookingmethods,Cooking methods,6,Which cooking method do you commonly use to prepare it in your household?,NA,NA,bioversity
+4958,qst_bestattributes,Best attributes,6,What attributes make this variety best for you? (Tick all that apply),NA,NA,bioversity
+4959,qst_worstattributes,Worst attributes,6,What attributes make this variety worst for you? (Tick all that apply),NA,NA,bioversity
+4960,qst_storage,Storage,5,Do you store for a long time before consumption?,NA,NA,bioversity
+4978,qst_storagedurationdays,Storage duration days,3,"If Yes, what is the longest storage duration you usually keep the harvest?",NA,NA,bioversity
+4979,qst_handlingsurplus,Handling surplus,1,How do you handle the surplus of your harvest (more than you can eat immediately)?,NA,NA,bioversity
+4980,qst_purchasecrop,Crop purchase,5,"Besides producing in your farm, do you also purchase the crop you tested in your trial from the market?",NA,NA,bioversity
+4981,qst_purchasecriteria,Purchase criteria,6,"If Yes, based on what criteria do you use choose to buy? (Tick all that apply)",NA,NA,bioversity
+4982,qst_virussymptoms,Virus symptoms,9,-,Which variety shows fewer virus symptoms?,Which variety shows more virus symptoms?,bioversity
+5025,qst_biomass,Biomass,9,-,Which variety gave more biomass?,Which variety gave less biomass?,bioversity
+5026,qst_overallchar3,Overall preference,9,-,"Overall, which option was the best?","Overall, which option was the worst?",bioversity
+5098,qst_agroecologicalzone,Agroecological zone,1,Please indicate the agroecological zone where the plot was established,NA,NA,bioversity
+5378,qst_fibrosity,Fibrosity,9,-,Which options is more fibrous?,Which options is less fibrous?,bioversity
+5478,qst_photopackage,Photo of package,16,"Take a photo of the three fruits with the A, B and C signs and the package code in view",NA,NA,bioversity
+5479,qst_knowntype,Known type,1,"Do you know this type of chayote? If yes, what name do you give it?",NA,NA,bioversity
+5480,qst_fruitshape,Fruit shape,5,What is the shape of the fruit?,NA,NA,bioversity
+5481,qst_Skincolor,Skin color,5,What is the color of the skin?,NA,NA,bioversity
+5482,qst_spines,Spines,5,Does the fruit have spines?,NA,NA,bioversity
+5483,qst_marketsale,Market sale,5,Do you sell chayote?,NA,NA,bioversity
+5484,qst_appearance,Appearance,9,-,Which variety has the nicest appearance?,Which variety has the worst appearance?,bioversity
+5485,qst_supportsystem,Support system,5,What support did you use for the plants?,NA,NA,bioversity
+5486,qst_vinevigor,Vine vigor,9,-,Which variety grew and covered the support best?,Which variety grew and covered the support worst?,bioversity
+5487,qst_fruitquality,Fruit quality,9,-,"Which variety has the best-looking fruits (uniform, without damage)?",Which variety has the worst-looking fruits?,bioversity
+5488,qst_fruittype,Fruit type produced,5,Are the fruits of this plant similar to the fruit you planted?,NA,NA,bioversity
+5489,qst_seedsharing,Seed sharing,6,"Have you given seeds, plants or fruits of A, B or C to other people?",NA,NA,bioversity
+5490,qst_seedrecipients,Seed sharing recipients,6,To whom did you give them?,NA,NA,bioversity
+5491,qst_earliness,Earliness,9,-,Which variety produced fruits first?,Which variety produced fruits last?,bioversity
+5492,qst_easeapp,Ease of application,9,-,Which practice was the easiest to apply?,Which practice was the hardest to apply?,bioversity
+5493,qst_labordemand,Labor demand,9,-,Which practice needed the least work?,Which practice needed the most work?,bioversity
+5494,qst_leafcolortricot,Leaf color (tricot),9,-,Which plot has the healthiest leaf color?,Which plot has the worst leaf color?,bioversity
+5495,qst_fruithealth,Fruit health,9,-,"Which plot has the healthiest fruit (no rot, cracks, or damage)?",Which plot has the least healthy fruit?,bioversity
+5496,qst_bunchnumber,Bunch number,9,-,Which plot produced the most bunches?,Which plot produced the fewest bunches?,bioversity
+5497,qst_bunchweight,Bunch weight,9,-,Which plot has the heaviest bunches?,Which plot has the lightest bunches?,bioversity
+5498,qst_harvestlength,Harvest length,9,-,Which plot gave the longest harvest period?,Which plot gave the shortest harvest period?,bioversity
+5499,qst_plantlayout,Planting layout,5,How are the palms planted?,NA,NA,bioversity
+5500,qst_palmage,Palm age,3,How old are the palms in the trial?,NA,NA,bioversity
+5501,qst_palmsplot,Palms per plot,3,How many palms are in each plot?,NA,NA,bioversity
+5502,qst_mainproblems,Main problems,6,Which problems do you see in your palms?,NA,NA,bioversity
+5503,qst_usualmgmt,Usual management,6,How do you usually manage pests and diseases in your palms?,NA,NA,bioversity
+5504,qst_basedamage,Baseline damage,3,How many observation palms in each plot show damage?,NA,NA,bioversity
+5505,qst_trapcount,Trap count,3,How many weevils were caught per trap in the last month?,NA,NA,bioversity
+5506,qst_soilsample,Soil analysis,5,Was a soil sample taken?,NA,NA,bioversity
+5507,qst_appdate,Application date,13,Date of the first application,NA,NA,bioversity
+5508,qst_appplanned,Applications as planned,5,Did you apply each practice as planned?,NA,NA,bioversity
+5509,qst_deviation,Deviation reason,1,"If not, what changed and why? Include any synthetic pesticide applied to the trial plots.",NA,NA,bioversity
+5510,qst_palmloss,Palm loss,6,"Did you lose any observation palm? If yes, in which plot?",NA,NA,bioversity
+5511,qst_palmlossreason,Palm loss reason,1,What was the reason for losing the palm?,NA,NA,bioversity
+5512,qst_useagain,Use again,6,Which practice(s) would you use again on your palms?,NA,NA,bioversity
+5513,qst_vsusual,Comparison with usual practice,5,Is the practice better or worse than your usual management?,NA,NA,bioversity
+5514,qst_tastingconsent,Tasting consent,5,Do you agree to take part in this tasting and provide the information requested?,NA,NA,bioversity
+5515,qst_allergycheck,Allergy check,5,Are you allergic to the crop being tasted today?,NA,NA,bioversity
+5516,qst_venuetype,Venue type,5,Type of venue where the tasting takes place,NA,NA,bioversity
+5517,qst_eatschayote,Eats crop,5,How often do you eat this crop?,NA,NA,bioversity
+5518,qst_growschayote,Grows crop,5,Do you grow this crop yourself?,NA,NA,bioversity
+5519,qst_rawbuy,Raw intention to buy,9,Intention to buy the whole raw fruit,"If all three were sold at the same price, which option would you buy?",Which option would you not buy?,bioversity
+5520,qst_samplecolor,Sample color,9,Color of the tasted sample,Which sample has the most attractive color?,Which sample has the least attractive color?,bioversity
+5521,qst_sampletaste,Sample taste,9,Taste of the tasted sample,Which sample has the best taste?,Which sample has the worst taste?,bioversity
+5522,qst_sampletexture,Sample texture,9,"Texture of the tasted sample (crunchiness when raw, softness when cooked)","Which sample has the best texture (crunchiness when raw, softness when cooked)?",Which sample has the worst texture?,bioversity
+5523,qst_samplejuiciness,Sample juiciness,9,Juiciness of the tasted sample,Which sample has the juiciness you prefer most?,Which sample has the juiciness you prefer least?,bioversity
+5524,qst_samplebitterness,Sample bitterness,9,Bitterness of the tasted sample,Which sample is the least bitter?,Which sample is the most bitter?,bioversity
+5525,qst_overallacceptability,Overall acceptability,9,Overall acceptability of the tasted sample,"Overall, which sample did you like most?","Overall, which sample did you like least?",bioversity
+5526,qst_overallvsusual,Overall vs Usual,10,Comparison of each sample with the chayote usually eaten (Design B only),NA,NA,bioversity
+5527,qst_usualpreparation,Usual preparation,6,How do you usually eat or prepare chayote at home?,NA,NA,bioversity
+5528,qst_productsource,Product source,6,Where do you usually get this product?,NA,NA,bioversity
+5529,qst_chayotepurchasecrit,Chayote purchase criteria,6,What do you look at when buying chayote?,NA,NA,bioversity
+5530,qst_whodecidespurchase,Who decides purchase,5,Who in your household decides which one to buy?,NA,NA,bioversity
+5531,qst_consumeroccupation,Consumer occupation,5,What is your main occupation?,NA,NA,bioversity
+5532,qst_allergypeachpalm,Allergy peach palm,5,Are you allergic to peach palm?,NA,NA,bioversity
+5533,qst_venuetypefestival,Venue type festival,5,Type of venue where the tasting takes place,NA,NA,bioversity
+5534,qst_eatspeachpalm,Eats peach palm,5,How often do you eat peach palm?,NA,NA,bioversity
+5535,qst_growspeachpalm,Grows peach palm,5,Do you grow peach palm yourself?,NA,NA,bioversity
+5536,qst_samplesweetness,Sample sweetness,9,Sweetness intensity of the tasted sample,Which sample is the sweetest?,Which sample is the least sweet?,bioversity
+5537,qst_sampleoiliness,Sample oiliness,9,Oiliness intensity of the tasted sample,Which sample is the oiliest?,Which sample is the least oily?,bioversity
+5538,qst_sampleflouriness,Sample flouriness,9,Flouriness intensity of the tasted sample,Which sample is the most floury?,Which sample is the least floury?,bioversity
+5539,qst_samplefibrousness,Sample fibrousness,9,Fibrousness intensity of the tasted sample,Which sample is the most fibrous?,Which sample is the least fibrous?,bioversity
+5540,qst_overallvsusualpp,Overall vs Usual peach palm,10,Comparison of each sample with the peach palm usually eaten,NA,NA,bioversity
+5541,qst_peachpalmpreparation,Peach palm preparation,6,How do you usually eat or prepare peach palm?,NA,NA,bioversity
+5542,qst_preferredpptype,Preferred peach palm type,5,Which type of peach palm do you prefer?,NA,NA,bioversity
+5543,qst_peachpalmsource,Peach palm source,6,Where do you usually get peach palm?,NA,NA,bioversity
+5544,qst_pppurchasecriteria,Peach palm purchase criteria,6,What do you look at when buying peach palm?,NA,NA,bioversity
+5545,qst_whodecidespp,Who decides peach palm,5,Who in your household decides which peach palm to buy?,NA,NA,bioversity
+5546,qst_rawappearance,Raw appearance,9,-,"If all three were sold at the same price, which option would you buy?","If all three were sold at the same price, which option would you not buy?",bioversity
+5736,fathername,Father name,1,Farmer father/ husband name,NA,NA,bioversity
+5737,tricotcropgrow,Tricot crop grow,5,Do you usually grow this crop in your farm?,NA,NA,bioversity
+5738,seedsource,Seed source,5,What is the source of your seeds?,NA,NA,bioversity
+5739,farmsize,Farm size,2,How much cultivable land do you have in hectares?,NA,NA,bioversity
+5740,cropsgrownonfarm,Crops grown on farm,6,Which crops do you normally grow on farm?,NA,NA,bioversity
+5741,fertilize,Fertilize,6,Which fertilizers do you apply in your farm?,NA,NA,bioversity
+5742,irrigate,Irrigate,6,Which type of irrigation do you use in your farm?,NA,NA,bioversity
+5743,tillage,Tillage,6,Which kind of tillage do you practice?,NA,NA,bioversity
+5744,wconserve,W conserve,6,What kind of water conservation do you practice on farm?,NA,NA,bioversity
+5745,sconserve,S conserve,6,What kind of soil conservation do you practice on farm?,NA,NA,bioversity
+5746,qrcard,Qr card,16,Write the date for Form 1 data collection on the QR Card and take a photo,NA,NA,bioversity
+5747,datesowing,Date sowing,13,What is the date of nursery sowing?,NA,NA,bioversity
+5748,datetransplant,Date transplant,13,What is the date of transplanting?,NA,NA,bioversity
+5749,rowlength,Rowlength,2,Length of the centre row in metres,NA,NA,bioversity
+5750,fieldpic,Fieldpic,16,Take a clear photo of the field showing all 3 plots,NA,NA,bioversity
+5751,yield05,Yield05,2,Yield of 5 plants in kg,NA,NA,bioversity
+5801,qst_plantstand,Plant stand,9,-,Which option has more established plants?,Which option has fewer established plants?,bioversity
+5802,qst_abioticstressoccur,Abiotic stress,5,"Did your trial experience drought, flooding, salty soil or another abiotic stress?",NA,NA,bioversity
+5803,qst_qst_tubernumber,Tuber number,9,-,Which option produced the most tubers?,Which option produced the fewest tubers?,bioversity
+5804,qst_qst_tubershape,Tuber shape,9,-,Which variety has the best shaped tubers?,Which variety has the worst shaped tubers?,bioversity
+5805,qst_qst_seedtuberprod,Seed tuber production,9,-,Which variety produced the most planting material (seed tubers or setts) for the next season?,Which variety produced the least planting material for the next season?,bioversity
+5806,qst_qst_itchiness,Itchiness,9,-,Which option caused the least itching when peeling or eating?,Which option caused the most itching?,bioversity
+5809,qst_qst_overallvsusualcrop,Overall vs Usual crop,10,-,NA,NA,bioversity
+5810,qst_productpurchasecrit,Product purchase criteria,6,What do you look at when buying this product?,NA,NA,bioversity
+5811,qst_yampreparation,Yam preparation,6,How do you usually eat or prepare yam at home?,NA,NA,bioversity
+5812,qst_podnumber,Pod number,9,-,Which option produced the most pods?,Which option produced the fewest pods?,bioversity
+5813,qst_synchronousmaturity,Synchronous maturity,9,-,Which option had pods that matured most evenly?,Which option had pods that matured least evenly?,bioversity
+5814,qst_growthhabit,Growth habit,5,What is the growth habit of this variety?,NA,NA,bioversity
+5815,qst_grainuniformity,Grain uniformity,9,-,Which option has the most uniform grain?,Which option has the least uniform grain?,bioversity
+5816,qst_stewthickness,Stew thickness,9,-,Which sample has the thickness you prefer most?,Which sample has the thickness you prefer least?,bioversity
+5817,qst_perceiveddifference,Perceived difference,5,Did you notice a clear difference between the three samples?,NA,NA,bioversity
+5818,qst_horsegramprep,Horsegram preparation,6,How do you usually eat or prepare horsegram at home?,NA,NA,bioversity
+5819,qst_grainpurchasecrit,Grain purchase criteria,6,What do you look at when buying this grain?,NA,NA,bioversity
+5820,qst_podtenderness,Pod tenderness,9,-,Which option has the most tender pods?,Which option has the least tender pods?,bioversity
+5821,qst_podwingshape,Pod wing shape,9,-,Which option has the most attractive pod wings?,Which option has the least attractive pod wings?,bioversity
+5822,qst_wingedbeanprep,Winged bean preparation,6,How do you usually eat or prepare winged bean at home?,NA,NA,bioversity
+5823,qst_buyscrop,Buys crop,5,How often do you buy this crop?,NA,NA,bioversity
+5824,qst_samplecodecheck,Sample code check,5,Do the codes of the samples served match the triad list?,NA,NA,bioversity
+5825,qst_cookingpractice,Cooking practice,6,How do you usually cook this crop?,NA,NA,bioversity
+5826,qst_reasonseatless,Reasons for eating less,6,What keeps you from eating this crop more often?,NA,NA,bioversity
+5827,qst_whocooks,Who cooks,5,Who in your household usually cooks this crop?,NA,NA,bioversity
+5828,qst_grainvsusual,Grain vs Usual,10,-,NA,NA,bioversity
+5829,qst_landowned,Land owned,2,What is the total land area that your household owns?,NA,NA,bioversity
+5830,qst_landacreage,Land acreage,2,"In a normal year, how many acres of {your tricot crop} do you usually produce?",NA,NA,bioversity
+5831,qst_samplegrittiness,Sample grittiness,9,-,Which sample is the least gritty (sand or hard particles)?,Which sample is the most gritty?,bioversity
+5832,qst_landaccess,Land access,6,How did you get access to that land?,NA,NA,bioversity
+5833,qst_foniotype,Fonio type,5,Which fonio do you usually buy?,NA,NA,bioversity
+5834,qst_fonioprep,Fonio preparation,6,How do you usually eat or prepare fonio at home?,NA,NA,bioversity
+5835,qst_pigeonpeaprep,Pigeon pea preparation,6,How do you usually eat or prepare pigeon pea at home?,NA,NA,bioversity
+5836,qst_birddamage,Bird damage,9,-,Which option is less damaged by birds?,Which option is more damaged by birds?,bioversity
+5837,qst_headshape,Head shape,9,-,Which option has the best head shape (closed or open fingers)?,Which option has the worst head shape?,bioversity
+5838,qst_qst_fmilprep,Finger millet preparation,6,How do you usually eat or prepare finger millet at home?,NA,NA,bioversity
+5839,qst_mixtaste,Mixed dish taste,9,Taste of the sample in the mixed leafy vegetable dish,"In the mixed vegetables, which sample has the best taste?",Which sample has the worst taste?,bioversity
+5840,qst_mixbitter,Mixed dish bitterness,9,Bitterness of the sample in the mixed leafy vegetable dish,"In the mixed vegetables, which sample is the least bitter?",Which sample is the most bitter?,bioversity
+5841,qst_mixoverall,Mixed dish overall acceptability,9,Overall acceptability of the sample in the mixed leafy vegetable dish,"In the mixed vegetables, which sample did you like most?",Which sample did you like least?,bioversity
+5842,qst_mixdiff,Mixed dish perceived difference,5,"In the mixed vegetables, did you notice a clear difference between the three samples?",NA,NA,bioversity
+5843,qst_amaprep,Amaranth preparation,6,How do you usually eat or prepare amaranth at home?,NA,NA,bioversity
+5844,qst_compleaves,Companion leaves,6,Which other leafy vegetables do you usually cook with amaranth?,NA,NA,bioversity
+5845,qst_leafbuy,Leaf purchase criteria,6,What do you look at when buying these leaves?,NA,NA,bioversity
+5846,qst_podshatter,Pod shattering,9,-,Which option has less pod shattering?,Which option has more pod shattering?,bioversity
+5847,qst_cowprep,Cowpea preparation,6,How do you usually eat or prepare cowpea at home?,NA,NA,bioversity
+5848,qst_qrcardvisit,Qr card visit,16,Write the date of this visit on the QR card and take a photo,NA,NA,bioversity
+5849,qst_podyield3pick,Pod yield (3 pickings),9,-,Which option has the higher pod yield in the first three pickings?,Which option has the lower pod yield in the first three pickings?,bioversity
+5850,qst_qst_pumpprep,Pumpkin preparation,6,How do you usually eat or prepare pumpkin at home?,NA,NA,bioversity
+5851,qst_qst_fruitpurch,Fruit purchase criteria,6,What do you look at when buying pumpkin?,NA,NA,bioversity
+5852,qst_qst_parttype,Participant type,5,What is your main relation with pumpkin?,NA,NA,bioversity
+5853,qst_qst_dehuskease,Ease of dehusking,9,-,Which option is easier to dehusk?,Which option is more difficult to dehusk?,bioversity
+5854,qst_qst_dehuskmethod,Dehusking method,5,Which method did you use to dehusk the grain?,NA,NA,bioversity
+5856,qst_yield03,Yield03,2,Yield of 3 plants in kg,NA,NA,bioversity
+5866,rainfalldistribution,Rainfall distribution,5,How was the rainfall during the season?,NA,NA,bioversity
+5867,temperature,Temperature,5,"Compared with a normal season, how was the temperature?",NA,NA,bioversity
+5868,soilquality,Soil quality,5,How good is the soil of the trial plot?,NA,NA,bioversity
+5869,soiltexture,Soil texture,5,What is the soil texture of the trial plot?,NA,NA,bioversity
+5870,flourbakingquality,Flour baking quality,9,Flour baking quality,Which option has the best flour baking quality?,Which option has the worst flour baking quality?,bioversity
+5871,householdassets,Household assets,6,Which of these assets does your household own?,NA,NA,bioversity
+5872,grainshape,Grain shape,9,Grain shape,Which option has the best grain shape?,Which option has the worst grain shape?,bioversity
+5873,tillering,Tillering,9,Tillering,Which option had the most tillers?,Which option had the fewest tillers?,bioversity
+5874,podsperplant,Pods per plant,9,Pods per plant,Which option had the most pods per plant?,Which option had the fewest pods per plant?,bioversity
+5875,plantarchitecture,Plant architecture,9,Plant architecture,Which option has the best plant architecture?,Which option has the worst plant architecture?,bioversity
+5876,staygreen,Stay green,9,Stay green,Which option stays green the longest?,Which option dries the earliest?,bioversity
+5877,shatteringresistance,Shattering resistance,9,Shattering resistance,Which option shattered the least?,Which option shattered the most?,bioversity
+5878,tasteofboiledroots,Taste of boiled roots,9,Taste of boiled roots,Which option has the best taste of boiled roots?,Which option has the worst taste of boiled roots?,bioversity
+5879,cookingquality,Cooking quality,9,Cooking quality,Which option had the best cooking quality?,Which option had the worst cooking quality?,bioversity
+5880,suckers,Suckers,9,Suckers,Which option has the number of suckers that suits you best?,Which option has the number of suckers that suits you least?,bioversity
+5881,fingersize,Finger size,9,Finger size,Which option had the biggest fingers?,Which option had the smallest fingers?,bioversity
+5882,bunchshape,Bunch shape,9,Bunch shape,Which option had the best bunch shape and appearance?,Which option had the worst bunch shape and appearance?,bioversity
+5883,tastewhenripe,Taste when ripe,9,Taste when ripe,Which option tastes the best when ripe?,Which option tastes the worst when ripe?,bioversity
+5884,pulptexturewhenripe,Pulp texture when ripe,9,Pulp texture when ripe,Which option has the best pulp texture when ripe?,Which option has the worst pulp texture when ripe?,bioversity
+5885,pulpcolour,Pulp colour,9,Pulp colour,Which option has the best pulp colour?,Which option has the worst pulp colour?,bioversity
+5886,tasteaftercooking,Taste after cooking,9,Taste after cooking,Which option tastes the best after cooking?,Which option tastes the worst after cooking?,bioversity
+5887,pulpcolouraftercooking,Pulp colour after cooking,9,Pulp colour after cooking,Which option has the best pulp colour after cooking?,Which option has the worst pulp colour after cooking?,bioversity
+5888,spikelength2,Spike length,9,Spike length,Which option has the best spike length?,Which option has the worst spike length?,bioversity
+5889,nutritionalquality,Nutritional quality,9,Nutritional quality,Which option has the best nutritional quality?,Which option has the worst nutritional quality?,bioversity
+5890,weightof10fruits,Weight of 10 fruits,2,"Weigh 10 fruits of each option, in grams",NA,NA,bioversity
+5891,skincolour,Skin colour,9,Skin colour,Which sample has the most attractive skin colour?,Which sample has the least attractive skin colour?,bioversity
+5892,shelflife,Shelf life,9,Shelf life,Which sample stays fresh the longest?,Which sample spoils the soonest?,bioversity

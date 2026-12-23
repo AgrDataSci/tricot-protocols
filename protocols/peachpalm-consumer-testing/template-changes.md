@@ -1,7 +1,18 @@
 # Template changes for peachpalm-consumer-testing (v2026-12-16)
 
-No ClimMob template yet. Create one from `questions-en.csv`, using the ClimMob library questions by their ID.
+`script/02-sync-templates.R` applies these changes to the ClimMob template `ppconstemp` on server `1000farms`; its dry run lists them in full in `sync/peachpalm-consumer-testing/plan.csv`. Then re-render with `script/04-render-protocols.R`.
 
-## Questions to add to the ClimMob library
+## Ranked traits to add
 
-- Skin colour. Which sample has the most attractive skin colour?; Which sample has the least attractive skin colour?
+
+## Ranked traits to remove
+
+
+## Ranked traits kept
+
+- Fibre
+- Flouriness
+- Oiliness
+- Overall acceptability
+- Skin colour
+- Sweetness

@@ -1,22 +1,22 @@
 {
   "titles": [
     {
-      "title": "Standard operating procedures for citizen science experiments using the tricot approach"
+      "title": "tricot protocols. Data-driven standard operating procedures for on-farm and consumer testing"
     }
   ],
   "publisher": "Zenodo",
   "publicationYear": "2026",
   "resourceType": {
-    "resourceTypeGeneral": "Dataset",
-    "resourceType": "Dataset"
+    "resourceTypeGeneral": "Software",
+    "resourceType": ""
   },
   "descriptions": [
     {
-      "description": "This repository provides a multilingual, FAIR-compliant, and project-oriented template for implementing standardized on-farm crop trial protocols using the tricot (Triadic Comparison of Technologies) approach. It includes SOPs, survey templates, core trait definitions, and documentation aligned with DataCite and Crop Ontology standards. The structure enables efficient version control, Zenodo integration, and reuse across crops and languages.",
+      "description": "tricot protocols holds the standard operating procedures for tricot (triadic comparison of technology options) trials, on farm and with consumers. Version 0.2.0 makes every protocol data-driven. The traits each protocol asks come from an analysis of ten years of tricot trials (733 trials, 131,281 farms, 59 crops), which tested which traits drove farmers' overall choice and which farmer and plot characteristics split their rankings, and from the target product profiles of GloMIP. The collection holds 61 protocols, 42 for on-farm testing, 18 for consumer testing and one core protocol for any crop. Major CGIAR crops and the crops of the BOLD and Power of Diversity projects have their own protocol, and every other crop falls back to its crop group. Each protocol gives its questions by data collection moment, the decision and reason for every trait considered, and an SOP. The protocols are the source of truth for their ClimMob templates, which the repository's scripts keep in step through the ClimMob API, and they export to ODK forms. tricot protocols is the protocols layer of maniva, an open commons for agricultural research, and is written to be read by people and by AI assistants.",
       "descriptionType": "Abstract"
     }
   ],
-  "version": "v0.1",
+  "version": "v0.2.0",
   "language": "eng",
   "rightsList": [
     {
@@ -28,16 +28,31 @@
   ],
   "subjects": [
     {
-      "subject": "participatory research"
-    },
-    {
       "subject": "tricot"
     },
     {
-      "subject": "open science"
+      "subject": "citizen science"
+    },
+    {
+      "subject": "participatory research"
     },
     {
       "subject": "on-farm trials"
+    },
+    {
+      "subject": "consumer testing"
+    },
+    {
+      "subject": "variety testing"
+    },
+    {
+      "subject": "standard operating procedures"
+    },
+    {
+      "subject": "ClimMob"
+    },
+    {
+      "subject": "target product profiles"
     },
     {
       "subject": "FAIR principles"
@@ -46,10 +61,7 @@
       "subject": "crop evaluation"
     },
     {
-      "subject": "citizen science"
-    },
-    {
-      "subject": "data workflows"
+      "subject": "maniva"
     }
   ],
   "creators": [
@@ -109,13 +121,7 @@
       "affiliation": [
         "International Institute of Tropical Agriculture"
       ],
-      "nameIdentifiers": [
-        {
-          "nameIdentifier": "https://orcid.org/NA",
-          "nameIdentifierScheme": "ORCID",
-          "schemeUri": "https://orcid.org"
-        }
-      ]
+      "nameIdentifiers": []
     },
     {
       "name": "de Sousa, Kauê",
@@ -133,6 +139,23 @@
           "schemeUri": "https://orcid.org"
         }
       ]
+    }
+  ],
+  "relatedIdentifiers": [
+    {
+      "relatedIdentifier": "10.5281/zenodo.24011051",
+      "relatedIdentifierType": "DOI",
+      "relationType": "IsPartOf"
+    },
+    {
+      "relatedIdentifier": "https://github.com/AgrDataSci/tricot-protocols",
+      "relatedIdentifierType": "URL",
+      "relationType": "IsSupplementTo"
+    },
+    {
+      "relatedIdentifier": "10.1007/s13593-023-00937-1",
+      "relatedIdentifierType": "DOI",
+      "relationType": "References"
     }
   ],
   "dates": [

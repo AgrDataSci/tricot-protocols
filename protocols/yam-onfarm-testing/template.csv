@@ -1,0 +1,70 @@
+"form","form_type","ass_days","ass_final","group","question_id","question_code","question_name","question_type","question_desc","question_posstm","question_negstm","question_perfstmt","question_unit","question_notes","question_required","question_quantitative","question_tied","question_notobserved","question_sensitive","options"
+"Registration","registration",,,"1","2290","qst_participantconsent","Consent","select_one","Are you willingly to accept hosting a tricot trial and provide required information from the trial?",,,,"-",,1,0,0,0,0,"1=Yes | 2=No"
+"Registration","registration",,,"2","162","QST162","Package code","package","Package code",,,,,"Give a package to the farmer",1,0,0,0,0,
+"Registration","registration",,,"3","199","farmername","Participant name","text","Participant name",,,,,"The name of the participant",1,0,0,0,1,
+"Registration","registration",,,"3","1547","telephone","Telephone","text","Please indicate your telephone number ",,,,,,0,0,0,0,1,
+"Registration","registration",,,"4","2635","qst_gender","Gender","select_one","Please select your gender",,,,"-",,1,0,0,0,1,"1=Woman | 2=Man"
+"Registration","registration",,,"4","1548","age","Age","integer","Please indicate your age",,,,"years",,1,0,0,0,1,
+"Registration","registration",,,"5","2296","qst_ADM1","ADM1","text","Name of administrative zone level 1 (state, province, region, etc)",,,,,,1,0,0,0,1,
+"Registration","registration",,,"5","2297","qst_ADM2","ADM2","text","Name of administrative zone level 2 (city, county, town, local govern area, etc)",,,,,,1,0,0,0,1,
+"Registration","registration",,,"5","2298","qst_ADM3","ADM3","text","Name of administrative region level 3 (community, village etc)",,,,,,1,0,0,0,1,
+"Registration","registration",,,"6","206","pointofdelivery","Point of delivery","geopoint","Please register the GPS location where the seeds were delivered",,,,,"GPS point where the package is delivered",1,0,0,0,1,
+"Socio-economic","assessment","0","0","1","163","QST163","Select the participant","participant","Select the participant",,,,"Select a participant","To select a previously registered participant.",1,0,0,0,1,
+"Socio-economic","assessment","0","0","1","1750","sellshare","Sell share","integer","What share of your {your tricot crop} harvest do you usually sell?",,,,"%",,1,0,0,0,0,
+"Socio-economic","assessment","0","0","1","1756","varietysource","Varieties source","select_multiple","What is the source of {your tricot crop} seed?",,,,"-",,1,0,0,0,0,"1=Own seed | 2=Agro-dealers | 3=Purchased directly from a seed company | 4=Purchased on the market | 5=Received from friend/neighbour | 6=Other [other]"
+"Socio-economic","assessment","0","0","2","1549","education","Education","select_one","Please select your highest degree obtained",,,,"-",,1,0,0,0,1,"1=Primary school | 2=Secondary school | 3=High school | 4=Vocational training | 5=University degree | 6=Illiterate | 7=Prefer not to respond | 8=Other [other]"
+"Socio-economic","assessment","0","0","2","1550","civilstatus","Civil status","select_one","Please indicate your civil status",,,,"-",,1,0,0,0,1,"1=Married | 2=Single | 3=Divorced | 4=Widowed | 5=Domestic partnership | 6=Prefer not to respond | 7=Other [other]"
+"Socio-economic","assessment","0","0","3","5871","householdassets","Household assets","select_multiple","Which of these assets does your household own?",,,,,,0,0,0,0,0,"1=Table and chairs | 2=Mobile phone | 3=Bed | 4=Mattress | 5=Mat | 6=Bicycle | 7=Motorbike | 8=Car | 9=Solar energy system | 10=Generator | 11=TV set | 12=Fridge | 13=Gas or electric stove | 14=Piped water | 15=Bank account | 16=None"
+"Socio-economic","assessment","0","0","3","5829","qst_landowned","Land owned","decimal","What is the total land area that your household owns?",,,,"acre",,1,0,0,0,0,
+"Establishment","assessment","1","0","1","163","QST163","Select the participant","participant","Select the participant",,,,"Select a participant","To select a previously registered participant.",1,0,0,0,1,
+"Establishment","assessment","1","0","1","1736","ontime","On time","select_one","Was your trial package delivered on time?",,,,"-",,1,0,0,0,0,"1=Early enough for timely planting | 2=Too late - planting delayed 1-3 days | 3=Too late - planting delayed 4-9 days | 4=Too late - planting delayed 10-20 days | 5=Too late - planting delayed 21 days or more | 6=Other [other]"
+"Establishment","assessment","1","0","1","1530","plantingdate","Planting date","date","Date of trial establishment",,,,"-",,1,0,0,0,0,
+"Establishment","assessment","1","0","2","1531","geotrial","Trial GPS","geopoint","The GPS location of the on-farm trial",,,,"-",,1,0,0,0,1,
+"Establishment","assessment","1","0","3","1536","previouslanduse","Previous land use","text","What was the previous land use of the on-farm plot site?",,,,,,1,0,0,0,0,
+"Establishment","assessment","1","0","3","1745","slope","Slope","select_one","What is the slope of the area you established your tricot trial?",,,,"-",,1,0,0,0,0,"1=Flat | 2=Slight | 3=Strong | 4=Other [other]"
+"Establishment","assessment","1","0","3","1776","trialplotsize","Plot size","decimal","What was the plot size?",,,,,,1,0,0,0,0,
+"Establishment","assessment","1","0","3","1768","plotsizeunit","Plot size unit","select_one","What is the unit used the measure the plot size",,,,"-",,1,0,0,0,0,"1=Squared meters | 2=Acre | 3=Hectare | 4=Other"
+"Establishment","assessment","1","0","4","1532","localvariety","Local variety","text","What is the name of the local variety planted in the trial as check?",,,,,,1,0,0,0,0,
+"Vegetative","assessment","2","0","1","163","QST163","Select the participant","participant","Select the participant",,,,"Select a participant","To select a previously registered participant.",1,0,0,0,1,
+"Vegetative","assessment","2","0","1","1593","plantdamag","Plant damage","select_one","Did any plant suffer damage during the trial?",,,,"-",,1,0,0,0,0,"1=Yes | 2=No"
+"Vegetative","assessment","2","0","1","1591","plantdamaghow","Plant damage how","text","If any damage, do you know what was the cause for damage in ",,,,,,0,1,0,0,0,
+"Vegetative","assessment","2","0","2","4982","qst_virussymptoms","Virus symptoms","ranking","-","Which variety shows fewer virus symptoms?","Which variety shows more virus symptoms?",,"-",,1,0,0,1,0,
+"Harvest","assessment","3","0","1","163","QST163","Select the participant","participant","Select the participant",,,,"Select a participant","To select a previously registered participant.",1,0,0,0,1,
+"Harvest","assessment","3","0","1","1542","harvestingdate","Harvesting date","date","On which day did you harvest the plot",,,,"-",,0,1,0,0,0,
+"Harvest","assessment","3","0","1","1606","whichlost","Plot loss","select_multiple","Did you lose any of your trial plots? If yes, which one?",,,,"-",,1,0,0,0,0,"1=A | 2=B | 3=C | 4=None"
+"Harvest","assessment","3","0","1","2398","qst_plotlossreason","Plot loss reason","text","What was the reason for you losing your plot(s)? ",,,,,,0,0,0,0,0,
+"Harvest","assessment","3","0","2","1740","irrigation","Irrigation","select_one","Did you use an irrigation system on your tricot trial?",,,,"-",,1,0,0,0,0,"1=Yes | 2=No"
+"Harvest","assessment","3","0","2","1741","fertilizer","Fertilizer","select_one","Did you use fertilizers on your tricot trial?",,,,"-",,1,0,0,0,0,"1=Yes | 2=No"
+"Harvest","assessment","3","0","2","1743","pesticide","Pesticide","select_one","Did you use pesticides on your tricot trial?",,,,"-",,1,0,0,0,0,"1=Yes | 2=No"
+"Harvest","assessment","3","0","3","5866","rainfalldistribution","Rainfall distribution","select_one","How was the rainfall during the season?",,,,,,0,0,0,0,0,"1=Steady | 2=Intermittent | 3=Erratic | 4=No rain"
+"Harvest","assessment","3","0","3","5867","temperature","Temperature","select_one","Compared with a normal season, how was the temperature?",,,,,,0,0,0,0,0,"1=Warmer than usual | 2=As usual | 3=Colder than usual"
+"Harvest","assessment","3","0","4","5868","soilquality","Soil quality","select_one","How good is the soil of the trial plot?",,,,,,0,0,0,0,0,"1=Good | 2=Regular | 3=Poor"
+"Harvest","assessment","3","0","4","5869","soiltexture","Soil texture","select_one","What is the soil texture of the trial plot?",,,,,,0,0,0,0,0,"1=Sandy | 2=Loamy | 3=Clayey"
+"Harvest","assessment","3","0","5","1558","yield","Yield","ranking","-","Which option has the higher yield?","Which option has the lower yield?",,"-",,1,0,0,1,0,
+"Harvest","assessment","3","0","6","1561","marketability","Marketability","ranking","-","Which option is easier to sell?","Which option is more difficult to sell?",,"-",,1,0,0,1,0,
+"Harvest","assessment","3","0","7","1557","maturity","Maturity","ranking","-","Which option has the earlier maturity?","Which option has the later maturity?",,"-",,1,0,0,1,0,
+"Harvest","assessment","3","0","8","2322","qst_roottubershape","Root shape","ranking","-","Which variety has the best shaped roots? ","Which variety has the worst shaped roots?",,"-",,1,0,0,0,0,
+"Harvest - Technician (optional)","assessment","4","0","1","163","QST163","Select the participant","participant","Select the participant",,,,"Select a participant","To select a previously registered participant.",1,0,0,0,1,
+"Harvest - Technician (optional)","assessment","4","0","1","1762","plantpopulation","Plant population","integer","What is the number of plants in ",,,,"number",,1,1,0,0,0,
+"Harvest - Technician (optional)","assessment","4","0","2","2783","qst_Numberofrows","Number of rows","integer","How many rows did you plant for each variety?",,,,,,1,0,0,0,0,
+"Harvest - Technician (optional)","assessment","4","0","3","2806","qst_rowlength","Row length","integer","What is the distance between the two most extreme plants in each row?",,,,,,1,0,0,0,0,
+"Harvest - Technician (optional)","assessment","4","0","4","2807","qst_qst_rowlengthunit","Row length unit","select_one","Please select the unit of measure (If Applicable)",,,,"-",,1,0,0,0,0,"1=Centimeters  | 2=Meters | 3=Feet | 4=Inches | 5=Other [other]"
+"Harvest - Technician (optional)","assessment","4","0","5","2395","qst_rowdistance","Row distance ","integer","How much space did you leave between rows? (If Applicable)",,,,,,0,0,0,0,0,
+"Harvest - Technician (optional)","assessment","4","0","6","2396","qst_rowdistanceunit","Row distance unit","select_one","Please select the unit of measure (If Applicable)",,,,"-",,0,0,0,0,0,"1=Centimetres   | 2=Metres  | 3=Feet | 4=Inches  | 5=Other [other]"
+"Harvest - Technician (optional)","assessment","4","0","7","1589","yieldperse","Yield (quantitative)","decimal","The yield of ",,,,"yield",,0,1,0,0,0,
+"Harvest - Technician (optional)","assessment","4","0","8","2399","qst_yieldquantitativeunit","Yield quantitative unit","select_one","What was the unit of measure for yield?",,,,"-",,1,0,0,0,0,"1=Kilograms | 2=Grams  | 3=Standard unit of measure (jug, bowl)  | 4=Other [other]"
+"Harvest - Technician (optional)","assessment","4","0","9","4956","qst_nplantharvested","Number of plants harvested","integer","Total number of plants harvested in the plot",,,,,,0,1,0,0,0,
+"Harvest - Technician (optional)","assessment","4","0","10","4955","qst_nplantroot","Number of plants with roots","integer","Number of plants with roots in the plot",,,,,,0,1,0,0,0,
+"Harvest - Technician (optional)","assessment","4","0","11","2313","qst_marketabletuberorroot","Marketable root count","integer","Total number of commercial roots/tubers harvested in the plot",,,,,,1,1,0,0,0,
+"Harvest - Technician (optional)","assessment","4","0","12","2314","qst_nonmarketabletuberorroot","Non-marketable root","integer","Total number of non-commercial roots/tubers harvested in the plot",,,,,,1,1,0,0,0,
+"Harvest - Technician (optional)","assessment","4","0","13","2315","qst_marketableyieldquantitati","Marketable yield quantitative","decimal","The total marketable yield in the plot",,,,"Kilogram",,1,1,0,0,0,
+"Harvest - Technician (optional)","assessment","4","0","14","2316","qst_nonmarketableyieldquantit","Non-marketable yield quantitat","decimal","The total non-marketable yield in the plot",,,,"Kilogram",,1,1,0,0,0,
+"Post-harvest","assessment","5","1","1","163","QST163","Select the participant","participant","Select the participant",,,,"Select a participant","To select a previously registered participant.",1,0,0,0,1,
+"Post-harvest","assessment","5","1","1","5879","cookingquality","Cooking quality","ranking","Cooking quality","Which option had the best cooking quality?","Which option had the worst cooking quality?",,,,0,0,0,0,0,
+"Post-harvest","assessment","5","1","2","1791","storability","Storability","ranking","-","Which option stays the best after storage?","Which option spoils the most after storage?",,"-",,1,0,0,1,0,
+"Post-harvest","assessment","5","1","3","4835","qst_Mealiness","Mealiness","ranking","-","Which variety do you think has the mealiest texture?","Which variety do you think has the least mealy texture?",,"-",,1,0,0,0,0,
+"Post-harvest","assessment","5","1","4","204","overallchar","Overall preference","ranking","-","Overall, which option was the best?","Overall, which option was the worst?",,,"This is the overall characteristic",1,0,0,1,0,
+"Post-harvest","assessment","5","1","5","205","overallper","Overall vs Local","comparison","-",,,"Overall, is {{option}} better or worse than the one that you currently grow?",,"Overall performance against local",1,0,0,0,0,
+"Post-harvest","assessment","5","1","6","1739","growagain","Grow again","ranking","-","Which option would you like to grow again in the next season?","Which option would you not like to grow again in the next season?",,"-",,1,0,1,1,0,
+"Post-harvest","assessment","5","1","7","1596","bestwhy","Best why","text","Why do you indicate this option as the best?",,,,,,0,0,0,0,0,
+"Post-harvest","assessment","5","1","7","1704","worstwhy","Worst why","text","Why you indicated this option as the worst?",,,,,,0,0,0,0,0,

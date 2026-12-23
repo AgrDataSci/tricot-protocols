@@ -43,6 +43,6 @@ All traits considered, with the evidence, are in `traits.csv`. The questions by 
 ## To do
 
 - [ ] Review the traits and the questions with the crop team
-- [ ] Apply `template-changes.md` in ClimMob and re-render with `script/01-render-protocols.R`
+- [ ] Sync the ClimMob template with `script/02-sync-templates.R` and re-render with `script/04-render-protocols.R`
 - [ ] Confirm plot size and planting material in `protocol-metadata.xlsx`
 - [ ] Translate and publish on Zenodo

@@ -81,8 +81,8 @@ Table 3. Raw fruit questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
-| 1 | Fruit size | Which sample has the best fruit size?; Which sample has the worst fruit size? | ranked trait |  | new |
-| 2 | Shelf life | Which sample stays fresh the longest?; Which sample spoils the soonest? | ranked trait |  | new |
+| 1 | Fruit size | Which sample has the best fruit size?; Which sample has the worst fruit size? | ranked trait |  | 1618 |
+| 2 | Shelf life | Which sample stays fresh the longest?; Which sample spoils the soonest? | ranked trait |  | 5892 |
 | 3 | Intention to buy | If all three were sold at the same price, which option would you buy?; Which option would you not buy? | ranked trait |  | 5519 |
 | 4 | Overall acceptability | Overall, which sample did you like most?; Overall, which sample did you like least? | ranked trait |  | 5525 |
 

@@ -47,9 +47,9 @@ Sub-plot size follows the product management team of the crop and is recorded in
 | Establishment | Two to four weeks after planting |
 | Harvest 1 | At the first harvest |
 | Harvest 2 | At the second harvest, with regrowth. Further harvests, where planned, repeat this moment (copy it in ClimMob) |
+| Harvest - Technician (optional) | Optional. For breeding and seed system goals that need measured data: plant population, row layout and weighed yield, by a technician at harvest |
 | Post-harvest | After the household has stored, cooked or sold the produce of each option |
 | End of season | Once, after the last harvest |
-| Harvest - Technician (optional) | Optional. For breeding and seed system goals that need measured data: plant population, row layout and weighed yield, by a technician at harvest |
 | Socio-economic | At or after registration, before the final analysis |
 
 ## Survey components
@@ -114,39 +114,9 @@ Table 4. Harvest 2 questions
 | 5 | Leaf size | Which option has the largest leaves?; Which option has the smallest leaves? | ranked trait |  | 1608 |
 | 6 | Regrowth | Which option regrows faster after cutting?; Which option regrows slower after cutting? | ranked trait |  | 2638 |
 
-### Post-harvest
-
-Table 5. Post-harvest questions
-
-| Section | Question | Description | Type | Options | ClimMob ID |
-|---|---|---|---|---|---|
-| 1 | Taste | Which option has the best taste?; Which option has the worst taste? | ranked trait |  | 1562 |
-
-### End of season
-
-Table 6. End of season questions
-
-| Section | Question | Description | Type | Options | ClimMob ID |
-|---|---|---|---|---|---|
-| 1 | Plot loss | Did you lose any of your trial plots? If yes, which one? | question |  | 1606 |
-| 1 | Plot loss reason | What was the reason for you losing your plot(s)? | question |  | 2398 |
-| 2 | Irrigation | Did you use an irrigation system on your tricot trial? | question |  | 1740 |
-| 2 | Fertilizer | Did you use fertilizers on your tricot trial? | question |  | 1741 |
-| 2 | Pesticide | Did you use pesticides on your tricot trial? | question |  | 1743 |
-| 3 | Rainfall distribution | How was the rainfall during the season? | select one | steady; intermittent; erratic; no rain | new |
-| 3 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | new |
-| 4 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | new |
-| 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | new |
-| 5 | Drought tolerance | Which option is more tolerant to drought?; Which option is more susceptible to drought? | ranked trait |  | 1555 |
-| 6 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
-| 7 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
-| 8 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
-| 9 | Best why | Why did you choose this option as the best? | question |  | 1596 |
-| 9 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
-
 ### Harvest - Technician (optional)
 
-Table 7. Harvest - Technician (optional) questions
+Table 5. Harvest - Technician (optional) questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
@@ -159,6 +129,36 @@ Table 7. Harvest - Technician (optional) questions
 | 7 | Yield (quantitative) | The yield of | question |  | 1589 |
 | 8 | Yield quantitative unit | What was the unit of measure for yield? | question |  | 2399 |
 
+### Post-harvest
+
+Table 6. Post-harvest questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Taste | Which option has the best taste?; Which option has the worst taste? | ranked trait |  | 1562 |
+
+### End of season
+
+Table 7. End of season questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Plot loss | Did you lose any of your trial plots? If yes, which one? | question |  | 1606 |
+| 1 | Plot loss reason | What was the reason for you losing your plot(s)? | question |  | 2398 |
+| 2 | Irrigation | Did you use an irrigation system on your tricot trial? | question |  | 1740 |
+| 2 | Fertilizer | Did you use fertilizers on your tricot trial? | question |  | 1741 |
+| 2 | Pesticide | Did you use pesticides on your tricot trial? | question |  | 1743 |
+| 3 | Rainfall distribution | How was the rainfall during the season? | select one | steady; intermittent; erratic; no rain | 5866 |
+| 3 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | 5867 |
+| 4 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | 5868 |
+| 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | 5869 |
+| 5 | Drought tolerance | Which option is more tolerant to drought?; Which option is more susceptible to drought? | ranked trait |  | 1555 |
+| 6 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
+| 7 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
+| 8 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
+| 9 | Best why | Why did you choose this option as the best? | question |  | 1596 |
+| 9 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
+
 ### Socio-economic
 
 Table 8. Socio-economic questions
@@ -169,8 +169,8 @@ Table 8. Socio-economic questions
 | 1 | Varieties source | What is the source of {your tricot crop} seed? | question |  | 1756 |
 | 2 | Education | Please select your highest degree obtained | question |  | 1549 |
 | 2 | Civil status | Please indicate your civil status | question |  | 1550 |
-| 3 | Household assets | Which of these assets does your household own? | select multiple | table and chairs; mobile phone; bed; mattress; mat; bicycle; motorbike; car; solar energy system; generator; TV set; fridge; gas or electric stove; piped water; bank account; none | new |
-| 3 | Land owned | How much land does your household own, in hectares? | decimal |  | new |
+| 3 | Household assets | Which of these assets does your household own? | select multiple | table and chairs; mobile phone; bed; mattress; mat; bicycle; motorbike; car; solar energy system; generator; TV set; fridge; gas or electric stove; piped water; bank account; none | 5871 |
+| 3 | Land owned | How much land does your household own, in hectares? | decimal |  | 5829 |
 
 ## Traits and evidence
 

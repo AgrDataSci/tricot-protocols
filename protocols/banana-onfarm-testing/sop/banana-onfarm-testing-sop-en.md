@@ -47,10 +47,10 @@ Sub-plot size follows the product management team of the crop and is recorded in
 | Establishment | Two to four weeks after planting |
 | Shooting | For each plant, when its inflorescence emerges (shooting); plants of one option reach it at different times |
 | Harvest | For each plant, at the harvest of its bunch |
+| Harvest - Technician (optional) | Optional. For breeding and seed system goals that need measured data: plant population, row layout and weighed yield, by a technician at harvest |
 | Post-harvest - Dessert | Dessert banana projects only: when the fruit is ripe and eaten raw |
 | Post-harvest - Cooking banana and plantain | Cooking banana and plantain projects only: when the fruit is peeled and cooked |
 | End of cycle | Once, after the last bunch of the cycle is harvested |
-| Harvest - Technician (optional) | Optional. For breeding and seed system goals that need measured data: plant population, row layout and weighed yield, by a technician at harvest |
 | Socio-economic | At or after registration, before the final analysis |
 
 ## Survey components
@@ -96,7 +96,7 @@ Table 3. Shooting questions
 | 1 | Plant damage | Did any plant suffer damage during the trial? | question |  | 1593 |
 | 1 | Plant damage how | If any damage, do you know what was the cause for damage in | question |  | 1591 |
 | 2 | Plant height | Which option has the tallest plants?; Which option has the shortest plants? | ranked trait |  | 1730 |
-| 3 | Suckers | Which option has the number of suckers that suits you best?; Which option has the number of suckers that suits you least? | ranked trait |  | new |
+| 3 | Suckers | Which option has the number of suckers that suits you best?; Which option has the number of suckers that suits you least? | ranked trait |  | 5880 |
 
 ### Harvest
 
@@ -105,58 +105,16 @@ Table 4. Harvest questions
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
 | 1 | Harvesting date | On which day did you harvest the plot? | question |  | 1542 |
-| 2 | Bunch weight | Which option had the heaviest bunch?; Which option had the lightest bunch? | ranked trait |  | new |
+| 2 | Bunch weight | Which option had the heaviest bunch?; Which option had the lightest bunch? | ranked trait |  | 5497 |
 | 3 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
-| 4 | Finger size | Which option had the biggest fingers?; Which option had the smallest fingers? | ranked trait |  | new |
-| 5 | Bunch shape | Which option had the best bunch shape and appearance?; Which option had the worst bunch shape and appearance? | ranked trait |  | new |
+| 4 | Finger size | Which option had the biggest fingers?; Which option had the smallest fingers? | ranked trait |  | 5881 |
+| 5 | Bunch shape | Which option had the best bunch shape and appearance?; Which option had the worst bunch shape and appearance? | ranked trait |  | 5882 |
 | 6 | Time to harvest | Which option matured earliest?; Which option matured latest? | ranked trait |  | 1557 |
 | 7 | Pest resistance | Which option is more resistant to pests?; Which option is more susceptible to pests? | ranked trait |  | 1554 |
 
-### Post-harvest - Dessert
-
-Table 5. Post-harvest - Dessert questions
-
-| Section | Question | Description | Type | Options | ClimMob ID |
-|---|---|---|---|---|---|
-| 1 | Taste when ripe | Which option tastes the best when ripe?; Which option tastes the worst when ripe? | ranked trait |  | new |
-| 2 | Pulp texture when ripe | Which option has the best pulp texture when ripe?; Which option has the worst pulp texture when ripe? | ranked trait |  | new |
-| 3 | Pulp colour | Which option has the best pulp colour?; Which option has the worst pulp colour? | ranked trait |  | new |
-
-### Post-harvest - Cooking banana and plantain
-
-Table 6. Post-harvest - Cooking banana and plantain questions
-
-| Section | Question | Description | Type | Options | ClimMob ID |
-|---|---|---|---|---|---|
-| 1 | Ease of peeling | Which option is the easiest to peel?; Which option is the hardest to peel? | ranked trait |  | 2335 |
-| 2 | Taste after cooking | Which option tastes the best after cooking?; Which option tastes the worst after cooking? | ranked trait |  | new |
-| 3 | Texture after cooking | Which option is the softest after cooking?; Which option is the toughest after cooking? | ranked trait |  | 2803 |
-| 4 | Pulp colour after cooking | Which option has the best pulp colour after cooking?; Which option has the worst pulp colour after cooking? | ranked trait |  | new |
-
-### End of cycle
-
-Table 7. End of cycle questions
-
-| Section | Question | Description | Type | Options | ClimMob ID |
-|---|---|---|---|---|---|
-| 1 | Plot loss | Did you lose any of your trial plots? If yes, which one? | question |  | 1606 |
-| 1 | Plot loss reason | What was the reason for you losing your plot(s)? | question |  | 2398 |
-| 2 | Irrigation | Did you use an irrigation system on your tricot trial? | question |  | 1740 |
-| 2 | Fertilizer | Did you use fertilizers on your tricot trial? | question |  | 1741 |
-| 2 | Pesticide | Did you use pesticides on your tricot trial? | question |  | 1743 |
-| 3 | Rainfall distribution | How was the rainfall during the season? | select one | steady; intermittent; erratic; no rain | new |
-| 3 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | new |
-| 4 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | new |
-| 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | new |
-| 5 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
-| 6 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
-| 7 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
-| 8 | Best why | Why did you choose this option as the best? | question |  | 1596 |
-| 8 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
-
 ### Harvest - Technician (optional)
 
-Table 8. Harvest - Technician (optional) questions
+Table 5. Harvest - Technician (optional) questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
@@ -169,6 +127,48 @@ Table 8. Harvest - Technician (optional) questions
 | 7 | Yield (quantitative) | The yield of | question |  | 1589 |
 | 8 | Yield quantitative unit | What was the unit of measure for yield? | question |  | 2399 |
 
+### Post-harvest - Dessert
+
+Table 6. Post-harvest - Dessert questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Taste when ripe | Which option tastes the best when ripe?; Which option tastes the worst when ripe? | ranked trait |  | 5883 |
+| 2 | Pulp texture when ripe | Which option has the best pulp texture when ripe?; Which option has the worst pulp texture when ripe? | ranked trait |  | 5884 |
+| 3 | Pulp colour | Which option has the best pulp colour?; Which option has the worst pulp colour? | ranked trait |  | 5885 |
+
+### Post-harvest - Cooking banana and plantain
+
+Table 7. Post-harvest - Cooking banana and plantain questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Ease of peeling | Which option is the easiest to peel?; Which option is the hardest to peel? | ranked trait |  | 2335 |
+| 2 | Taste after cooking | Which option tastes the best after cooking?; Which option tastes the worst after cooking? | ranked trait |  | 5886 |
+| 3 | Texture after cooking | Which option is the softest after cooking?; Which option is the toughest after cooking? | ranked trait |  | 2803 |
+| 4 | Pulp colour after cooking | Which option has the best pulp colour after cooking?; Which option has the worst pulp colour after cooking? | ranked trait |  | 5887 |
+
+### End of cycle
+
+Table 8. End of cycle questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Plot loss | Did you lose any of your trial plots? If yes, which one? | question |  | 1606 |
+| 1 | Plot loss reason | What was the reason for you losing your plot(s)? | question |  | 2398 |
+| 2 | Irrigation | Did you use an irrigation system on your tricot trial? | question |  | 1740 |
+| 2 | Fertilizer | Did you use fertilizers on your tricot trial? | question |  | 1741 |
+| 2 | Pesticide | Did you use pesticides on your tricot trial? | question |  | 1743 |
+| 3 | Rainfall distribution | How was the rainfall during the season? | select one | steady; intermittent; erratic; no rain | 5866 |
+| 3 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | 5867 |
+| 4 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | 5868 |
+| 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | 5869 |
+| 5 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
+| 6 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
+| 7 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
+| 8 | Best why | Why did you choose this option as the best? | question |  | 1596 |
+| 8 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
+
 ### Socio-economic
 
 Table 9. Socio-economic questions
@@ -179,8 +179,8 @@ Table 9. Socio-economic questions
 | 1 | Varieties source | What is the source of {your tricot crop} seed? | question |  | 1756 |
 | 2 | Education | Please select your highest degree obtained | question |  | 1549 |
 | 2 | Civil status | Please indicate your civil status | question |  | 1550 |
-| 3 | Household assets | Which of these assets does your household own? | select multiple | table and chairs; mobile phone; bed; mattress; mat; bicycle; motorbike; car; solar energy system; generator; TV set; fridge; gas or electric stove; piped water; bank account; none | new |
-| 3 | Land owned | How much land does your household own, in hectares? | decimal |  | new |
+| 3 | Household assets | Which of these assets does your household own? | select multiple | table and chairs; mobile phone; bed; mattress; mat; bicycle; motorbike; car; solar energy system; generator; TV set; fridge; gas or electric stove; piped water; bank account; none | 5871 |
+| 3 | Land owned | How much land does your household own, in hectares? | decimal |  | 5829 |
 
 ## Traits and evidence
 

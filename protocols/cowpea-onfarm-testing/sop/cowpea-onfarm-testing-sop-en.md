@@ -47,8 +47,8 @@ Sub-plot size follows the product management team of the crop and is recorded in
 | Establishment | Two to four weeks after planting |
 | Vegetative | Mid-season, at flowering or when stress and damage are visible |
 | Harvest | At harvest of each sub-plot |
-| Post-harvest | After the household has stored, cooked or sold the produce of each option |
 | Harvest - Technician (optional) | Optional. For breeding and seed system goals that need measured data: plant population, row layout and weighed yield, by a technician at harvest |
+| Post-harvest | After the household has stored, cooked or sold the produce of each option |
 | Socio-economic | At or after registration, before the final analysis |
 
 ## Survey components
@@ -106,34 +106,20 @@ Table 4. Harvest questions
 | 2 | Irrigation | Did you use an irrigation system on your tricot trial? | question |  | 1740 |
 | 2 | Fertilizer | Did you use fertilizers on your tricot trial? | question |  | 1741 |
 | 2 | Pesticide | Did you use pesticides on your tricot trial? | question |  | 1743 |
-| 3 | Rainfall distribution | How was the rainfall during the season? | select one | steady; intermittent; erratic; no rain | new |
-| 3 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | new |
-| 4 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | new |
-| 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | new |
+| 3 | Rainfall distribution | How was the rainfall during the season? | select one | steady; intermittent; erratic; no rain | 5866 |
+| 3 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | 5867 |
+| 4 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | 5868 |
+| 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | 5869 |
 | 5 | Yield | Which option has the higher yield?; Which option has the lower yield? | ranked trait |  | 1558 |
 | 6 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
 | 7 | Grain size | Which option has the best grain/seed size for the target market?; Which option has the worst grain/seed size for the target market? | ranked trait |  | 1559 |
 | 8 | Grain colour | Which option has the best grain/seed colour for the target market?; Which option has the worst grain/seed colour for the target market? | ranked trait |  | 1560 |
 | 9 | Harvest labour | Which option is the easiest to harvest?; Which option is the most difficult to harvest? | ranked trait |  | 1582 |
-| 10 | Shattering resistance | Which option has the best shattering?; Which option has the worst shattering? | ranked trait |  | 2581 |
-
-### Post-harvest
-
-Table 5. Post-harvest questions
-
-| Section | Question | Description | Type | Options | ClimMob ID |
-|---|---|---|---|---|---|
-| 1 | Cooking time | Which option cooks the fastest?; Which option takes the longest to cook? | ranked trait |  | 1563 |
-| 2 | Taste | Which option has the best taste?; Which option has the worst taste? | ranked trait |  | 1562 |
-| 3 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
-| 4 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
-| 5 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
-| 6 | Best why | Why did you choose this option as the best? | question |  | 1596 |
-| 6 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
+| 10 | Shattering resistance | Which option shattered the least?; Which option shattered the most? | ranked trait |  | 5877 |
 
 ### Harvest - Technician (optional)
 
-Table 6. Harvest - Technician (optional) questions
+Table 5. Harvest - Technician (optional) questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
@@ -146,6 +132,20 @@ Table 6. Harvest - Technician (optional) questions
 | 7 | Yield (quantitative) | The yield of | question |  | 1589 |
 | 8 | Yield quantitative unit | What was the unit of measure for yield? | question |  | 2399 |
 
+### Post-harvest
+
+Table 6. Post-harvest questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Cooking time | Which option cooks the fastest?; Which option takes the longest to cook? | ranked trait |  | 1563 |
+| 2 | Taste | Which option has the best taste?; Which option has the worst taste? | ranked trait |  | 1562 |
+| 3 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
+| 4 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
+| 5 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
+| 6 | Best why | Why did you choose this option as the best? | question |  | 1596 |
+| 6 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
+
 ### Socio-economic
 
 Table 7. Socio-economic questions
@@ -156,8 +156,8 @@ Table 7. Socio-economic questions
 | 1 | Varieties source | What is the source of {your tricot crop} seed? | question |  | 1756 |
 | 2 | Education | Please select your highest degree obtained | question |  | 1549 |
 | 2 | Civil status | Please indicate your civil status | question |  | 1550 |
-| 3 | Household assets | Which of these assets does your household own? | select multiple | table and chairs; mobile phone; bed; mattress; mat; bicycle; motorbike; car; solar energy system; generator; TV set; fridge; gas or electric stove; piped water; bank account; none | new |
-| 3 | Land owned | How much land does your household own, in hectares? | decimal |  | new |
+| 3 | Household assets | Which of these assets does your household own? | select multiple | table and chairs; mobile phone; bed; mattress; mat; bicycle; motorbike; car; solar energy system; generator; TV set; fridge; gas or electric stove; piped water; bank account; none | 5871 |
+| 3 | Land owned | How much land does your household own, in hectares? | decimal |  | 5829 |
 
 ## Traits and evidence
 

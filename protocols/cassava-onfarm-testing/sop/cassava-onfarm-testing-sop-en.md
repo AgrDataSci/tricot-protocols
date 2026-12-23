@@ -47,11 +47,11 @@ Sub-plot size follows the product management team of the crop and is recorded in
 | Establishment | Two to four weeks after planting |
 | Vegetative | Mid-season, at flowering or when stress and damage are visible |
 | Harvest | At harvest of each sub-plot |
+| Harvest - Technician (optional) | Optional. For breeding and seed system goals that need measured data: plant population, row layout and weighed yield, by a technician at harvest |
 | Post-harvest - Boiled roots | Projects whose product is boiled roots only: after harvest, when the roots are processed |
 | Post-harvest - Gari and eba | Projects whose product is gari and eba only: after harvest, when the roots are processed |
 | Post-harvest - Fufu | Projects whose product is fufu only: after harvest, when the roots are processed |
 | End of season | Once, after harvest and processing |
-| Harvest - Technician (optional) | Optional. For breeding and seed system goals that need measured data: plant population, row layout and weighed yield, by a technician at harvest |
 | Socio-economic | At or after registration, before the final analysis |
 
 ## Survey components
@@ -99,7 +99,7 @@ Table 3. Vegetative questions
 | 1 | Plant damage how | If any damage, do you know what was the cause for damage in | question |  | 1591 |
 | 2 | Plant height | Which option has the tallest plants?; Which option has the shortest plants? | ranked trait |  | 1730 |
 | 3 | Diseases resistance | Which option is more resistant to diseases?; Which option is more susceptible to diseases? | ranked trait |  | 1553 |
-| 4 | Plant architecture | Which option has the best plant architecture?; Which option has the worst plant architecture? | ranked trait |  | new |
+| 4 | Plant architecture | Which option has the best plant architecture?; Which option has the worst plant architecture? | ranked trait |  | 5875 |
 
 ### Harvest
 
@@ -112,62 +112,9 @@ Table 4. Harvest questions
 | 3 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
 | 4 | Root shape | Which option has the best shaped roots?; Which option has the worst shaped roots? | ranked trait |  | 2322 |
 
-### Post-harvest - Boiled roots
-
-Table 5. Post-harvest - Boiled roots questions
-
-| Section | Question | Description | Type | Options | ClimMob ID |
-|---|---|---|---|---|---|
-| 1 | Ease of peeling | Which option is the easiest to peel?; Which option is the hardest to peel? | ranked trait |  | 2335 |
-| 2 | Cooking time | Which option cooks the fastest?; Which option takes the longest to cook? | ranked trait |  | 1563 |
-| 3 | Mealiness | Which option has the best “in terms of mealiness of boiled roots, which clone has the best mealiness?”?; Which option has the worst “in terms of mealiness of boiled roots, which clone has the best mealiness?”? | ranked trait |  | 2886 |
-| 4 | Taste of boiled roots | Which option has the best taste of boiled roots?; Which option has the worst taste of boiled roots? | ranked trait |  | new |
-
-### Post-harvest - Gari and eba
-
-Table 6. Post-harvest - Gari and eba questions
-
-| Section | Question | Description | Type | Options | ClimMob ID |
-|---|---|---|---|---|---|
-| 1 | Water release when pressing | Which option releases water most easily during pressing?; Which option releases water with the most difficulty during pressing? | ranked trait |  | 2332 |
-| 2 | Gari yield | Which option has the best gari yield?; Which option has the worst gari yield? | ranked trait |  | 2334 |
-| 3 | Gari swelling | Which option swells the best during toasting?; Which option swells the worst during toasting? | ranked trait |  | 2333 |
-| 4 | Eba stretchability | Which option has the best stretchability (draws)?; Which option has the worst stretchability (draws)? | ranked trait |  | 2346 |
-
-### Post-harvest - Fufu
-
-Table 7. Post-harvest - Fufu questions
-
-| Section | Question | Description | Type | Options | ClimMob ID |
-|---|---|---|---|---|---|
-| 1 | Fufu stretchability | Which option has the best stretchability (draws)?; Which option has the worst stretchability (draws)? | ranked trait |  | 2346 |
-| 2 | Fufu smoothness | Which option is most smooth?; Which option is least smooth? | ranked trait |  | 2342 |
-| 3 | Fufu taste | Which option has the best taste?; Which option has the worst taste? | ranked trait |  | 1562 |
-
-### End of season
-
-Table 8. End of season questions
-
-| Section | Question | Description | Type | Options | ClimMob ID |
-|---|---|---|---|---|---|
-| 1 | Plot loss | Did you lose any of your trial plots? If yes, which one? | question |  | 1606 |
-| 1 | Plot loss reason | What was the reason for you losing your plot(s)? | question |  | 2398 |
-| 2 | Irrigation | Did you use an irrigation system on your tricot trial? | question |  | 1740 |
-| 2 | Fertilizer | Did you use fertilizers on your tricot trial? | question |  | 1741 |
-| 2 | Pesticide | Did you use pesticides on your tricot trial? | question |  | 1743 |
-| 3 | Rainfall distribution | How was the rainfall during the season? | select one | steady; intermittent; erratic; no rain | new |
-| 3 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | new |
-| 4 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | new |
-| 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | new |
-| 5 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
-| 6 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
-| 7 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
-| 8 | Best why | Why did you choose this option as the best? | question |  | 1596 |
-| 8 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
-
 ### Harvest - Technician (optional)
 
-Table 9. Harvest - Technician (optional) questions
+Table 5. Harvest - Technician (optional) questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
@@ -186,6 +133,59 @@ Table 9. Harvest - Technician (optional) questions
 | 13 | Marketable yield | The total marketable yield in the plot | question |  | 2315 |
 | 14 | Non-marketable yield | The total non-marketable yield in the plot | question |  | 2316 |
 
+### Post-harvest - Boiled roots
+
+Table 6. Post-harvest - Boiled roots questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Ease of peeling | Which option is the easiest to peel?; Which option is the hardest to peel? | ranked trait |  | 2335 |
+| 2 | Cooking time | Which option cooks the fastest?; Which option takes the longest to cook? | ranked trait |  | 1563 |
+| 3 | Mealiness | Which option was the mealiest after boiling?; Which option was the least mealy after boiling? | ranked trait |  | 4835 |
+| 4 | Taste of boiled roots | Which option has the best taste of boiled roots?; Which option has the worst taste of boiled roots? | ranked trait |  | 5878 |
+
+### Post-harvest - Gari and eba
+
+Table 7. Post-harvest - Gari and eba questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Water release when pressing | Which option releases water most easily during pressing?; Which option releases water with the most difficulty during pressing? | ranked trait |  | 2332 |
+| 2 | Gari yield | Which option has the best gari yield?; Which option has the worst gari yield? | ranked trait |  | 2334 |
+| 3 | Gari swelling | Which option swells the best during toasting?; Which option swells the worst during toasting? | ranked trait |  | 2333 |
+| 4 | Eba stretchability | Which option has the best stretchability (draws)?; Which option has the worst stretchability (draws)? | ranked trait |  | 2346 |
+
+### Post-harvest - Fufu
+
+Table 8. Post-harvest - Fufu questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Fufu stretchability | Which option has the best stretchability (draws)?; Which option has the worst stretchability (draws)? | ranked trait |  | 2346 |
+| 2 | Fufu smoothness | Which option is most smooth?; Which option is least smooth? | ranked trait |  | 2342 |
+| 3 | Fufu taste | Which option has the best taste?; Which option has the worst taste? | ranked trait |  | 1562 |
+
+### End of season
+
+Table 9. End of season questions
+
+| Section | Question | Description | Type | Options | ClimMob ID |
+|---|---|---|---|---|---|
+| 1 | Plot loss | Did you lose any of your trial plots? If yes, which one? | question |  | 1606 |
+| 1 | Plot loss reason | What was the reason for you losing your plot(s)? | question |  | 2398 |
+| 2 | Irrigation | Did you use an irrigation system on your tricot trial? | question |  | 1740 |
+| 2 | Fertilizer | Did you use fertilizers on your tricot trial? | question |  | 1741 |
+| 2 | Pesticide | Did you use pesticides on your tricot trial? | question |  | 1743 |
+| 3 | Rainfall distribution | How was the rainfall during the season? | select one | steady; intermittent; erratic; no rain | 5866 |
+| 3 | Temperature | Compared with a normal season, how was the temperature? | select one | warmer than usual; as usual; colder than usual | 5867 |
+| 4 | Soil quality | How good is the soil of the trial plot? | select one | good; regular; poor | 5868 |
+| 4 | Soil texture | What is the soil texture of the trial plot? | select one | sandy; loamy; clayey | 5869 |
+| 5 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
+| 6 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
+| 7 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
+| 8 | Best why | Why did you choose this option as the best? | question |  | 1596 |
+| 8 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
+
 ### Socio-economic
 
 Table 10. Socio-economic questions
@@ -196,8 +196,8 @@ Table 10. Socio-economic questions
 | 1 | Varieties source | What is the source of {your tricot crop} seed? | question |  | 1756 |
 | 2 | Education | Please select your highest degree obtained | question |  | 1549 |
 | 2 | Civil status | Please indicate your civil status | question |  | 1550 |
-| 3 | Household assets | Which of these assets does your household own? | select multiple | table and chairs; mobile phone; bed; mattress; mat; bicycle; motorbike; car; solar energy system; generator; TV set; fridge; gas or electric stove; piped water; bank account; none | new |
-| 3 | Land owned | How much land does your household own, in hectares? | decimal |  | new |
+| 3 | Household assets | Which of these assets does your household own? | select multiple | table and chairs; mobile phone; bed; mattress; mat; bicycle; motorbike; car; solar energy system; generator; TV set; fridge; gas or electric stove; piped water; bank account; none | 5871 |
+| 3 | Land owned | How much land does your household own, in hectares? | decimal |  | 5829 |
 
 ## Traits and evidence
 
