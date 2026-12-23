@@ -9,7 +9,7 @@
 
 # tricot protocols
 
-**Data-driven standard operating procedures for on-farm and consumer testing**
+**Data-driven standard operating procedures for on-farm and consumer testing with the tricot approach**
 
 Almendra Cremaschi, Marie-Angélique Laporte, Rhys Manners, Hyacinthe Nyirahabimana, Kauê de Sousa
 
