@@ -231,6 +231,8 @@ Each protocol linked to a ClimMob template gets a `template.csv` that describes 
 
 ## Syncing with ClimMob
 
+![From the evidence to the ClimMob templates. The trial evidence, the target product profiles and the crop team reviews feed the build, which writes each protocol. Script 02 keeps each ClimMob template in step with its protocol, and scripts 03 to 06 record the templates and render the SOPs and ODK forms.](docs/figures/workflow.svg)
+
 The protocols are the source of truth and the ClimMob templates follow them. [docs/climmob-sync.md](docs/climmob-sync.md) describes the workflow in full.
 
 1. Pull the question library with `script/01-get-surveys.R`.

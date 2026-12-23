@@ -4,6 +4,8 @@ The protocols in this repository are the source of truth. Each ClimMob template 
 
 A template is a ClimMob project that is never used for a trial. Trial implementers clone it in the platform and run their trial in the clone. The sync touches templates only. ClimMob refuses every change to a form once its registration has started, so a running trial cannot be changed by mistake.
 
+![From the evidence to the ClimMob templates](figures/workflow.svg)
+
 ## Linking a template
 
 `protocols.csv` links each protocol to its template in two columns, `climmob_server` and `climmob_project_code`. These are set by hand when a template is created in the platform, and the build keeps them. The build fills `climmob_project_name`, `climmob_project_id` and `climmob_created` from `data/sops-1000farms.csv`, the project list that `script/01-get-surveys.R` pulls. The rest of the row comes from the build. A protocol with no code has no template yet, and the sync skips it.
