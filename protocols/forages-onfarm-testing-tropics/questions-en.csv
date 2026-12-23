@@ -27,7 +27,7 @@ Harvest 2,4,2638,Regrowth,ranked trait,Which option regrows faster after cutting
 Harvest - Technician (optional),1,1589,Yield (quantitative),question,The yield of,
 Harvest - Technician (optional),2,2399,Yield quantitative unit,question,What was the unit of measure for yield?,
 End of season,1,4886,Number of mowings,question,Number of mowings in the season (zero if none),
-End of season,2,4887,Number of grazings,question,Number of grazings,
+End of season,2,4887,Number of grazings,question,Number of grazings in the season (zero if none),
 End of season,3,1606,Plot loss,question,"Did you lose any of your trial plots? If yes, which one?",
 End of season,3,2398,Plot loss reason,question,What was the reason for you losing your plot(s)?,
 End of season,4,1740,Irrigation,question,Did you use an irrigation system on your tricot trial?,

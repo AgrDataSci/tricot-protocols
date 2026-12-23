@@ -27,6 +27,7 @@ Consumer testing of banana and plantain with the tricot approach, asking only wh
 | Taste | Core | drove overall acceptability in the consumer tests of cassava, potato and sweet potato |
 | Intention to buy | Core | how willing the consumer is to buy it if it were sold in the market; on-farm protocols ask marketability instead, how easily the farmer could sell the harvest |
 | Texture | Required | texture (firmness) drove acceptability in the consumer tests |
+| Sweetness | Required | the crop-specific sensory trait of dessert banana; added in review, agreed by the maintainers. A test of cooking banana or plantain leaves it out |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.
 

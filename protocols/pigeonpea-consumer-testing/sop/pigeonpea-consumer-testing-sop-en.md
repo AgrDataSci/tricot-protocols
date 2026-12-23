@@ -61,7 +61,7 @@ Table 1. Registration questions
 | 4 | Point of delivery | Please register the GPS location where the package was delivered | question |  | 206 |
 | 5 | Taste | Which sample has the best taste?; Which sample has the worst taste? | ranked trait |  | 5521 |
 | 6 | Intention to buy | If all three were sold at the same price, which option would you buy?; Which option would you not buy? | ranked trait |  | 5519 |
-| 7 | Texture | Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture? | ranked trait |  | 5522 |
+| 7 | Texture after cooking | Which sample has the best texture after cooking?; Which sample has the worst texture after cooking? | ranked trait |  | new |
 | 8 | Overall acceptability | Overall, which sample did you like most?; Overall, which sample did you like least? | ranked trait |  | 5525 |
 | 9 | Best why | Why did you choose this option as the best? | question |  | 1596 |
 | 9 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
@@ -79,7 +79,7 @@ Every trait considered for this protocol, with the decision and the reason. TPP 
 | Overall preference | Obligatory |  | overall acceptability, obligatory in every tricot protocol |
 | Taste | Core |  | drove overall acceptability in the consumer tests of cassava, potato and sweet potato |
 | Intention to buy | Core |  | how willing the consumer is to buy it if it were sold in the market; on-farm protocols ask marketability instead, how easily the farmer could sell the harvest |
-| Texture | Required |  | texture (firmness) drove acceptability in the consumer tests |
+| Texture after cooking | Required |  | texture (firmness) drove acceptability in the consumer tests; asked after cooking, the only way this product is eaten |
 | Appearance | Optional |  | colour drove acceptability weakly in tricot-data |
 | Color cooked | Optional |  | colour drove acceptability weakly in tricot-data |
 | Aroma (smell) | Optional |  | asked in the project drafts; no consumer data yet |

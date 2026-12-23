@@ -138,8 +138,8 @@ Table 6. Post-harvest questions
 
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
-| 1 | Flour baking quality | Which option has the best flour baking quality?; Which option has the worst flour baking quality? | ranked trait |  | 5870.0 |
-| 2 | Nutritional quality | Which option has the best nutritional quality?; Which option has the worst nutritional quality? | ranked trait |  | 5889.0 |
+| 1 | Flour baking quality | Which option has the best flour baking quality?; Which option has the worst flour baking quality? | ranked trait |  | 5870 |
+| 2 | Nutritional quality | Which option has the best nutritional quality?; Which option has the worst nutritional quality? | ranked trait |  | 5889 |
 | 3 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
 | 4 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
 | 5 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |
@@ -194,7 +194,7 @@ Every trait considered for this protocol, with the decision and the reason. TPP 
 | Vigor | Optional |  | drove overall performance in tricot trials |
 | Bean stakes | Optional |  | drove overall performance in tricot trials |
 | Rust resistance | Folded |  | folded into diseases resistance (just enough); drove overall performance in tricot trials of the crop group |
-| Ear rot resistance | Folded |  | folded into diseases resistance (just enough); drove overall performance in tricot trials |
+| Ear rot | Folded |  | folded into diseases resistance (just enough); drove overall performance in tricot trials |
 | Insect resistance | Folded |  | folded into pest resistance (just enough); drove overall performance in tricot trials |
 | Nclb resistance | Folded |  | folded into diseases resistance (just enough); drove overall performance in tricot trials |
 

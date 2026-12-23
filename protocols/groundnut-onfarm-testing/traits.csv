@@ -23,4 +23,4 @@ germination,Germination,establishment,optional,drove overall performance in tric
 rust_resistance,Rust resistance,biotic,folded,folded into diseases resistance (just enough); essential in 64% of GloMIP TPPs; no tricot data yet,none,0.644,Rust resistance,False,
 oil_content,Oil content,consumption,drop,farmers rarely told varieties apart,crop,,,False,
 shelling,Shelling,processing,drop,farmers rarely told varieties apart,crop,,,False,
-foliar_disease_resistance,Foliar disease resistance,biotic,drop,farmers rarely told varieties apart,crop,,,False,
+foliar_disease_resistance,Foliar disease,biotic,drop,farmers rarely told varieties apart,crop,,,False,

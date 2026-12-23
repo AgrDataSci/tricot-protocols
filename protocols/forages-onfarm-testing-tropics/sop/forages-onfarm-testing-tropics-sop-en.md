@@ -122,7 +122,7 @@ Table 6. End of season questions
 | Section | Question | Description | Type | Options | ClimMob ID |
 |---|---|---|---|---|---|
 | 1 | Number of mowings | Number of mowings in the season (zero if none) | question |  | 4886 |
-| 2 | Number of grazings | Number of grazings | question |  | 4887 |
+| 2 | Number of grazings | Number of grazings in the season (zero if none) | question |  | 4887 |
 | 3 | Plot loss | Did you lose any of your trial plots? If yes, which one? | question |  | 1606 |
 | 3 | Plot loss reason | What was the reason for you losing your plot(s)? | question |  | 2398 |
 | 4 | Irrigation | Did you use an irrigation system on your tricot trial? | question |  | 1740 |

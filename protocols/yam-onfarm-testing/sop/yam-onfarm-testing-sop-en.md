@@ -145,7 +145,7 @@ Table 6. Post-harvest questions
 |---|---|---|---|---|---|
 | 1 | Cooking quality | Which option had the best cooking quality?; Which option had the worst cooking quality? | ranked trait |  | 5879 |
 | 2 | Storability | Which option stays the best after storage?; Which option spoils the most after storage? | ranked trait |  | 1791 |
-| 3 | Mealiness | Which option was the mealiest after boiling?; Which option was the least mealy after boiling? | ranked trait |  | 4835 |
+| 3 | Mealiness | Which variety do you think has the mealiest texture?; Which variety do you think has the least mealy texture? | ranked trait |  | 4835 |
 | 4 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
 | 5 | Overall vs Local | Overall, is A, B, C better or worse than the one that you currently grow? | ranked trait |  | 205 |
 | 6 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |

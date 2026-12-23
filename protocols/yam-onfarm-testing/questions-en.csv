@@ -50,7 +50,7 @@ Harvest - Technician (optional),13,2315,Marketable yield,question,The total mark
 Harvest - Technician (optional),14,2316,Non-marketable yield,question,The total non-marketable yield in the plot,
 Post-harvest,1,5879,Cooking quality,ranked trait,Which option had the best cooking quality?; Which option had the worst cooking quality?,
 Post-harvest,2,1791,Storability,ranked trait,Which option stays the best after storage?; Which option spoils the most after storage?,
-Post-harvest,3,4835,Mealiness,ranked trait,Which option was the mealiest after boiling?; Which option was the least mealy after boiling?,
+Post-harvest,3,4835,Mealiness,ranked trait,Which variety do you think has the mealiest texture?; Which variety do you think has the least mealy texture?,
 Post-harvest,4,204,Overall preference,ranked trait,"Overall, which option was the best?; Overall, which option was the worst?",
 Post-harvest,5,205,Overall vs Local,ranked trait,"Overall, is A, B, C better or worse than the one that you currently grow?",
 Post-harvest,6,1739,Grow again,ranked trait,Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season?,

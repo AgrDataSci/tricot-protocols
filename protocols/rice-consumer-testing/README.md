@@ -26,7 +26,8 @@ Consumer testing of rice with the tricot approach, asking only what drives consu
 | Overall preference | Obligatory | overall acceptability, obligatory in every tricot protocol |
 | Taste | Core | drove overall acceptability in the consumer tests of cassava, potato and sweet potato |
 | Intention to buy | Core | how willing the consumer is to buy it if it were sold in the market; on-farm protocols ask marketability instead, how easily the farmer could sell the harvest |
-| Texture | Required | texture (firmness) drove acceptability in the consumer tests |
+| Texture after cooking | Required | texture (firmness) drove acceptability in the consumer tests; asked after cooking, the only way this product is eaten |
+| Aroma (smell) | Required | aroma is a main reason to buy rice in many markets; added in review, agreed by the maintainers |
 
 All traits considered, with the evidence, are in `traits.csv`. The questions by data collection moment are in `questions-en.csv`. What to change in ClimMob is in `template-changes.md`.
 

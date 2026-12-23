@@ -114,7 +114,7 @@ Table 4. Harvest questions
 | 5 | Yield | Which option has the higher yield?; Which option has the lower yield? | ranked trait |  | 1558 |
 | 6 | Marketability | Which option is easier to sell?; Which option is more difficult to sell? | ranked trait |  | 1561 |
 | 7 | Grain colour | Which option has the best grain/seed colour for the target market?; Which option has the worst grain/seed colour for the target market? | ranked trait |  | 1560 |
-| 8 | Cob size | Which option has the best cob size?; Which option has the worst cob size? | ranked trait |  | 1789 |
+| 8 | Cob size | Which option has the biggest cobs?; Which option has the smallest cobs? | ranked trait |  | 1789 |
 | 9 | Grain quality | Which variety had the best grain quality?; Which variety had the poorest grain quality? | ranked trait |  | 4363 |
 
 ### Harvest - Technician (optional)
@@ -194,7 +194,7 @@ Every trait considered for this protocol, with the decision and the reason. TPP 
 | Bean stakes | Optional |  | drove overall performance in tricot trials |
 | Msv resistance | Folded | 80% | folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 80% of TPPs |
 | Nclb resistance | Folded | 79% | folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 79% of TPPs |
-| Ear rot resistance | Folded | 73% | folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 73% of TPPs |
+| Ear rot | Folded | 73% | folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 73% of TPPs |
 | Rust resistance | Folded | 69% | folded into diseases resistance (just enough); essential in 69% of GloMIP TPPs; no tricot data yet |
 | Gls resistance | Folded | 69% | folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 69% of TPPs |
 | Striga resistance | Folded | 49% | folded into pest resistance (just enough); essential in 49% of TPPs |

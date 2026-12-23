@@ -6,3 +6,4 @@ texture,Texture,consumption,required,texture (firmness) drove acceptability in t
 appearance,Appearance,appearance,optional,colour drove acceptability weakly in tricot-data,consumer tests,,,,
 color_cooked,Color cooked,consumption,optional,colour drove acceptability weakly in tricot-data,consumer tests,,,,
 aroma,Aroma (smell),consumption,optional,asked in the project drafts; no consumer data yet,consumer tests,,,,
+sweetness,Sweetness,consumption,required,"the crop-specific sensory trait of dessert banana; added in review, agreed by the maintainers. A test of cooking banana or plantain leaves it out",review,,,0.000,

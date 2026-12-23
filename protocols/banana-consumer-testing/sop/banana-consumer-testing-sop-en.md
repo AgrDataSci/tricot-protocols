@@ -62,13 +62,14 @@ Table 1. Registration questions
 | 5 | Taste | Which sample has the best taste?; Which sample has the worst taste? | ranked trait |  | 5521 |
 | 6 | Intention to buy | If all three were sold at the same price, which option would you buy?; Which option would you not buy? | ranked trait |  | 5519 |
 | 7 | Texture | Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture? | ranked trait |  | 5522 |
-| 8 | Overall acceptability | Overall, which sample did you like most?; Overall, which sample did you like least? | ranked trait |  | 5525 |
-| 9 | Best why | Why did you choose this option as the best? | question |  | 1596 |
-| 9 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
-| 10 | Overall vs Usual | - | question |  | 5809 |
-| 11 | Perceived difference | Did you notice a clear difference between the three samples? | question |  | 5817 |
-| 12 | Product source | Where do you usually get this product? | question |  | 5528 |
-| 12 | Consumption frequency | How often do you eat this crop? | question |  | 5517 |
+| 8 | Sweetness | Which sample is the sweetest?; Which sample is the least sweet? | ranked trait |  | 5536 |
+| 9 | Overall acceptability | Overall, which sample did you like most?; Overall, which sample did you like least? | ranked trait |  | 5525 |
+| 10 | Best why | Why did you choose this option as the best? | question |  | 1596 |
+| 10 | Worst why | Why did you choose this option as the worst? | question |  | 1704 |
+| 11 | Overall vs Usual | - | question |  | 5809 |
+| 12 | Perceived difference | Did you notice a clear difference between the three samples? | question |  | 5817 |
+| 13 | Product source | Where do you usually get this product? | question |  | 5528 |
+| 13 | Consumption frequency | How often do you eat this crop? | question |  | 5517 |
 
 ## Traits and evidence
 
@@ -83,6 +84,7 @@ Every trait considered for this protocol, with the decision and the reason. TPP 
 | Appearance | Optional |  | colour drove acceptability weakly in tricot-data |
 | Color cooked | Optional |  | colour drove acceptability weakly in tricot-data |
 | Aroma (smell) | Optional |  | asked in the project drafts; no consumer data yet |
+| Sweetness | Required |  | the crop-specific sensory trait of dessert banana; added in review, agreed by the maintainers. A test of cooking banana or plantain leaves it out |
 
 ## Data management and analysis
 

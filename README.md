@@ -92,6 +92,7 @@ data/sops-1000farms.csv        ClimMob projects on the 1000farms server, from sc
 data/surveys-sops-1000farms.csv  their questions, which the build reads as the question library
 data/library-1000farms.csv     ids and names of the account's library questions, from script/01-get-surveys.R
 data/climmob-profile.csv       template profile fields by use case, which the sync sets in ClimMob
+data/translations/            texts of the new library questions to translate, by language
 data/protocol-authors.csv      crop-team authors of each protocol, listed before the curators
 data/subproject-profiles.csv   guide to the traits each PDFF sub-project switches on, to add by hand after cloning the template
 data/question-wording-fixes.csv  wording fixes for existing ClimMob library questions, to apply once in the library
@@ -246,7 +247,7 @@ Tested on 1000farms in November 2026, against the [API documentation](https://do
 - `createProject` rejects every documented field set, so projects are created in the platform.
 - `question_sensitive` and `question_anonymity` cannot be set through the API.
 - Question texts longer than about 120 characters are rejected.
-- Translations cannot be added through the API.
+- Translations of library questions can be added through the API (`multiLanguageQuestion`, read back with `readMultiLanguagesFromQuestion`). The new questions to translate are listed in `data/translations/new-questions.csv`.
 - Removing questions from a form (`deleteQuestionFromGroupRegistry`, `deleteQuestionFromGroupAssessment`) and ordering them (`orderRegistryQuestions`, `orderAssessmentQuestions`) exist in the ClimMob source but are still untested from R. `script/07-probe-form-editing.R` tests them on one project with no registrations and restores the form. Run it before the first live sync.
 - The ClimMob source shows that an order call rewrites the whole form, so it also moves questions between groups, and that it must list every group and every question of the form.
 - The final flag of a data collection moment cannot be changed after it is created (`updateProjectAssessment` takes only the name and the days).
