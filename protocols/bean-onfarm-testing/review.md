@@ -14,3 +14,4 @@ Crop team consulted: not yet
 ## Questions for the maintainers
 
 - Plant architecture is optional ("moved to optional to keep the survey short"), although it drove overall performance stably across Central America and Eastern Africa, and the design rules say it separates bush and climbing types in common bean. Should it replace another required trait, given that the cap of six is full?
+- The swap of a trait with no data for one with evidence follows a pattern seen in 14 protocols; see the general question in the review of core.

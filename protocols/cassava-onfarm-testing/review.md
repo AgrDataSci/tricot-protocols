@@ -14,3 +14,4 @@ Crop team consulted: not yet
 ## Questions for the maintainers
 
 - Cap of six required traits. Cassava has 5 required traits in the field part plus 3 or 4 in the post-harvest module of its product, 8 or 9 in total. Do product modules count toward the cap? If not, the design rules should say so, for cassava, banana and other crops with product modules.
+- The swap of a trait with no data for one with evidence follows a pattern seen in 14 protocols; see the general question in the review of core.
