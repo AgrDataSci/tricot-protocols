@@ -92,7 +92,7 @@ The name, coordinator, email, affiliation, languages and the SOP template switch
 
 ## What stays in the platform
 
-The API cannot set translations, the confidential flag of personal data questions, or create projects. Create a new template in the platform, add its code to `protocols.csv`, and the sync fills its forms. Set translations and confidential flags in the platform after the sync.
+The API cannot set the confidential flag of personal data questions or create projects. It can set the translations of library questions (`multiLanguageQuestion`); the new questions to translate are in `data/translations/new-questions.csv`, one row per text, with a column per language. Create a new template in the platform, add its code to `protocols.csv`, and the sync fills its forms. Set translations and confidential flags in the platform after the sync.
 
 ## Tests
 
