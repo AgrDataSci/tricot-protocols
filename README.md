@@ -50,7 +50,7 @@ The protocols are data-driven, ask just enough, and align with target product pr
 
 - **Obligatory.** Overall performance, overall versus the farmer's own variety and grow again (in on-farm) are asked in every protocol.
 - **Core.** Yield and marketability are asked in every on-farm protocol. Consumer tests ask intention to buy, the consumer counterpart of marketability.
-- **Crop or crop group.** Every other trait is crop or crop-group specific. It stays when the trials of that crop, or of its crop group, show that it drove overall choice, or when a GloMIP (https://glomip.cgiar.org) target product profile holds it essential. A trait that drives choice in one region of the crop but not in another is optional.
+- **Crop or crop group.** Every other trait is crop or crop-group specific. It stays when the trials of that crop, or of its crop group, show that it drove overall choice, or when a [GloMIP](https://glomip.cgiar.org) target product profile holds it essential. A trait that drives choice in one region of the crop but not in another is optional.
 - **Crop agnostic.** Only the socio-economic and plot questions are the same for every crop. They are the ones that split farmers' rankings into distinct groups in more trials than chance would.
 
 ![Trait stability within crop groups](docs/figures/trait-stability-by-crop-group.png)
