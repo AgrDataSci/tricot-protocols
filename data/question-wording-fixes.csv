@@ -1,15 +1,33 @@
 question_id,question_name,field,current,proposed,reason
 206,Point of delivery,description,Please register the GPS location where the seeds were delivered,Please register the GPS location where the package was delivered,"package, not seeds, so it also serves consumer tests (the package of samples delivered at the session)"
 1542,Harvesting date,description,On which day did you harvest the plot,On which day did you harvest the plot?,missing question mark
-1551,Germination,worst statement,Which option germinated less plants?,Which option germinated fewer plants?,grammar
+1551,Germination,best statement,Which option germinated more plants?,Which option had the most seedlings emerge?,establishment by planting material: seedlings that emerged (D7)
+1551,Germination,worst statement,Which option germinated less plants?,Which option had the fewest seedlings emerge?,grammar; establishment by planting material: seedlings that emerged (D7)
+1553,Diseases resistance,best statement,Which option is more resistant to diseases?,Which option is the most resistant to diseases?,three options are compared: superlative (D8)
+1553,Diseases resistance,worst statement,Which option is more susceptible to diseases?,Which option is the most susceptible to diseases?,three options are compared: superlative (D8)
+1554,Pest resistance,best statement,Which option is more resistant to pests?,Which option is the most resistant to pests?,three options are compared: superlative (D8)
+1554,Pest resistance,worst statement,Which option is more susceptible to pests?,Which option is the most susceptible to pests?,three options are compared: superlative (D8)
+1555,Drought tolerance,best statement,Which option is more tolerant to drought?,Which option is the most tolerant to drought?,three options are compared: superlative (D8)
+1555,Drought tolerance,worst statement,Which option is more susceptible to drought?,Which option is the most susceptible to drought?,three options are compared: superlative (D8)
 1557,Maturity,best statement,Which option has the earlier maturity?,Which option matured earliest?,plainer
 1557,Maturity,worst statement,Which option has the later maturity?,Which option matured latest?,plainer
+1558,Yield,best statement,Which option has the higher yield?,Which option has the highest yield?,three options are compared: superlative (D8)
+1558,Yield,worst statement,Which option has the lower yield?,Which option has the lowest yield?,three options are compared: superlative (D8)
+1561,Marketability,best statement,Which option is easier to sell?,Which option is the easiest to sell?,three options are compared: superlative (D8)
+1561,Marketability,worst statement,Which option is more difficult to sell?,Which option is the most difficult to sell?,three options are compared: superlative (D8)
 1563,Cooking time,best statement,Which option has the best cooking time?,Which option cooks the fastest?,best cooking time is ambiguous
 1563,Cooking time,worst statement,Which option has the worst cooking time?,Which option takes the longest to cook?,best cooking time is ambiguous
+1564,Striga resistance,best statement,Which option is more resistant to striga?,Which option is the most resistant to striga?,three options are compared: superlative (D8)
+1564,Striga resistance,worst statement,Which option is more susceptible to striga?,Which option is the most susceptible to striga?,three options are compared: superlative (D8)
+1568,Threshabilty,best statement,Which option is easier to thresh?,Which option is the easiest to thresh?,three options are compared: superlative (D8)
 1568,Threshabilty,name,Threshabilty,Threshability,typo
+1568,Threshabilty,worst statement,Which option is more difficult to thresh?,Which option is the most difficult to thresh?,three options are compared: superlative (D8)
 1569,Malting quality,best statement,Which option has better malting quality?,Which option has the best malting quality?,match the worst statement
+1569,Malting quality,worst statement,Which option has the worse malting quality?,Which option has the worst malting quality?,three options are compared: superlative (D8)
 1581,Experience with the crop,description,Please indicate how many years you have growing the crop?,How many years have you been growing {your tricot crop}?,grammar
 1582,Harvest labour,best statement,Which option is easier to harvest?,Which option is the easiest to harvest?,match the worst statement
+1583,Haulm yield (biomass),best statement,Which option has the higher haulm yield (biomass)?,Which option has the highest haulm yield (biomass)?,three options are compared: superlative (D8)
+1583,Haulm yield (biomass),worst statement,Which option has the lower haulm yield (biomass)?,Which option has the lowest haulm yield (biomass)?,three options are compared: superlative (D8)
 1596,Best why,description,Why do you indicate this option as the best?,Why did you choose this option as the best?,grammar
 1608,Leaf size,worst statement,Which option has the smaller leaves?,Which option has the smallest leaves?,match the best statement
 1617,Slimy,best statement,Which option is more slimy?,Which sample has the best sliminess?,"ranks preference, not intensity, as the other consumer traits do"
@@ -25,6 +43,8 @@ question_id,question_name,field,current,proposed,reason
 1745,Slope,description,What is the slope of the area you established your tricot trial?,What is the slope of the area where you established your tricot trial?,grammar
 1748,Frequency of production,description,How many times per year you usually produce your {tricot crop}?,How many times per year do you usually produce {your tricot crop}?,grammar; placeholder spelled as elsewhere
 1768,Plot size unit,description,What is the unit used the measure the plot size,What is the unit used to measure the plot size?,typo
+1788,Crop lodging,best statement,Which option is more resistant to crop lodging?,Which option is the most resistant to crop lodging?,three options are compared: superlative (D8)
+1788,Crop lodging,worst statement,Which option is more susceptible to crop lodging?,Which option is the most susceptible to crop lodging?,three options are compared: superlative (D8)
 2290,Consent,description,Are you willingly to accept hosting a tricot trial and provide required information from the trial?,Are you willing to participate in the tricot trial?,grammar; one consent for farmers and consumers
 2302,Sprouting,best statement,Which variety has the earliest germination?,Which option sprouted best?,"sprouting of planted fruit or stakes, not germination"
 2302,Sprouting,worst statement,Which variety has the latest germination?,Which option sprouted worst?,"sprouting of planted fruit or stakes, not germination"
@@ -50,26 +70,32 @@ question_id,question_name,field,current,proposed,reason
 2345,Softness (firmness),worst statement,Which variety has the worst combination of softness and firmness?,Which option has the worst combination of softness and firmness?,"options are blind, say option"
 2346,Stretchability,best statement,Which variety has the best stretchability (draws)?,Which option has the best stretchability (draws)?,"options are blind, say option"
 2346,Stretchability,worst statement,Which variety has the worst stretchability (draws)?,Which option has the worst stretchability (draws)?,"options are blind, say option"
-2381,Aroma (smell),best statement,Which variety has the best aroma (smell)?,Which option has the best aroma (smell)?,"options are blind, say option; reused in consumer tests"
-2381,Aroma (smell),worst statement,Which variety has the worst aroma (smell)?,Which option has the worst aroma (smell)?,"options are blind, say option; reused in consumer tests"
+2381,Aroma (smell),best statement,Which variety has the best aroma (smell)?,Which sample has the best aroma (smell)?,"used in consumer tests, where consumers rank samples: say sample (D14)"
+2381,Aroma (smell),worst statement,Which variety has the worst aroma (smell)?,Which sample has the worst aroma (smell)?,"used in consumer tests, where consumers rank samples: say sample (D14)"
+2527,Seeds per pod,best statement,Which option has the higher number of seeds per pod?,Which option has the highest number of seeds per pod?,three options are compared: superlative (D8)
+2527,Seeds per pod,worst statement,Which option has the lower number of seeds per pod?,Which option has the lowest number of seeds per pod?,three options are compared: superlative (D8)
+2638,Regrowth,best statement,Which option regrows faster after cutting?,Which option regrows the fastest after cutting?,three options are compared: superlative (D8)
+2638,Regrowth,worst statement,Which option regrows slower after cutting?,Which option regrows the slowest after cutting?,three options are compared: superlative (D8)
 2803,Texture after cooking,best statement,Which variety did you find to be the softest after cooking?,Which option is the softest after cooking?,"options are blind, say option"
 2803,Texture after cooking,worst statement,Which variety did you find to be the roughest/ toughest after cooking?,Which option is the toughest after cooking?,"options are blind, say option"
 3378,Trial sketch,description,Submit a image with the sketch of tricot plots,Submit an image with the sketch of the tricot plots,grammar
 3380,Soil type,description,What type of soil at the sowing area?,What type of soil is at the sowing area?,grammar
+3457,Weed cover,best statement,Which option has less weed cover?,Which option has the least weed cover?,three options are compared: superlative (D8)
+3457,Weed cover,worst statement,Which option has more weed cover?,Which option has the most weed cover?,three options are compared: superlative (D8)
 3459,Plant establishment,name,Plant establishment,Establishment speed,the trait ranked is how fast the option establishes
 3516,Spring grow,name,Spring grow,Spring regrowth,grammar; the trait is regrowth after winter
 3516,Spring grow,worst statement,Which option has started the latest since the spring began?,Which option has started growing the latest since the spring began?,grammar
 4538,Soil Ca-AL,description,What is the Ca-Mg (soil supply of calcium) at the sowing area?,What is the Ca-AL (soil supply of calcium) at the sowing area?,"the measure is Ca-AL, as the question name says"
-4949,Commercial yield,best statement,Which variety produced more commercial yield per plant?,Which option produced more commercial yield per plant?,"options are blind, say option"
-4949,Commercial yield,worst statement,Which variety produced less commercial yield per plant?,Which option produced less commercial yield per plant?,"options are blind, say option"
+4949,Commercial yield,best statement,Which variety produced more commercial yield per plant?,Which option produced the most commercial yield per plant?,"options are blind, say option; three options are compared: superlative (D8)"
+4949,Commercial yield,worst statement,Which variety produced less commercial yield per plant?,Which option produced the least commercial yield per plant?,"options are blind, say option; three options are compared: superlative (D8)"
 4950,Root skin color,best statement,Which variety shows the best skin color?,Which option shows the best skin colour?,"options are blind, say option"
 4950,Root skin color,worst statement,Which variety shows the worst skin color?,Which option shows the worst skin colour?,"options are blind, say option"
 4951,Weevil resistance,best statement,Which variety is most resistant to weevil damage?,Which option is most resistant to weevil damage?,"options are blind, say option"
 4951,Weevil resistance,worst statement,Which variety is least resistant to weevil damage?,Which option is least resistant to weevil damage?,"options are blind, say option"
 4952,Millipede resistance,best statement,Which variety is most resistant to milliped damage?,Which option is most resistant to millipede damage?,"options are blind, say option; typo"
 4952,Millipede resistance,worst statement,Which genotype is least resistant to milliped damage?,Which option is least resistant to millipede damage?,"options are blind, say option; typo"
-4982,Virus symptoms,best statement,Which variety shows fewer virus symptoms?,Which option shows fewer virus symptoms?,"options are blind, say option"
-4982,Virus symptoms,worst statement,Which variety shows more virus symptoms?,Which option shows more virus symptoms?,"options are blind, say option"
+4982,Virus symptoms,best statement,Which variety shows fewer virus symptoms?,Which option shows the fewest virus symptoms?,"options are blind, say option; three options are compared: superlative (D8)"
+4982,Virus symptoms,worst statement,Which variety shows more virus symptoms?,Which option shows the most virus symptoms?,"options are blind, say option; three options are compared: superlative (D8)"
 5025,Biomass,best statement,Which variety gave more biomass?,Which option gave the most biomass?,"options are blind, say option"
 5025,Biomass,worst statement,Which variety gave less biomass?,Which option gave the least biomass?,"options are blind, say option"
 5484,Appearance,best statement,Which variety has the nicest appearance?,Which sample has the nicest appearance?,consumers rank samples
@@ -84,9 +110,13 @@ question_id,question_name,field,current,proposed,reason
 5498,Harvest length,best statement,Which plot gave the longest harvest period?,Which option gave the longest harvest period?,"options are compared, not plots"
 5498,Harvest length,worst statement,Which plot gave the shortest harvest period?,Which option gave the shortest harvest period?,"options are compared, not plots"
 5517,Eats crop,name,Eats crop,Consumption frequency,the same name in every protocol; no 'Sample' prefix
+5519,Raw intention to buy,best statement,"If all three were sold at the same price, which option would you buy?","If all three were sold at the same price, which sample would you buy?",consumers rank samples: say sample (D14)
 5519,Raw intention to buy,name,Raw intention to buy,Intention to buy,the same name in every protocol; no 'Sample' prefix
+5519,Raw intention to buy,worst statement,Which option would you not buy?,Which sample would you not buy?,consumers rank samples: say sample (D14)
 5520,Sample color,name,Sample color,Colour,the same name in every protocol; no 'Sample' prefix
 5521,Sample taste,name,Sample taste,Taste,the same name in every protocol; no 'Sample' prefix
+5522,Sample texture,best statement,"Which sample has the best texture (crunchiness when raw, softness when cooked)?",Which sample has the best texture?,texture by product: the 'crunchiness when raw' text goes (D12)
+5522,Sample texture,description,"Texture of the tasted sample (crunchiness when raw, softness when cooked)",Texture of the tasted sample,texture by product: the 'crunchiness when raw' text goes (D12)
 5522,Sample texture,name,Sample texture,Texture,the same name in every protocol; no 'Sample' prefix
 5524,Sample bitterness,name,Sample bitterness,Bitterness,the same name in every protocol; no 'Sample' prefix
 5536,Sample sweetness,name,Sample sweetness,Sweetness,the same name in every protocol; no 'Sample' prefix
