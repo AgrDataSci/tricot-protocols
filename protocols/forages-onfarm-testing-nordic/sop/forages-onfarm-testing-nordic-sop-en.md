@@ -106,7 +106,7 @@ Table 4. Establishment year - autumn questions
 |---|---|---|---|---|---|
 | 1 | Assessment date | On which date did you do the assessment of your tricot trial? | question |  | 2301 |
 | 2 | Number of mowings | Number of mowings in the season (zero if none) | question |  | 4886 |
-| 3 | Number of grazings | Number of grazings | question |  | 4887 |
+| 3 | Number of grazings | Number of grazings in the season (zero if none) | question |  | 4887 |
 | 4 | Herbicide use | Did you use herbicides on your plots? | question |  | 2798 |
 | 5 | Herbicide name | The name of the herbicide used | question |  | 3513 |
 | 6 | Biomass | Which option gave the most biomass?; Which option gave the least biomass? | ranked trait |  | 5025 |
@@ -152,7 +152,7 @@ Table 8. Autumn questions
 |---|---|---|---|---|---|
 | 1 | Assessment date | On which date did you do the assessment of your tricot trial? | question |  | 2301 |
 | 2 | Number of mowings | Number of mowings in the season (zero if none) | question |  | 4886 |
-| 3 | Number of grazings | Number of grazings | question |  | 4887 |
+| 3 | Number of grazings | Number of grazings in the season (zero if none) | question |  | 4887 |
 | 4 | Biomass | Which option gave the most biomass?; Which option gave the least biomass? | ranked trait |  | 5025 |
 | 5 | Overall preference | Overall, which option was the best?; Overall, which option was the worst? | ranked trait |  | 204 |
 | 6 | Grow again | Which option would you like to grow again in the next season?; Which option would you not like to grow again in the next season? | ranked trait |  | 1739 |

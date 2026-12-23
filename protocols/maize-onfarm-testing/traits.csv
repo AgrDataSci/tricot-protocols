@@ -28,7 +28,7 @@ germination,Germination,establishment,optional,drove overall performance in tric
 bean_stakes,Bean stakes,architecture,optional,drove overall performance in tricot trials,crop,,,False,
 msv_resistance,Msv resistance,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 80% of TPPs,crop,0.802,Maize Streak Virus (MSV) Resistance,False,
 nclb_resistance,Nclb resistance,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 79% of TPPs,crop,0.791,Turcicum Leaf Blight (TLB) Resistance,False,
-ear_rot_resistance,Ear rot resistance,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 73% of TPPs,crop,0.733,Diplodia Ear Rot Resistance; Fusarium Ear Rot (FER) Percentage; Fusarium Ear Rot (FER) Rating,False,
+ear_rot_resistance,Ear rot,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 73% of TPPs,crop,0.733,Diplodia Ear Rot Resistance; Fusarium Ear Rot (FER) Percentage; Fusarium Ear Rot (FER) Rating,False,
 rust_resistance,Rust resistance,biotic,folded,folded into diseases resistance (just enough); essential in 69% of GloMIP TPPs; no tricot data yet,none,0.686,Common Rust (Ps) Resistance; Southern Leaf Rust,False,
 gls_resistance,Gls resistance,biotic,folded,folded into diseases resistance (just enough); drove overall performance in tricot trials; essential in 69% of TPPs,crop,0.686,Gray Leaf Spot (GLS) Resistance,False,
 striga_resistance,Striga resistance,biotic,folded,folded into pest resistance (just enough); essential in 49% of TPPs,none,0.488,Striga Tolerance; Yield Under Striga,False,

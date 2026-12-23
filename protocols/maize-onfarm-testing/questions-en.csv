@@ -33,7 +33,7 @@ Harvest,4,5869,Soil texture,select one,What is the soil texture of the trial plo
 Harvest,5,1558,Yield,ranked trait,Which option has the higher yield?; Which option has the lower yield?,
 Harvest,6,1561,Marketability,ranked trait,Which option is easier to sell?; Which option is more difficult to sell?,
 Harvest,7,1560,Grain colour,ranked trait,Which option has the best grain/seed colour for the target market?; Which option has the worst grain/seed colour for the target market?,
-Harvest,8,1789,Cob size,ranked trait,Which option has the best cob size?; Which option has the worst cob size?,
+Harvest,8,1789,Cob size,ranked trait,Which option has the biggest cobs?; Which option has the smallest cobs?,
 Harvest,9,4363,Grain quality,ranked trait,Which variety had the best grain quality?; Which variety had the poorest grain quality?,
 Harvest - Technician (optional),1,1762,Plant population,question,What is the number of plants in,
 Harvest - Technician (optional),2,2783,Number of rows,question,How many rows did you plant for each variety?,

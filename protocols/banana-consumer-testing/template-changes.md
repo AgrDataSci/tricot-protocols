@@ -4,6 +4,7 @@
 
 ## Ranked traits to add
 
+- Sweetness (ClimMob ID 5536, Registration)
 
 ## Ranked traits to remove
 

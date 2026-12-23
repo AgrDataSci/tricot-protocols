@@ -41,4 +41,4 @@ pod_fly_resistance,Pod fly damage,biotic,folded,folded into pest resistance (jus
 lodging_tolerance,Lodging tolerance,architecture,drop,farmers rarely told varieties apart,crop group,,,False,
 oil_content,Oil content,consumption,drop,farmers rarely told varieties apart,crop group,,,False,
 branches_per_plant_rank,Branches per plant,yield_components,drop,weak link with overall performance in tricot trials,crop group,,,False,
-foliar_disease_resistance,Foliar disease resistance,biotic,drop,farmers rarely told varieties apart,crop group,,,False,
+foliar_disease_resistance,Foliar disease,biotic,drop,farmers rarely told varieties apart,crop group,,,False,

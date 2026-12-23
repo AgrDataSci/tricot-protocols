@@ -4,13 +4,19 @@
 
 ## Ranked traits to add
 
+- Texture after cooking (ClimMob ID new, Registration)
+- Aroma (ClimMob ID 2381, Registration)
 
 ## Ranked traits to remove
 
+- Texture (Registration). not in the data-driven set
 
 ## Ranked traits kept
 
 - Intention to buy
 - Overall acceptability
 - Taste
-- Texture
+
+## Questions to add to the ClimMob library
+
+- Texture after cooking. Which sample has the best texture after cooking?; Which sample has the worst texture after cooking?

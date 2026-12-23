@@ -1,65 +1,65 @@
 sub_project,country,protocol_id,trait,label,in_protocol,form,question_id,question_desc
 BEN-FON-TRI-01,Benin,,,"stability of performance (analysis); processing suitability is asked as threshing, dehulling and grain recovery; the consumer test uses the Raw grain module of the fonio consumer protocol (raw grain at markets, without tasting)",not ranked,,,
-BEN-FON-TRI-01,Benin,fonio-onfarm-testing,maturity,Maturity,"optional, switched on",Harvest,1557.0,Which option matured earliest?; Which option matured latest?
-BEN-FON-TRI-01,Benin,fonio-onfarm-testing,lodging_tolerance,Lodging tolerance,"optional, switched on",Vegetative,1788.0,Which option is more resistant to crop lodging?; Which option is more susceptible to crop lodging?
-BEN-FON-TRI-01,Benin,fonio-onfarm-testing,threshability,Threshability,"optional, switched on",Harvest,1568.0,Which option is easier to thresh?; Which option is more difficult to thresh?
-BEN-FON-TRI-01,Benin,fonio-onfarm-testing,ease_of_dehulling,Ease of dehulling,"new, switched on",Post-harvest,5853.0,Which option is easier to dehusk?; Which option is more difficult to dehusk?
+BEN-FON-TRI-01,Benin,fonio-onfarm-testing,maturity,Maturity,"optional, switched on",Harvest,1557,Which option matured earliest?; Which option matured latest?
+BEN-FON-TRI-01,Benin,fonio-onfarm-testing,lodging_tolerance,Lodging tolerance,"optional, switched on",Vegetative,1788,Which option is more resistant to crop lodging?; Which option is more susceptible to crop lodging?
+BEN-FON-TRI-01,Benin,fonio-onfarm-testing,threshability,Threshability,"optional, switched on",Harvest,1568,Which option is easier to thresh?; Which option is more difficult to thresh?
+BEN-FON-TRI-01,Benin,fonio-onfarm-testing,ease_of_dehulling,Ease of dehulling,"new, switched on",Post-harvest,5853,Which option is easier to dehusk?; Which option is more difficult to dehusk?
 BEN-FON-TRI-01,Benin,fonio-onfarm-testing,grain_recovery,Grain recovery,"new, switched on",Post-harvest,,Which option gave the most clean grain after dehulling?; Which option gave the least clean grain after dehulling?
 BEN-JUT-TRI-01,Benin,,,nutritional value (lab); stability of performance (analysis),not ranked,,,
-BEN-JUT-TRI-01,Benin,jutemallow-consumer-testing,sliminess,Sliminess,asked,Registration,1617.0,Which sample has the best sliminess?; Which sample has the worst sliminess?
-BEN-JUT-TRI-01,Benin,jutemallow-consumer-testing,color_cooked,Colour,"optional, switched on",Registration,5520.0,Which sample has the most attractive color?; Which sample has the least attractive color?
-BEN-JUT-TRI-01,Benin,jutemallow-consumer-testing,taste,Taste,asked,Registration,5521.0,Which sample has the best taste?; Which sample has the worst taste?
-BEN-JUT-TRI-01,Benin,jutemallow-consumer-testing,bitterness,Bitterness,"optional, switched on",Registration,5524.0,Which sample is the least bitter?; Which sample is the most bitter?
-BEN-JUT-TRI-01,Benin,jutemallow-onfarm-testing,disease_resistance,Diseases resistance,"optional, switched on",End of season,1553.0,Which option is more resistant to diseases?; Which option is more susceptible to diseases?
-BEN-JUT-TRI-01,Benin,jutemallow-onfarm-testing,branching,Branching,"optional, switched on",Harvest 1,1607.0,Which option has the highest branching capacity?; Which option has the weakest branching capacity?
-BEN-JUT-TRI-01,Benin,jutemallow-onfarm-testing,vigor,Vigor,"optional, switched on",Establishment,1552.0,Which option showed the best vigor?; Which option showed the worst vigor?
+BEN-JUT-TRI-01,Benin,jutemallow-consumer-testing,sliminess,Sliminess,asked,Registration,1617,Which sample has the best sliminess?; Which sample has the worst sliminess?
+BEN-JUT-TRI-01,Benin,jutemallow-consumer-testing,color_cooked,Colour,"optional, switched on",Registration,5520,Which sample has the most attractive color?; Which sample has the least attractive color?
+BEN-JUT-TRI-01,Benin,jutemallow-consumer-testing,taste,Taste,asked,Registration,5521,Which sample has the best taste?; Which sample has the worst taste?
+BEN-JUT-TRI-01,Benin,jutemallow-consumer-testing,bitterness,Bitterness,"optional, switched on",Registration,5524,Which sample is the least bitter?; Which sample is the most bitter?
+BEN-JUT-TRI-01,Benin,jutemallow-onfarm-testing,disease_resistance,Diseases resistance,"optional, switched on",End of season,1553,Which option is more resistant to diseases?; Which option is more susceptible to diseases?
+BEN-JUT-TRI-01,Benin,jutemallow-onfarm-testing,branching,Branching,"optional, switched on",Harvest 1,1607,Which option has the highest branching capacity?; Which option has the weakest branching capacity?
+BEN-JUT-TRI-01,Benin,jutemallow-onfarm-testing,vigor,Vigor,"optional, switched on",Establishment,1552,Which option showed the best vigor?; Which option showed the worst vigor?
 GHA-AMA-TRI-01,Ghana,,,leaf quality is asked as leaf size and colour,not ranked,,,
-GHA-AMA-TRI-01,Ghana,amaranth-consumer-testing,taste,Taste,asked,Registration,5521.0,Which sample has the best taste?; Which sample has the worst taste?
-GHA-AMA-TRI-01,Ghana,amaranth-consumer-testing,bitterness,Bitterness,asked,Registration,5524.0,Which sample is the least bitter?; Which sample is the most bitter?
-GHA-AMA-TRI-01,Ghana,amaranth-consumer-testing,texture,Texture,asked,Registration,5522.0,"Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture?"
+GHA-AMA-TRI-01,Ghana,amaranth-consumer-testing,taste,Taste,asked,Registration,5521,Which sample has the best taste?; Which sample has the worst taste?
+GHA-AMA-TRI-01,Ghana,amaranth-consumer-testing,bitterness,Bitterness,asked,Registration,5524,Which sample is the least bitter?; Which sample is the most bitter?
+GHA-AMA-TRI-01,Ghana,amaranth-consumer-testing,texture,Texture,asked,Registration,5522,"Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture?"
 GHA-AMA-TRI-01,Ghana,amaranth-onfarm-testing,heat_tolerance,Heat tolerance,"new, switched on",End of season,,Which option is more tolerant to heat?; Which option is more susceptible to heat?
-GHA-AMA-TRI-01,Ghana,amaranth-onfarm-testing,pest_resistance,Pest resistance,"optional, switched on",End of season,1554.0,Which option is more resistant to pests?; Which option is more susceptible to pests?
-GHA-AMA-TRI-01,Ghana,amaranth-onfarm-testing,disease_resistance,Diseases resistance,"optional, switched on",End of season,1553.0,Which option is more resistant to diseases?; Which option is more susceptible to diseases?
+GHA-AMA-TRI-01,Ghana,amaranth-onfarm-testing,pest_resistance,Pest resistance,"optional, switched on",End of season,1554,Which option is more resistant to pests?; Which option is more susceptible to pests?
+GHA-AMA-TRI-01,Ghana,amaranth-onfarm-testing,disease_resistance,Diseases resistance,"optional, switched on",End of season,1553,Which option is more resistant to diseases?; Which option is more susceptible to diseases?
 GHA-TUR-TRI-01,Ghana,,,"the consumer test uses both modules of the turkey berry consumer protocol (cooked dish and raw fruit); uniqueness, utilization potential and conservation value (analysis and genebank records)",not ranked,,,
-GHA-TUR-TRI-01,Ghana,turkeyberry-consumer-testing,taste,Taste,asked,Cooked dish,5521.0,Which sample has the best taste?; Which sample has the worst taste?
-GHA-TUR-TRI-01,Ghana,turkeyberry-consumer-testing,bitterness,Bitterness,asked,Cooked dish,5524.0,Which sample is the least bitter?; Which sample is the most bitter?
-GHA-TUR-TRI-01,Ghana,turkeyberry-consumer-testing,texture,Texture,asked,Cooked dish,5522.0,"Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture?"
-GHA-TUR-TRI-01,Ghana,turkeyberry-onfarm-testing,fruits_per_plant,Fruits per plant,"new, switched on",Harvest 1; Harvest 2,1619.0,Which option has more fruits per plant?; Which option has fewer fruits per plant?
-GHA-TUR-TRI-01,Ghana,turkeyberry-onfarm-testing,harvest_labour,Harvest labour,"new, switched on",Harvest 1,1582.0,Which option is the easiest to harvest?; Which option is the most difficult to harvest?
-GHA-TUR-TRI-01,Ghana,turkeyberry-onfarm-testing,vigor,Vigor,"optional, switched on",Establishment,1552.0,Which option showed the best vigor?; Which option showed the worst vigor?
+GHA-TUR-TRI-01,Ghana,turkeyberry-consumer-testing,taste,Taste,asked,Cooked dish,5521,Which sample has the best taste?; Which sample has the worst taste?
+GHA-TUR-TRI-01,Ghana,turkeyberry-consumer-testing,bitterness,Bitterness,asked,Cooked dish,5524,Which sample is the least bitter?; Which sample is the most bitter?
+GHA-TUR-TRI-01,Ghana,turkeyberry-consumer-testing,texture,Texture,asked,Cooked dish,5522,"Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture?"
+GHA-TUR-TRI-01,Ghana,turkeyberry-onfarm-testing,fruits_per_plant,Fruits per plant,"new, switched on",Harvest 1; Harvest 2,1619,Which option has more fruits per plant?; Which option has fewer fruits per plant?
+GHA-TUR-TRI-01,Ghana,turkeyberry-onfarm-testing,harvest_labour,Harvest labour,"new, switched on",Harvest 1,1582,Which option is the easiest to harvest?; Which option is the most difficult to harvest?
+GHA-TUR-TRI-01,Ghana,turkeyberry-onfarm-testing,vigor,Vigor,"optional, switched on",Establishment,1552,Which option showed the best vigor?; Which option showed the worst vigor?
 TAN-BAM-TRI-01,Tanzania,,,"cooking time per entry is recorded by the cook, not ranked; stability of performance (analysis)",not ranked,,,
-TAN-BAM-TRI-01,Tanzania,bambaragroundnut-consumer-testing,taste,Taste,asked,Registration,5521.0,Which sample has the best taste?; Which sample has the worst taste?
-TAN-BAM-TRI-01,Tanzania,bambaragroundnut-consumer-testing,color_cooked,Colour,"optional, switched on",Registration,5520.0,Which sample has the most attractive color?; Which sample has the least attractive color?
-TAN-BAM-TRI-01,Tanzania,bambaragroundnut-consumer-testing,texture,Texture,asked,Registration,5522.0,"Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture?"
-TAN-BAM-TRI-01,Tanzania,bambaragroundnut-onfarm-testing,drought_tolerance,Drought tolerance,"optional, switched on",Vegetative,1555.0,Which option is more tolerant to drought?; Which option is more susceptible to drought?
-TAN-BAM-TRI-01,Tanzania,bambaragroundnut-onfarm-testing,harvest_labour,Harvest labour,"optional, switched on",Harvest,1582.0,Which option is the easiest to harvest?; Which option is the most difficult to harvest?
-TAN-BAM-TRI-01,Tanzania,bambaragroundnut-onfarm-testing,grain_color,Grain colour,"optional, switched on",Harvest,1560.0,Which option has the best grain/seed colour for the target market?; Which option has the worst grain/seed colour for the target market?
-TAN-BAM-TRI-01,Tanzania,bambaragroundnut-onfarm-testing,taste,Taste,"optional, switched on",Post-harvest,1562.0,Which option has the best taste?; Which option has the worst taste?
+TAN-BAM-TRI-01,Tanzania,bambaragroundnut-consumer-testing,taste,Taste,asked,Registration,5521,Which sample has the best taste?; Which sample has the worst taste?
+TAN-BAM-TRI-01,Tanzania,bambaragroundnut-consumer-testing,color_cooked,Colour,"optional, switched on",Registration,5520,Which sample has the most attractive color?; Which sample has the least attractive color?
+TAN-BAM-TRI-01,Tanzania,bambaragroundnut-consumer-testing,texture_cooked,Texture after cooking,asked,Registration,new,Which sample has the best texture after cooking?; Which sample has the worst texture after cooking?
+TAN-BAM-TRI-01,Tanzania,bambaragroundnut-onfarm-testing,drought_tolerance,Drought tolerance,"optional, switched on",Vegetative,1555,Which option is more tolerant to drought?; Which option is more susceptible to drought?
+TAN-BAM-TRI-01,Tanzania,bambaragroundnut-onfarm-testing,harvest_labour,Harvest labour,"optional, switched on",Harvest,1582,Which option is the easiest to harvest?; Which option is the most difficult to harvest?
+TAN-BAM-TRI-01,Tanzania,bambaragroundnut-onfarm-testing,grain_color,Grain colour,"optional, switched on",Harvest,1560,Which option has the best grain/seed colour for the target market?; Which option has the worst grain/seed colour for the target market?
+TAN-BAM-TRI-01,Tanzania,bambaragroundnut-onfarm-testing,taste,Taste,"optional, switched on",Post-harvest,1562,Which option has the best taste?; Which option has the worst taste?
 TAN-JUT-TRI-01,Tanzania,,,"growth rate is folded into vigour; mucilage, iron and zinc (lab); stability of performance (analysis)",not ranked,,,
-TAN-JUT-TRI-01,Tanzania,jutemallow-consumer-testing,sliminess,Sliminess,asked,Registration,1617.0,Which sample has the best sliminess?; Which sample has the worst sliminess?
-TAN-JUT-TRI-01,Tanzania,jutemallow-consumer-testing,aroma,Aroma,"optional, switched on",Registration,2381.0,Which option has the best aroma (smell)?; Which option has the worst aroma (smell)?
-TAN-JUT-TRI-01,Tanzania,jutemallow-consumer-testing,taste,Taste,asked,Registration,5521.0,Which sample has the best taste?; Which sample has the worst taste?
-TAN-JUT-TRI-01,Tanzania,jutemallow-consumer-testing,bitterness,Bitterness,"optional, switched on",Registration,5524.0,Which sample is the least bitter?; Which sample is the most bitter?
-TAN-JUT-TRI-01,Tanzania,jutemallow-onfarm-testing,vigor,Vigor,"optional, switched on",Establishment,1552.0,Which option showed the best vigor?; Which option showed the worst vigor?
-TAN-JUT-TRI-01,Tanzania,jutemallow-onfarm-testing,drought_tolerance,Drought tolerance,"optional, switched on",End of season,1555.0,Which option is more tolerant to drought?; Which option is more susceptible to drought?
+TAN-JUT-TRI-01,Tanzania,jutemallow-consumer-testing,sliminess,Sliminess,asked,Registration,1617,Which sample has the best sliminess?; Which sample has the worst sliminess?
+TAN-JUT-TRI-01,Tanzania,jutemallow-consumer-testing,aroma,Aroma,"optional, switched on",Registration,2381,Which option has the best aroma (smell)?; Which option has the worst aroma (smell)?
+TAN-JUT-TRI-01,Tanzania,jutemallow-consumer-testing,taste,Taste,asked,Registration,5521,Which sample has the best taste?; Which sample has the worst taste?
+TAN-JUT-TRI-01,Tanzania,jutemallow-consumer-testing,bitterness,Bitterness,"optional, switched on",Registration,5524,Which sample is the least bitter?; Which sample is the most bitter?
+TAN-JUT-TRI-01,Tanzania,jutemallow-onfarm-testing,vigor,Vigor,"optional, switched on",Establishment,1552,Which option showed the best vigor?; Which option showed the worst vigor?
+TAN-JUT-TRI-01,Tanzania,jutemallow-onfarm-testing,drought_tolerance,Drought tolerance,"optional, switched on",End of season,1555,Which option is more tolerant to drought?; Which option is more susceptible to drought?
 TAN-SWE-TRI-01,Tanzania,,,sweet potato leaves use the standard leafy vegetables consumer test; consumer segments come from the participant profile; perceived nutritional value is not ranked,not ranked,,,
 UGA-AMA-TRI-01,Uganda,,,harvest frequency is counted from the harvest dates; adaptation (analysis with climate data); nutritional quality (lab),not ranked,,,
-UGA-AMA-TRI-01,Uganda,amaranth-consumer-testing,color_cooked,Colour,"optional, switched on",Registration,5520.0,Which sample has the most attractive color?; Which sample has the least attractive color?
-UGA-AMA-TRI-01,Uganda,amaranth-consumer-testing,texture,Texture,asked,Registration,5522.0,"Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture?"
-UGA-AMA-TRI-01,Uganda,amaranth-consumer-testing,taste,Taste,asked,Registration,5521.0,Which sample has the best taste?; Which sample has the worst taste?
-UGA-AMA-TRI-01,Uganda,amaranth-onfarm-testing,vigor,Vigor,"optional, switched on",Establishment,1552.0,Which option showed the best vigor?; Which option showed the worst vigor?
+UGA-AMA-TRI-01,Uganda,amaranth-consumer-testing,color_cooked,Colour,"optional, switched on",Registration,5520,Which sample has the most attractive color?; Which sample has the least attractive color?
+UGA-AMA-TRI-01,Uganda,amaranth-consumer-testing,texture,Texture,asked,Registration,5522,"Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture?"
+UGA-AMA-TRI-01,Uganda,amaranth-consumer-testing,taste,Taste,asked,Registration,5521,Which sample has the best taste?; Which sample has the worst taste?
+UGA-AMA-TRI-01,Uganda,amaranth-onfarm-testing,vigor,Vigor,"optional, switched on",Establishment,1552,Which option showed the best vigor?; Which option showed the worst vigor?
 UGA-AMA-TRI-01,Uganda,amaranth-onfarm-testing,heat_tolerance,Heat tolerance,"new, switched on",End of season,,Which option is more tolerant to heat?; Which option is more susceptible to heat?
 UGA-JAC-TRI-01,Uganda,,,"fruit size and pulp quality are recorded per mother tree, with its GPS and harvest date; processing suitability needs a processing test; conservation value (analysis)",not ranked,,,
-UGA-JAC-TRI-01,Uganda,jackfruit-consumer-testing,taste,Taste,asked,Registration,5521.0,Which sample has the best taste?; Which sample has the worst taste?
-UGA-JAC-TRI-01,Uganda,jackfruit-consumer-testing,sweetness,Sweetness,asked,Registration,5536.0,Which sample is the sweetest?; Which sample is the least sweet?
-UGA-JAC-TRI-01,Uganda,jackfruit-consumer-testing,texture,Texture,asked,Registration,5522.0,"Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture?"
-UGA-JAC-TRI-01,Uganda,jackfruit-consumer-testing,aroma,Aroma,"optional, switched on",Registration,2381.0,Which option has the best aroma (smell)?; Which option has the worst aroma (smell)?
-UGA-JAC-TRI-01,Uganda,jackfruit-consumer-testing,pulp_color,Pulp colour,"optional, switched on",Registration,5885.0,Which sample has the best pulp colour?; Which sample has the worst pulp colour?
+UGA-JAC-TRI-01,Uganda,jackfruit-consumer-testing,taste,Taste,asked,Registration,5521,Which sample has the best taste?; Which sample has the worst taste?
+UGA-JAC-TRI-01,Uganda,jackfruit-consumer-testing,sweetness,Sweetness,asked,Registration,5536,Which sample is the sweetest?; Which sample is the least sweet?
+UGA-JAC-TRI-01,Uganda,jackfruit-consumer-testing,texture,Texture,asked,Registration,5522,"Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture?"
+UGA-JAC-TRI-01,Uganda,jackfruit-consumer-testing,aroma,Aroma,"optional, switched on",Registration,2381,Which option has the best aroma (smell)?; Which option has the worst aroma (smell)?
+UGA-JAC-TRI-01,Uganda,jackfruit-consumer-testing,pulp_color,Pulp colour,"optional, switched on",Registration,5885,Which sample has the best pulp colour?; Which sample has the worst pulp colour?
 UGA-PUM-TRI-01,Uganda,,,nutritional quality (lab); processing suitability needs a processing test,not ranked,,,
-UGA-PUM-TRI-01,Uganda,pumpkin-consumer-testing,taste,Taste,asked,Registration,5521.0,Which sample has the best taste?; Which sample has the worst taste?
-UGA-PUM-TRI-01,Uganda,pumpkin-consumer-testing,sweetness,Sweetness,asked,Registration,5536.0,Which sample is the sweetest?; Which sample is the least sweet?
-UGA-PUM-TRI-01,Uganda,pumpkin-consumer-testing,color_cooked,Colour,"optional, switched on",Registration,5520.0,Which sample has the most attractive color?; Which sample has the least attractive color?
-UGA-PUM-TRI-01,Uganda,pumpkin-consumer-testing,texture,Texture,asked,Registration,5522.0,"Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture?"
-UGA-PUM-TRI-01,Uganda,pumpkin-onfarm-testing,maturity,Maturity,"optional, switched on",Harvest,1557.0,Which option matured earliest?; Which option matured latest?
-UGA-PUM-TRI-01,Uganda,pumpkin-onfarm-testing,storability,Storability,"optional, switched on",Post-harvest,1791.0,Which option stays the best after storage?; Which option spoils the most after storage?
+UGA-PUM-TRI-01,Uganda,pumpkin-consumer-testing,taste,Taste,asked,Registration,5521,Which sample has the best taste?; Which sample has the worst taste?
+UGA-PUM-TRI-01,Uganda,pumpkin-consumer-testing,sweetness,Sweetness,asked,Registration,5536,Which sample is the sweetest?; Which sample is the least sweet?
+UGA-PUM-TRI-01,Uganda,pumpkin-consumer-testing,color_cooked,Colour,"optional, switched on",Registration,5520,Which sample has the most attractive color?; Which sample has the least attractive color?
+UGA-PUM-TRI-01,Uganda,pumpkin-consumer-testing,texture,Texture,asked,Registration,5522,"Which sample has the best texture (crunchiness when raw, softness when cooked)?; Which sample has the worst texture?"
+UGA-PUM-TRI-01,Uganda,pumpkin-onfarm-testing,maturity,Maturity,"optional, switched on",Harvest,1557,Which option matured earliest?; Which option matured latest?
+UGA-PUM-TRI-01,Uganda,pumpkin-onfarm-testing,storability,Storability,"optional, switched on",Post-harvest,1791,Which option stays the best after storage?; Which option spoils the most after storage?
 UGA-PUM-TRI-01,Uganda,pumpkin-onfarm-testing,sweetness,Sweetness,"optional, switched on",Post-harvest,,Which option is more sweet?; Which option is less sweet?
