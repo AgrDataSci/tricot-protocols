@@ -1,122 +1,122 @@
 question_id,question_name,status,protocols,field,en,fr,pt,sw
-5882,Bunch shape,created 2026-12-22,1,name,Bunch shape,,,
-5882,Bunch shape,created 2026-12-22,1,best statement,Which option had the best bunch shape and appearance?,,,
-5882,Bunch shape,created 2026-12-22,1,worst statement,Which option had the worst bunch shape and appearance?,,,
-5879,Cooking quality,created 2026-12-22,1,name,Cooking quality,,,
-5879,Cooking quality,created 2026-12-22,1,best statement,Which option had the best cooking quality?,,,
-5879,Cooking quality,created 2026-12-22,1,worst statement,Which option had the worst cooking quality?,,,
-5881,Finger size,created 2026-12-22,1,name,Finger size,,,
-5881,Finger size,created 2026-12-22,1,best statement,Which option had the biggest fingers?,,,
-5881,Finger size,created 2026-12-22,1,worst statement,Which option had the smallest fingers?,,,
-5870,Flour baking quality,created 2026-12-22,2,name,Flour baking quality,,,
-5870,Flour baking quality,created 2026-12-22,2,best statement,Which option has the best flour baking quality?,,,
-5870,Flour baking quality,created 2026-12-22,2,worst statement,Which option has the worst flour baking quality?,,,
-5872,Grain shape,created 2026-12-22,1,name,Grain shape,,,
-5872,Grain shape,created 2026-12-22,1,best statement,Which option has the best grain shape?,,,
-5872,Grain shape,created 2026-12-22,1,worst statement,Which option has the worst grain shape?,,,
-5871,Household assets,created 2026-12-22,41,name,Household assets,,,
-5871,Household assets,created 2026-12-22,41,description,Which of these assets does your household own?,,,
-5871,Household assets,created 2026-12-22,41,option 1,Table and chairs,,,
-5871,Household assets,created 2026-12-22,41,option 2,Mobile phone,,,
-5871,Household assets,created 2026-12-22,41,option 3,Bed,,,
-5871,Household assets,created 2026-12-22,41,option 4,Mattress,,,
-5871,Household assets,created 2026-12-22,41,option 5,Mat,,,
-5871,Household assets,created 2026-12-22,41,option 6,Bicycle,,,
-5871,Household assets,created 2026-12-22,41,option 7,Motorbike,,,
-5871,Household assets,created 2026-12-22,41,option 8,Car,,,
-5871,Household assets,created 2026-12-22,41,option 9,Solar energy system,,,
-5871,Household assets,created 2026-12-22,41,option 10,Generator,,,
-5871,Household assets,created 2026-12-22,41,option 11,TV set,,,
-5871,Household assets,created 2026-12-22,41,option 12,Fridge,,,
-5871,Household assets,created 2026-12-22,41,option 13,Gas or electric stove,,,
-5871,Household assets,created 2026-12-22,41,option 14,Piped water,,,
-5871,Household assets,created 2026-12-22,41,option 15,Bank account,,,
-5871,Household assets,created 2026-12-22,41,option 16,None,,,
-5889,Nutritional quality,created 2026-12-22,3,name,Nutritional quality,,,
-5889,Nutritional quality,created 2026-12-22,3,best statement,Which option has the best nutritional quality?,,,
-5889,Nutritional quality,created 2026-12-22,3,worst statement,Which option has the worst nutritional quality?,,,
-5875,Plant architecture,created 2026-12-22,6,name,Plant architecture,,,
-5875,Plant architecture,created 2026-12-22,6,best statement,Which option has the best plant architecture?,,,
-5875,Plant architecture,created 2026-12-22,6,worst statement,Which option has the worst plant architecture?,,,
-5874,Pods per plant,created 2026-12-22,3,name,Pods per plant,,,
-5874,Pods per plant,created 2026-12-22,3,best statement,Which option had the most pods per plant?,,,
-5874,Pods per plant,created 2026-12-22,3,worst statement,Which option had the fewest pods per plant?,,,
-5885,Pulp colour,created 2026-12-22,1,name,Pulp colour,,,
-5885,Pulp colour,created 2026-12-22,1,best statement,Which option has the best pulp colour?,,,
-5885,Pulp colour,created 2026-12-22,1,worst statement,Which option has the worst pulp colour?,,,
-5887,Pulp colour after cooking,created 2026-12-22,1,name,Pulp colour after cooking,,,
-5887,Pulp colour after cooking,created 2026-12-22,1,best statement,Which option has the best pulp colour after cooking?,,,
-5887,Pulp colour after cooking,created 2026-12-22,1,worst statement,Which option has the worst pulp colour after cooking?,,,
-5884,Pulp texture when ripe,created 2026-12-22,1,name,Pulp texture when ripe,,,
-5884,Pulp texture when ripe,created 2026-12-22,1,best statement,Which option has the best pulp texture when ripe?,,,
-5884,Pulp texture when ripe,created 2026-12-22,1,worst statement,Which option has the worst pulp texture when ripe?,,,
-5866,Rainfall distribution,created 2026-12-22,41,name,Rainfall distribution,,,
-5866,Rainfall distribution,created 2026-12-22,41,description,How was the rainfall during the season?,,,
-5866,Rainfall distribution,created 2026-12-22,41,option 1,Steady,,,
-5866,Rainfall distribution,created 2026-12-22,41,option 2,Intermittent,,,
-5866,Rainfall distribution,created 2026-12-22,41,option 3,Erratic,,,
-5866,Rainfall distribution,created 2026-12-22,41,option 4,No rain,,,
-5877,Shattering resistance,created 2026-12-22,2,name,Shattering resistance,,,
-5877,Shattering resistance,created 2026-12-22,2,best statement,Which option shattered the least?,,,
-5877,Shattering resistance,created 2026-12-22,2,worst statement,Which option shattered the most?,,,
-5892,Shelf life,created 2026-12-22,1,name,Shelf life,,,
-5892,Shelf life,created 2026-12-22,1,best statement,Which sample stays fresh the longest?,,,
-5892,Shelf life,created 2026-12-22,1,worst statement,Which sample spoils the soonest?,,,
-5891,Skin colour,created 2026-12-22,1,name,Skin colour,,,
-5891,Skin colour,created 2026-12-22,1,best statement,Which sample has the most attractive skin colour?,,,
-5891,Skin colour,created 2026-12-22,1,worst statement,Which sample has the least attractive skin colour?,,,
-5868,Soil quality,created 2026-12-22,41,name,Soil quality,,,
-5868,Soil quality,created 2026-12-22,41,description,How good is the soil of the trial plot?,,,
-5868,Soil quality,created 2026-12-22,41,option 1,Good,,,
-5868,Soil quality,created 2026-12-22,41,option 2,Regular,,,
-5868,Soil quality,created 2026-12-22,41,option 3,Poor,,,
-5869,Soil texture,created 2026-12-22,41,name,Soil texture,,,
-5869,Soil texture,created 2026-12-22,41,description,What is the soil texture of the trial plot?,,,
-5869,Soil texture,created 2026-12-22,41,option 1,Sandy,,,
-5869,Soil texture,created 2026-12-22,41,option 2,Loamy,,,
-5869,Soil texture,created 2026-12-22,41,option 3,Clayey,,,
-new,Sourness,to create,1,name,Sourness,,,
-new,Sourness,to create,1,best statement,Which sample has the best sourness?,,,
-new,Sourness,to create,1,worst statement,Which sample has the worst sourness?,,,
-5888,Spike length,created 2026-12-22,2,name,Spike length,,,
-5888,Spike length,created 2026-12-22,2,best statement,Which option has the best spike length?,,,
-5888,Spike length,created 2026-12-22,2,worst statement,Which option has the worst spike length?,,,
-5876,Stay green,created 2026-12-22,1,name,Stay green,,,
-5876,Stay green,created 2026-12-22,1,best statement,Which option stays green the longest?,,,
-5876,Stay green,created 2026-12-22,1,worst statement,Which option dries the earliest?,,,
-5880,Suckers,created 2026-12-22,1,name,Suckers,,,
-5880,Suckers,created 2026-12-22,1,best statement,Which option has the number of suckers that suits you best?,,,
-5880,Suckers,created 2026-12-22,1,worst statement,Which option has the number of suckers that suits you least?,,,
-5886,Taste after cooking,created 2026-12-22,1,name,Taste after cooking,,,
-5886,Taste after cooking,created 2026-12-22,1,best statement,Which option tastes the best after cooking?,,,
-5886,Taste after cooking,created 2026-12-22,1,worst statement,Which option tastes the worst after cooking?,,,
-5878,Taste of boiled roots,created 2026-12-22,1,name,Taste of boiled roots,,,
-5878,Taste of boiled roots,created 2026-12-22,1,best statement,Which option has the best taste of boiled roots?,,,
-5878,Taste of boiled roots,created 2026-12-22,1,worst statement,Which option has the worst taste of boiled roots?,,,
-5883,Taste when ripe,created 2026-12-22,1,name,Taste when ripe,,,
-5883,Taste when ripe,created 2026-12-22,1,best statement,Which option tastes the best when ripe?,,,
-5883,Taste when ripe,created 2026-12-22,1,worst statement,Which option tastes the worst when ripe?,,,
-5867,Temperature,created 2026-12-22,41,name,Temperature,,,
-5867,Temperature,created 2026-12-22,41,description,"Compared with a normal season, how was the temperature?",,,
-5867,Temperature,created 2026-12-22,41,option 1,Warmer than usual,,,
-5867,Temperature,created 2026-12-22,41,option 2,As usual,,,
-5867,Temperature,created 2026-12-22,41,option 3,Colder than usual,,,
-new,Texture after cooking,to create,3,name,Texture after cooking,,,
-new,Texture after cooking,to create,3,best statement,Which sample has the best texture after cooking?,,,
-new,Texture after cooking,to create,3,worst statement,Which sample has the worst texture after cooking?,,,
-5873,Tillering,created 2026-12-22,1,name,Tillering,,,
-5873,Tillering,created 2026-12-22,1,best statement,Which option had the most tillers?,,,
-5873,Tillering,created 2026-12-22,1,worst statement,Which option had the fewest tillers?,,,
-5890,Weight of 10 fruits,created 2026-12-22,1,name,Weight of 10 fruits,,,
-5890,Weight of 10 fruits,created 2026-12-22,1,description,"Weigh 10 fruits of each option, in grams",,,
-5497,Bunch weight,found in the library,2,name,Bunch weight,,,
-5497,Bunch weight,found in the library,2,best statement,Which option had the heaviest bunch?,,,
-5497,Bunch weight,found in the library,2,worst statement,Which option had the lightest bunch?,,,
-1618,Fruit size,found in the library,6,name,Fruit size,,,
-1618,Fruit size,found in the library,6,best statement,Which option has the biggest fruits?,,,
-1618,Fruit size,found in the library,6,worst statement,Which option has the smallest  fruits?,,,
-5829,Land owned,found in the library,41,name,Land owned,,,
-5829,Land owned,found in the library,41,description,"How much land does your household own, in hectares?",,,
-4835,Mealiness,found in the library,2,name,Mealiness,,,
-4835,Mealiness,found in the library,2,best statement,Which variety do you think has the mealiest texture?,,,
-4835,Mealiness,found in the library,2,worst statement,Which variety do you think has the least mealy texture?,,,
+5882,Bunch shape,created 2026-12-22,1,name,Bunch shape,Forme du régime,Forma do cacho,Umbo la mkungu
+5882,Bunch shape,created 2026-12-22,1,best statement,Which option had the best bunch shape and appearance?,Quelle option avait la meilleure forme et le meilleur aspect du régime ?,Qual opção teve a melhor forma e aparência do cacho?,Ni chaguo lipi lilikuwa na mkungu wenye umbo na mwonekano bora zaidi?
+5882,Bunch shape,created 2026-12-22,1,worst statement,Which option had the worst bunch shape and appearance?,Quelle option avait la pire forme et le pire aspect du régime ?,Qual opção teve a pior forma e aparência do cacho?,Ni chaguo lipi lilikuwa na mkungu wenye umbo na mwonekano mbaya zaidi?
+5879,Cooking quality,created 2026-12-22,1,name,Cooking quality,Qualité de cuisson,Qualidade de cozimento,Ubora wa upishi
+5879,Cooking quality,created 2026-12-22,1,best statement,Which option had the best cooking quality?,Quelle option avait la meilleure qualité de cuisson ?,Qual opção teve a melhor qualidade de cozimento?,Ni chaguo lipi lilikuwa na ubora wa upishi wa juu zaidi?
+5879,Cooking quality,created 2026-12-22,1,worst statement,Which option had the worst cooking quality?,Quelle option avait la pire qualité de cuisson ?,Qual opção teve a pior qualidade de cozimento?,Ni chaguo lipi lilikuwa na ubora wa upishi wa chini zaidi?
+5881,Finger size,created 2026-12-22,1,name,Finger size,Taille des doigts,Tamanho dos dedos,Ukubwa wa vidole
+5881,Finger size,created 2026-12-22,1,best statement,Which option had the biggest fingers?,Quelle option avait les plus gros doigts ?,Qual opção teve os maiores dedos?,Ni chaguo lipi lilikuwa na vidole vikubwa zaidi?
+5881,Finger size,created 2026-12-22,1,worst statement,Which option had the smallest fingers?,Quelle option avait les plus petits doigts ?,Qual opção teve os menores dedos?,Ni chaguo lipi lilikuwa na vidole vidogo zaidi?
+5870,Flour baking quality,created 2026-12-22,2,name,Flour baking quality,Qualité boulangère de la farine,Qualidade de panificação da farinha,Ubora wa unga kwa kuoka
+5870,Flour baking quality,created 2026-12-22,2,best statement,Which option has the best flour baking quality?,Quelle option a la meilleure qualité boulangère de la farine ?,Qual opção tem a melhor qualidade de panificação da farinha?,Ni chaguo lipi lina unga wenye ubora wa juu zaidi kwa kuoka?
+5870,Flour baking quality,created 2026-12-22,2,worst statement,Which option has the worst flour baking quality?,Quelle option a la pire qualité boulangère de la farine ?,Qual opção tem a pior qualidade de panificação da farinha?,Ni chaguo lipi lina unga wenye ubora wa chini zaidi kwa kuoka?
+5872,Grain shape,created 2026-12-22,1,name,Grain shape,Forme des grains,Forma do grão,Umbo la nafaka
+5872,Grain shape,created 2026-12-22,1,best statement,Which option has the best grain shape?,Quelle option a la meilleure forme de grain ?,Qual opção tem a melhor forma de grão?,Ni chaguo lipi lina nafaka yenye umbo bora zaidi?
+5872,Grain shape,created 2026-12-22,1,worst statement,Which option has the worst grain shape?,Quelle option a la pire forme de grain ?,Qual opção tem a pior forma de grão?,Ni chaguo lipi lina nafaka yenye umbo mbaya zaidi?
+5871,Household assets,created 2026-12-22,41,name,Household assets,Biens du ménage,Bens da família,Mali ya kaya
+5871,Household assets,created 2026-12-22,41,description,Which of these assets does your household own?,Lesquels de ces biens votre ménage possède-t-il ?,Quais destes bens a sua família possui?,Kaya yako inamiliki mali zipi kati ya hizi?
+5871,Household assets,created 2026-12-22,41,option 1,Table and chairs,Table et chaises,Mesa e cadeiras,Meza na viti
+5871,Household assets,created 2026-12-22,41,option 2,Mobile phone,Téléphone portable,Telefone celular,Simu ya mkononi
+5871,Household assets,created 2026-12-22,41,option 3,Bed,Lit,Cama,Kitanda
+5871,Household assets,created 2026-12-22,41,option 4,Mattress,Matelas,Colchão,Godoro
+5871,Household assets,created 2026-12-22,41,option 5,Mat,Natte,Esteira,Mkeka
+5871,Household assets,created 2026-12-22,41,option 6,Bicycle,Vélo,Bicicleta,Baiskeli
+5871,Household assets,created 2026-12-22,41,option 7,Motorbike,Moto,Motocicleta,Pikipiki
+5871,Household assets,created 2026-12-22,41,option 8,Car,Voiture,Carro,Gari
+5871,Household assets,created 2026-12-22,41,option 9,Solar energy system,Système d'énergie solaire,Sistema de energia solar,Mfumo wa nishati ya jua
+5871,Household assets,created 2026-12-22,41,option 10,Generator,Groupe électrogène,Gerador,Jenereta
+5871,Household assets,created 2026-12-22,41,option 11,TV set,Télévision,Televisão,Televisheni
+5871,Household assets,created 2026-12-22,41,option 12,Fridge,Réfrigérateur,Geladeira,Jokofu
+5871,Household assets,created 2026-12-22,41,option 13,Gas or electric stove,Cuisinière à gaz ou électrique,Fogão a gás ou elétrico,Jiko la gesi au la umeme
+5871,Household assets,created 2026-12-22,41,option 14,Piped water,Eau courante,Água encanada,Maji ya bomba
+5871,Household assets,created 2026-12-22,41,option 15,Bank account,Compte bancaire,Conta bancária,Akaunti ya benki
+5871,Household assets,created 2026-12-22,41,option 16,None,Aucun,Nenhum,Hakuna
+5889,Nutritional quality,created 2026-12-22,3,name,Nutritional quality,Qualité nutritionnelle,Qualidade nutricional,Ubora wa lishe
+5889,Nutritional quality,created 2026-12-22,3,best statement,Which option has the best nutritional quality?,Quelle option a la meilleure qualité nutritionnelle ?,Qual opção tem a melhor qualidade nutricional?,Ni chaguo lipi lina ubora wa lishe wa juu zaidi?
+5889,Nutritional quality,created 2026-12-22,3,worst statement,Which option has the worst nutritional quality?,Quelle option a la pire qualité nutritionnelle ?,Qual opção tem a pior qualidade nutricional?,Ni chaguo lipi lina ubora wa lishe wa chini zaidi?
+5875,Plant architecture,created 2026-12-22,6,name,Plant architecture,Architecture de la plante,Arquitetura da planta,Umbo la mmea
+5875,Plant architecture,created 2026-12-22,6,best statement,Which option has the best plant architecture?,Quelle option a la meilleure architecture de plante ?,Qual opção tem a melhor arquitetura de planta?,Ni chaguo lipi lina mmea wenye umbo bora zaidi?
+5875,Plant architecture,created 2026-12-22,6,worst statement,Which option has the worst plant architecture?,Quelle option a la pire architecture de plante ?,Qual opção tem a pior arquitetura de planta?,Ni chaguo lipi lina mmea wenye umbo mbaya zaidi?
+5874,Pods per plant,created 2026-12-22,3,name,Pods per plant,Gousses par plante,Vagens por planta,Maganda kwa kila mmea
+5874,Pods per plant,created 2026-12-22,3,best statement,Which option had the most pods per plant?,Quelle option avait le plus de gousses par plante ?,Qual opção teve mais vagens por planta?,Ni chaguo lipi lilikuwa na maganda mengi zaidi kwa kila mmea?
+5874,Pods per plant,created 2026-12-22,3,worst statement,Which option had the fewest pods per plant?,Quelle option avait le moins de gousses par plante ?,Qual opção teve menos vagens por planta?,Ni chaguo lipi lilikuwa na maganda machache zaidi kwa kila mmea?
+5885,Pulp colour,created 2026-12-22,1,name,Pulp colour,Couleur de la pulpe,Cor da polpa,Rangi ya nyama ya tunda
+5885,Pulp colour,created 2026-12-22,1,best statement,Which option has the best pulp colour?,Quelle option a la meilleure couleur de pulpe ?,Qual opção tem a melhor cor de polpa?,Ni chaguo lipi lina nyama ya tunda yenye rangi bora zaidi?
+5885,Pulp colour,created 2026-12-22,1,worst statement,Which option has the worst pulp colour?,Quelle option a la pire couleur de pulpe ?,Qual opção tem a pior cor de polpa?,Ni chaguo lipi lina nyama ya tunda yenye rangi mbaya zaidi?
+5887,Pulp colour after cooking,created 2026-12-22,1,name,Pulp colour after cooking,Couleur de la pulpe après cuisson,Cor da polpa após o cozimento,Rangi ya nyama ya tunda baada ya kupikwa
+5887,Pulp colour after cooking,created 2026-12-22,1,best statement,Which option has the best pulp colour after cooking?,Quelle option a la meilleure couleur de pulpe après cuisson ?,Qual opção tem a melhor cor de polpa após o cozimento?,Ni chaguo lipi lina nyama ya tunda yenye rangi bora zaidi baada ya kupikwa?
+5887,Pulp colour after cooking,created 2026-12-22,1,worst statement,Which option has the worst pulp colour after cooking?,Quelle option a la pire couleur de pulpe après cuisson ?,Qual opção tem a pior cor de polpa após o cozimento?,Ni chaguo lipi lina nyama ya tunda yenye rangi mbaya zaidi baada ya kupikwa?
+5884,Pulp texture when ripe,created 2026-12-22,1,name,Pulp texture when ripe,Texture de la pulpe à maturité,Textura da polpa quando madura,Umbile la nyama ya tunda likiiva
+5884,Pulp texture when ripe,created 2026-12-22,1,best statement,Which option has the best pulp texture when ripe?,Quelle option a la meilleure texture de pulpe à maturité ?,Qual opção tem a melhor textura da polpa quando madura?,Ni chaguo lipi lina nyama ya tunda yenye umbile bora zaidi likiiva?
+5884,Pulp texture when ripe,created 2026-12-22,1,worst statement,Which option has the worst pulp texture when ripe?,Quelle option a la pire texture de pulpe à maturité ?,Qual opção tem a pior textura da polpa quando madura?,Ni chaguo lipi lina nyama ya tunda yenye umbile mbaya zaidi likiiva?
+5866,Rainfall distribution,created 2026-12-22,41,name,Rainfall distribution,Répartition des pluies,Distribuição das chuvas,Mgawanyo wa mvua
+5866,Rainfall distribution,created 2026-12-22,41,description,How was the rainfall during the season?,Comment ont été les pluies pendant la saison ?,Como foram as chuvas durante a estação?,Mvua ilinyeshaje katika msimu huu?
+5866,Rainfall distribution,created 2026-12-22,41,option 1,Steady,Régulières,Regulares,Thabiti
+5866,Rainfall distribution,created 2026-12-22,41,option 2,Intermittent,Intermittentes,Intermitentes,Ya vipindi
+5866,Rainfall distribution,created 2026-12-22,41,option 3,Erratic,Irrégulières,Irregulares,Isiyotabirika
+5866,Rainfall distribution,created 2026-12-22,41,option 4,No rain,Pas de pluie,Sem chuva,Hakuna mvua
+5877,Shattering resistance,created 2026-12-22,2,name,Shattering resistance,Résistance à l'égrenage,Resistência à degrana,Ukinzani wa kupukutika
+5877,Shattering resistance,created 2026-12-22,2,best statement,Which option shattered the least?,Quelle option s'est le moins égrenée ?,Qual opção degranou menos?,Ni chaguo lipi lilipukutika kidogo zaidi?
+5877,Shattering resistance,created 2026-12-22,2,worst statement,Which option shattered the most?,Quelle option s'est le plus égrenée ?,Qual opção degranou mais?,Ni chaguo lipi lilipukutika zaidi?
+5892,Shelf life,created 2026-12-22,1,name,Shelf life,Durée de conservation,Vida de prateleira,Muda wa kuhifadhika
+5892,Shelf life,created 2026-12-22,1,best statement,Which sample stays fresh the longest?,Quel échantillon reste frais le plus longtemps ?,Qual amostra se mantém fresca por mais tempo?,Ni sampuli ipi inabaki mbichi kwa muda mrefu zaidi?
+5892,Shelf life,created 2026-12-22,1,worst statement,Which sample spoils the soonest?,Quel échantillon se gâte le plus vite ?,Qual amostra estraga mais rápido?,Ni sampuli ipi inaharibika mapema zaidi?
+5891,Skin colour,created 2026-12-22,1,name,Skin colour,Couleur de la peau,Cor da casca,Rangi ya ganda
+5891,Skin colour,created 2026-12-22,1,best statement,Which sample has the most attractive skin colour?,Quel échantillon a la couleur de peau la plus attrayante ?,Qual amostra tem a cor da casca mais atraente?,Ni sampuli ipi ina ganda lenye rangi inayovutia zaidi?
+5891,Skin colour,created 2026-12-22,1,worst statement,Which sample has the least attractive skin colour?,Quel échantillon a la couleur de peau la moins attrayante ?,Qual amostra tem a cor da casca menos atraente?,Ni sampuli ipi ina ganda lenye rangi inayovutia kidogo zaidi?
+5868,Soil quality,created 2026-12-22,41,name,Soil quality,Qualité du sol,Qualidade do solo,Ubora wa udongo
+5868,Soil quality,created 2026-12-22,41,description,How good is the soil of the trial plot?,Quelle est la qualité du sol de la parcelle d'essai ?,Qual é a qualidade do solo da parcela do ensaio?,Udongo wa shamba la majaribio ni mzuri kiasi gani?
+5868,Soil quality,created 2026-12-22,41,option 1,Good,Bon,Bom,Mzuri
+5868,Soil quality,created 2026-12-22,41,option 2,Regular,Moyen,Regular,Wa wastani
+5868,Soil quality,created 2026-12-22,41,option 3,Poor,Pauvre,Ruim,Mbaya
+5869,Soil texture,created 2026-12-22,41,name,Soil texture,Texture du sol,Textura do solo,Umbile la udongo
+5869,Soil texture,created 2026-12-22,41,description,What is the soil texture of the trial plot?,Quelle est la texture du sol de la parcelle d'essai ?,Qual é a textura do solo da parcela do ensaio?,Umbile la udongo wa shamba la majaribio ni lipi?
+5869,Soil texture,created 2026-12-22,41,option 1,Sandy,Sableux,Arenoso,Wa mchanga
+5869,Soil texture,created 2026-12-22,41,option 2,Loamy,Limoneux,Franco,Tifutifu
+5869,Soil texture,created 2026-12-22,41,option 3,Clayey,Argileux,Argiloso,Wa mfinyanzi
+new,Sourness,to create,1,name,Sourness,Acidité,Acidez,Uchachu
+new,Sourness,to create,1,best statement,Which sample has the best sourness?,Quel échantillon a la meilleure acidité ?,Qual amostra tem a melhor acidez?,Ni sampuli ipi ina uchachu bora zaidi?
+new,Sourness,to create,1,worst statement,Which sample has the worst sourness?,Quel échantillon a la pire acidité ?,Qual amostra tem a pior acidez?,Ni sampuli ipi ina uchachu mbaya zaidi?
+5888,Spike length,created 2026-12-22,2,name,Spike length,Longueur de l'épi,Comprimento da espiga,Urefu wa suke
+5888,Spike length,created 2026-12-22,2,best statement,Which option has the best spike length?,Quelle option a la meilleure longueur d'épi ?,Qual opção tem o melhor comprimento de espiga?,Ni chaguo lipi lina suke lenye urefu bora zaidi?
+5888,Spike length,created 2026-12-22,2,worst statement,Which option has the worst spike length?,Quelle option a la pire longueur d'épi ?,Qual opção tem o pior comprimento de espiga?,Ni chaguo lipi lina suke lenye urefu mbaya zaidi?
+5876,Stay green,created 2026-12-22,1,name,Stay green,Maintien du vert,Permanência verde,Kubaki kijani
+5876,Stay green,created 2026-12-22,1,best statement,Which option stays green the longest?,Quelle option reste verte le plus longtemps ?,Qual opção permanece verde por mais tempo?,Ni chaguo lipi linabaki kijani kwa muda mrefu zaidi?
+5876,Stay green,created 2026-12-22,1,worst statement,Which option dries the earliest?,Quelle option sèche le plus tôt ?,Qual opção seca mais cedo?,Ni chaguo lipi linakauka mapema zaidi?
+5880,Suckers,created 2026-12-22,1,name,Suckers,Rejets,Rebentos,Machipukizi
+5880,Suckers,created 2026-12-22,1,best statement,Which option has the number of suckers that suits you best?,Quelle option a le nombre de rejets qui vous convient le mieux ?,Qual opção tem o número de rebentos que mais lhe convém?,Ni chaguo lipi lina idadi ya machipukizi inayokufaa zaidi?
+5880,Suckers,created 2026-12-22,1,worst statement,Which option has the number of suckers that suits you least?,Quelle option a le nombre de rejets qui vous convient le moins ?,Qual opção tem o número de rebentos que menos lhe convém?,Ni chaguo lipi lina idadi ya machipukizi inayokufaa kidogo zaidi?
+5886,Taste after cooking,created 2026-12-22,1,name,Taste after cooking,Goût après cuisson,Sabor após o cozimento,Ladha baada ya kupikwa
+5886,Taste after cooking,created 2026-12-22,1,best statement,Which option tastes the best after cooking?,Quelle option a le meilleur goût après cuisson ?,Qual opção tem o melhor sabor após o cozimento?,Ni chaguo lipi lina ladha bora zaidi baada ya kupikwa?
+5886,Taste after cooking,created 2026-12-22,1,worst statement,Which option tastes the worst after cooking?,Quelle option a le pire goût après cuisson ?,Qual opção tem o pior sabor após o cozimento?,Ni chaguo lipi lina ladha mbaya zaidi baada ya kupikwa?
+5878,Taste of boiled roots,created 2026-12-22,1,name,Taste of boiled roots,Goût des racines bouillies,Sabor das raízes cozidas,Ladha ya mizizi iliyochemshwa
+5878,Taste of boiled roots,created 2026-12-22,1,best statement,Which option has the best taste of boiled roots?,Quelle option a le meilleur goût de racines bouillies ?,Qual opção tem o melhor sabor das raízes cozidas?,Ni chaguo lipi lina mizizi iliyochemshwa yenye ladha bora zaidi?
+5878,Taste of boiled roots,created 2026-12-22,1,worst statement,Which option has the worst taste of boiled roots?,Quelle option a le pire goût de racines bouillies ?,Qual opção tem o pior sabor das raízes cozidas?,Ni chaguo lipi lina mizizi iliyochemshwa yenye ladha mbaya zaidi?
+5883,Taste when ripe,created 2026-12-22,1,name,Taste when ripe,Goût à maturité,Sabor quando maduro,Ladha tunda likiiva
+5883,Taste when ripe,created 2026-12-22,1,best statement,Which option tastes the best when ripe?,Quelle option a le meilleur goût à maturité ?,Qual opção tem o melhor sabor quando madura?,Ni chaguo lipi lina ladha bora zaidi tunda likiiva?
+5883,Taste when ripe,created 2026-12-22,1,worst statement,Which option tastes the worst when ripe?,Quelle option a le pire goût à maturité ?,Qual opção tem o pior sabor quando madura?,Ni chaguo lipi lina ladha mbaya zaidi tunda likiiva?
+5867,Temperature,created 2026-12-22,41,name,Temperature,Température,Temperatura,Halijoto
+5867,Temperature,created 2026-12-22,41,description,"Compared with a normal season, how was the temperature?","Par rapport à une saison normale, comment était la température ?","Em comparação com uma estação normal, como foi a temperatura?","Ukilinganisha na msimu wa kawaida, halijoto ilikuwaje?"
+5867,Temperature,created 2026-12-22,41,option 1,Warmer than usual,Plus chaud que d'habitude,Mais quente que o normal,Joto zaidi kuliko kawaida
+5867,Temperature,created 2026-12-22,41,option 2,As usual,Comme d'habitude,Como de costume,Kama kawaida
+5867,Temperature,created 2026-12-22,41,option 3,Colder than usual,Plus froid que d'habitude,Mais frio que o normal,Baridi zaidi kuliko kawaida
+new,Texture after cooking,to create,3,name,Texture after cooking,Texture après cuisson,Textura após o cozimento,Umbile baada ya kupikwa
+new,Texture after cooking,to create,3,best statement,Which sample has the best texture after cooking?,Quel échantillon a la meilleure texture après cuisson ?,Qual amostra tem a melhor textura após o cozimento?,Ni sampuli ipi ina umbile bora zaidi baada ya kupikwa?
+new,Texture after cooking,to create,3,worst statement,Which sample has the worst texture after cooking?,Quel échantillon a la pire texture après cuisson ?,Qual amostra tem a pior textura após o cozimento?,Ni sampuli ipi ina umbile mbaya zaidi baada ya kupikwa?
+5873,Tillering,created 2026-12-22,1,name,Tillering,Tallage,Perfilhamento,Utoaji wa machipukizi
+5873,Tillering,created 2026-12-22,1,best statement,Which option had the most tillers?,Quelle option avait le plus de talles ?,Qual opção teve mais perfilhos?,Ni chaguo lipi lilikuwa na machipukizi mengi zaidi?
+5873,Tillering,created 2026-12-22,1,worst statement,Which option had the fewest tillers?,Quelle option avait le moins de talles ?,Qual opção teve menos perfilhos?,Ni chaguo lipi lilikuwa na machipukizi machache zaidi?
+5890,Weight of 10 fruits,created 2026-12-22,1,name,Weight of 10 fruits,Poids de 10 fruits,Peso de 10 frutos,Uzito wa matunda 10
+5890,Weight of 10 fruits,created 2026-12-22,1,description,"Weigh 10 fruits of each option, in grams","Pesez 10 fruits de chaque option, en grammes","Pese 10 frutos de cada opção, em gramas","Pima uzito wa matunda 10 ya kila chaguo, kwa gramu"
+5497,Bunch weight,found in the library,2,name,Bunch weight,Poids du régime,Peso do cacho,Uzito wa mkungu
+5497,Bunch weight,found in the library,2,best statement,Which option had the heaviest bunch?,Quelle option avait le régime le plus lourd ?,Qual opção teve o cacho mais pesado?,Ni chaguo lipi lilikuwa na mkungu mzito zaidi?
+5497,Bunch weight,found in the library,2,worst statement,Which option had the lightest bunch?,Quelle option avait le régime le plus léger ?,Qual opção teve o cacho mais leve?,Ni chaguo lipi lilikuwa na mkungu mwepesi zaidi?
+1618,Fruit size,found in the library,6,name,Fruit size,Taille des fruits,Tamanho dos frutos,Ukubwa wa matunda
+1618,Fruit size,found in the library,6,best statement,Which option has the biggest fruits?,Quelle option a les plus gros fruits ?,Qual opção tem os maiores frutos?,Ni chaguo lipi lina matunda makubwa zaidi?
+1618,Fruit size,found in the library,6,worst statement,Which option has the smallest  fruits?,Quelle option a les plus petits fruits ?,Qual opção tem os menores frutos?,Ni chaguo lipi lina matunda madogo zaidi?
+5829,Land owned,found in the library,41,name,Land owned,Terres possédées,Terra própria,Ardhi inayomilikiwa
+5829,Land owned,found in the library,41,description,"How much land does your household own, in hectares?","Combien de terres votre ménage possède-t-il, en hectares ?","Quanta terra a sua família possui, em hectares?","Kaya yako inamiliki ardhi kiasi gani, kwa hekta?"
+4835,Mealiness,found in the library,2,name,Mealiness,Farinosité,Farinosidade,Hali ya unga
+4835,Mealiness,found in the library,2,best statement,Which variety do you think has the mealiest texture?,"Selon vous, quelle variété a la texture la plus farineuse ?","Na sua opinião, qual variedade tem a textura mais farinhenta?","Kwa maoni yako, ni aina ipi ina umbile lenye unga zaidi?"
+4835,Mealiness,found in the library,2,worst statement,Which variety do you think has the least mealy texture?,"Selon vous, quelle variété a la texture la moins farineuse ?","Na sua opinião, qual variedade tem a textura menos farinhenta?","Kwa maoni yako, ni aina ipi ina umbile lenye unga kidogo zaidi?"
